@@ -26,6 +26,10 @@
       "sha256": "565d50036280ebc2c887e24d58aa6aac82b8c2b56827d676182ddd9053dd06f0"
     },
     {
+      "file": "models/providers/eugpt.json",
+      "sha256": "687e0096a00e74d19798f033c485d975723a61fd99e99b027910a3c5d94be285"
+    },
+    {
       "file": "models/providers/fishaudio.json",
       "sha256": "40914b375370388e75bb575d34d780a5aeea042e8ab2a67a4ad0cb10f37f5fe1"
     },
