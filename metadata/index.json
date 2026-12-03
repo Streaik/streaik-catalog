@@ -14,10 +14,6 @@
       "sha256": "51a678cee16e55dff1561841b2b40e9441d7592fa4fda1c9df377f5e8179adfb"
     },
     {
-      "file": "models/providers/apertis.json",
-      "sha256": "ec48499dfb4e2b13b02bce2c824a87f3ca5a5a93e4e4d9893f71e1f7d0401f3d"
-    },
-    {
       "file": "models/providers/asione.json",
       "sha256": "30d417d0ff66a6852b49a184c3952fc66daebd495e1d12e6a225390cd3d22fba"
     },
@@ -30,12 +26,36 @@
       "sha256": "565d50036280ebc2c887e24d58aa6aac82b8c2b56827d676182ddd9053dd06f0"
     },
     {
+      "file": "models/providers/brave.json",
+      "sha256": "97b28abdf9c44e0d5b1ab856172c7dbe8e05fea02cb8eff840e494196197a038"
+    },
+    {
+      "file": "models/providers/bytez.json",
+      "sha256": "eacf51fd1bfb6f516a0966d69f70fb09c85569902ae2289bbb4d4e8b318e6cec"
+    },
+    {
+      "file": "models/providers/cortecs.json",
+      "sha256": "be3f93ff31815009ff7b7abd9fc95a684152d81b87cc2e6623d318c79e06f980"
+    },
+    {
+      "file": "models/providers/deepbricks.json",
+      "sha256": "c7feb1837772b6b2131b29ca3bf8365fe8eab57e05378b54b5248718b9537c51"
+    },
+    {
+      "file": "models/providers/ecoia.json",
+      "sha256": "6dfd8ce15613e5863cf37bd9e996760e1ab29ff7265129292f03056df739f5aa"
+    },
+    {
       "file": "models/providers/eugpt.json",
       "sha256": "687e0096a00e74d19798f033c485d975723a61fd99e99b027910a3c5d94be285"
     },
     {
       "file": "models/providers/fishaudio.json",
       "sha256": "40914b375370388e75bb575d34d780a5aeea042e8ab2a67a4ad0cb10f37f5fe1"
+    },
+    {
+      "file": "models/providers/json2video.json",
+      "sha256": "4e2ff5277704b493056051738685b0a968176950ac3e1bcbd39c01e01cb5daf3"
     },
     {
       "file": "models/providers/lumaai.json",
@@ -48,6 +68,10 @@
     {
       "file": "models/providers/picsart.json",
       "sha256": "71272634f2e93690d11657fb5cbb842b5c40db1e1b454cf97a8cde05002c204b"
+    },
+    {
+      "file": "models/providers/replicate.json",
+      "sha256": "ca5a7b49bcec811d48274466246e51698ce505f03f556a911c8388a54187d81c"
     },
     {
       "file": "models/providers/runway.json",
@@ -68,6 +92,18 @@
     {
       "file": "models/providers/vanceai.json",
       "sha256": "79893c2bab3f5c510af72653d38f3728e18bfe77f073dba3f73686271edecff8"
+    },
+    {
+      "file": "models/providers/verbatik.json",
+      "sha256": "54bb0e87c06000af36bddf7fa99b0e0778b050be38a58f86a6aa52a3045e8c3c"
+    },
+    {
+      "file": "models/providers/vidu.json",
+      "sha256": "d96ce60b699d451f7efef1bdeebda2fd337efad7f7c25d5d75cbfd18bfa0aacd"
+    },
+    {
+      "file": "models/providers/yourvoic.json",
+      "sha256": "f8c87a01f0ca9127f6a07722f746838f6c61279ea46637d46cc3ce921b9c5e9f"
     },
     {
       "file": "pricing/providers/abacusai.json",
