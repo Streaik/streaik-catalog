@@ -14,6 +14,10 @@
       "sha256": "51a678cee16e55dff1561841b2b40e9441d7592fa4fda1c9df377f5e8179adfb"
     },
     {
+      "file": "models/providers/apertis.json",
+      "sha256": "ec48499dfb4e2b13b02bce2c824a87f3ca5a5a93e4e4d9893f71e1f7d0401f3d"
+    },
+    {
       "file": "models/providers/asione.json",
       "sha256": "30d417d0ff66a6852b49a184c3952fc66daebd495e1d12e6a225390cd3d22fba"
     },
