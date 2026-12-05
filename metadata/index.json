@@ -774,6 +774,10 @@
       "sha256": "a7c784aff1e068f32ce08a355588241bfb4297302a6b7db6528bfbf7a3bef6bc"
     },
     {
+      "file": "providers/byteit.json",
+      "sha256": "c6e9a15cabd1999da01580ff1b170626bcbc26816182b86c804da8cb4dc2b2ab"
+    },
+    {
       "file": "providers/byteplus.json",
       "sha256": "9a524cbde666fcf65e9db234d27acd7e68c74924e5ae26403298181bae5e21e6"
     },
@@ -1479,7 +1483,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "7fe6667093fb2cabd4cb614a9f8ae0321608825849450c23189d6da4057c0bc8"
+      "sha256": "041e8139527cc53d9f3fd109450b5c3fecf0118351b7a8d344b1cb5658b42000"
     },
     {
       "file": "providers/infer.json",
