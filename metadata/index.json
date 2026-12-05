@@ -754,6 +754,10 @@
       "sha256": "c10e084122963b2746119542102889657e3dbe6a9d90b36e0ead260cc7925430"
     },
     {
+      "file": "providers/boundless.json",
+      "sha256": "91431493f0c072ac36a5e6a2fccbfaf313f843b0e4354f7d0322973013b3773d"
+    },
+    {
       "file": "providers/brainiall.json",
       "sha256": "eba526009573ef11483e274e1d9016f9ab84e0427767ca1db0c88c84c437c2c2"
     },
@@ -1483,7 +1487,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "97bee1a8d72badba962d2cd3a8773a77d3c0cbfae5d3f5ff623afa966fc9f885"
+      "sha256": "9f427c2b34adec26d30b67cd31b525b96b71f6c94f34061a129bffa10ec47188"
     },
     {
       "file": "providers/infer.json",
