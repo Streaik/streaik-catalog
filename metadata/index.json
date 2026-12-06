@@ -54,6 +54,14 @@
       "sha256": "8fe7638a50a9b7551a624fe3c9fbf18b00fe186d3f591fede8571e2827bd7963"
     },
     {
+      "file": "models/providers/everypixellabs.json",
+      "sha256": "04444a3b2527f5462c5eb0f55f7f8262681ae3ce22a5430d4da73689233f5534"
+    },
+    {
+      "file": "models/providers/evidencemd.json",
+      "sha256": "23856f776ca692c4e3fa940c06d9a8a222cf58d9d91677b3196813e02ac9f48a"
+    },
+    {
       "file": "models/providers/fishaudio.json",
       "sha256": "40914b375370388e75bb575d34d780a5aeea042e8ab2a67a4ad0cb10f37f5fe1"
     },
@@ -92,6 +100,10 @@
     {
       "file": "models/providers/subq.json",
       "sha256": "6ad946194919c73ad87b8449c08976068f8f45e0e32e70f836d35cf2524306cd"
+    },
+    {
+      "file": "models/providers/sunbirdai.json",
+      "sha256": "2bcceced8608debd49162e06771fc45e9b08c846767e69505a79a99f3059c286"
     },
     {
       "file": "models/providers/ttsreader.json",
@@ -982,6 +994,10 @@
       "sha256": "73957e1dbb665ee47077872be7cd82bfc0e9957a4d2caf6bec5ba56720861a95"
     },
     {
+      "file": "providers/coze.json",
+      "sha256": "245d7d26295eff40f5b435d935b0fc52ba8709362cd079c5bbc5750a8dfe2a02"
+    },
+    {
       "file": "providers/crazyrouter.json",
       "sha256": "1ffbe1341fdf67992b29383e75eb74189f5bbcbcf3c4b4a4419e1c1b1ecc0f38"
     },
@@ -1495,7 +1511,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9f427c2b34adec26d30b67cd31b525b96b71f6c94f34061a129bffa10ec47188"
+      "sha256": "977ad05b4baad88e96eca163142ca55eb65e0e861f539c60654acfba89541f7c"
     },
     {
       "file": "providers/infer.json",
