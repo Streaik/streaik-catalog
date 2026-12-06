@@ -19,7 +19,9 @@
     "World"
   ],
   "apiBaseUrl": "https://api.cerebras.ai",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

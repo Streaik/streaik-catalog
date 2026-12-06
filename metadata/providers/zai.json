@@ -19,8 +19,10 @@
     "World"
   ],
   "apiBaseUrl": "https://api.z.ai/api",
-  "chatEndpoints": [
-    "/paas/v4/chat/completions",
-    "/v1/agents"
-  ]
+  "endpoints": {
+    "language": [
+      "/paas/v4/chat/completions",
+      "/v1/agents"
+    ]
+  }
 }

@@ -11,7 +11,9 @@
   ],
   "category": "inference_compute",
   "apiBaseUrl": "https://api.juicefactory.ai",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

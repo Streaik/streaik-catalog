@@ -11,9 +11,11 @@
   },
   "category": "gateway_router",
   "apiBaseUrl": "https://www.guid.ai/v1",
-  "chatEndpoints": [
-    "/chat/completions",
-    "/completions",
-    "/responses"
-  ]
+  "endpoints": {
+    "language": [
+      "/chat/completions",
+      "/completions",
+      "/responses"
+    ]
+  }
 }

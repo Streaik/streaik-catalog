@@ -9,9 +9,11 @@
   },
   "category": "inference_compute",
   "apiBaseUrl": "https://api.greenjoules.cloud",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ],
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  },
   "inferenceRegions": [
     "World"
   ]

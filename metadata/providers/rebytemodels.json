@@ -15,7 +15,9 @@
     "World"
   ],
   "apiBaseUrl": "https://model.rebyte.ai",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

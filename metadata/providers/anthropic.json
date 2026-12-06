@@ -15,7 +15,9 @@
     "World"
   ],
   "apiBaseUrl": "https://api.anthropic.com",
-  "chatEndpoints": [
-    "/v1/messages"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/messages"
+    ]
+  }
 }

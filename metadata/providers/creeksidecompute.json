@@ -7,9 +7,11 @@
   },
   "category": "inference_compute",
   "apiBaseUrl": "https://api.creeksidecompute.ai/v1",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/responses",
-    "/v1/messages"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ]
+  }
 }

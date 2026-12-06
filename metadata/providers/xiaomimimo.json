@@ -15,9 +15,11 @@
     "World"
   ],
   "apiBaseUrl": "https://api.xiaomimimo.com",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/messages",
-    "/v1/responses"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/messages",
+      "/v1/responses"
+    ]
+  }
 }

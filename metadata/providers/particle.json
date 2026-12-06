@@ -8,7 +8,9 @@
   },
   "category": "model_provider",
   "apiBaseUrl": "https://api.particle.ai",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

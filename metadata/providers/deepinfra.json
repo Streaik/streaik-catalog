@@ -19,7 +19,9 @@
     "World"
   ],
   "apiBaseUrl": "https://api.deepinfra.com",
-  "chatEndpoints": [
-    "/v1/openai/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/openai/chat/completions"
+    ]
+  }
 }

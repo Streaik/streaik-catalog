@@ -5,6 +5,13 @@
   "type": "object",
   "required": ["name"],
   "additionalProperties": false,
+  "definitions": {
+    "endpointPaths": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^(?![A-Za-z][A-Za-z0-9+.-]*:|//)/?[^/\\s\\\\?#][^\\s\\\\?#]*$" }
+    }
+  },
   "properties": {
     "name": { "type": "string", "minLength": 1 },
     "description": { "type": "string" },
@@ -40,6 +47,15 @@
     "inferenceRegions": { "type": "array", "items": { "type": "string" } },
     "category": { "enum": ["model_provider", "gateway_router", "inference_compute", "media_voice", "search_data", "app_tools"] },
     "apiBaseUrl": { "type": "string" },
-    "chatEndpoints": { "type": "array", "items": { "type": "string" } }
+    "endpoints": {
+      "description": "Provider API paths grouped by Streaik model type. Informational; not a client or gateway allowlist.",
+      "type": "object",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9-]*$" },
+      "additionalProperties": { "$ref": "#/definitions/endpointPaths" }
+    },
+    "chatEndpoints": {
+      "description": "Legacy fallback when endpoints.language is absent.",
+      "$ref": "#/definitions/endpointPaths"
+    }
   }
 }

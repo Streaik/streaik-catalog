@@ -22,9 +22,11 @@
     "Americas"
   ],
   "apiBaseUrl": "https://router.eu.requesty.ai",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/responses",
-    "/v1/messages"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ]
+  }
 }

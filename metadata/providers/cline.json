@@ -19,7 +19,9 @@
     "World"
   ],
   "apiBaseUrl": "https://api.cline.bot/api",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

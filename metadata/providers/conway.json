@@ -7,7 +7,9 @@
   },
   "category": "gateway_router",
   "apiBaseUrl": "https://inference.conway.tech/v1",
-  "chatEndpoints": [
-    "/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/chat/completions"
+    ]
+  }
 }

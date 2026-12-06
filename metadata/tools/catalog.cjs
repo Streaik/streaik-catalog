@@ -2,6 +2,7 @@ const assert = require('node:assert/strict');
 const { createHash } = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
+const { validateProviderEndpoints } = require('./provider-endpoints.cjs');
 
 const root = path.resolve(__dirname, '..');
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8').replace(/\r\n/g, '\n');
@@ -34,6 +35,7 @@ const manifest = { version: 1, files: names.map((file) => {
   const content = read(file);
   const value = JSON.parse(content);
   assert.ok(value && typeof value === 'object', `Invalid JSON document: ${file}`);
+  if (file.startsWith('providers/') && file !== 'providers/index.json') validateProviderEndpoints(value, file);
   return { file, sha256: createHash('sha256').update(content).digest('hex') };
 }) };
 const output = JSON.stringify(manifest, null, 2) + '\n';

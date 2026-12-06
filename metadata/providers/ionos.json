@@ -19,7 +19,9 @@
     "Europe"
   ],
   "apiBaseUrl": "https://openai.inference.de-txl.ionos.com",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

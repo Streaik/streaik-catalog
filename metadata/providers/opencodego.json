@@ -20,9 +20,11 @@
     "Asia"
   ],
   "apiBaseUrl": "https://opencode.ai/zen/go",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/responses",
-    "/v1/messages"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ]
+  }
 }

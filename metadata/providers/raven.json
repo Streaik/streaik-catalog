@@ -6,7 +6,9 @@
   },
   "category": "inference_compute",
   "apiBaseUrl": "https://raven.graphn.ai/api/inference",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

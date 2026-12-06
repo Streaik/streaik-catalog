@@ -20,8 +20,10 @@
     "World"
   ],
   "apiBaseUrl": "https://api.siliconflow.com",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/messages"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/messages"
+    ]
+  }
 }

@@ -24,7 +24,9 @@
     "World"
   ],
   "apiBaseUrl": "https://api.sargalay.com",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

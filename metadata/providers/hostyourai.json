@@ -14,7 +14,9 @@
     "Europe"
   ],
   "apiBaseUrl": "https://hostyourai.com/api",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

@@ -25,7 +25,9 @@
     "World"
   ],
   "apiBaseUrl": "https://api.moonshot.ai",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

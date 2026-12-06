@@ -14,8 +14,10 @@
     "Europe"
   ],
   "apiBaseUrl": "https://api.cortecs.ai",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/messages"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/messages"
+    ]
+  }
 }

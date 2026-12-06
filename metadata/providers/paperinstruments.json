@@ -7,9 +7,11 @@
   },
   "category": "model_provider",
   "apiBaseUrl": "https://api.paperinstruments.com/v1",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/responses",
-    "/v1/messages"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ]
+  }
 }

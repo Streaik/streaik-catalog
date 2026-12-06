@@ -19,8 +19,10 @@
     "World"
   ],
   "apiBaseUrl": "https://api.groq.com/openai",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/responses"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ]
+  }
 }

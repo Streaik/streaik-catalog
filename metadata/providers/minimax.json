@@ -20,8 +20,10 @@
     "World"
   ],
   "apiBaseUrl": "https://api.minimax.io",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/responses"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ]
+  }
 }

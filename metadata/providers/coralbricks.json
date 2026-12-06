@@ -9,8 +9,10 @@
   },
   "category": "inference_compute",
   "apiBaseUrl": "https://inference.coralbricks.ai/v1",
-  "chatEndpoints": [
-    "/chat/completions",
-    "/responses"
-  ]
+  "endpoints": {
+    "language": [
+      "/chat/completions",
+      "/responses"
+    ]
+  }
 }

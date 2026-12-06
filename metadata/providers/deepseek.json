@@ -19,7 +19,9 @@
     "World"
   ],
   "apiBaseUrl": "https://api.deepseek.com",
-  "chatEndpoints": [
-    "/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/chat/completions"
+    ]
+  }
 }

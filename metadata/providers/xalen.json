@@ -7,7 +7,9 @@
   },
   "category": "gateway_router",
   "apiBaseUrl": "https://api.xalen.io",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

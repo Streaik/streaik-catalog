@@ -6,7 +6,9 @@
   },
   "providerCountry": "CH",
   "category": "inference_compute",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

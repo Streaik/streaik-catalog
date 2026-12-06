@@ -25,8 +25,23 @@
     "World"
   ],
   "apiBaseUrl": "https://api.openai.com",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/responses"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ],
+    "decision": [
+      "/v1/decisions"
+    ],
+    "image": [
+      "/v1/images/generations",
+      "/v1/images/edits"
+    ],
+    "transcription": [
+      "/v1/audio/transcriptions"
+    ],
+    "embedding": [
+      "/v1/embeddings"
+    ]
+  }
 }

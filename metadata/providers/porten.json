@@ -9,7 +9,9 @@
   },
   "category": "inference_compute",
   "apiBaseUrl": "https://porten.ai/v1",
-  "chatEndpoints": [
-    "chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "chat/completions"
+    ]
+  }
 }

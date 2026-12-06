@@ -15,8 +15,10 @@
   ],
   "category": "gateway_router",
   "apiBaseUrl": "https://api.models.blade.sh/v1",
-  "chatEndpoints": [
-    "/v1/chat/completions",
-    "/v1/responses"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ]
+  }
 }

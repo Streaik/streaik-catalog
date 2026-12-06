@@ -20,7 +20,9 @@
     "Europe"
   ],
   "apiBaseUrl": "https://api.scaleway.ai",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }

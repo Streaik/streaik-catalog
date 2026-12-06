@@ -20,7 +20,9 @@
     "World"
   ],
   "apiBaseUrl": "https://api.together.xyz",
-  "chatEndpoints": [
-    "/v1/chat/completions"
-  ]
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
 }
