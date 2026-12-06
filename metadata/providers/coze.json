@@ -1,0 +1,9 @@
+{
+  "name": "Coze",
+  "description": "Chat with published Coze bots and discover available bots across your Coze workspaces.",
+  "urls": {
+    "homepage": "https://www.coze.com/",
+    "docs": "https://www.coze.com/open/docs"
+  },
+  "category": "inference_compute"
+}

@@ -160,6 +160,10 @@
     "file": "conway.json"
   },
   {
+    "id": "coze",
+    "file": "coze.json"
+  },
+  {
     "id": "guidai",
     "file": "guidai.json"
   },
