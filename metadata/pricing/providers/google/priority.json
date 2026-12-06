@@ -1,5 +1,26 @@
 {
-   "google/gemini-4-carbon": {
+  "google/gemini-flash-latest": {
+    "pricing": {
+      "input": "0.00000135",
+      "input_cache_read": "0.000000135",
+      "output": "0.00000675"
+    }
+  },
+  "google/gemini-flash-lite-latest": {
+    "pricing": {
+      "input": "0.00000054",
+      "input_cache_read": "0.00000005",
+      "output": "0.0000045"
+    }
+  },
+  "google/gemini-pro-latest": {
+    "pricing": {
+      "input": "0.0000036",
+      "input_cache_read": "0.00000036",
+      "output": "0.0000216"
+    }
+  },
+  "google/gemini-4-carbon": {
     "pricing": {
       "input": "0.0000072",
       "input_cache_read": "0.00000036",
