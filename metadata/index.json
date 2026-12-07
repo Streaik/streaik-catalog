@@ -34,6 +34,10 @@
       "sha256": "eacf51fd1bfb6f516a0966d69f70fb09c85569902ae2289bbb4d4e8b318e6cec"
     },
     {
+      "file": "models/providers/clankie.json",
+      "sha256": "c1e8beed5e82c71dd5adc4f690fd4a8a5403dc8559ebc269986ea6ea44c2e565"
+    },
+    {
       "file": "models/providers/cortecs.json",
       "sha256": "be3f93ff31815009ff7b7abd9fc95a684152d81b87cc2e6623d318c79e06f980"
     },
