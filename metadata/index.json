@@ -2,6 +2,10 @@
   "version": 1,
   "files": [
     {
+      "file": "models/providers/agen.json",
+      "sha256": "1ccd3a747135ca56cd6356adf55928ef7186f7952baca366a370d0e85d15f10f"
+    },
+    {
       "file": "models/providers/aivara.json",
       "sha256": "6a36eee3d3e26064e8a234d67571e0ecb7ca4e523a34377f59962d48f6dc4546"
     },
@@ -38,6 +42,10 @@
       "sha256": "c1e8beed5e82c71dd5adc4f690fd4a8a5403dc8559ebc269986ea6ea44c2e565"
     },
     {
+      "file": "models/providers/cline.json",
+      "sha256": "b30c56a29492e74a651dd9227b92b0899ebbb8897f845a22d80cf98d2e23b879"
+    },
+    {
       "file": "models/providers/cortecs.json",
       "sha256": "be3f93ff31815009ff7b7abd9fc95a684152d81b87cc2e6623d318c79e06f980"
     },
@@ -48,6 +56,10 @@
     {
       "file": "models/providers/ecoia.json",
       "sha256": "6dfd8ce15613e5863cf37bd9e996760e1ab29ff7265129292f03056df739f5aa"
+    },
+    {
+      "file": "models/providers/epho.json",
+      "sha256": "778cc64130192014eb1530b9c607d596bfe0798725c23f7d812e9db055156e30"
     },
     {
       "file": "models/providers/eugpt.json",
@@ -68,6 +80,10 @@
     {
       "file": "models/providers/fishaudio.json",
       "sha256": "40914b375370388e75bb575d34d780a5aeea042e8ab2a67a4ad0cb10f37f5fe1"
+    },
+    {
+      "file": "models/providers/friendli.json",
+      "sha256": "78c50eac3aed548d8fd73104e471145d2f29a1ba7a9b62bb7e728871ee49a328"
     },
     {
       "file": "models/providers/json2video.json",
@@ -108,6 +124,10 @@
     {
       "file": "models/providers/sunbirdai.json",
       "sha256": "2bcceced8608debd49162e06771fc45e9b08c846767e69505a79a99f3059c286"
+    },
+    {
+      "file": "models/providers/supa.json",
+      "sha256": "4e18b9d91477efcc1dcadc321caac4b0ee8eee7d2eccaacd9b653943d0ae63fc"
     },
     {
       "file": "models/providers/ttsreader.json",
@@ -191,7 +211,7 @@
     },
     {
       "file": "pricing/providers/cohere.json",
-      "sha256": "e0e843021024b520ff16eb2d1fafcfdf2bab6cd2bc0f5203dd229cef6079b613"
+      "sha256": "b91ca98d74f4affb710ecdf139f207a55fae91df41711164b2ef0f37cad05682"
     },
     {
       "file": "pricing/providers/deepbricks.json",
@@ -1308,7 +1328,7 @@
     {
       "file": "providers/getimg.json",
       "sha256": "8ea433327125085a207922188238e984c27efab58ee64e85c7352616d0002ea2"
-    },  
+    },
     {
       "file": "providers/gladia.json",
       "sha256": "58c26ad4a431888fe59b33fa7d830ef8381bd0c4e5f847ad2f7d55754d098588"
@@ -1511,7 +1531,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "977ad05b4baad88e96eca163142ca55eb65e0e861f539c60654acfba89541f7c"
+      "sha256": "09fb0f95801aace1692910969d8724eebfe30fa42432182bd5a47cfa2ea07a9c"
     },
     {
       "file": "providers/infer.json",
@@ -1668,7 +1688,7 @@
     {
       "file": "providers/kugelaudio.json",
       "sha256": "4d5a8858ce45ce9a6f3d52399001439b06fb410aebe7e9878ffff28fdfa182d8"
-    },   
+    },
     {
       "file": "providers/langbaseagent.json",
       "sha256": "42d36a3de5a042cfbbfb311125266185659e602a9e51e0542635f7055fb23bf1"
@@ -3232,7 +3252,7 @@
     {
       "file": "providers/xvoice.json",
       "sha256": "cd5c80a26ab69d14c5df819751e53581e801d0288c92f8fbb16dcb6821d26d55"
-    },   
+    },
     {
       "file": "providers/yollomi.json",
       "sha256": "96adcb086fb47970084af5ad68c29c33c8e6af106b0f2e2fbb7a5f2be6fb6d93"
