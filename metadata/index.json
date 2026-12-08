@@ -1308,11 +1308,7 @@
     {
       "file": "providers/getimg.json",
       "sha256": "8ea433327125085a207922188238e984c27efab58ee64e85c7352616d0002ea2"
-    },
-    {
-      "file": "providers/gigachat.json",
-      "sha256": "7fb86cddb2c3a3c3d8e9af31b454c7cb30475b512b65238fa2e26183603a0765"
-    },
+    },  
     {
       "file": "providers/gladia.json",
       "sha256": "58c26ad4a431888fe59b33fa7d830ef8381bd0c4e5f847ad2f7d55754d098588"
@@ -1672,11 +1668,7 @@
     {
       "file": "providers/kugelaudio.json",
       "sha256": "4d5a8858ce45ce9a6f3d52399001439b06fb410aebe7e9878ffff28fdfa182d8"
-    },
-    {
-      "file": "providers/kumorouter.json",
-      "sha256": "cd0e0e21b12ba8febe837af942d012a2cc3de13a99b05f9f2d7f2b7a354c02d3"
-    },
+    },   
     {
       "file": "providers/langbaseagent.json",
       "sha256": "42d36a3de5a042cfbbfb311125266185659e602a9e51e0542635f7055fb23bf1"
@@ -3240,11 +3232,7 @@
     {
       "file": "providers/xvoice.json",
       "sha256": "cd5c80a26ab69d14c5df819751e53581e801d0288c92f8fbb16dcb6821d26d55"
-    },
-    {
-      "file": "providers/yandex.json",
-      "sha256": "0494783976ba0c49ac61667c8cda2d5dc1168079f03f35828e8fd190732c1722"
-    },
+    },   
     {
       "file": "providers/yollomi.json",
       "sha256": "96adcb086fb47970084af5ad68c29c33c8e6af106b0f2e2fbb7a5f2be6fb6d93"

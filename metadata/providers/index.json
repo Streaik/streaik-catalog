@@ -2714,11 +2714,7 @@
   {
     "id": "munito",
     "file": "munito.json"
-  },
-  {
-    "id": "kumorouter",
-    "file": "kumorouter.json"
-  },
+  }, 
   {
     "id": "respan",
     "file": "respan.json"
@@ -2810,11 +2806,7 @@
   {
     "id": "respeecher",
     "file": "respeecher.json"
-  },
-  {
-    "id": "yandex",
-    "file": "yandex.json"
-  },
+  }, 
   {
     "id": "krutrim",
     "file": "krutrim.json"
@@ -2858,11 +2850,7 @@
   {
     "id": "evroc",
     "file": "evroc.json"
-  },
-  {
-    "id": "gigachat",
-    "file": "gigachat.json"
-  },
+  }, 
   {
     "id": "wrenai",
     "file": "wrenai.json"
