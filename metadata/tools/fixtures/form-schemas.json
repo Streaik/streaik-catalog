@@ -1,0 +1,80 @@
+{
+  "selection": [
+    { "context": { "provider": "google", "type": "transcription", "model": "google/gemini-3.5-transcribe-live", "tags": ["realtime", "realtime"] }, "schema": "forms/google/transcription/tag/realtime.json" },
+    { "context": { "provider": "google", "type": "transcription", "tags": ["unknown"], "route": "/api/transcriptions" }, "schema": "forms/google/transcription.json" },
+    { "context": { "provider": "deepgram", "type": "transcription", "model": "deepgram/nova-3" }, "schema": "forms/deepgram/transcription.json" },
+    { "context": { "provider": "deepgram", "type": "transcription", "model": "deepgram/nova-3", "tags": ["realtime"] }, "schema": "forms/deepgram/transcription/tag/realtime.json" },
+    { "context": { "provider": "openai", "type": "transcription", "model": "openai/whisper-1", "route": "/v1/audio/transcriptions" }, "schema": "forms/openai/transcription/model/whisper-1.json" },
+    { "context": { "provider": "openai", "type": "transcription", "model": "anthropic/whisper-1" }, "schema": "forms/openai/transcription.json" },
+    { "context": { "provider": "openai", "type": "audio", "route": "live" }, "schema": "forms/openai/audio/route/live.json" },
+    { "context": { "provider": "openai", "type": "audio", "route": "realtime" }, "schema": "forms/openai/audio.json" },
+    { "context": { "provider": "openai", "type": "speech", "tags": ["realtime", "realtime-speech"] }, "schema": "forms/openai/speech/tag/realtime-speech.json" },
+    { "context": { "provider": "mistral", "type": "transcription", "tags": ["realtime"] }, "schema": "forms/mistral/transcription/tag/realtime.json" },
+    { "context": { "provider": "mistral", "type": "transcription" }, "schema": null },
+    { "context": { "provider": "openai", "type": "video" }, "schema": null }
+  ],
+  "validation": {
+    "forms/anthropic/language.json": {
+      "valid": { "anthropic-beta": ["new-beta"], "thinking": { "type": "enabled", "budget_tokens": 1024, "future": [1, null] }, "tools": [{ "type": "future-tool", "max_uses": "opaque" }] },
+      "invalid": { "thinking": { "type": "enabled" } }
+    },
+    "forms/assemblyai/transcription/model/assemblyai-stt-3-7-realtime.json": { "valid": { "language_codes": ["en"] }, "invalid": { "language_codes": "en" } },
+    "forms/cerebras/language.json": { "valid": { "reasoning_effort": "none", "seed": 42, "parallel_tool_calls": false }, "invalid": { "seed": 0.5 } },
+    "forms/deepgram/speech.json": { "valid": { "sample_rate": 24000, "mip_opt_out": false }, "invalid": { "sample_rate": 0 } },
+    "forms/deepgram/transcription.json": { "valid": { "keyterm": "Streaik", "detect_language": true }, "invalid": { "detect_language": "true" } },
+    "forms/deepgram/transcription/tag/realtime.json": { "valid": { "language": "en" }, "invalid": { "language": ["en"] } },
+    "forms/elevenlabs/speech.json": { "valid": { "stability": 0, "use_speaker_boost": false }, "invalid": { "similarity_boost": 1.01 } },
+    "forms/elevenlabs/transcription/tag/realtime.json": { "valid": { "language_code": "en" }, "invalid": { "language_code": "english" } },
+    "forms/gladia/transcription.json": { "valid": { "language_config": { "languages": ["en"], "code_switching": false } }, "invalid": { "custom_vocabulary_config": { "vocabulary": "Streaik" } } },
+    "forms/gladia/transcription/tag/realtime.json": { "valid": { "language_config": { "languages": ["en"] } }, "invalid": { "language_config": { "languages": true } } },
+    "forms/google/audio.json": { "valid": { "uses": 100, "bidiGenerateContentSetup": { "inputAudioTranscription": {} } }, "invalid": { "uses": 101 } },
+    "forms/google/language.json": {
+      "valid": { "response_format": [{ "type": "image", "background": "transparent", "mime_type": "image/png" }, { "type": "future", "mime_type": 42 }] },
+      "invalid": { "response_format": { "type": "image", "background": "transparent", "mime_type": "image/jpeg" } }
+    },
+    "forms/google/speech.json": {
+      "valid": { "generation_config": { "speech_config": { "speakers": [{ "speaker": "Alex", "voice": "Kore", "future": true }] } } },
+      "invalid": { "generation_config": { "speech_config": { "speakers": [{ "speaker": "Alex" }] } } }
+    },
+    "forms/google/transcription.json": { "valid": { "generation_config": { "temperature": 0, "max_output_tokens": 65536 } }, "invalid": { "generation_config": { "max_output_tokens": 65537 } } },
+    "forms/google/transcription/tag/realtime.json": {
+      "valid": { "inputAudioTranscription": { "languageCodes": ["nl-NL"], "customVocabulary": ["Streaik"], "mode": "SMART", "future": { "enabled": true } } },
+      "invalid": { "inputAudioTranscription": { "mode": "smart" } }
+    },
+    "forms/imagerouter/image.json": { "valid": { "output_format": "webp", "output_compression": 0 }, "invalid": { "output_compression": -1 } },
+    "forms/mistral/transcription/tag/realtime.json": { "valid": { "language": "nl" }, "invalid": { "language": "nl-NL" } },
+    "forms/openai/audio.json": { "valid": { "audio": { "input": { "turn_detection": null } }, "max_output_tokens": "inf", "reasoning": null }, "invalid": { "max_output_tokens": "4096" } },
+    "forms/openai/audio/route/live.json": { "valid": { "audio": { "output": { "voice": { "id": "voice_id" } } }, "delegation": { "type": "client" } }, "invalid": { "delegation": { "acknowledgement_delay_ms": -1 } } },
+    "forms/openai/image.json": { "valid": { "output_format": "gif", "frame_count": 2, "frame_duration_ms": 20 }, "invalid": { "size": "0x1024" } },
+    "forms/openai/image/model/dall-e-3.json": { "valid": { "quality": "hd", "style": "natural" }, "invalid": { "quality": "high" } },
+    "forms/openai/language.json": {
+      "valid": { "parallel_tool_calls": false, "reasoning": { "effort": "high", "future": null }, "tools": [{ "type": "future", "search_context_size": 1 }] },
+      "invalid": { "tools": [{ "type": "file_search", "max_num_results": 0 }] }
+    },
+    "forms/openai/speech.json": { "valid": { "voice": "custom-voice", "response_format": "pcm", "stream_format": "sse", "speed": 0.25 }, "invalid": { "speed": "1" } },
+    "forms/openai/speech/tag/realtime-speech.json": { "valid": { "audio": { "output": { "voice": "marin", "speed": 1.5 } } }, "invalid": { "audio": { "output": { "speed": 1.51 } } } },
+    "forms/openai/transcription.json": { "valid": { "temperature": 0, "response_format": "json" }, "invalid": { "response_format": "verbose_json" } },
+    "forms/openai/transcription/model/gpt-4o-transcribe-diarize.json": { "valid": { "response_format": "diarized_json" }, "invalid": { "response_format": "srt" } },
+    "forms/openai/transcription/model/whisper-1.json": { "valid": { "response_format": "verbose_json", "timestamp_granularities[]": ["segment", "word"] }, "invalid": { "timestamp_granularities[]": ["word", "word"] } },
+    "forms/openai/transcription/tag/realtime.json": { "valid": { "audio": { "input": { "transcription": { "languages": ["nl"] } } } }, "invalid": { "audio": { "input": { "transcription": { "language": 42 } } } } },
+    "forms/openrouter/image.json": { "valid": { "background": "transparent" }, "invalid": { "output_format": "bmp" } },
+    "forms/palabraai/speech/model/tts.json": { "valid": { "language": "en-gb", "voice_options": { "voice_id": "voice_id" } }, "invalid": { "language": "invalid" } },
+    "forms/palabraai/transcription/tag/realtime.json": { "valid": { "language": "auto" }, "invalid": { "language": "English" } },
+    "forms/soniox/transcription/tag/realtime.json": { "valid": { "language_hints": ["en"] }, "invalid": { "language_hints": ["de", "en"] } },
+    "forms/spacexsi/audio.json": { "valid": { "session": { "turn_detection": null, "audio": { "input": { "format": { "type": "audio/pcm", "rate": 16000 } } } } }, "invalid": { "expires_after": { "seconds": 0 } } },
+    "forms/together/language.json": { "valid": { "reasoning_effort": "medium" }, "invalid": { "reasoning_effort": "none" } }
+  },
+  "losslessEdit": {
+    "schema": "forms/openai/language.json",
+    "path": ["openai", "reasoning", "effort"],
+    "set": "high",
+    "before": {
+      "openai": { "reasoning": { "effort": "low", "future": { "nested": [null, false, 0] } }, "service_tier": "legacy-value", "tools": [{ "type": "future", "foo": [false] }] },
+      "anthropic": { "unrelated": true }
+    },
+    "after": {
+      "openai": { "reasoning": { "effort": "high", "future": { "nested": [null, false, 0] } }, "service_tier": "legacy-value", "tools": [{ "type": "future", "foo": [false] }] },
+      "anthropic": { "unrelated": true }
+    }
+  }
+}

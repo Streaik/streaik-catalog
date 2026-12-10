@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Google multi-speaker speech settings",
+  "type": "object",
+  "properties": {
+    "generation_config": {
+      "type": "object",
+      "properties": {
+        "speech_config": {
+          "type": "object",
+          "properties": {
+            "speakers": {
+              "title": "Speakers",
+              "type": "array",
+              "maxItems": 2,
+              "items": {
+                "type": "object",
+                "required": ["speaker", "voice"],
+                "properties": {
+                  "speaker": { "title": "Speaker name", "type": "string", "minLength": 1, "maxLength": 128 },
+                  "voice": {
+                    "title": "Voice",
+                    "enum": ["Zephyr", "Puck", "Charon", "Kore", "Fenrir", "Leda", "Orus", "Aoede", "Callirrhoe", "Autonoe", "Enceladus", "Iapetus", "Umbriel", "Algieba", "Despina", "Erinome", "Algenib", "Rasalgethi", "Laomedeia", "Achernar", "Alnilam", "Schedar", "Gacrux", "Pulcherrima", "Achird", "Zubenelgenubi", "Vindemiatrix", "Sadachbia", "Sadaltager", "Sulafat"]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

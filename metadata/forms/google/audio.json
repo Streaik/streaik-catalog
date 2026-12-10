@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Google real-time voice settings",
+  "type": "object",
+  "properties": {
+    "uses": { "title": "Token uses", "type": "integer", "minimum": 1, "maximum": 100 },
+    "expireTime": { "title": "Token expiry (RFC 3339)", "type": "string", "maxLength": 64 },
+    "newSessionExpireTime": { "title": "New session expiry (RFC 3339)", "type": "string", "maxLength": 64 },
+    "bidiGenerateContentSetup": {
+      "type": "object",
+      "properties": {
+        "generationConfig": {
+          "type": "object",
+          "properties": {
+            "speechConfig": {
+              "type": "object",
+              "properties": {
+                "voiceConfig": {
+                  "type": "object",
+                  "properties": {
+                    "prebuiltVoiceConfig": {
+                      "type": "object",
+                      "properties": { "voiceName": { "title": "Voice", "enum": ["Achernar", "Aoede", "Charon", "Fenrir", "Kore", "Leda", "Orus", "Puck", "Zephyr"] } }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "inputAudioTranscription": { "title": "Transcribe input audio", "type": "object" },
+        "outputAudioTranscription": { "title": "Transcribe output audio", "type": "object" },
+        "realtimeInputConfig": {
+          "type": "object",
+          "properties": {
+            "automaticActivityDetection": {
+              "title": "Automatic activity detection",
+              "type": "object",
+              "properties": {
+                "disabled": { "title": "Disable activity detection", "type": "boolean" },
+                "startOfSpeechSensitivity": { "title": "Start sensitivity", "enum": ["START_SENSITIVITY_HIGH", "START_SENSITIVITY_LOW"] },
+                "endOfSpeechSensitivity": { "title": "End sensitivity", "enum": ["END_SENSITIVITY_HIGH", "END_SENSITIVITY_LOW"] },
+                "prefixPaddingMs": { "title": "Prefix padding in ms", "type": "integer", "minimum": 0, "maximum": 10000 },
+                "silenceDurationMs": { "title": "Silence duration in ms", "type": "integer", "minimum": 0, "maximum": 10000 }
+              }
+            }
+          }
+        },
+        "contextWindowCompression": {
+          "title": "Context window compression",
+          "type": "object",
+          "properties": {
+            "triggerTokens": { "title": "Compression trigger tokens", "type": "integer", "minimum": 1, "maximum": 2000000 },
+            "slidingWindow": {
+              "type": "object",
+              "properties": { "targetTokens": { "title": "Sliding window target tokens", "type": "integer", "minimum": 1, "maximum": 2000000 } }
+            }
+          }
+        },
+        "tools": {
+          "title": "Tools",
+          "type": "array",
+          "items": { "type": "object", "properties": { "googleSearch": { "title": "Google Search", "type": "object" } } }
+        }
+      }
+    }
+  }
+}

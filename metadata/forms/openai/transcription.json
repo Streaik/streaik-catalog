@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenAI file transcription settings",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string", "maxLength": 35 },
+    "prompt": { "title": "Transcription prompt", "type": "string", "maxLength": 1000 },
+    "temperature": { "title": "Temperature", "type": "number", "minimum": 0, "maximum": 1 },
+    "response_format": { "title": "Response format", "enum": ["json", "text"] }
+  }
+}

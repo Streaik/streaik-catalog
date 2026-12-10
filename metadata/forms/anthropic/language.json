@@ -1,0 +1,185 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Anthropic Messages settings",
+  "type": "object",
+  "properties": {
+    "anthropic-version": { "title": "API version", "enum": ["2026-10-21", "2023-06-01"] },
+    "anthropic-beta": { "title": "API betas", "anyOf": [{ "type": "string" }, { "$ref": "#/definitions/strings" }] },
+    "max_tokens": { "title": "Maximum output tokens", "type": "integer", "minimum": 1, "maximum": 2147483647 },
+    "cache_control": { "$ref": "#/definitions/cache" },
+    "thinking": {
+      "title": "Thinking",
+      "type": "object",
+      "properties": {
+        "type": { "title": "Mode", "enum": ["adaptive", "enabled", "disabled"] },
+        "display": { "title": "Display", "enum": ["summarized", "omitted", "updates"] },
+        "block_binding": {
+          "type": "object",
+          "properties": { "prefix_mismatch_behavior": { "title": "Prefix mismatch", "enum": ["error", "drop_block"] } }
+        }
+      },
+      "if": { "required": ["type"], "properties": { "type": { "const": "enabled" } } },
+      "then": {
+        "required": ["budget_tokens"],
+        "properties": { "budget_tokens": { "title": "Thinking budget", "type": "integer", "minimum": 1024 } }
+      }
+    },
+    "output_config": {
+      "title": "Output",
+      "type": "object",
+      "properties": {
+        "effort": { "title": "Effort", "enum": ["low", "medium", "high", "xhigh", "max"] },
+        "format": { "title": "Output format", "type": "object" },
+        "task_budget": {
+          "type": "object",
+          "properties": { "type": { "const": "tokens" }, "total": { "title": "Task budget", "type": "integer", "minimum": 1 } }
+        }
+      }
+    },
+    "compaction": {
+      "title": "Compaction",
+      "type": "object",
+      "properties": { "instructions": { "title": "Compaction instructions", "type": "string" } }
+    },
+    "context_management": {
+      "title": "Context management",
+      "type": "object",
+      "properties": { "edits": { "title": "Context edits", "type": "array", "items": { "$ref": "#/definitions/contextEdit" } } }
+    },
+    "container": {
+      "title": "Container",
+      "type": "object",
+      "properties": {
+        "id": { "title": "Container ID", "type": "string" },
+        "skills": {
+          "title": "Skills",
+          "type": "array",
+          "items": { "type": "object", "properties": { "skill_id": { "title": "Skill ID", "type": "string" } } }
+        }
+      }
+    },
+    "budget": {
+      "title": "Budget",
+      "type": "object",
+      "properties": {
+        "type": { "const": "limit" },
+        "max_list_cost": {
+          "type": "object",
+          "properties": {
+            "amount": { "title": "Maximum list cost in cents", "type": "string", "pattern": "^[1-9][0-9]*$" },
+            "currency": { "const": "USD" }
+          }
+        }
+      }
+    },
+    "speed": { "title": "Speed", "enum": ["standard", "fast"] },
+    "service_tier": { "title": "Service tier", "enum": ["auto", "standard_only"] },
+    "inference_geo": { "title": "Inference geography", "enum": ["global", "us"] },
+    "tools": { "title": "Tools", "type": "array", "items": { "$ref": "#/definitions/tool" } }
+  },
+  "definitions": {
+    "strings": { "type": "array", "items": { "type": "string" } },
+    "cache": {
+      "title": "Cache control",
+      "type": "object",
+      "properties": {
+        "type": { "const": "ephemeral" },
+        "ttl": { "title": "Cache duration", "enum": ["5m", "1h"] }
+      }
+    },
+    "count": {
+      "type": "object",
+      "properties": { "type": { "type": "string" }, "value": { "type": "integer", "minimum": 0 } }
+    },
+    "contextEdit": {
+      "type": "object",
+      "allOf": [
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "clear_tool_uses_20250919" } } },
+          "then": {
+            "properties": {
+              "trigger": { "$ref": "#/definitions/count" },
+              "keep": { "$ref": "#/definitions/count" },
+              "clear_at_least": { "$ref": "#/definitions/count" },
+              "clear_tool_inputs": { "title": "Clear tool inputs", "anyOf": [{ "type": "boolean" }, { "$ref": "#/definitions/strings" }] },
+              "exclude_tools": { "$ref": "#/definitions/strings" }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "clear_thinking_20251015" } } },
+          "then": { "properties": { "keep": { "anyOf": [{ "const": "all" }, { "$ref": "#/definitions/count" }] } } }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "compact_20260112" } } },
+          "then": {
+            "properties": {
+              "trigger": { "$ref": "#/definitions/count" },
+              "pause_after_compaction": { "title": "Pause after compaction", "type": "boolean" },
+              "instructions": { "title": "Compaction instructions", "type": "string" }
+            }
+          }
+        }
+      ]
+    },
+    "tool": {
+      "type": "object",
+      "allOf": [
+        {
+          "if": { "required": ["type"], "properties": { "type": { "type": "string", "pattern": "^(web_search|web_fetch|code_execution|text_editor|memory|tool_search_tool_bm25|tool_search_tool_regex)_[0-9]{8}$" } } },
+          "then": {
+            "properties": {
+              "allowed_callers": { "$ref": "#/definitions/strings" },
+              "defer_loading": { "title": "Deferred loading", "type": "boolean" },
+              "strict": { "title": "Strict validation", "type": "boolean" },
+              "cache_control": { "$ref": "#/definitions/cache" }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "type": "string", "pattern": "^(web_search|web_fetch)_[0-9]{8}$" } } },
+          "then": {
+            "properties": {
+              "max_uses": { "title": "Maximum uses", "type": "integer", "minimum": 1 },
+              "max_content_tokens": { "title": "Maximum content tokens", "type": "integer", "minimum": 1 },
+              "response_inclusion": { "title": "Response inclusion", "const": "excluded" },
+              "allowed_domains": { "$ref": "#/definitions/strings" },
+              "blocked_domains": { "$ref": "#/definitions/strings" },
+              "use_cache": { "title": "Use cache", "type": "boolean" },
+              "citations": { "type": "object", "properties": { "enabled": { "title": "Citations", "type": "boolean" } } },
+              "user_location": {
+                "type": "object",
+                "properties": {
+                  "type": { "const": "approximate" },
+                  "city": { "title": "City", "type": "string" },
+                  "region": { "title": "Region", "type": "string" },
+                  "country": { "title": "Country", "type": "string" },
+                  "timezone": { "title": "Time zone", "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "advisor_20260301" } } },
+          "then": {
+            "properties": {
+              "model": { "title": "Advisor model", "type": "string" },
+              "max_uses": { "title": "Maximum uses", "type": "integer", "minimum": 1 },
+              "max_tokens": { "title": "Advisor maximum tokens", "type": "integer", "minimum": 1024 },
+              "caching": { "$ref": "#/definitions/cache" }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "type": "string", "pattern": "^(memory|text_editor)_[0-9]{8}$" } } },
+          "then": { "properties": { "input_examples": { "title": "Input examples", "type": "array" } } }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "text_editor_20250728" } } },
+          "then": { "properties": { "max_characters": { "title": "Maximum characters", "type": "integer", "minimum": 1 } } }
+        }
+      ]
+    }
+  }
+}

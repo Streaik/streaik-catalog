@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Deepgram real-time transcription settings",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string" }
+  }
+}

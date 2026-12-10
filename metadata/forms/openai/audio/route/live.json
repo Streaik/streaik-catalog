@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenAI GPT Live voice settings",
+  "type": "object",
+  "properties": {
+    "instructions": { "title": "Instructions", "type": "string" },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "output": {
+          "type": "object",
+          "properties": {
+            "voice": {
+              "title": "Voice",
+              "anyOf": [
+                { "type": "string" },
+                { "type": "object", "properties": { "id": { "title": "Custom voice ID", "type": "string" } } }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "delegation": {
+      "title": "Delegation",
+      "type": "object",
+      "properties": {
+        "type": { "enum": ["responses", "client"] },
+        "acknowledgement_delay_ms": { "title": "Acknowledgement delay in ms", "type": "number", "minimum": 0, "maximum": 3600000 },
+        "responses": {
+          "type": "object",
+          "properties": {
+            "model": { "title": "Responses model", "type": "string", "pattern": "^[a-zA-Z0-9_.-]+$" },
+            "instructions": { "title": "Backend instructions", "type": "string" },
+            "max_output_tokens": { "title": "Backend maximum output tokens", "type": "integer", "minimum": 16, "maximum": 1000000 },
+            "parallel_tool_calls": { "title": "Parallel backend tool calls", "type": "boolean" },
+            "tool_choice": { "title": "Backend tool choice", "enum": ["auto", "none", "required"] },
+            "reasoning": {
+              "type": "object",
+              "properties": { "effort": { "title": "Backend reasoning effort", "enum": ["none", "minimal", "low", "medium", "high", "xhigh"] } }
+            },
+            "text": { "type": "object", "properties": { "verbosity": { "title": "Backend verbosity", "enum": ["low", "medium", "high"] } } },
+            "tools": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "if": { "required": ["type"], "properties": { "type": { "const": "file_search" } } },
+                "then": { "properties": { "vector_store_ids": { "title": "Vector store IDs", "type": "array", "items": { "type": "string" } } } }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

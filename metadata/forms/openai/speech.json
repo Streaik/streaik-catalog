@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenAI speech settings",
+  "type": "object",
+  "properties": {
+    "voice": { "title": "Voice", "type": "string", "maxLength": 200 },
+    "instructions": { "title": "Instructions", "type": "string", "maxLength": 4096 },
+    "speed": { "title": "Speed", "type": "number", "minimum": 0.25, "maximum": 4 },
+    "response_format": { "title": "Response format", "enum": ["mp3", "wav", "opus", "aac", "flac", "pcm"] },
+    "stream_format": { "title": "Stream format", "enum": ["audio", "sse"] }
+  }
+}

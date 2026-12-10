@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenAI DALL·E 3 image settings",
+  "type": "object",
+  "properties": {
+    "size": { "title": "Image size", "type": "string", "pattern": "^(auto|[1-9][0-9]{0,4}x[1-9][0-9]{0,4})$" },
+    "n": { "title": "Number of images", "type": "integer", "minimum": 1, "maximum": 10 },
+    "quality": { "title": "Quality", "enum": ["standard", "hd"] },
+    "style": { "title": "Style", "enum": ["vivid", "natural"] }
+  }
+}

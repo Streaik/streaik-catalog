@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Google real-time transcription settings",
+  "type": "object",
+  "properties": {
+    "inputAudioTranscription": {
+      "title": "Input transcription",
+      "type": "object",
+      "properties": {
+        "languageCodes": { "title": "Language codes", "type": "array", "items": { "type": "string" } },
+        "customVocabulary": { "title": "Custom vocabulary", "type": "array", "items": { "type": "string" } },
+        "mode": { "title": "Transcription mode", "enum": ["VERBATIM", "SMART"] }
+      }
+    }
+  }
+}

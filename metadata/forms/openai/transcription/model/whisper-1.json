@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenAI Whisper file transcription settings",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string", "maxLength": 35 },
+    "prompt": { "title": "Transcription prompt", "type": "string", "maxLength": 1000 },
+    "temperature": { "title": "Temperature", "type": "number", "minimum": 0, "maximum": 1 },
+    "response_format": { "title": "Response format", "enum": ["verbose_json", "json", "text", "srt", "vtt"] },
+    "timestamp_granularities[]": {
+      "title": "Timestamp granularities",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["segment", "word"] }
+    }
+  }
+}

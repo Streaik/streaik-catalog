@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Google file transcription settings",
+  "type": "object",
+  "properties": {
+    "generation_config": {
+      "type": "object",
+      "properties": {
+        "temperature": { "title": "Temperature", "type": "number", "minimum": 0, "maximum": 2 },
+        "max_output_tokens": { "title": "Maximum output tokens", "type": "integer", "minimum": 1, "maximum": 65536 }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ImageRouter image settings",
+  "type": "object",
+  "properties": {
+    "output_format": { "title": "Output format", "enum": ["png", "jpeg", "webp", "gif", "svg"] },
+    "quality": { "title": "Quality", "enum": ["auto", "low", "medium", "high", "xhigh", "max"] },
+    "background": { "title": "Background", "enum": ["auto", "transparent", "opaque"] },
+    "output_compression": { "title": "Output compression", "type": "integer", "minimum": 0, "maximum": 100 }
+  }
+}

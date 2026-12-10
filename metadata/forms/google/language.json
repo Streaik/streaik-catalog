@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Google chat",
+  "type": "object",
+  "properties": {
+    "generation_config": {
+      "title": "Thinking",
+      "type": "object",
+      "properties": {
+        "thinking_level": { "title": "Thinking level", "enum": ["minimal", "low", "medium", "high", "xhigh"] },
+        "thinking_summaries": { "title": "Thinking summaries", "enum": ["auto", "none"] }
+      }
+    },
+    "tools": { "title": "Tools", "type": "array", "items": { "$ref": "#/definitions/tool" } },
+    "response_format": {
+      "title": "Response format",
+      "anyOf": [{ "$ref": "#/definitions/responseFormat" }, { "type": "array", "items": { "$ref": "#/definitions/responseFormat" } }]
+    },
+    "service_tier": { "title": "Service tier", "enum": ["flex", "standard", "priority"] },
+    "agent_config": { "title": "Agent configuration", "type": "object" }
+  },
+  "definitions": {
+    "tool": {
+      "type": "object",
+      "allOf": [
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "google_search" } } },
+          "then": { "properties": { "search_types": { "title": "Search types", "type": "array", "items": { "type": "string" } } } }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "google_maps" } } },
+          "then": {
+            "properties": {
+              "enable_widget": { "title": "Enable Maps widget", "type": "boolean" },
+              "latitude": { "title": "Latitude", "type": "number", "minimum": -90, "maximum": 90 },
+              "longitude": { "title": "Longitude", "type": "number", "minimum": -180, "maximum": 180 }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "file_search" } } },
+          "then": {
+            "properties": {
+              "file_search_store_names": { "title": "File search store names", "type": "array", "items": { "type": "string" } },
+              "top_k": { "title": "Maximum search results", "type": "integer", "minimum": 1 },
+              "metadata_filter": { "title": "Metadata filter", "type": "string" }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "tool_search" } } },
+          "then": { "properties": { "execution": { "title": "Tool search execution", "enum": ["hosted", "client"] } } }
+        }
+      ]
+    },
+    "responseFormat": {
+      "type": "object",
+      "allOf": [
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "text" } } },
+          "then": {
+            "properties": {
+              "mime_type": { "title": "Text format", "enum": ["text/plain", "application/json"] },
+              "schema": { "title": "JSON schema", "type": "object" }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "image" } } },
+          "then": {
+            "properties": {
+              "mime_type": { "title": "Image MIME type", "enum": ["image/jpeg", "image/png"] },
+              "aspect_ratio": { "title": "Aspect ratio", "enum": ["1:1", "2:3", "3:2", "3:4", "4:3", "4:5", "5:4", "9:16", "16:9", "21:9", "1:8", "8:1", "1:4", "4:1"] },
+              "image_size": { "title": "Image size", "enum": ["512", "1K", "2K", "4K", "8K"] },
+              "background": { "title": "Background", "enum": ["auto", "transparent", "opaque"] }
+            },
+            "if": { "required": ["background"], "properties": { "background": { "const": "transparent" } } },
+            "then": { "properties": { "mime_type": { "const": "image/png" } } }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "video" } } },
+          "then": {
+            "properties": {
+              "aspect_ratio": { "title": "Aspect ratio", "enum": ["16:9", "9:16"] },
+              "duration": { "title": "Duration", "type": "string" },
+              "resolution": { "title": "Resolution", "enum": ["360p", "720p", "1080p", "4k"] }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "audio" } } },
+          "then": {
+            "properties": {
+              "mime_type": { "title": "Audio MIME type", "enum": ["audio/mp3", "audio/ogg_opus", "audio/l16", "audio/wav", "audio/alaw", "audio/mulaw"] },
+              "sample_rate": { "title": "Sample rate", "type": "integer", "minimum": 1 },
+              "bit_rate": { "title": "Bit rate", "type": "integer", "minimum": 1 }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

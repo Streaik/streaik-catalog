@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Gladia file transcription settings",
+  "type": "object",
+  "properties": {
+    "language_config": {
+      "type": "object",
+      "properties": {
+        "languages": { "title": "Languages", "type": "array", "items": { "type": "string" } },
+        "code_switching": { "title": "Code switching", "type": "boolean" }
+      }
+    },
+    "diarization": { "title": "Identify speakers", "type": "boolean" },
+    "custom_vocabulary": { "title": "Custom vocabulary", "type": "boolean" },
+    "custom_vocabulary_config": {
+      "type": "object",
+      "properties": { "vocabulary": { "title": "Vocabulary", "type": "array", "items": { "type": "string" } } }
+    },
+    "detect_entities": { "title": "Detect entities", "type": "boolean" },
+    "sentiment_analysis": { "title": "Sentiment analysis", "type": "boolean" },
+    "summarization": { "title": "Summarization", "type": "boolean" }
+  }
+}

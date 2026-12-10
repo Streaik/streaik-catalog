@@ -1,0 +1,94 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const test = require('node:test');
+const Ajv = require('ajv');
+const { checkFormSchema, formSchemaFiles, resolveFormSchema } = require('./form-schemas.cjs');
+const fixtures = require('./fixtures/form-schemas.json');
+const formFiles = new Set(require('../index.json').files.map(({ file }) => file).filter(file => file.startsWith('forms/')));
+
+const ajv = new Ajv({ strict: true, strictTypes: false, allErrors: true, ownProperties: true });
+const validators = new Map();
+function validator(file) {
+  if (!validators.has(file)) {
+    const schema = JSON.parse(fs.readFileSync(path.resolve(__dirname, '..', file), 'utf8'));
+    checkFormSchema(schema, file);
+    validators.set(file, ajv.compile(schema));
+  }
+  return validators.get(file);
+}
+
+test('every published form has positive and negative validation fixtures', () => {
+  assert.deepEqual(formFiles, new Set(Object.keys(fixtures.validation)));
+});
+
+for (const [file, { valid, invalid }] of Object.entries(fixtures.validation)) {
+  test(`${file}: validates the editable subset without mutating the data`, () => {
+    const validate = validator(file);
+    for (const [example, expected] of [[{}, true], [valid, true], [invalid, false]]) {
+      const input = structuredClone(example);
+      assert.equal(validate(input), expected, JSON.stringify(validate.errors));
+      assert.deepEqual(input, example);
+    }
+  });
+}
+
+test('the schema selection fixtures resolve against the published manifest', () => {
+  for (const { context, schema } of fixtures.selection) {
+    assert.equal(resolveFormSchema(formFiles, context) ?? null, schema, JSON.stringify(context));
+  }
+});
+
+test('model, tag, route and base have deterministic precedence', () => {
+  const root = 'forms/example/transcription';
+  const model = `${root}/model/group/model.v2.json`;
+  const realtime = `${root}/tag/realtime.json`;
+  const other = `${root}/tag/other.json`;
+  const route = `${root}/route/v1/audio/transcriptions.json`;
+  const base = `${root}.json`;
+  const files = new Set([model, realtime, other, route, base]);
+  const context = { provider: 'example', type: 'transcription', model: 'example/group/model.v2', tags: ['realtime', 'other'], route: '/v1/audio/transcriptions' };
+  assert.doesNotThrow(() => formSchemaFiles(files, new Set(['example'])));
+  assert.equal(resolveFormSchema(files, context), model);
+  files.delete(model);
+  for (const tags of [context.tags, [...context.tags].reverse()]) {
+    assert.throws(() => resolveFormSchema(files, { ...context, tags }), /Ambiguous.*other, realtime/);
+  }
+  assert.equal(resolveFormSchema(files, { ...context, tags: ['realtime'] }), realtime);
+  assert.equal(resolveFormSchema(files, { ...context, tags: [] }), route);
+  assert.equal(resolveFormSchema(files, { ...context, tags: [], route: '//v1/audio/transcriptions' }), base);
+  assert.equal(resolveFormSchema(files, { ...context, tags: [], route: '/v1/audio/transcriptions?stream=true' }), base);
+});
+
+test('catalog checks reject invalid, nonportable, or unknown bindings', () => {
+  const providers = new Set(['example']);
+  for (const file of [
+    'forms/not-indexed/language.json', 'forms/example/language/tag/invalid/tag.json',
+    'forms/example/language/model/../path.json', 'forms/example/language/model/CON.json',
+    'forms/example/language/unsupported/name.json', 'forms/example/LANGUAGE.json',
+  ]) assert.throws(() => formSchemaFiles([file], providers), /Invalid provider form schema path/);
+  assert.throws(() => formSchemaFiles(['forms/example/language/model/a.json', 'forms/example/language/model/A.json'], providers), /collide/);
+});
+
+test('form schemas cannot close objects or use external references', () => {
+  const good = { $schema: 'http://json-schema.org/draft-07/schema#', type: 'object' };
+  assert.throws(() => checkFormSchema({ ...good, properties: { one: { type: 'object', additionalProperties: false } } }, 'fixture'), /leave unknown/);
+  assert.throws(() => checkFormSchema({ ...good, properties: { one: { $ref: 'https://example.invalid/schema.json' } } }, 'fixture'), /local definitions/);
+});
+
+test('a leaf edit leaves legacy and unrelated data intact after validation', () => {
+  const { schema, path: [provider, ...editPath], set, before, after } = fixtures.losslessEdit;
+  const validate = validator(schema);
+  const draft = structuredClone(before);
+  assert.equal(validate(draft[provider]), false);
+  const existingIssues = structuredClone(validate.errors);
+  assert.deepEqual(existingIssues.map(error => error.instancePath), ['/service_tier']);
+  assert.deepEqual(draft, before);
+
+  const key = editPath.pop();
+  const branch = editPath.reduce((object, part) => object[part], draft[provider]);
+  branch[key] = set;
+  assert.equal(validate(draft[provider]), false);
+  assert.deepEqual(validate.errors, existingIssues);
+  assert.deepEqual(draft, after);
+});

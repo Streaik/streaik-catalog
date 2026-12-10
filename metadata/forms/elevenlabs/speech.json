@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ElevenLabs speech settings",
+  "type": "object",
+  "properties": {
+    "stability": { "title": "Stability", "type": "number", "minimum": 0, "maximum": 1 },
+    "similarity_boost": { "title": "Similarity boost", "type": "number", "minimum": 0, "maximum": 1 },
+    "style": { "title": "Style", "type": "number", "minimum": 0, "maximum": 1 },
+    "use_speaker_boost": { "title": "Speaker boost", "type": "boolean" }
+  }
+}

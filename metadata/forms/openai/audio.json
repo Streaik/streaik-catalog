@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenAI GPT Realtime voice settings",
+  "type": "object",
+  "properties": {
+    "instructions": { "title": "Instructions", "type": "string" },
+    "output_modalities": { "title": "Output modalities", "type": "array", "maxItems": 1, "items": { "enum": ["audio", "text"] } },
+    "reasoning": {
+      "type": ["object", "null"],
+      "properties": { "effort": { "title": "Reasoning effort", "enum": ["minimal", "low", "medium", "high"] } }
+    },
+    "truncation": { "title": "Truncation", "enum": ["auto", "disabled"] },
+    "tracing": { "title": "Tracing", "enum": ["auto", null] },
+    "max_output_tokens": { "title": "Maximum output tokens", "anyOf": [{ "const": "inf" }, { "type": "integer", "minimum": 1, "maximum": 4096 }] },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "input": {
+          "type": "object",
+          "properties": {
+            "format": { "$ref": "#/definitions/audioFormat" },
+            "noise_reduction": {
+              "type": ["object", "null"],
+              "properties": { "type": { "title": "Noise reduction", "enum": ["near_field", "far_field"] } }
+            },
+            "transcription": {
+              "title": "Input transcription",
+              "type": ["object", "null"],
+              "properties": {
+                "model": { "title": "Transcription model", "type": "string" },
+                "language": { "title": "Transcription language", "type": "string" },
+                "prompt": { "title": "Transcription prompt", "type": "string" }
+              }
+            },
+            "turn_detection": {
+              "title": "Turn detection",
+              "type": ["object", "null"],
+              "properties": {
+                "type": { "title": "Turn detection type", "enum": ["semantic_vad", "server_vad"] },
+                "create_response": { "title": "Create response automatically", "type": "boolean" },
+                "interrupt_response": { "title": "Interrupt response", "type": "boolean" },
+                "eagerness": { "title": "Semantic VAD eagerness", "enum": ["auto", "low", "medium", "high"] },
+                "threshold": { "title": "VAD threshold", "type": "number", "minimum": 0, "maximum": 1 },
+                "prefix_padding_ms": { "title": "Prefix padding in ms", "type": "integer", "minimum": 0 },
+                "silence_duration_ms": { "title": "Silence duration in ms", "type": "integer", "minimum": 0 },
+                "idle_timeout_ms": { "title": "Idle timeout in ms", "type": "integer", "minimum": 5000, "maximum": 30000 }
+              }
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "format": { "$ref": "#/definitions/audioFormat" },
+            "voice": { "title": "Voice", "type": "string" },
+            "speed": { "title": "Speed", "type": "number", "minimum": 0.25, "maximum": 4 }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "audioFormat": {
+      "title": "Audio format",
+      "type": "object",
+      "properties": { "type": { "enum": ["audio/pcm", "audio/pcma", "audio/pcmu"] } }
+    }
+  }
+}

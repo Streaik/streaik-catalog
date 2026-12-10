@@ -2,6 +2,142 @@
   "version": 1,
   "files": [
     {
+      "file": "forms/anthropic/language.json",
+      "sha256": "6cd6c9eed7a72a5d2b17df2acc481d1a14af6bd9bbdc7b2065dce6af2ce2bebe"
+    },
+    {
+      "file": "forms/assemblyai/transcription/model/assemblyai-stt-3-7-realtime.json",
+      "sha256": "b67339b3deb0b651b536993dde9a2379f578a977454da36b86363bce34d437a1"
+    },
+    {
+      "file": "forms/cerebras/language.json",
+      "sha256": "02ac2c9a359e29009dc8a508b2234f107fcb15a2cd96e269b8591e69f673e973"
+    },
+    {
+      "file": "forms/deepgram/speech.json",
+      "sha256": "a6320b84ed38c6bc72b7899409378b8235fb29aaa29172a12645613d58204adb"
+    },
+    {
+      "file": "forms/deepgram/transcription.json",
+      "sha256": "ebc7fcc6e8aaa304531b0d7febe276c6189d2c8546e5a69860c96691c747f2fe"
+    },
+    {
+      "file": "forms/deepgram/transcription/tag/realtime.json",
+      "sha256": "caa5ad1422f586230c1254755d36688a5434b67f9f6ee4ff82478ad23f66fefa"
+    },
+    {
+      "file": "forms/elevenlabs/speech.json",
+      "sha256": "888b54773777f34719d1e13347c08c0846c0e5e21793a0f8256a02bc3cd43ef7"
+    },
+    {
+      "file": "forms/elevenlabs/transcription/tag/realtime.json",
+      "sha256": "4522781c1f4e02fa8d9c33bed9acf46a688683ef183db3c10ce2ca9f4a78706f"
+    },
+    {
+      "file": "forms/gladia/transcription.json",
+      "sha256": "26c6a66f4d33c38450e7cbb31163f0a322bd92b51f81e1bca40aa3f5167e84e2"
+    },
+    {
+      "file": "forms/gladia/transcription/tag/realtime.json",
+      "sha256": "8603a39b742354a01610c03277f42ab1f9b59c8cced81b840f8571451df1068d"
+    },
+    {
+      "file": "forms/google/audio.json",
+      "sha256": "7f5d3d5bc1db91b204d0793801bc97d8c2a4180bc1fa6436c28eb4cb55dd8674"
+    },
+    {
+      "file": "forms/google/language.json",
+      "sha256": "1b1dc0f7ee63c840a589817ecb594f83c606a2d871e932550227bfe305d1e0fd"
+    },
+    {
+      "file": "forms/google/speech.json",
+      "sha256": "4fdef7814598736f0466612ae01b26a42a720dfd15948025f6c6c6b5b6eabde4"
+    },
+    {
+      "file": "forms/google/transcription.json",
+      "sha256": "f2a6c38850deb2ed80decfde46715512f36c00007be08c8f94a00fef8290e5ba"
+    },
+    {
+      "file": "forms/google/transcription/tag/realtime.json",
+      "sha256": "548cc8a31f284f73def5d340c51b79be78c278457d2e5f146fde42d4adc49737"
+    },
+    {
+      "file": "forms/imagerouter/image.json",
+      "sha256": "9700137d86e5ea1b2e8f28e2580c058ef7f5057b41a5e893cbc171398511fcfd"
+    },
+    {
+      "file": "forms/mistral/transcription/tag/realtime.json",
+      "sha256": "98a1841eb0e889757c4345674ea687f00c1d64706030c7209788f562d42f2259"
+    },
+    {
+      "file": "forms/openai/audio.json",
+      "sha256": "744b5cabde52dd42ec641c6636e371c33a80dc79a4aa9db85438a9af9162d4f8"
+    },
+    {
+      "file": "forms/openai/audio/route/live.json",
+      "sha256": "ca87ce8b416b72d2fdba8a42626e4cd6dc371921ab120f4945e66fa1708bfdd7"
+    },
+    {
+      "file": "forms/openai/image.json",
+      "sha256": "e474f56ddcda50da2004ce35596ba37ec6b0bdf827a9eb9fbe7247b1dda3f408"
+    },
+    {
+      "file": "forms/openai/image/model/dall-e-3.json",
+      "sha256": "d230c2d2eb0c0456387a21ba8917b8cb51eb9b891ac6ccac5346c73abdfc1335"
+    },
+    {
+      "file": "forms/openai/language.json",
+      "sha256": "9cd89029f9126e7f74712a588aa3b60036725e876ea3b5bc36d197dd9121d0cc"
+    },
+    {
+      "file": "forms/openai/speech.json",
+      "sha256": "921baf225091733aecc2c552664ed571be3542e338fce73bd9eb0bcff5442f73"
+    },
+    {
+      "file": "forms/openai/speech/tag/realtime-speech.json",
+      "sha256": "02f94e459a8b2dcaac8cb4f1fc1ccae424d52d649c5b75c6ad43ee7b70b8e20e"
+    },
+    {
+      "file": "forms/openai/transcription.json",
+      "sha256": "2ad37e56e1b530fddff573b53c7ed46af3c156fc87aa1ba4a962983771800a36"
+    },
+    {
+      "file": "forms/openai/transcription/model/gpt-4o-transcribe-diarize.json",
+      "sha256": "9c3bbd722607ff41952fba2ace7cc13f3ffbf87106a6f1cc9066f799e14a5c95"
+    },
+    {
+      "file": "forms/openai/transcription/model/whisper-1.json",
+      "sha256": "d0c6216590810c7c09db35277d11849ba527987e86354fc943060d0a32d49c02"
+    },
+    {
+      "file": "forms/openai/transcription/tag/realtime.json",
+      "sha256": "8ff3d42129907eec8c46d3c9c48b22a8bda1612d7686935c018a75caeda523e6"
+    },
+    {
+      "file": "forms/openrouter/image.json",
+      "sha256": "117aa22da9995879ae3d5c34f38ad260921b0c295f57b251dee3c6eaf3a398f5"
+    },
+    {
+      "file": "forms/palabraai/speech/model/tts.json",
+      "sha256": "0bf1d27150061827c632161da908754500bd286fa95084f46abfab504c2f6119"
+    },
+    {
+      "file": "forms/palabraai/transcription/tag/realtime.json",
+      "sha256": "3e42222235d5edd3dda44b3f62d74e835f6fba89ae196f1a08d02638a96095fb"
+    },
+    {
+      "file": "forms/soniox/transcription/tag/realtime.json",
+      "sha256": "8980b21fa0fa599ef990c0698f462998e514ce7964c1709fead34968d1a8f11e"
+    },
+    {
+      "file": "forms/spacexsi/audio.json",
+      "sha256": "2867240d8e48555cbff3b641d60e29cea9f53110a2b5ab01188dd03f076d090d"
+    },
+    {
+      "file": "forms/together/language.json",
+      "sha256": "0602278cf66f9489d7907e63ba9fb71f4e262fa8a13ab220f6852d5e0e263527"
+    },
+    {
       "file": "models/providers/agen.json",
       "sha256": "1ccd3a747135ca56cd6356adf55928ef7186f7952baca366a370d0e85d15f10f"
     },
@@ -92,6 +228,10 @@
     {
       "file": "models/providers/lumaai.json",
       "sha256": "e936acb25a6bd0450002d0006845b5a16bea7ffa36624ac43bdc4e6b087e3922"
+    },
+    {
+      "file": "models/providers/minimax.json",
+      "sha256": "a6f82850539020e9cba74170be2e45ce1c3dccfe6af827dd06bddf5c4d426693"
     },
     {
       "file": "models/providers/mixedbread.json",
@@ -247,7 +387,7 @@
     },
     {
       "file": "pricing/providers/google.json",
-      "sha256": "073481944bb7cd29d52e8950333207e70ce2a07edb539cd02e47fd9e7859a46e"
+      "sha256": "6ce59c7e875a134e953dff0be22dd0fecb659416dbd43b29f97c9a88030e12f9"
     },
     {
       "file": "pricing/providers/google/batch.json",
@@ -259,11 +399,11 @@
     },
     {
       "file": "pricing/providers/google/flex.json",
-      "sha256": "9de437352ca20c3b4e45c776699fc99d34c2032086ce537e068cffe090914c0f"
+      "sha256": "5757bbdd2be72270c4efafdf87f85979c4c75726d2943a204e6b9f8fdb1dea10"
     },
     {
       "file": "pricing/providers/google/priority.json",
-      "sha256": "fd159b7dc1239b7965d198302cd26dfe0e0e411fb42197425f6b29c0783684d4"
+      "sha256": "cdf510274764c6c0d8468f3467b3be3335af4f5b1c8c5352d50a95235db083a5"
     },
     {
       "file": "pricing/providers/greenpt.json",
@@ -1963,7 +2103,7 @@
     },
     {
       "file": "providers/minimax.json",
-      "sha256": "c450ef4ae6ae70c317bd2b8c8d9ae9384b2b0e2194fea0aa38aa4a27d95846a7"
+      "sha256": "c6bd44a385ec78e84a89585097a3ad56208eae49a1e77b8f06fcb8424034826a"
     },
     {
       "file": "providers/mintrouter.json",
@@ -2691,7 +2831,7 @@
     },
     {
       "file": "providers/scaleway.json",
-      "sha256": "31b12b8239f87285645e7157732d2da7da8e0815156abd63b5699ac5cf2e94c4"
+      "sha256": "9384a46c5ccec235bacd6ae9a766d5aeec3f1cb8fab9bbc42dd13482e02cefda"
     },
     {
       "file": "providers/scalixworld.json",

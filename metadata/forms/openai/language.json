@@ -1,0 +1,253 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenAI Responses settings",
+  "type": "object",
+  "properties": {
+    "service_tier": { "$ref": "#/definitions/serviceTier" },
+    "parallel_tool_calls": { "title": "Parallel tool calls", "type": "boolean" },
+    "include": { "title": "Response includes", "type": "array", "items": { "type": "string" } },
+    "reasoning": { "$ref": "#/definitions/reasoning" },
+    "text": { "$ref": "#/definitions/text" },
+    "prompt_cache_options": {
+      "title": "Prompt caching",
+      "type": "object",
+      "properties": {
+        "mode": { "title": "Cache mode", "enum": ["implicit", "explicit"] },
+        "ttl": { "title": "Cache lifetime", "enum": ["30m", "12h"] }
+      }
+    },
+    "moderation": {
+      "title": "Moderation",
+      "type": "object",
+      "properties": {
+        "model": { "title": "Moderation model", "type": "string" },
+        "policy": {
+          "type": "object",
+          "properties": { "input": { "$ref": "#/definitions/moderationPolicy" }, "output": { "$ref": "#/definitions/moderationPolicy" } }
+        }
+      }
+    },
+    "multi_agent": { "$ref": "#/definitions/multiAgent" },
+    "context_management": {
+      "title": "Context management",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "if": { "required": ["type"], "properties": { "type": { "const": "compaction" } } },
+        "then": { "properties": { "compact_threshold": { "title": "Compaction threshold", "type": "integer", "minimum": 1000 } } }
+      }
+    },
+    "tools": { "title": "Tools", "type": "array", "items": { "$ref": "#/definitions/tool" } },
+    "agent": {
+      "title": "Managed agent",
+      "type": "object",
+      "properties": {
+        "model": { "title": "Session agent model", "type": "string" },
+        "instructions": { "title": "Session instructions", "type": "string" },
+        "reasoning": { "$ref": "#/definitions/reasoning" },
+        "service_tier": { "$ref": "#/definitions/serviceTier" },
+        "text": {
+          "type": "object",
+          "allOf": [{ "$ref": "#/definitions/text" }],
+          "properties": {
+            "format": {
+              "title": "Response format",
+              "type": "object",
+              "properties": {
+                "type": { "enum": ["text", "json_schema"] },
+                "schema": { "title": "JSON schema", "type": "object" }
+              }
+            }
+          }
+        },
+        "multi_agent": { "$ref": "#/definitions/multiAgent" },
+        "tools": { "title": "Session tools", "type": "array", "items": { "$ref": "#/definitions/sessionTool" } }
+      }
+    },
+    "environment": {
+      "title": "Managed environment",
+      "type": "object",
+      "properties": {
+        "type": { "title": "Environment type", "enum": ["none", "openai_hosted"] },
+        "environment_template_id": { "title": "Environment template ID", "type": "string" },
+        "container_size": { "title": "Container size", "enum": ["small", "medium", "large"] },
+        "desktop": { "type": "object", "properties": { "enabled": { "title": "Enable desktop", "type": "boolean" } } },
+        "network": {
+          "type": "object",
+          "properties": {
+            "access": { "title": "Network access", "enum": ["enabled", "disabled", "restricted"] },
+            "allowed_domains": { "$ref": "#/definitions/strings" },
+            "blocked_domains": { "$ref": "#/definitions/strings" }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "strings": { "type": "array", "items": { "type": "string" } },
+    "effort": { "title": "Reasoning effort", "enum": ["none", "minimal", "low", "medium", "high", "xhigh", "max"] },
+    "serviceTier": { "title": "Service tier", "enum": ["auto", "default", "flex", "scale", "priority", "fast", "ultrafast"] },
+    "text": {
+      "title": "Text",
+      "type": "object",
+      "properties": { "verbosity": { "title": "Text verbosity", "enum": ["low", "medium", "high"] } }
+    },
+    "reasoning": {
+      "title": "Reasoning",
+      "type": "object",
+      "properties": {
+        "effort": { "$ref": "#/definitions/effort" },
+        "summary": { "title": "Reasoning summary", "enum": ["auto", "concise", "detailed"] },
+        "context": { "title": "Reasoning context", "enum": ["auto", "current_turn", "all_turns"] },
+        "mode": { "title": "Reasoning mode", "enum": ["standard", "pro"] }
+      }
+    },
+    "moderationPolicy": {
+      "type": "object",
+      "properties": { "mode": { "title": "Moderation mode", "enum": ["score", "block"] } }
+    },
+    "multiAgent": {
+      "title": "Multi-agent",
+      "type": "object",
+      "properties": {
+        "enabled": { "title": "Enable subagents", "type": "boolean" },
+        "max_concurrent_subagents": { "title": "Maximum subagents", "type": "integer", "minimum": 1 }
+      }
+    },
+    "location": {
+      "type": "object",
+      "properties": {
+        "country": { "title": "Country", "type": "string" },
+        "region": { "title": "Region", "type": "string" },
+        "city": { "title": "City", "type": "string" },
+        "timezone": { "title": "Time zone", "type": "string" }
+      }
+    },
+    "containerOptions": {
+      "type": "object",
+      "properties": {
+        "memory_limit": { "title": "Container memory limit", "enum": ["1g", "4g", "16g", "64g"] },
+        "network_policy": {
+          "type": "object",
+          "properties": {
+            "type": { "title": "Network policy", "enum": ["disabled", "allowlist"] },
+            "allowed_domains": { "$ref": "#/definitions/strings" }
+          }
+        }
+      }
+    },
+    "sessionTool": {
+      "type": "object",
+      "allOf": [
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "computer_use" } } },
+          "then": { "properties": { "include_screenshots": { "title": "Include screenshots", "type": "boolean" } } }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "programmatic_tool_calling" } } },
+          "then": { "properties": { "enabled": { "title": "Enable programmatic execution", "type": "boolean" } } }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "web_search" } } },
+          "then": {
+            "properties": {
+              "mode": { "title": "Web search mode", "enum": ["disabled", "cached", "live"] },
+              "context_size": { "title": "Search context size", "enum": ["low", "medium", "high"] },
+              "allowed_domains": { "$ref": "#/definitions/strings" },
+              "location": { "$ref": "#/definitions/location" }
+            }
+          }
+        }
+      ]
+    },
+    "tool": {
+      "type": "object",
+      "allOf": [
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "web_search" } } },
+          "then": {
+            "properties": {
+              "search_context_size": { "title": "Search context size", "enum": ["low", "medium", "high"] },
+              "return_token_budget": { "title": "Return token budget", "const": "unlimited" },
+              "external_web_access": { "title": "External web access", "type": "boolean" },
+              "search_content_types": { "title": "Search content types", "type": "array", "items": { "type": "string" } },
+              "filters": { "type": "object", "properties": { "allowed_domains": { "$ref": "#/definitions/strings" } } },
+              "user_location": { "$ref": "#/definitions/location" },
+              "image_settings": {
+                "type": "object",
+                "properties": {
+                  "max_results": { "title": "Maximum image results", "type": "integer", "minimum": 1 },
+                  "caption": { "title": "Include image captions", "type": "boolean" }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "image_generation" } } },
+          "then": {
+            "properties": {
+              "model": { "title": "Image model", "type": "string" },
+              "action": { "title": "Image action", "enum": ["auto", "generate", "edit"] },
+              "quality": { "title": "Image quality", "enum": ["auto", "low", "medium", "high", "xhigh", "max"] },
+              "moderation": { "title": "Image moderation", "enum": ["auto", "low"] },
+              "background": { "title": "Image background", "enum": ["auto", "transparent", "opaque"] },
+              "size": { "title": "Image size", "type": "string" },
+              "output_format": { "title": "Image output format", "enum": ["png", "jpeg", "webp", "gif", "svg"] },
+              "output_compression": { "title": "Image output compression", "type": "integer", "minimum": 0, "maximum": 100 },
+              "partial_images": { "title": "Partial images", "type": "integer", "minimum": 0, "maximum": 3 },
+              "complexity": { "title": "Image complexity", "enum": ["low", "medium", "high"] },
+              "frame_count": { "title": "Frame count", "type": "integer", "minimum": 1 },
+              "frame_duration_ms": { "title": "Frame duration in ms", "type": "integer", "minimum": 20 },
+              "svg": {
+                "type": "object",
+                "properties": {
+                  "model": { "title": "SVG model", "type": "string" },
+                  "reasoning": { "type": "object", "properties": { "effort": { "$ref": "#/definitions/effort" } } }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "file_search" } } },
+          "then": {
+            "properties": {
+              "vector_store_ids": { "$ref": "#/definitions/strings" },
+              "max_num_results": { "title": "Maximum file results", "type": "integer", "minimum": 1 }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "code_interpreter" } } },
+          "then": {
+            "properties": {
+              "container": { "title": "Container", "anyOf": [{ "type": "string" }, { "$ref": "#/definitions/containerOptions" }] },
+              "allowed_callers": { "$ref": "#/definitions/strings" }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "shell" } } },
+          "then": {
+            "properties": {
+              "allowed_callers": { "$ref": "#/definitions/strings" },
+              "environment": {
+                "type": "object",
+                "allOf": [{ "$ref": "#/definitions/containerOptions" }],
+                "properties": {
+                  "type": { "title": "Shell environment", "enum": ["container_auto", "container_reference", "local"] },
+                  "container_id": { "title": "Container ID", "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "tool_search" } } },
+          "then": { "properties": { "execution": { "title": "Tool search execution", "enum": ["hosted", "client"] } } }
+        }
+      ]
+    }
+  }
+}

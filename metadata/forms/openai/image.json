@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenAI image settings",
+  "type": "object",
+  "properties": {
+    "size": { "title": "Image size", "type": "string", "pattern": "^(auto|[1-9][0-9]{0,4}x[1-9][0-9]{0,4})$" },
+    "n": { "title": "Number of images", "type": "integer", "minimum": 1, "maximum": 10 },
+    "output_format": { "title": "Output format", "enum": ["png", "jpeg", "webp", "gif", "svg"] },
+    "quality": { "title": "Quality", "enum": ["auto", "low", "medium", "high", "xhigh", "max"] },
+    "background": { "title": "Background", "enum": ["auto", "transparent", "opaque"] },
+    "moderation": { "title": "Moderation", "enum": ["auto", "low"] },
+    "complexity": { "title": "Complexity", "enum": ["low", "medium", "high"] },
+    "input_fidelity": { "title": "Input fidelity", "enum": ["low", "high"] },
+    "output_compression": { "title": "Output compression", "type": "integer", "minimum": 0, "maximum": 100 },
+    "frame_count": { "title": "Frame count", "type": "integer", "minimum": 2, "maximum": 16 },
+    "frame_duration_ms": { "title": "Frame duration in ms", "type": "integer", "minimum": 20, "maximum": 2147483647 },
+    "svg": {
+      "title": "SVG",
+      "type": "object",
+      "properties": {
+        "model": { "title": "SVG model", "type": "string" },
+        "reasoning": {
+          "type": "object",
+          "properties": { "effort": { "title": "Reasoning effort", "enum": ["none", "minimal", "low", "medium", "high", "xhigh", "max"] } }
+        }
+      }
+    }
+  }
+}

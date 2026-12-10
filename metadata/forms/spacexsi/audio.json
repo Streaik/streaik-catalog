@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SpaceXSI Grok voice settings",
+  "type": "object",
+  "properties": {
+    "expires_after": {
+      "type": "object",
+      "properties": { "seconds": { "title": "Token lifetime in seconds", "type": "integer", "minimum": 1, "maximum": 3600 } }
+    },
+    "session": {
+      "type": "object",
+      "properties": {
+        "voice": { "title": "Voice", "enum": ["eve", "ara", "rex", "sal", "leo"] },
+        "instructions": { "title": "Instructions", "type": "string", "maxLength": 16000 },
+        "turn_detection": {
+          "title": "Turn detection",
+          "type": ["object", "null"],
+          "properties": {
+            "type": { "const": "server_vad" },
+            "idle_timeout_ms": { "title": "Idle timeout in ms", "type": "integer", "minimum": 1, "maximum": 600000 }
+          }
+        },
+        "audio": {
+          "type": "object",
+          "properties": { "input": { "$ref": "#/definitions/channel" }, "output": { "$ref": "#/definitions/channel" } }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "channel": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "title": "Audio format",
+          "type": "object",
+          "properties": { "type": { "enum": ["audio/pcm", "audio/pcma", "audio/pcmu"] } },
+          "if": { "required": ["type"], "properties": { "type": { "const": "audio/pcm" } } },
+          "then": { "properties": { "rate": { "title": "PCM sample rate", "enum": [8000, 16000, 22050, 24000, 32000, 44100, 48000] } } }
+        }
+      }
+    }
+  }
+}
