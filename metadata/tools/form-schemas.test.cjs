@@ -4,6 +4,7 @@ const path = require('node:path');
 const test = require('node:test');
 const Ajv = require('ajv');
 const { checkFormSchema, formSchemaFiles, resolveFormSchema } = require('./form-schemas.cjs');
+const { assertFormOutput } = require('./validate-form-output.cjs');
 const fixtures = require('./fixtures/form-schemas.json');
 const formFiles = new Set(require('../index.json').files.map(({ file }) => file).filter(file => file.startsWith('forms/')));
 
@@ -37,6 +38,24 @@ test('the schema selection fixtures resolve against the published manifest', () 
   for (const { context, schema } of fixtures.selection) {
     assert.equal(resolveFormSchema(formFiles, context) ?? null, schema, JSON.stringify(context));
   }
+});
+
+test('client output checks report the selected schema and failing field', () => {
+  const context = { provider: 'anthropic', type: 'language', model: 'anthropic/fixture' };
+  assert.equal(assertFormOutput(context, { max_tokens: 2048 }), 'forms/anthropic/language.json');
+  assert.throws(() => assertFormOutput(context, { max_tokens: '2048' }), /anthropic\/language\.json[\s\S]*\/max_tokens must be integer/);
+  assert.throws(() => assertFormOutput({ ...context, type: 'video' }, {}), /No catalog form schema/);
+});
+
+test('client output checks apply the active model and realtime schemas', () => {
+  const image = { provider: 'openai', type: 'image', model: 'openai/dall-e-3' };
+  assert.equal(assertFormOutput(image, { quality: 'hd' }), 'forms/openai/image/model/dall-e-3.json');
+  assert.throws(() => assertFormOutput(image, { quality: 'high' }), /\/quality must be equal/);
+
+  const live = { provider: 'openai', type: 'transcription', model: 'openai/gpt-live-transcribe', tags: ['realtime'] };
+  const output = languages => ({ audio: { input: { transcription: { languages } } } });
+  assert.equal(assertFormOutput(live, output(['nl'])), 'forms/openai/transcription/tag/realtime.json');
+  assert.throws(() => assertFormOutput(live, output('nl')), /\/audio\/input\/transcription\/languages must be array/);
 });
 
 test('model, tag, route and base have deterministic precedence', () => {
