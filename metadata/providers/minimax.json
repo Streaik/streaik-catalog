@@ -23,7 +23,18 @@
   "endpoints": {
     "language": [
       "/v1/chat/completions",
-      "/v1/responses"
+      "/v1/responses",
+      "/anthropic/v1/messages"
+    ],
+    "image": [
+      "/v1/image_generation"
+    ],
+    "speech": [
+      "/v1/t2a_v2"
+    ],
+    "video": [
+      "/v1/video_generation",
+      "/v2/video_generation"
     ]
   }
 }

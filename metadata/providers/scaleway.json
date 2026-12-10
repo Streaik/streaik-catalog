@@ -22,7 +22,17 @@
   "apiBaseUrl": "https://api.scaleway.ai",
   "endpoints": {
     "language": [
-      "/v1/chat/completions"
+      "/v1/chat/completions",
+      "/v1/responses"
+    ],
+    "embedding": [
+      "/v1/embeddings"
+    ],
+    "reranking": [
+      "/v1/rerank"
+    ],
+    "transcription": [
+      "/v1/audio/transcriptions"
     ]
   }
 }
