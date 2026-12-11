@@ -59,7 +59,7 @@
     },
     {
       "file": "forms/google/transcription/tag/realtime.json",
-      "sha256": "548cc8a31f284f73def5d340c51b79be78c278457d2e5f146fde42d4adc49737"
+      "sha256": "a53136e1ce7a33c0c406d721b563bb4ed287656d7ef415c32d42ab62f051648a"
     },
     {
       "file": "forms/imagerouter/image.json",
@@ -282,6 +282,10 @@
       "sha256": "79893c2bab3f5c510af72653d38f3728e18bfe77f073dba3f73686271edecff8"
     },
     {
+      "file": "models/providers/vapi.json",
+      "sha256": "7530788ddedb1ed61724a2a3399a4f2163f882ca679a0764729df9bbb828921b"
+    },
+    {
       "file": "models/providers/verbatik.json",
       "sha256": "54bb0e87c06000af36bddf7fa99b0e0778b050be38a58f86a6aa52a3045e8c3c"
     },
@@ -387,7 +391,7 @@
     },
     {
       "file": "pricing/providers/google.json",
-      "sha256": "6ce59c7e875a134e953dff0be22dd0fecb659416dbd43b29f97c9a88030e12f9"
+      "sha256": "88de136f8b1a5c3dc08a1fa9a6602e705da8e9718c372aeb843824861c240fa8"
     },
     {
       "file": "pricing/providers/google/batch.json",

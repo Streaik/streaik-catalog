@@ -9,7 +9,8 @@
       "properties": {
         "languageCodes": { "title": "Language codes", "type": "array", "items": { "type": "string" } },
         "customVocabulary": { "title": "Custom vocabulary", "type": "array", "items": { "type": "string" } },
-        "mode": { "title": "Transcription mode", "enum": ["VERBATIM", "SMART"] }
+        "mode": { "title": "Transcription mode", "enum": ["VERBATIM", "SMART"] },
+        "sourceText": { "title": "Source text", "type": "string", "maxLength": 65536 }
       }
     }
   }
