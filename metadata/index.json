@@ -222,8 +222,16 @@
       "sha256": "78c50eac3aed548d8fd73104e471145d2f29a1ba7a9b62bb7e728871ee49a328"
     },
     {
+      "file": "models/providers/jassieai.json",
+      "sha256": "4cc4f061905e01848c2b3d4bfa599c4b189afbca6dc74f13431f238d5d5756f8"
+    },
+    {
       "file": "models/providers/json2video.json",
       "sha256": "4e2ff5277704b493056051738685b0a968176950ac3e1bcbd39c01e01cb5daf3"
+    },
+    {
+      "file": "models/providers/krutrim.json",
+      "sha256": "90b6c107a128cf02bf03a13da6aaa95b3ec849956f114eba0333b2e2fcd7cf29"
     },
     {
       "file": "models/providers/lumaai.json",

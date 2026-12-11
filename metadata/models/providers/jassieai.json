@@ -1,0 +1,38 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "jassieai/jassie-pulse",
+      "object": "model",
+      "owned_by": "JassieAI",
+      "name": "Jassie Pulse",
+      "type": "language",
+      "description": "Lightning-fast text intelligence that never forgets. Hold million-token conversations, get perfectly structured JSON on demand, and ship multilingual experiences — all at the lowest cost per token in the lineup.",
+      "context_window": 1000000
+    },
+    {
+      "id": "jassieai/jassie-bolt",
+      "object": "model",
+      "owned_by": "JassieAI",
+      "name": "Jassie Bolt",
+      "type": "language",
+      "description": "See, read, and reason — all at once. Processes text, images, and video together, delivering breakthrough accuracy on complex reasoning, vision, and agentic tasks."
+    },
+    {
+      "id": "jassieai/jassie-code",
+      "object": "model",
+      "owned_by": "JassieAI",
+      "name": "Jassie Code",
+      "type": "language",
+      "description": "Advanced coding model that writes, refactors, and debugs across multiple languages with deep codebase understanding."
+    },
+    {
+      "id": "jassieai/jassie-web",
+      "object": "model",
+      "owned_by": "JassieAI",
+      "name": "Jassie Web",
+      "type": "language",
+      "description": "Provides real-time web access with citation-backed structured responses, designed for agents, RAG pipelines, and live data retrieval."
+    }
+  ]
+}
