@@ -278,6 +278,10 @@
       "sha256": "4e18b9d91477efcc1dcadc321caac4b0ee8eee7d2eccaacd9b653943d0ae63fc"
     },
     {
+      "file": "models/providers/textsynth.json",
+      "sha256": "7b67ee4f9598d486b85fafef1e45268a37b9753e0a3c06aad37c452d37843721"
+    },
+    {
       "file": "models/providers/ttsreader.json",
       "sha256": "8b88e64b07f286050e711b1bcc6b376b0f81223a8175a1cff213ad09ee7d1489"
     },
@@ -302,8 +306,16 @@
       "sha256": "d96ce60b699d451f7efef1bdeebda2fd337efad7f7c25d5d75cbfd18bfa0aacd"
     },
     {
+      "file": "models/providers/youcom.json",
+      "sha256": "a4ba54c3c068ba6faced1be5067b9f7f32f53196dd8a4e8d543a3117b3c3651e"
+    },
+    {
       "file": "models/providers/yourvoic.json",
       "sha256": "f8c87a01f0ca9127f6a07722f746838f6c61279ea46637d46cc3ce921b9c5e9f"
+    },
+    {
+      "file": "models/providers/yutori.json",
+      "sha256": "d726736009544390a6056cfd469c7e1411488ca2acd599de34707af6c5527547"
     },
     {
       "file": "pricing/providers/abacusai.json",
