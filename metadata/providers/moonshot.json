@@ -27,7 +27,9 @@
   "apiBaseUrl": "https://api.moonshot.ai",
   "endpoints": {
     "language": [
-      "/v1/chat/completions"
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/anthropic/v1/messages"
     ]
   }
 }
