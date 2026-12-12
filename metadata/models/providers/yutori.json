@@ -9,8 +9,7 @@
       "type": "language",
       "description": "Launches a one-time Yutori research task on the web.",
       "tags": [
-        "agent",
-        "research"
+        "agent"
       ]
     },
     {
@@ -21,8 +20,7 @@
       "type": "language",
       "description": "Launches a Yutori website navigation task in a cloud or local browser.",
       "tags": [
-        "agent",
-        "browser"
+        "agent"
       ]
     }
   ]
