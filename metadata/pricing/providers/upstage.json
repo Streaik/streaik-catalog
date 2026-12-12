@@ -1,23 +1,16 @@
 {
-  "upstage/solar-pro3": {
+  "upstage/solar-pro-4": {
     "pricing": {
-      "input": "0.00000015",
-      "output": "0.0000006",
-      "input_cache_read": "0.000000015"
+      "input": "0.0000003",
+      "output": "0.0000012",
+      "input_cache_read": "0.00000006"
     }
   },
-  "upstage/solar-pro3-260323": {
+  "upstage/solar-pro-4-260806": {
     "pricing": {
-      "input": "0.00000015",
-      "output": "0.0000006",
-      "input_cache_read": "0.000000015"
-    }
-  },
-  "upstage/solar-pro3-260126": {
-    "pricing": {
-      "input": "0.00000015",
-      "output": "0.0000006",
-      "input_cache_read": "0.000000015"
+      "input": "0.0000003",
+      "output": "0.0000012",
+      "input_cache_read": "0.00000006"
     }
   },
   "upstage/solar-pro4": {
@@ -34,56 +27,42 @@
       "input_cache_read": "0.00000006"
     }
   },
-  "upstage/solar-mini": {
+  "upstage/solar-pro-4-contributor": {
     "pricing": {
-      "input": "0.00000015",
-      "output": "0.00000015"
+      "input": "0.00000009",
+      "output": "0.00000036",
+      "input_cache_read": "0.000000018"
     }
   },
-  "upstage/solar-mini-240612": {
+  "upstage/solar-pro-4-260806-contributor": {
     "pricing": {
-      "input": "0.00000015",
-      "output": "0.00000015"
+      "input": "0.00000009",
+      "output": "0.00000036",
+      "input_cache_read": "0.000000018"
     }
   },
-  "upstage/solar-mini-250123": {
+  "upstage/solar-mini-4-5": {
     "pricing": {
-      "input": "0.00000015",
-      "output": "0.00000015"
+      "input": "0.0000001",
+      "output": "0.0000004",
+      "input_cache_read": "0.00000001"
     }
   },
-  "upstage/solar-mini-250422": {
+  "upstage/solar-mini-4-5-261203": {
     "pricing": {
-      "input": "0.00000015",
-      "output": "0.00000015"
+      "input": "0.0000001",
+      "output": "0.0000004",
+      "input_cache_read": "0.00000001"
     }
   },
-  "upstage/solar-pro2": {
+  "upstage/solar-embedding-2-query": {
     "pricing": {
-      "input": "0.00000015",
-      "output": "0.0000006",
-      "input_cache_read": "0.000000015"
+      "input": "0.00000002"
     }
   },
-  "upstage/solar-pro2-250710": {
+  "upstage/solar-embedding-2-passage": {
     "pricing": {
-      "input": "0.00000015",
-      "output": "0.0000006",
-      "input_cache_read": "0.000000015"
-    }
-  },
-  "upstage/solar-pro2-250909": {
-    "pricing": {
-      "input": "0.00000015",
-      "output": "0.0000006",
-      "input_cache_read": "0.000000015"
-    }
-  },
-  "upstage/solar-pro2-251215": {
-    "pricing": {
-      "input": "0.00000015",
-      "output": "0.0000006",
-      "input_cache_read": "0.000000015"
+      "input": "0.00000002"
     }
   }
 }

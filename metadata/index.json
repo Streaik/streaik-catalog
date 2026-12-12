@@ -291,7 +291,7 @@
     },
     {
       "file": "models/providers/upstage.json",
-      "sha256": "9f1a8950f00ebff8b89fb78375936ce7f97425898400de2943b0ab4aa853e19d"
+      "sha256": "0815fd1ca02f2da556fc5ea4229503c937637c43d2df7c75fb430419afe3dcb7"
     },
     {
       "file": "models/providers/vanceai.json",
@@ -319,7 +319,7 @@
     },
     {
       "file": "models/providers/yutori.json",
-      "sha256": "d726736009544390a6056cfd469c7e1411488ca2acd599de34707af6c5527547"
+      "sha256": "e6c40cc6bfa58521ef4384185a07797e0d56f58601eb21824be11e31e2afe1e3"
     },
     {
       "file": "pricing/providers/abacusai.json",
@@ -559,7 +559,7 @@
     },
     {
       "file": "pricing/providers/upstage.json",
-      "sha256": "8b73dd68c25193b331214acef11b2b196c7243e79dcc86fd6bb3f9d065f22afd"
+      "sha256": "d793f41da867714ecd7212776d7d8a6e87208acb68ab2794ee0099de39f9d3e7"
     },
     {
       "file": "pricing/providers/verbatik.json",
