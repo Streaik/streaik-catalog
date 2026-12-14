@@ -19,7 +19,7 @@
   "inferenceRegions": [
     "World"
   ],
-  "apiBaseUrl": "https://api.together.xyz",
+  "apiBaseUrl": "https://api.together.ai",
   "endpoints": {
     "language": [
       "/v1/chat/completions"
