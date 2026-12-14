@@ -286,6 +286,10 @@
       "sha256": "7b67ee4f9598d486b85fafef1e45268a37b9753e0a3c06aad37c452d37843721"
     },
     {
+      "file": "models/providers/tierup.json",
+      "sha256": "6d5baf18f20a123522481395db3dd6ee1fd4041c5bb12afd26695353317bbe71"
+    },
+    {
       "file": "models/providers/ttsreader.json",
       "sha256": "8b88e64b07f286050e711b1bcc6b376b0f81223a8175a1cff213ad09ee7d1489"
     },
@@ -375,7 +379,7 @@
     },
     {
       "file": "pricing/providers/cerebras.json",
-      "sha256": "0683a262f2ddfe0f689c9103a63acf4a0745967738da3dbc22f6f637544e6f99"
+      "sha256": "f4bc63bb4ba9585c9e93119b5c3cc4db855933f177c9378c50e59cf453eef01b"
     },
     {
       "file": "pricing/providers/cohere.json",
