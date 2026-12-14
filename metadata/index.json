@@ -250,6 +250,10 @@
       "sha256": "71272634f2e93690d11657fb5cbb842b5c40db1e1b454cf97a8cde05002c204b"
     },
     {
+      "file": "models/providers/prunaai.json",
+      "sha256": "7bb5f3eb272c0139d977f30986a09a85b26c876fc72eabe7f7f5c89fda38feae"
+    },
+    {
       "file": "models/providers/replicate.json",
       "sha256": "ca5a7b49bcec811d48274466246e51698ce505f03f556a911c8388a54187d81c"
     },
