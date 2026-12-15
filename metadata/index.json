@@ -254,6 +254,18 @@
       "sha256": "65ad0cdf3d8a7e8df7f1d2d063c4994bcbd1b5c2764cb7783ea2465c96b54876"
     },
     {
+      "file": "models/providers/nabrah.json",
+      "sha256": "f6b6b4c27c5c8a80ecb3caf96004e8351f01d24a5bdd314bef4aa6d8fba39ad8"
+    },
+    {
+      "file": "models/providers/nataris.json",
+      "sha256": "f87a754e88efd3128c552b4417980e06c1c7c0654aa4dfb39c1e2558517f8d37"
+    },
+    {
+      "file": "models/providers/nexusify.json",
+      "sha256": "857592f92ddbe5243a6f990db28a5415823c1ce75c3943170dc00b174b9771c7"
+    },
+    {
       "file": "models/providers/nousresearch.json",
       "sha256": "b26388ac1863b6cd5803eb125dd91ab9ebbb9810d56dd074a78ad700345997b4"
     },
