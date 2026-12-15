@@ -3,7 +3,14 @@
   "description": "0G Compute Router for chat, image generation, and audio transcription with verifiable inference routing.",
   "urls": {
     "homepage": "https://pc.0g.ai",
-    "docs": "https://docs.0g.ai/developer-hub/building-on-0g/compute-network/router/overview"
+    "pricing":"https://pc.0g.ai/models",
+    "docs": "https://docs.0g.ai",
+    "privacyPolicy": "https://pc.0g.ai/privacy",
+    "termsOfService": "https://pc.0g.ai/terms"
   },
-  "category": "inference_compute"
+  "category": "inference_compute",
+   "providerCountry": "US",
+  "inferenceRegions": [
+    "World"
+  ]
 }

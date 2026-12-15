@@ -2867,7 +2867,7 @@
     },
     {
       "file": "providers/sandai.json",
-      "sha256": "69e0ed66c6abddda7759da3aa8cb4382f57a6b0fbd4e4f76e3e59920fdd06845"
+      "sha256": "3c33bad010e0614a9a6d5d1f3ef07121896f7356a5d380242abf43f7715e4b7f"
     },
     {
       "file": "providers/sandbase.json",
@@ -3491,7 +3491,7 @@
     },
     {
       "file": "providers/zerog.json",
-      "sha256": "09021f04c8029e9f711367676b3faa186f71b9ebb74ea03b315ea982bee41824"
+      "sha256": "a6d7afb5d7ba65b60a87c7299b1daad71689dc852c9d594b94aa5f2ef582981c"
     },
     {
       "file": "providers/zoom.json",

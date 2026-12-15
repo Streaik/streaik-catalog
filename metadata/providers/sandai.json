@@ -2,7 +2,16 @@
   "name": "SandAI",
   "description": "Generate 1080p video with Magi-2 from text, frames, or media references.",
   "urls": {
-    "homepage": "https://sand.ai"
+    "homepage": "https://sand.ai",
+    "console": "https://platform.sand.ai",
+    "docs": "https://platform.sand.ai/docs",
+    "pricing": "https://platform.sand.ai/docs/model-pricing",
+    "privacyPolicy": "https://sand.ai/privacy-policy",
+    "termsOfService": "https://sand.ai/terms-of-service"
   },
-  "category": "media_voice"
+  "category": "media_voice",
+  "providerCountry": "SG",
+  "inferenceRegions": [
+    "World"
+  ]
 }
