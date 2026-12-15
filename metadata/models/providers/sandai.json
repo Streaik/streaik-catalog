@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "sandai/magi-2",
+      "object": "model",
+      "owned_by": "Sand AI",
+      "name": "Magi-2",
+      "description": "1080p video generation from text, frames, or media references.",
+      "type": "video"
+    }
+  ]
+}

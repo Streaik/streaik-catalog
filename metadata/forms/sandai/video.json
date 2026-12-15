@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SandAI video",
+  "type": "object",
+  "properties": {
+    "enhancePrompt": { "title": "Enhance prompt", "type": "boolean" },
+    "seed": { "title": "Seed", "type": "integer", "minimum": -1, "maximum": 4294967295 }
+  }
+}

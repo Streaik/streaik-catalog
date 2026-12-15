@@ -1,0 +1,9 @@
+{
+  "name": "ZeroG",
+  "description": "0G Compute Router for chat, image generation, and audio transcription with verifiable inference routing.",
+  "urls": {
+    "homepage": "https://pc.0g.ai",
+    "docs": "https://docs.0g.ai/developer-hub/building-on-0g/compute-network/router/overview"
+  },
+  "category": "inference_compute"
+}

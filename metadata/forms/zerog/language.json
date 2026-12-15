@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZeroG chat",
+  "type": "object",
+  "properties": {
+    "verify_tee": { "title": "Verify TEE", "type": "boolean" },
+    "chat_template_kwargs": {
+      "title": "Chat template",
+      "type": "object",
+      "properties": {
+        "enable_thinking": { "title": "Enable thinking", "type": "boolean" }
+      }
+    }
+  }
+}

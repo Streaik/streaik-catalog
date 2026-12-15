@@ -1,0 +1,8 @@
+{
+  "name": "SandAI",
+  "description": "Generate 1080p video with Magi-2 from text, frames, or media references.",
+  "urls": {
+    "homepage": "https://sand.ai"
+  },
+  "category": "media_voice"
+}

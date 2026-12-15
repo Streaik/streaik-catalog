@@ -60,9 +60,11 @@
     "forms/openrouter/image.json": { "valid": { "background": "transparent" }, "invalid": { "output_format": "bmp" } },
     "forms/palabraai/speech/model/tts.json": { "valid": { "language": "en-gb", "voice_options": { "voice_id": "voice_id" } }, "invalid": { "language": "invalid" } },
     "forms/palabraai/transcription/tag/realtime.json": { "valid": { "language": "auto" }, "invalid": { "language": "English" } },
+    "forms/sandai/video.json": { "valid": { "seed": 4294967295, "generateAudio": false }, "invalid": { "seed": 4294967296 } },
     "forms/soniox/transcription/tag/realtime.json": { "valid": { "language_hints": ["en"] }, "invalid": { "language_hints": ["de", "en"] } },
     "forms/spacexsi/audio.json": { "valid": { "session": { "turn_detection": null, "audio": { "input": { "format": { "type": "audio/pcm", "rate": 16000 } } } } }, "invalid": { "expires_after": { "seconds": 0 } } },
-    "forms/together/language.json": { "valid": { "reasoning_effort": "medium" }, "invalid": { "reasoning_effort": "none" } }
+    "forms/together/language.json": { "valid": { "reasoning_effort": "medium" }, "invalid": { "reasoning_effort": "none" } },
+    "forms/zerog/language.json": { "valid": { "verify_tee": true, "chat_template_kwargs": { "enable_thinking": false } }, "invalid": { "verify_tee": "true" } }
   },
   "losslessEdit": {
     "schema": "forms/openai/language.json",
