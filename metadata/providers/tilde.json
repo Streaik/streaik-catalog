@@ -1,0 +1,13 @@
+{
+  "name": "Tilde",
+  "description": "Translate text with Tilde and TildeOpen machine translation engines.",
+  "urls": {
+    "homepage": "https://tilde.ai",
+    "console": "https://translate.tilde.ai"
+  },
+  "category": "model_provider",
+  "providerCountry": "LV",
+  "inferenceRegions": [
+    "World"
+  ]
+}

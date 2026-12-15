@@ -1735,7 +1735,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5e5b6ed70ff9ac58da07f85cff76f776f1f982f33b86d93cc40689d9dc8fbf50"
+      "sha256": "47e40e48a12aa1d8b4ea88f3edbc3b85ffabb60d3c330a65a37fcf2d089df447"
     },
     {
       "file": "providers/infer.json",
@@ -3216,6 +3216,10 @@
     {
       "file": "providers/tikhubai.json",
       "sha256": "dc7f1239d5f4a57b55247dfb0f2cc0117546e81849e74505d572c96eabdc9ea7"
+    },
+    {
+      "file": "providers/tilde.json",
+      "sha256": "27138abe116eae7f6b6051e0939763060dc21cd46e481bf96ca1a4879bb533f0"
     },
     {
       "file": "providers/tinfoil.json",
