@@ -507,7 +507,7 @@
     },
     {
       "file": "pricing/providers/openai.json",
-      "sha256": "093b15c2b4100319b304f7221184935a5cf56cf9ecf996146c5c44e7bcae323d"
+      "sha256": "15b936f4aa3f1eb333ac9404f5d1f039521ac9b1638b58734d820441d47af74b"
     },
     {
       "file": "pricing/providers/openai/flex.json",
@@ -519,11 +519,11 @@
     },
     {
       "file": "pricing/providers/openai/priority.json",
-      "sha256": "a84807d5ed3bbfc4c77cb012ae9cf5bb28fcaedf1c54026c74e49edefcd8a468"
+      "sha256": "103bd3e78f4c408dc95fd9d5f861f4e496d4311128f528ce4bfe58cc7d338980"
     },
     {
       "file": "pricing/providers/openai/standard.long_context.json",
-      "sha256": "82d9785a4055b2b0c3a8b49410ea131ffc4f77041c0206a771d39f0d6c51e97d"
+      "sha256": "c58945ecd631322dbd24fb00364de50243b380094b170e2398a0fca7d94c4231"
     },
     {
       "file": "pricing/providers/opencode.json",

@@ -2,9 +2,10 @@
   "name": "streaik-catalog",
   "private": true,
   "scripts": {
-    "test": "node metadata/tools/catalog.cjs --check && node --test metadata/tools/*.test.cjs"
+    "test": "node metadata/tools/catalog.cjs --check && node --test metadata/tools/*.test.cjs",
+    "build": "node metadata/tools/catalog.cjs"
   },
   "devDependencies": {
-    "ajv": "8.20.0"
+    "ajv": "^8.20.0"
   }
 }
