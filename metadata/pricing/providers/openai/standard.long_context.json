@@ -1,4 +1,12 @@
 {
+   "openai/gpt-6.3-astra": {
+    "pricing": {
+      "input": "0.000016",
+      "input_cache_read": "0.0000008",
+      "input_cache_write": "0.000020",
+      "output": "0.000060"
+    }
+  },
   "openai/gpt-6.1-terra": {
     "pricing": {
       "input": "0.000002",
