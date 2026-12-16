@@ -1,0 +1,17 @@
+{
+  "name": "SproutsData",
+  "description": "Business data API and MCP server for searching companies, people, and documents, with agent runs for multi-step research and enrichment.",
+  "urls": {
+    "homepage": "https://sproutsdata.ai",
+    "docs": "https://dashboard.sproutsdata.ai/docs",
+    "console": "https://dashboard.sproutsdata.ai",
+    "pricing": "https://dashboard.sproutsdata.ai/docs/guides/billing",
+    "privacyPolicy": "https://sproutsdata.ai/privacy",
+    "termsOfService": "https://sproutsdata.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "search_data",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}
