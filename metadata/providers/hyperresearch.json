@@ -1,0 +1,14 @@
+{
+  "name": "Hyperresearch",
+  "description": "Evidence-backed research workspace and API with cited answers, web plus structured-source search, and report generation.",
+  "urls": {
+    "homepage": "https://hyperresearch.ai",
+    "docs": "https://hyperresearch.ai/docs",
+    "console": "https://console.hyperresearch.ai",
+    "pricing": "https://hyperresearch.ai/pricing",
+    "privacyPolicy": "https://hyperresearch.ai/legal/privacy",
+    "termsOfService": "https://hyperresearch.ai/legal/terms"
+  },
+  "providerCountry": "US",
+  "category": "search_data"
+}
