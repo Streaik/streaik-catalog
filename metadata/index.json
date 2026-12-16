@@ -302,6 +302,10 @@
       "sha256": "504e2b8ec892a26113961e565d677608a789960d4fb39dd49eaaf83700f8d248"
     },
     {
+      "file": "models/providers/sproutsdata.json",
+      "sha256": "4b15b5ca4b00e98bd8ac39e831126c4ba4303cb1703e5d8e246e02104c1c03e5"
+    },
+    {
       "file": "models/providers/stabilityai.json",
       "sha256": "37bdfc6b78c98ad9f34d1ad87e45b44163647d423cdbbb87df9027a5c9d88bbf"
     },

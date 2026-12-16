@@ -1,0 +1,16 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "sproutsdata/agent-run",
+      "object": "model",
+      "owned_by": "SproutsData",
+      "name": "SproutsData Agent Run",
+      "type": "language",
+      "description": "Research companies or people, check requirements, and fill requested columns.",
+      "tags": [
+        "agent"
+      ]
+    }
+  ]
+}
