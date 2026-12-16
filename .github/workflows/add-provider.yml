@@ -1,0 +1,52 @@
+name: Add Provider
+
+on:
+  workflow_dispatch:
+    inputs:
+      providerId:
+        description: Provider ID
+        required: true
+        type: string
+      providerDisplayName:
+        description: Provider display name
+        required: true
+        type: string
+      additionalInstructions:
+        description: Additional instructions
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+  copilot-requests: write
+
+jobs:
+  add-provider:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - run: npm install -g @github/copilot
+
+      - name: Add provider
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+          PROVIDER_ID: ${{ inputs.providerId }}
+          PROVIDER_DISPLAY_NAME: ${{ inputs.providerDisplayName }}
+          ADDITIONAL_INSTRUCTIONS: ${{ inputs.additionalInstructions }}
+        run: |
+          copilot -p "$(cat .github/prompts/add-provider.md)
+
+          Provider ID: $PROVIDER_ID
+          Provider display name: $PROVIDER_DISPLAY_NAME
+          Additional instructions: $ADDITIONAL_INSTRUCTIONS" \
+            --allow-all-tools \
+            --allow-all-urls \
+            --no-ask-user
