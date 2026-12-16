@@ -672,6 +672,10 @@
     "file": "hyperbrowser.json"
   },
   {
+    "id": "hyperresearch",
+    "file": "hyperresearch.json"
+  },
+  {
     "id": "therouterai",
     "file": "therouterai.json"
   },
