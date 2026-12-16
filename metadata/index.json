@@ -270,6 +270,10 @@
       "sha256": "b26388ac1863b6cd5803eb125dd91ab9ebbb9810d56dd074a78ad700345997b4"
     },
     {
+      "file": "models/providers/octagon.json",
+      "sha256": "a68c9aeefb92409a7c961a604924d80d73c2bb6384bb3b24caccf4fa9a009a96"
+    },
+    {
       "file": "models/providers/picsart.json",
       "sha256": "71272634f2e93690d11657fb5cbb842b5c40db1e1b454cf97a8cde05002c204b"
     },
@@ -1739,7 +1743,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "1e3813cc5e06e9da446eab0a6b6ee11c29a5654b13bee66062ff387edecbdd39"
+      "sha256": "23859ba89ee413c6a4d0553365ab75709c8f5535a387f1543e04ccf1fa9b6406"
     },
     {
       "file": "providers/infer.json",
