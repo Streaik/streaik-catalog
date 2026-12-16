@@ -1694,6 +1694,10 @@
       "sha256": "dd5e77481baf572788a5d19472dd881085a92eef65f75082ca692fc155e16aae"
     },
     {
+      "file": "providers/hyperresearch.json",
+      "sha256": "6ed658ebd02428b07bb2d2f758a260829024ce2fb43eab61e326da1b8e5682e9"
+    },
+    {
       "file": "providers/hyperrouter.json",
       "sha256": "11ded2299bba066e5aae31ba54cf1f55da20d3042a9f5de380db52bf3feec7af"
     },
@@ -1735,7 +1739,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c5042102294c4308539a498c28abc8e6c0dfcd59fded30b29558d46b2a95c1d7"
+      "sha256": "1e3813cc5e06e9da446eab0a6b6ee11c29a5654b13bee66062ff387edecbdd39"
     },
     {
       "file": "providers/infer.json",
