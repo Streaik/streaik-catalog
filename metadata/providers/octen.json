@@ -1,0 +1,17 @@
+{
+  "name": "Octen",
+  "description": "Search infrastructure for AI with real-time web, image, and video search, extraction, monitoring, and embeddings for LLM and agent workflows.",
+  "urls": {
+    "homepage": "https://octen.ai",
+    "docs": "https://docs.octen.ai",
+    "pricing": "https://octen.ai/pricing",
+    "console": "https://octen.ai/platform",
+    "privacyPolicy": "https://octen.ai/privacy-policy",
+    "termsOfService": "https://octen.ai/terms-of-service"
+  },
+  "providerCountry": "US",
+  "category": "search_data",
+  "inferenceRegions": [
+    "World"
+  ]
+}
