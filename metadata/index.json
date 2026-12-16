@@ -230,6 +230,10 @@
       "sha256": "78c50eac3aed548d8fd73104e471145d2f29a1ba7a9b62bb7e728871ee49a328"
     },
     {
+      "file": "models/providers/hyperresearch.json",
+      "sha256": "56b68774339401b925c8373258f3fe99e52a20aad5d11a11badc9b5270ec372b"
+    },
+    {
       "file": "models/providers/jassieai.json",
       "sha256": "4cc4f061905e01848c2b3d4bfa599c4b189afbca6dc74f13431f238d5d5756f8"
     },

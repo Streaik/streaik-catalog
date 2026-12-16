@@ -1,0 +1,27 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "hyperresearch/light",
+      "object": "model",
+      "owned_by": "Hyperresearch",
+      "name": "Hyperresearch Light",
+      "type": "language",
+      "description": "Research one focused question and produce a cited report.",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hyperresearch/premier",
+      "object": "model",
+      "owned_by": "Hyperresearch",
+      "name": "Hyperresearch Deep",
+      "type": "language",
+      "description": "Investigate a broader question in a multi-section research report.",
+      "tags": [
+        "agent"
+      ]
+    }
+  ]
+}
