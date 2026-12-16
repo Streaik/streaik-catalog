@@ -1735,7 +1735,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "47e40e48a12aa1d8b4ea88f3edbc3b85ffabb60d3c330a65a37fcf2d089df447"
+      "sha256": "60d0950001767140ef5410d40016236bea19872eed732b60035b6fd07b9ad1ac"
     },
     {
       "file": "providers/infer.json",
@@ -2428,6 +2428,10 @@
     {
       "file": "providers/octagon.json",
       "sha256": "b0d5979b6a3b092ffd7abe2dc58a14dc59adbe51bd9f0bb2bf82e2887dc884ea"
+    },
+    {
+      "file": "providers/octen.json",
+      "sha256": "25e73001b81b1972110bcd4aa4d110763b0f519903c78aea5941681d46e3ea84"
     },
     {
       "file": "providers/ofoxai.json",
