@@ -1,4 +1,16 @@
 {
+  "google/gemini-decision-1": {
+    "pricing": {
+      "input": "0.0000001",
+      "output": "0"
+    }
+  },
+  "google/gemini-decision-2": {
+    "pricing": {
+      "input": "0.0000001",
+      "output": "0"
+    }
+  },
   "google/gemini-nano-banana-3": {
     "pricing": {
       "input": "0.0000015",
