@@ -1,0 +1,9 @@
+{
+  "name": "SenseNova",
+  "description": "SenseTime's AI model platform for language and image generation.",
+  "urls": {
+    "homepage": "https://www.sensenova.cn/"
+  },
+  "providerCountry": "CN",
+  "category": "model_provider"
+}

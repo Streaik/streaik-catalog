@@ -1755,7 +1755,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "71fe66c2f4bb11f52bd4c5c9cd1dec29e004c4fb907ec2991529c397da70b467"
+      "sha256": "4039c576706ea1255f1cd548fc3d7b76a134d802dc1b6014a7cbfc28ed25a220"
     },
     {
       "file": "providers/infer.json",
@@ -2968,6 +2968,10 @@
     {
       "file": "providers/sennoric.json",
       "sha256": "29c70225e360ae44e330e8033721bc662657e14a3ee208a9fa0872f642b9269d"
+    },
+    {
+      "file": "providers/sensenova.json",
+      "sha256": "3420d348c495ecfb61a61512c9b99f435df92a5b7b83bae114a37866a8bb7fc9"
     },
     {
       "file": "providers/serenityedge.json",
