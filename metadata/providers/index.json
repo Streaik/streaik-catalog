@@ -2926,5 +2926,9 @@
   {
     "id": "logits",
     "file": "logits.json"
+  },
+  {
+    "id": "voracompute",
+    "file": "voracompute.json"
   }
 ]

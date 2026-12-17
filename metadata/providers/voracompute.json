@@ -1,0 +1,25 @@
+{
+  "name": "VoraCompute",
+  "description": "European inference provider offering OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages compatibility for open-weight models.",
+  "urls": {
+    "homepage": "https://voracompute.com/inference",
+    "docs": "https://inference.voracompute.com/docs",
+    "console": "https://inference.voracompute.com/console",
+    "pricing": "https://voracompute.com/inference#pricing",
+    "privacyPolicy": "https://inference.voracompute.com/legal/privacy",
+    "termsOfService": "https://inference.voracompute.com/legal/terms"
+  },
+  "providerCountry": "DK",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ],
+  "apiBaseUrl": "https://api.voracompute.com/v1",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ]
+  }
+}
