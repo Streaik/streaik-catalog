@@ -1,0 +1,7 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "lelapaai/vulavula", "object": "model", "owned_by": "lelapaai", "name": "VulaVula Translate", "type": "language", "tags": ["translate"] },
+    { "id": "lelapaai/vulavula-transcribe", "object": "model", "owned_by": "lelapaai", "name": "VulaVula Speech to Text", "type": "transcription" }
+  ]
+}
