@@ -58,6 +58,15 @@ test('client output checks apply the active model and realtime schemas', () => {
   assert.throws(() => assertFormOutput(live, output('nl')), /\/audio\/input\/transcription\/languages must be array/);
 });
 
+test('OpenAI Video read accepts Server and Client execution', () => {
+  const context = { provider: 'openai', type: 'language', route: '/api/chat' };
+  const output = execution => ({ tools: [{ type: 'video_read', execution }] });
+  for (const execution of ['server', 'client']) {
+    assert.equal(assertFormOutput(context, output(execution)), 'forms/openai/language.json');
+  }
+  assert.throws(() => assertFormOutput(context, output('hosted')), /\/tools\/0\/execution must be equal/);
+});
+
 test('model, tag, route and base have deterministic precedence', () => {
   const root = 'forms/example/transcription';
   const model = `${root}/model/group/model.v2.json`;

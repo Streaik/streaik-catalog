@@ -246,6 +246,10 @@
         {
           "if": { "required": ["type"], "properties": { "type": { "const": "tool_search" } } },
           "then": { "properties": { "execution": { "title": "Tool search execution", "enum": ["hosted", "client"] } } }
+        },
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "video_read" } } },
+          "then": { "properties": { "execution": { "title": "Video read execution", "enum": ["server", "client"] } } }
         }
       ]
     }
