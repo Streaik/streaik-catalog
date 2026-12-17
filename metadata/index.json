@@ -1755,7 +1755,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "71fe66c2f4bb11f52bd4c5c9cd1dec29e004c4fb907ec2991529c397da70b467"
+      "sha256": "6224970c4c972dbfeee9b93e650efcdd325de0aa6a816f0b50a936b4020658f5"
     },
     {
       "file": "providers/infer.json",
@@ -3420,6 +3420,10 @@
     {
       "file": "providers/volink.json",
       "sha256": "eab39856e4c43bdeae4914b22ac2cba0834b7bba0b662ff22874e85b8a7c3037"
+    },
+    {
+      "file": "providers/voracompute.json",
+      "sha256": "bd6b2cc62a35472c2cdbcd8804bcbceaafe87b348c6f618682350581743ae130"
     },
     {
       "file": "providers/voyageai.json",
