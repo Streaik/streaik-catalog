@@ -1,7 +1,7 @@
 ## Architectural principles
 
 Providers:
-- Only add endpoint URLs to provider configurations when browser access (CORS) has been confirmed.
+- Only add endpoint URLs to provider configurations after verifying that the API allows direct cross-origin browser requests from external origins, including all required HTTP methods and request headers.
 - Only include standard API endpoints or provider-specific endpoints explicitly implemented in the Web and/or Windows clients.
 - Use official provider documentation as the source of truth. Never assume endpoint compatibility, capabilities or inference locations.
 - Keep provider display names simple, preferably matching the provider ID with proper capitalization and official brand casing.
