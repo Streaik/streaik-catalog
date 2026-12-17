@@ -67,6 +67,21 @@ test('client output checks apply the active model and realtime schemas', () => {
   assert.throws(() => assertFormOutput(live, output('nl')), /\/audio\/input\/transcription\/languages must be array/);
 });
 
+test('Google speech and live audio share single-speaker output but only TTS accepts multi-speaker output', () => {
+  const tts = { provider: 'google', type: 'speech', model: 'google/gemini-3.8-flash-tts' };
+  const live = { provider: 'google', type: 'audio', model: 'google/gemini-live-1', tags: ['realtime'] };
+  const output = speech_config => ({ generation_config: { speech_config } });
+  const single = output([{ voice: 'voicekey_custom', language: 'nl-NL' }]);
+  const multi = output({ speakers: [{ speaker: 'Alex', voice: 'Kore' }, { speaker: 'Jo', voice: 'Puck' }] });
+  assert.equal(assertFormOutput(tts, single), 'forms/google/speech.json');
+  assert.equal(assertFormOutput(live, single), 'forms/google/audio.json');
+  assert.equal(assertFormOutput(tts, multi), 'forms/google/speech.json');
+  assert.throws(() => assertFormOutput(live, multi), /speech_config must be array/);
+  assert.throws(() => assertFormOutput(tts, output([{}, {}])), /speech_config/);
+  const bidi = { bidiGenerateContentSetup: { generationConfig: { speechConfig: { voiceConfig: { voice: 'Kore' }, languageCode: 'nl-NL' } } } };
+  assert.equal(assertFormOutput({ ...live, model: 'google/gemini-4-live' }, bidi), 'forms/google/audio.json');
+});
+
 test('OpenAI Video read accepts Server and Client execution', () => {
   const context = { provider: 'openai', type: 'language', route: '/api/chat' };
   const output = execution => ({ tools: [{ type: 'video_read', execution }] });

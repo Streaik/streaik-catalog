@@ -43,7 +43,7 @@
     },
     {
       "file": "forms/google/audio.json",
-      "sha256": "7f5d3d5bc1db91b204d0793801bc97d8c2a4180bc1fa6436c28eb4cb55dd8674"
+      "sha256": "2342c97a8b7ff4b175ee878a79552dc1d6a81d8af126257af22ab76d6a9b6095"
     },
     {
       "file": "forms/google/language.json",
@@ -51,7 +51,7 @@
     },
     {
       "file": "forms/google/speech.json",
-      "sha256": "4fdef7814598736f0466612ae01b26a42a720dfd15948025f6c6c6b5b6eabde4"
+      "sha256": "12059440abd138ca106b6a86760a50cc20f1f9f89d4b1024fe76544f24d41060"
     },
     {
       "file": "forms/google/transcription.json",
