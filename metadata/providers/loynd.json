@@ -13,11 +13,5 @@
   "category": "inference_compute",
   "inferenceRegions": [
     "Europe"
-  ],
-  "apiBaseUrl": "https://api.loynd.no",
-  "endpoints": {
-    "language": [
-      "/v1/chat/completions"
-    ]
-  }
+  ]
 }
