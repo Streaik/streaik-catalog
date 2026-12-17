@@ -1,0 +1,17 @@
+{
+  "name": "Logits",
+  "description": "Logits provides an OpenAI-compatible API for long-context language and multimodal inference.",
+  "urls": {
+    "homepage": "https://logits.com",
+    "docs": "https://logits.com/docs",
+    "console": "https://app.logits.com",
+    "pricing": "https://logits.com/pricing",
+    "privacyPolicy": "https://logits.com/privacy",
+    "termsOfService": "https://logits.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}

@@ -2922,5 +2922,9 @@
   {
     "id": "loynd",
     "file": "loynd.json"
+  },
+  {
+    "id": "logits",
+    "file": "logits.json"
   }
 ]

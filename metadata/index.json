@@ -1755,7 +1755,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f5cad2fcf3f8a24186e7e627d9c77dae104f2aaf6254ea9d9ffd3e9213057c98"
+      "sha256": "71fe66c2f4bb11f52bd4c5c9cd1dec29e004c4fb907ec2991529c397da70b467"
     },
     {
       "file": "providers/infer.json",
@@ -2036,6 +2036,10 @@
     {
       "file": "providers/logicosllmhub.json",
       "sha256": "7cf4a666239f9a250d0041f69f448382e103bd2bb0640f6c99134ca26e1dfba3"
+    },
+    {
+      "file": "providers/logits.json",
+      "sha256": "b71e707df8967ef3a88eb24788c64ddae8db96ff337da6d7fcd908ad9440eece"
     },
     {
       "file": "providers/longcat.json",
