@@ -10,6 +10,15 @@ const formFiles = new Set(require('../index.json').files.map(({ file }) => file)
 
 const ajv = new Ajv({ strict: true, strictTypes: false, allErrors: true, ownProperties: true });
 const validators = new Map();
+test('OpenAI language accepts native Persistent and Clock settings', () => {
+  const validate = validator('forms/openai/language.json');
+  const persistent = { deadline: '24h' };
+  const output = reasoning => ({ reasoning, tools: [{ type: 'clock' }] });
+  assert.equal(validate(output({ experimental: { persistent } })), true, JSON.stringify(validate.errors));
+  assert.equal(validate(output({ experimental: { persistent: { deadline: '1h' } } })), false);
+  assert.equal(validate(output({ experimental: { persistent }, effort: 'high' })), false);
+});
+
 function validator(file) {
   if (!validators.has(file)) {
     const schema = JSON.parse(fs.readFileSync(path.resolve(__dirname, '..', file), 'utf8'));

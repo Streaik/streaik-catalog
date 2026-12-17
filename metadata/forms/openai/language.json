@@ -99,7 +99,22 @@
         "effort": { "$ref": "#/definitions/effort" },
         "summary": { "title": "Reasoning summary", "enum": ["auto", "concise", "detailed"] },
         "context": { "title": "Reasoning context", "enum": ["auto", "current_turn", "all_turns"] },
-        "mode": { "title": "Reasoning mode", "enum": ["standard", "pro"] }
+        "mode": { "title": "Reasoning mode", "enum": ["standard", "pro"] },
+        "experimental": {
+          "type": "object",
+          "properties": {
+            "persistent": {
+              "title": "Persistent",
+              "type": "object",
+              "required": ["deadline"],
+              "properties": { "deadline": { "const": "24h" } }
+            }
+          }
+        }
+      },
+      "not": {
+        "required": ["effort", "experimental"],
+        "properties": { "effort": {}, "experimental": { "required": ["persistent"], "properties": { "persistent": {} } } }
       }
     },
     "moderationPolicy": {
@@ -163,6 +178,10 @@
     "tool": {
       "type": "object",
       "allOf": [
+        {
+          "if": { "required": ["type"], "properties": { "type": { "const": "clock" } } },
+          "then": { "title": "Clock" }
+        },
         {
           "if": { "required": ["type"], "properties": { "type": { "const": "web_search" } } },
           "then": {

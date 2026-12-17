@@ -87,7 +87,7 @@
     },
     {
       "file": "forms/openai/language.json",
-      "sha256": "2aaf613f5dfd9de8109d8741f49f6f99ea4bc8ea0ac00aceac700d911cc3c833"
+      "sha256": "b617cbd422ed4482a32666c7e54643c3e5576657d0f51939f5ea3e96a560bdf5"
     },
     {
       "file": "forms/openai/speech.json",
@@ -447,7 +447,7 @@
     },
     {
       "file": "pricing/providers/fishaudio.json",
-      "sha256": "f3db2f29d65f014ca1d3f643a377323c9bf70cc4aee4e5652c18a7b4f5cdec11"
+      "sha256": "8a0f7e17ae0b1874854d112497548fe14d18a581048708ec0844bf77c0dffc14"
     },
     {
       "file": "pricing/providers/foundry.json",
