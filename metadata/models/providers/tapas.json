@@ -1,0 +1,29 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "tapas/tapas-lem",
+      "object": "model",
+      "owned_by": "tapas",
+      "name": "tapas-lem",
+      "type": "language",
+      "description": "Returns bullet-point answers from the semantic cache."
+    },
+    {
+      "id": "tapas/tapas-llm",
+      "object": "model",
+      "owned_by": "tapas",
+      "name": "tapas-llm",
+      "type": "language",
+      "description": "Uses full GPU inference for detailed answers or cache misses."
+    },
+    {
+      "id": "tapas/tapas-hybrid",
+      "object": "model",
+      "owned_by": "tapas",
+      "name": "tapas-hybrid",
+      "type": "language",
+      "description": "Chooses between the semantic cache and full inference based on cache confidence."
+    }
+  ]
+}
