@@ -1,0 +1,23 @@
+{
+  "name": "Loynd",
+  "description": "European AI inference operated from Norway with an OpenAI-compatible API and zero data retention by default.",
+  "urls": {
+    "homepage": "https://loynd.no",
+    "docs": "https://loynd.no/developers/",
+    "pricing": "https://loynd.no/pricing/",
+    "privacyPolicy": "https://loynd.no/privacy/",
+    "termsOfService": "https://loynd.no/terms/",
+    "console": "https://loynd.no/login/"
+  },
+  "providerCountry": "NO",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ],
+  "apiBaseUrl": "https://api.loynd.no",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
+}

@@ -1755,7 +1755,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "23859ba89ee413c6a4d0553365ab75709c8f5535a387f1543e04ccf1fa9b6406"
+      "sha256": "f5cad2fcf3f8a24186e7e627d9c77dae104f2aaf6254ea9d9ffd3e9213057c98"
     },
     {
       "file": "providers/infer.json",
@@ -2048,6 +2048,10 @@
     {
       "file": "providers/lovo.json",
       "sha256": "4e721db8e1777176cecd3a0091473986874d9462822dc9911cab347e01f72e06"
+    },
+    {
+      "file": "providers/loynd.json",
+      "sha256": "0b528b70a6458d8c1d7eb4814d1dfb4e934e4de4fdc414e9c5da4667a7edc761"
     },
     {
       "file": "providers/ltx.json",
