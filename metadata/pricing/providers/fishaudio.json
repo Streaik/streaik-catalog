@@ -1,0 +1,12 @@
+{
+  "fishaudio/s3-pro": { "pricing": { "input": "0.000015" } },
+  "fishaudio/s3-pro-free": { "pricing": { "input": "0" } },
+  "fishaudio/drama-3": { "pricing": { "input": "0.00005" } },
+  "fishaudio/s2.1-pro": { "pricing": { "input": "0.000015" } },
+  "fishaudio/s2-pro": { "pricing": { "input": "0.000015" } },
+  "fishaudio/transcribe-2-pro": { "pricing": { "input": "0.0000444444444444" } },
+  "fishaudio/transcribe-1-pro": { "pricing": { "input": "0.0001" } },
+  "fishaudio/transcribe-stream-2": { "pricing": { "input": "0.0000722222222222" } },
+  "fishaudio/transcribe-stream-1": { "pricing": { "input": "0.0001" } },
+  "fishaudio/realtime-1-mini": { "pricing": { "input": "0.0003333333333333" } }
+}

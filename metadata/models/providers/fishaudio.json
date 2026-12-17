@@ -2,17 +2,34 @@
   "object": "list",
   "data": [
     {
+      "id": "fishaudio/s3-pro",
+      "object": "model",
+      "owned_by": "FishAudio",
+      "name": "Fish Audio S3-Pro",
+      "type": "speech",
+      "tags": ["realtime", "realtime-speech", "realtime-token"]
+    },
+    {
+      "id": "fishaudio/s3-pro-free",
+      "object": "model",
+      "owned_by": "FishAudio",
+      "name": "Fish Audio S3-Pro Free",
+      "type": "speech",
+      "tags": ["realtime", "realtime-speech", "realtime-token"]
+    },
+    {
       "id": "fishaudio/drama-3",
       "object": "model",
       "owned_by": "FishAudio",
       "name": "Fish Audio Drama 3",
-      "type": "speech"
+      "type": "speech",
+      "tags": ["realtime", "realtime-speech", "realtime-token"]
     },
     {
-      "id": "fishaudio/asr",
+      "id": "fishaudio/transcribe-2-pro",
       "object": "model",
       "owned_by": "FishAudio",
-      "name": "Speech to Text",
+      "name": "Fish Audio Transcribe 2 Pro",
       "type": "transcription"
     },
     {
@@ -27,7 +44,8 @@
       "object": "model",
       "owned_by": "FishAudio",
       "name": "Fish Audio S2.1-Pro",
-      "type": "speech"
+      "type": "speech",
+      "tags": ["realtime", "realtime-speech", "realtime-token"]
     },
     {
       "id": "fishaudio/s2.1-pro-free",
@@ -41,14 +59,32 @@
       "object": "model",
       "owned_by": "FishAudio",
       "name": "Fish Audio S2-Pro",
-      "type": "speech"
+      "type": "speech",
+      "tags": ["realtime", "realtime-speech", "realtime-token"]
     },
     {
-      "id": "fishaudio/s1",
+      "id": "fishaudio/transcribe-stream-2",
       "object": "model",
       "owned_by": "FishAudio",
-      "name": "s1",
-      "type": "speech"
+      "name": "Fish Audio Transcribe Stream 2",
+      "type": "transcription",
+      "tags": ["realtime", "realtime-transcription", "realtime-token"]
+    },
+    {
+      "id": "fishaudio/transcribe-stream-1",
+      "object": "model",
+      "owned_by": "FishAudio",
+      "name": "Fish Audio Transcribe Stream 1",
+      "type": "transcription",
+      "tags": ["realtime", "realtime-transcription", "realtime-token"]
+    },
+    {
+      "id": "fishaudio/realtime-1-mini",
+      "object": "model",
+      "owned_by": "FishAudio",
+      "name": "Fish Audio Realtime1-Mini",
+      "type": "audio",
+      "tags": ["realtime", "realtime-token", "realtime-native", "tools"]
     }
   ]
 }

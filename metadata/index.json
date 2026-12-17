@@ -223,7 +223,7 @@
     },
     {
       "file": "models/providers/fishaudio.json",
-      "sha256": "40914b375370388e75bb575d34d780a5aeea042e8ab2a67a4ad0cb10f37f5fe1"
+      "sha256": "bd561b93d7871d67d0aa252131fb68050e76d081b8afa5a295237f9847b5a54d"
     },
     {
       "file": "models/providers/friendli.json",
@@ -446,6 +446,10 @@
       "sha256": "be7c3f4f5d55dd5b49c93d832016ae27476fc6fbc02ff964ce9847eec5d988ca"
     },
     {
+      "file": "pricing/providers/fishaudio.json",
+      "sha256": "f3db2f29d65f014ca1d3f643a377323c9bf70cc4aee4e5652c18a7b4f5cdec11"
+    },
+    {
       "file": "pricing/providers/foundry.json",
       "sha256": "5a1e4d7313d15216f8ea59e42e31fa429de4b3d79cfd1aaf43aabed496b1bf57"
     },
@@ -463,7 +467,7 @@
     },
     {
       "file": "pricing/providers/google.json",
-      "sha256": "88de136f8b1a5c3dc08a1fa9a6602e705da8e9718c372aeb843824861c240fa8"
+      "sha256": "8ccd8bad3612c1a2b127de764b7bde02a20231992ebc80a8bbf6ca8f0a7a043e"
     },
     {
       "file": "pricing/providers/google/batch.json",
