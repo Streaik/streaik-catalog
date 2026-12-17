@@ -3426,6 +3426,10 @@
       "sha256": "eab39856e4c43bdeae4914b22ac2cba0834b7bba0b662ff22874e85b8a7c3037"
     },
     {
+      "file": "providers/voracompute.json",
+      "sha256": "bd6b2cc62a35472c2cdbcd8804bcbceaafe87b348c6f618682350581743ae130"
+    },
+    {
       "file": "providers/voyageai.json",
       "sha256": "6eb2136821226cf6a2d1ca02c295047399002d7f52d9e32fd690fbea8a952359"
     },

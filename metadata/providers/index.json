@@ -2930,5 +2930,9 @@
   {
     "id": "sensenova",
     "file": "sensenova.json"
+  },
+  {
+    "id": "voracompute",
+    "file": "voracompute.json"
   }
 ]
