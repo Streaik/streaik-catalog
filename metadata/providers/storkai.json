@@ -1,0 +1,15 @@
+{
+  "name": "StorkAI",
+  "description": "Talking photo video and voiceover API with prepaid credits, plus related media generation endpoints.",
+  "urls": {
+    "homepage": "https://www.stork.ai",
+    "docs": "https://www.stork.ai/developers/talking-photo-api",
+    "console": "https://www.stork.ai/dashboard/api",
+    "pricing": "https://www.stork.ai/pricing",
+    "privacyPolicy": "https://www.stork.ai/privacy",
+    "termsOfService": "https://www.stork.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice",
+  "apiBaseUrl": "https://api.stork.ai/api/v1"
+}

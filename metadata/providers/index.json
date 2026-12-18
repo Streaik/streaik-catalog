@@ -2938,5 +2938,9 @@
   {
     "id": "sonexlabs",
     "file": "sonexlabs.json"
+  },
+  {
+    "id": "storkai",
+    "file": "storkai.json"
   }
 ]
