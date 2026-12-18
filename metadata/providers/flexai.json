@@ -1,0 +1,31 @@
+{
+  "name": "FlexAI",
+  "description": "Open-model inference infrastructure with an OpenAI-compatible API, dynamic model discovery, and token-based billing.",
+  "urls": {
+    "homepage": "https://flex.ai",
+    "docs": "https://docs.flex.ai/inference-api",
+    "pricing": "https://flex.ai/pricing",
+    "privacyPolicy": "https://flex.ai/privacy-policy",
+    "termsOfService": "https://flex.ai/terms-of-service",
+    "console": "https://platform.flex.ai/dashboard"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "World",
+    "Europe"
+  ],
+  "apiBaseUrl": "https://api.flex.ai",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/completions"
+    ],
+    "embedding": [
+      "/v1/embeddings"
+    ],
+    "reranking": [
+      "/v1/rerank"
+    ]
+  }
+}
