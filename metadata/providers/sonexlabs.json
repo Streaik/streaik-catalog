@@ -1,0 +1,13 @@
+{
+  "name": "SonexLabs",
+  "description": "AI voice and video platform offering text to speech, speech to text, voice cloning, and LLM APIs in 250+ languages.",
+  "urls": {
+    "homepage": "https://www.sonexlabs.com",
+    "docs": "https://docs.sonexlabs.com",
+    "pricing": "https://www.sonexlabs.com/pricing",
+    "privacyPolicy": "https://www.sonexlabs.com/privacy",
+    "termsOfService": "https://www.sonexlabs.com/terms"
+  },
+  "providerCountry": "IN",
+  "category": "media_voice"
+}

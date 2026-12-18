@@ -1783,7 +1783,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c1a7442dc3949b04eb4b490ba59a3fd3e975eda2b663a9edb5467b80a17ea08f"
+      "sha256": "8641b6eef6c40ad084b28396930911d5388b3dbd066bdc0d558041b3cb3c6c41"
     },
     {
       "file": "providers/infer.json",
@@ -3084,6 +3084,10 @@
     {
       "file": "providers/softref.json",
       "sha256": "95f1bc7fa316e83dac1f51b6e26bb22f3242edf7d7c61bcbaeb6dfbc32d850f4"
+    },
+    {
+      "file": "providers/sonexlabs.json",
+      "sha256": "6f7cb1cba1d9236d21e40bef70d5439eccb86d27c4f4c186ab966df04b7eb7d6"
     },
     {
       "file": "providers/soniox.json",
