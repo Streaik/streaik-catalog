@@ -1646,6 +1646,10 @@
       "sha256": "c4a32cf9206975382d8fa5ed56127601b99990e41c5946885a7cd50fa2b7fe3d"
     },
     {
+      "file": "providers/grunden.json",
+      "sha256": "7ba0000933c0081c9abd1831d7d69de2c784684d7625defd4abcc9815fd9f881"
+    },
+    {
       "file": "providers/gtranslate.json",
       "sha256": "92e8465b0c94c49f309d3299c36cc45af13ec82bfaa64003021c055bf3aacc2b"
     },
@@ -1795,7 +1799,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c98ba48fd3141bd2ce2b33b504cc2ab6ee5679df068d2935b384f31dde91b04b"
+      "sha256": "a7d72badd2fcb57730d39430ca80164002a7ae562afc03767320611a50c02e84"
     },
     {
       "file": "providers/infer.json",
@@ -3467,7 +3471,7 @@
     },
     {
       "file": "providers/voicemaker.json",
-      "sha256": "97dc9d95d0d2ece31063aa237806def0ad3f89d0f39fda924b75e55817344647"
+      "sha256": "0895d1f3a0ac755456c90d3f7757c2a23a27124fcbb29bd79dbce032e94d92e3"
     },
     {
       "file": "providers/volink.json",
