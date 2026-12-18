@@ -1,11 +1,6 @@
 {
   "name": "Vogent",
   "description": "Vogent is the all-in-one platform to build, test, and deploy AI voice agents.",
-  "icons": [
-    {
-      "src": "https://cdn-1.webcatalog.io/catalog/elto/elto-icon-filled-256.png?v=1723176279997"
-    }
-  ],
   "urls": {
     "homepage": "https://www.vogent.ai",
     "docs": "https://docs.vogent.ai",

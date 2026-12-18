@@ -3447,7 +3447,7 @@
     },
     {
       "file": "providers/vogent.json",
-      "sha256": "d0f282034706c1ed9141408f1d8728da2d01c00ae20452499f2e7198ea7db287"
+      "sha256": "b471fde4432220f7445bc1cf6f3beaed43b4eee60f9d6eea985f6f795001e562"
     },
     {
       "file": "providers/voiceai.json",
@@ -3455,7 +3455,7 @@
     },
     {
       "file": "providers/voicemaker.json",
-      "sha256": "98b5b337fb8f028fa0c1397d996065aee386fb55d6c2ef6120ca445230c494b4"
+      "sha256": "0895d1f3a0ac755456c90d3f7757c2a23a27124fcbb29bd79dbce032e94d92e3"
     },
     {
       "file": "providers/volink.json",
