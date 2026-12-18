@@ -2954,5 +2954,9 @@
   {
     "id": "helmcode",
     "file": "helmcode.json"
+  },
+  {
+    "id": "flexai",
+    "file": "flexai.json"
   }
 ]
