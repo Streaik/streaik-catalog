@@ -102,7 +102,7 @@
       "sha256": "921baf225091733aecc2c552664ed571be3542e338fce73bd9eb0bcff5442f73"
     },
     {
-      "file": "forms/openai/speech/tag/realtime-speech.json",
+      "file": "forms/openai/speech/route/websocket.json",
       "sha256": "02f94e459a8b2dcaac8cb4f1fc1ccae424d52d649c5b75c6ad43ee7b70b8e20e"
     },
     {
@@ -239,7 +239,7 @@
     },
     {
       "file": "models/providers/fishaudio.json",
-      "sha256": "bd561b93d7871d67d0aa252131fb68050e76d081b8afa5a295237f9847b5a54d"
+      "sha256": "c0441b372a725017c2455d6c527076508316c8f253946892325a24ecf9ce1e9e"
     },
     {
       "file": "models/providers/friendli.json",

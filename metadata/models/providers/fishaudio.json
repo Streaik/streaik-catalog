@@ -7,7 +7,7 @@
       "owned_by": "FishAudio",
       "name": "Fish Audio S3-Pro",
       "type": "speech",
-      "tags": ["realtime", "realtime-speech", "realtime-token"]
+      "tags": ["realtime"]
     },
     {
       "id": "fishaudio/s3-pro-free",
@@ -15,7 +15,7 @@
       "owned_by": "FishAudio",
       "name": "Fish Audio S3-Pro Free",
       "type": "speech",
-      "tags": ["realtime", "realtime-speech", "realtime-token"]
+      "tags": ["realtime"]
     },
     {
       "id": "fishaudio/drama-3",
@@ -23,7 +23,7 @@
       "owned_by": "FishAudio",
       "name": "Fish Audio Drama 3",
       "type": "speech",
-      "tags": ["realtime", "realtime-speech", "realtime-token"]
+      "tags": ["realtime"]
     },
     {
       "id": "fishaudio/transcribe-2-pro",
@@ -45,7 +45,7 @@
       "owned_by": "FishAudio",
       "name": "Fish Audio S2.1-Pro",
       "type": "speech",
-      "tags": ["realtime", "realtime-speech", "realtime-token"]
+      "tags": ["realtime"]
     },
     {
       "id": "fishaudio/s2.1-pro-free",
@@ -60,7 +60,7 @@
       "owned_by": "FishAudio",
       "name": "Fish Audio S2-Pro",
       "type": "speech",
-      "tags": ["realtime", "realtime-speech", "realtime-token"]
+      "tags": ["realtime"]
     },
     {
       "id": "fishaudio/transcribe-stream-2",
@@ -68,7 +68,7 @@
       "owned_by": "FishAudio",
       "name": "Fish Audio Transcribe Stream 2",
       "type": "transcription",
-      "tags": ["realtime", "realtime-transcription", "realtime-token"]
+      "tags": ["realtime"]
     },
     {
       "id": "fishaudio/transcribe-stream-1",
@@ -76,7 +76,7 @@
       "owned_by": "FishAudio",
       "name": "Fish Audio Transcribe Stream 1",
       "type": "transcription",
-      "tags": ["realtime", "realtime-transcription", "realtime-token"]
+      "tags": ["realtime"]
     },
     {
       "id": "fishaudio/realtime-1-mini",
@@ -84,7 +84,7 @@
       "owned_by": "FishAudio",
       "name": "Fish Audio Realtime1-Mini",
       "type": "audio",
-      "tags": ["realtime", "realtime-token", "realtime-native", "tools"]
+      "tags": ["realtime"]
     }
   ]
 }

@@ -8,7 +8,8 @@
     { "context": { "provider": "openai", "type": "transcription", "model": "anthropic/whisper-1" }, "schema": "forms/openai/transcription.json" },
     { "context": { "provider": "openai", "type": "audio", "route": "live" }, "schema": "forms/openai/audio/route/live.json" },
     { "context": { "provider": "openai", "type": "audio", "route": "realtime" }, "schema": "forms/openai/audio.json" },
-    { "context": { "provider": "openai", "type": "speech", "tags": ["realtime", "realtime-speech"] }, "schema": "forms/openai/speech/tag/realtime-speech.json" },
+    { "context": { "provider": "openai", "type": "speech", "route": "websocket", "tags": ["realtime"] }, "schema": "forms/openai/speech/route/websocket.json" },
+    { "context": { "provider": "openai", "type": "speech", "route": "/v1/audio/speech", "tags": ["realtime"] }, "schema": "forms/openai/speech.json" },
     { "context": { "provider": "mistral", "type": "transcription", "tags": ["realtime"] }, "schema": "forms/mistral/transcription/tag/realtime.json" },
     { "context": { "provider": "mistral", "type": "transcription" }, "schema": null },
     { "context": { "provider": "openai", "type": "video" }, "schema": null }
@@ -54,7 +55,7 @@
       "invalid": { "tools": [{ "type": "file_search", "max_num_results": 0 }] }
     },
     "forms/openai/speech.json": { "valid": { "voice": "custom-voice", "response_format": "pcm", "stream_format": "sse", "speed": 0.25 }, "invalid": { "speed": "1" } },
-    "forms/openai/speech/tag/realtime-speech.json": { "valid": { "audio": { "output": { "voice": "marin", "speed": 1.5 } } }, "invalid": { "audio": { "output": { "speed": 1.51 } } } },
+    "forms/openai/speech/route/websocket.json": { "valid": { "audio": { "output": { "voice": "marin", "speed": 1.5 } } }, "invalid": { "audio": { "output": { "speed": 1.51 } } } },
     "forms/openai/transcription.json": { "valid": { "temperature": 0, "response_format": "json" }, "invalid": { "response_format": "verbose_json" } },
     "forms/openai/transcription/model/gpt-4o-transcribe-diarize.json": { "valid": { "response_format": "diarized_json" }, "invalid": { "response_format": "srt" } },
     "forms/openai/transcription/model/whisper-1.json": { "valid": { "response_format": "verbose_json", "timestamp_granularities[]": ["segment", "word"] }, "invalid": { "timestamp_granularities[]": ["word", "word"] } },
