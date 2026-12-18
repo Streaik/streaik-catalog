@@ -2942,5 +2942,9 @@
   {
     "id": "storkai",
     "file": "storkai.json"
+  },
+  {
+    "id": "voicemaker",
+    "file": "voicemaker.json"
   }
 ]

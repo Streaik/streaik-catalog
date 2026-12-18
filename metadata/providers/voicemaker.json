@@ -1,0 +1,19 @@
+{
+  "name": "VoiceMaker",
+  "description": "Nigerian speech AI APIs for transcription, text-to-speech, voice cloning, lip-sync animation, and language explain/summarization workflows.",
+  "icons": [
+    {
+      "src": "https://myvoicemaker.ai/logo.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://myvoicemaker.ai",
+    "docs": "https://docs.myvoicemaker.ai",
+    "pricing": "https://myvoicemaker.ai/pricing",
+    "privacyPolicy": "https://myvoicemaker.ai/privacy-policy",
+    "termsOfService": "https://myvoicemaker.ai/terms-of-use"
+  },
+  "providerCountry": "NG",
+  "category": "media_voice",
+  "apiBaseUrl": "https://api.myvoicemaker.ai/dev/v1"
+}
