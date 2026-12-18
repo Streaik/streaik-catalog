@@ -150,6 +150,18 @@
       "sha256": "0602278cf66f9489d7907e63ba9fb71f4e262fa8a13ab220f6852d5e0e263527"
     },
     {
+      "file": "forms/voicemaker/language.json",
+      "sha256": "00b4e1a0e19177d1254753c8bef19527e48fe8183c76405f0191ce4dad92ebc9"
+    },
+    {
+      "file": "forms/voicemaker/language/model/translate.json",
+      "sha256": "01f3c975e41f9be12219736fd3505bc43bdd1647147983804a5818732a7cc3d0"
+    },
+    {
+      "file": "forms/voicemaker/video.json",
+      "sha256": "46f7ebfcd7e48bf7532cad835af2be1d0a56ba7ebe38fc294fa4b8bef34dd963"
+    },
+    {
       "file": "forms/zerog/language.json",
       "sha256": "0bfbaa25c05179b940018c8156fb4b51adc4f68aaacb57af1e8b59edc0a398f7"
     },
@@ -3455,7 +3467,7 @@
     },
     {
       "file": "providers/voicemaker.json",
-      "sha256": "0895d1f3a0ac755456c90d3f7757c2a23a27124fcbb29bd79dbce032e94d92e3"
+      "sha256": "97dc9d95d0d2ece31063aa237806def0ad3f89d0f39fda924b75e55817344647"
     },
     {
       "file": "providers/volink.json",

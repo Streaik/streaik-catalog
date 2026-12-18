@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VoiceMaker video settings",
+  "type": "object",
+  "properties": {
+    "image_url": { "title": "Portrait URL", "type": "string" },
+    "audio_url": { "title": "Audio URL", "type": "string" },
+    "output_format": { "title": "Format", "type": "string", "enum": ["mp4", "webm"] }
+  }
+}
