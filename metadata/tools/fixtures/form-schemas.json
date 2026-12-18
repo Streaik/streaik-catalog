@@ -19,6 +19,8 @@
       "invalid": { "thinking": { "type": "enabled" } }
     },
     "forms/assemblyai/transcription/model/assemblyai-stt-3-7-realtime.json": { "valid": { "language_codes": ["en"] }, "invalid": { "language_codes": "en" } },
+    "forms/breadtts/speech.json": { "valid": { "normalize": false, "chunk_silence_ms": 80, "pronunciations": [{ "word": "Smith", "respelling": "Smyth" }] }, "invalid": { "chunk_silence_ms": 2001 } },
+    "forms/breadtts/transcription.json": { "valid": { "vocabulary": ["Streaik"] }, "invalid": { "vocabulary": [42] } },
     "forms/cerebras/language.json": { "valid": { "reasoning_effort": "none", "seed": 42, "parallel_tool_calls": false }, "invalid": { "seed": 0.5 } },
     "forms/deepgram/speech.json": { "valid": { "sample_rate": 24000, "mip_opt_out": false }, "invalid": { "sample_rate": 0 } },
     "forms/deepgram/transcription.json": { "valid": { "keyterm": "Streaik", "detect_language": true }, "invalid": { "detect_language": "true" } },

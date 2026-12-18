@@ -10,6 +10,14 @@
       "sha256": "b67339b3deb0b651b536993dde9a2379f578a977454da36b86363bce34d437a1"
     },
     {
+      "file": "forms/breadtts/speech.json",
+      "sha256": "d44dfb72572aa588c0b2faaee26566f7eb4472cf8d606d9adf7ff509450f289e"
+    },
+    {
+      "file": "forms/breadtts/transcription.json",
+      "sha256": "e464a909cc322bf19d39bb9d57aabe67695fc8ca0b3f5001ac1ac44ec0b71f84"
+    },
+    {
       "file": "forms/cerebras/language.json",
       "sha256": "02ac2c9a359e29009dc8a508b2234f107fcb15a2cd96e269b8591e69f673e973"
     },

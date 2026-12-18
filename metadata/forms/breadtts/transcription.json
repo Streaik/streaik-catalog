@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BreadTTS transcription settings",
+  "type": "object",
+  "properties": {
+    "vocabulary": { "title": "Vocabulary", "type": "array", "maxItems": 100, "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BreadTTS speech settings",
+  "type": "object",
+  "properties": {
+    "normalize": { "title": "Normalize", "type": "boolean" },
+    "chunk_silence_ms": { "title": "Pause (ms)", "type": "integer", "minimum": 0, "maximum": 2000 },
+    "pronunciations": {
+      "title": "Pronunciations", "type": "array", "maxItems": 100,
+      "items": { "type": "object", "required": ["word", "respelling"], "properties": {
+        "word": { "title": "Word", "type": "string" },
+        "respelling": { "title": "Respelling", "type": "string" }
+      } }
+    }
+  }
+}
