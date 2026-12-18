@@ -1,0 +1,13 @@
+{
+  "name": "BreadTTS",
+  "description": "OpenAI-compatible text-to-speech and speech-to-text APIs with streaming, voice cloning, and realtime transcription.",
+  "urls": {
+    "homepage": "https://breadtts.com",
+    "docs": "https://breadtts.com/docs",
+    "pricing": "https://breadtts.com/pricing",
+    "privacyPolicy": "https://breadtts.com/privacy",
+    "termsOfService": "https://breadtts.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}

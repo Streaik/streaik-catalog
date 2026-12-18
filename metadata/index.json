@@ -1046,6 +1046,10 @@
       "sha256": "d642ef1e586a87f26f2f4499f35cc093283537a8c1f44405d46b7594063e0bd5"
     },
     {
+      "file": "providers/breadtts.json",
+      "sha256": "b72fabeab0e2f59fccabb0c36f034ad690fcd89a1e011cffd353b6e423339220"
+    },
+    {
       "file": "providers/bria.json",
       "sha256": "3a7da3c6142d63a5133e3d0b978ec774bd54823915ede2af338c63da97502b17"
     },
@@ -1771,7 +1775,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f06f8098af1a6f0422dea025a2ebbbe97fc0ad01e8281c7a372b5d4eae536e11"
+      "sha256": "c1a7442dc3949b04eb4b490ba59a3fd3e975eda2b663a9edb5467b80a17ea08f"
     },
     {
       "file": "providers/infer.json",
