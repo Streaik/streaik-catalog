@@ -2930,5 +2930,9 @@
   {
     "id": "voracompute",
     "file": "voracompute.json"
+  },
+  {
+    "id": "breadtts",
+    "file": "breadtts.json"
   }
 ]
