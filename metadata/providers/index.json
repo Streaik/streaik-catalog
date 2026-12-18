@@ -2934,5 +2934,9 @@
   {
     "id": "breadtts",
     "file": "breadtts.json"
+  },
+  {
+    "id": "sonexlabs",
+    "file": "sonexlabs.json"
   }
 ]
