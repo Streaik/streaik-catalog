@@ -1,0 +1,17 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "exa/agent", "object": "model", "owned_by": "Exa", "name": "Agent", "type": "language", "tags": ["agent"] },
+    { "id": "exa/answer", "object": "model", "owned_by": "Exa", "name": "Answer", "type": "language" },
+    { "id": "exa/auto", "object": "model", "owned_by": "Exa", "name": "Auto", "type": "language", "tags": ["search"] },
+    { "id": "exa/lite", "object": "model", "owned_by": "Exa", "name": "Exa Lite", "type": "language", "tags": ["search"] },
+    { "id": "exa/neural", "object": "model", "owned_by": "Exa", "name": "Neural", "type": "language", "tags": ["search"] },
+    { "id": "exa/keyword", "object": "model", "owned_by": "Exa", "name": "Keyword", "type": "language", "tags": ["search"] },
+    { "id": "exa/hybrid", "object": "model", "owned_by": "Exa", "name": "Hybrid", "type": "language", "tags": ["search"] },
+    { "id": "exa/fast", "object": "model", "owned_by": "Exa", "name": "Fast", "type": "language", "tags": ["search"] },
+    { "id": "exa/deep-lite", "object": "model", "owned_by": "Exa", "name": "Deep Lite", "type": "language", "tags": ["search"] },
+    { "id": "exa/deep", "object": "model", "owned_by": "Exa", "name": "Deep", "type": "language", "tags": ["search"] },
+    { "id": "exa/deep-reasoning", "object": "model", "owned_by": "Exa", "name": "Deep Reasoning", "type": "language", "tags": ["search"] },
+    { "id": "exa/instant", "object": "model", "owned_by": "Exa", "name": "Instant", "type": "language", "tags": ["search"] }
+  ]
+}
