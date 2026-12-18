@@ -1694,6 +1694,10 @@
       "sha256": "928e1e7a19f934a800e832956bd1d6860c1b5a7da1dce646e46c4688b19ee281"
     },
     {
+      "file": "providers/helmcode.json",
+      "sha256": "44fba9e0545134e925f1e6302bc74429bc0474e65a992a2b33aefeb202efc0b0"
+    },
+    {
       "file": "providers/helyxai.json",
       "sha256": "35fcf43ef6afa360750ce5f363b28cb8466d4f0d0928064956129a225e18d106"
     },
@@ -1799,7 +1803,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a7d72badd2fcb57730d39430ca80164002a7ae562afc03767320611a50c02e84"
+      "sha256": "f6ca28e43547bb23766a246f28fa3bb4a70982577e399bdca44c8d7efd663138"
     },
     {
       "file": "providers/infer.json",
