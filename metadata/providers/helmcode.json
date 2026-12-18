@@ -1,0 +1,36 @@
+{
+  "name": "Helmcode",
+  "description": "Managed private AI inference on EU infrastructure through an OpenAI-compatible API.",
+  "urls": {
+    "homepage": "https://helmcode.com",
+    "docs": "https://helmcode.com/docs",
+    "pricing": "https://helmcode.com/pricing",
+    "privacyPolicy": "https://helmcode.com/privacy",
+    "termsOfService": "https://helmcode.com/terms",
+    "console": "https://cloud.helmcode.com"
+  },
+  "providerCountry": "ES",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ],
+  "apiBaseUrl": "https://api.helmcode.com",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ],
+    "embedding": [
+      "/v1/embeddings"
+    ],
+    "reranking": [
+      "/v1/rerank"
+    ],
+    "speech": [
+      "/v1/audio/speech"
+    ],
+    "transcription": [
+      "/v1/audio/transcriptions"
+    ]
+  }
+}
