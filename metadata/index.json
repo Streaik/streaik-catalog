@@ -1783,7 +1783,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "8641b6eef6c40ad084b28396930911d5388b3dbd066bdc0d558041b3cb3c6c41"
+      "sha256": "a8073a6b92a681c6171e111c93ca57af24345623bb3091225c318f52712c9b79"
     },
     {
       "file": "providers/infer.json",
@@ -3144,6 +3144,10 @@
     {
       "file": "providers/stepfun.json",
       "sha256": "6100b7f7d5f2a06e4743445b76b18a4a0084baf1c193c40a1ac1a1c44b03663d"
+    },
+    {
+      "file": "providers/storkai.json",
+      "sha256": "c3c0b219fe0887c16fc4f12ed7508b29f2c0feb00cea33a587375a7189cbc696"
     },
     {
       "file": "providers/streamlake.json",
