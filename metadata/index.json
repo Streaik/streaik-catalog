@@ -1783,7 +1783,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a8073a6b92a681c6171e111c93ca57af24345623bb3091225c318f52712c9b79"
+      "sha256": "c98ba48fd3141bd2ce2b33b504cc2ab6ee5679df068d2935b384f31dde91b04b"
     },
     {
       "file": "providers/infer.json",
@@ -3452,6 +3452,10 @@
     {
       "file": "providers/voiceai.json",
       "sha256": "96928c6a32ef74375128b0445000d9910f162a18f89bf06001187eb48e0f9ff6"
+    },
+    {
+      "file": "providers/voicemaker.json",
+      "sha256": "98b5b337fb8f028fa0c1397d996065aee386fb55d6c2ef6120ca445230c494b4"
     },
     {
       "file": "providers/volink.json",
