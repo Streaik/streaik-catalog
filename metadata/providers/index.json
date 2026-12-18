@@ -2356,10 +2356,6 @@
     "file": "haimaker.json"
   },
   {
-    "id": "supa",
-    "file": "supa.json"
-  },
-  {
     "id": "llmgateway",
     "file": "llmgateway.json"
   },

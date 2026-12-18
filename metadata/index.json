@@ -222,6 +222,14 @@
       "sha256": "23856f776ca692c4e3fa940c06d9a8a222cf58d9d91677b3196813e02ac9f48a"
     },
     {
+      "file": "models/providers/exa.json",
+      "sha256": "92642aa544f9c0766e4d2684c8fad10b5d2552f2fa548f9831ba01db34a3eba7"
+    },
+    {
+      "file": "models/providers/fikra.json",
+      "sha256": "72d1fc2b1fef6cc38e463d794c695b9f46e48a7f50bb24143225dce3b11e74b9"
+    },
+    {
       "file": "models/providers/fishaudio.json",
       "sha256": "bd561b93d7871d67d0aa252131fb68050e76d081b8afa5a295237f9847b5a54d"
     },
@@ -320,10 +328,6 @@
     {
       "file": "models/providers/sunbirdai.json",
       "sha256": "2bcceced8608debd49162e06771fc45e9b08c846767e69505a79a99f3059c286"
-    },
-    {
-      "file": "models/providers/supa.json",
-      "sha256": "4e18b9d91477efcc1dcadc321caac4b0ee8eee7d2eccaacd9b653943d0ae63fc"
     },
     {
       "file": "models/providers/sutra.json",
@@ -1767,7 +1771,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "b470be51432e08dc227017e230c4ead2a03afa85065590080726bed56a7878dd"
+      "sha256": "f06f8098af1a6f0422dea025a2ebbbe97fc0ad01e8281c7a372b5d4eae536e11"
     },
     {
       "file": "providers/infer.json",
@@ -3160,10 +3164,6 @@
     {
       "file": "providers/sunoapi.json",
       "sha256": "14e5509bcc638beefba86e96c77258a902446d80b6a3cf5727f159791d0d32ec"
-    },
-    {
-      "file": "providers/supa.json",
-      "sha256": "706333ee6d4d031d45ab99064f57ec51619f59e80ab9652131cbedf34812534a"
     },
     {
       "file": "providers/surfercloud.json",
