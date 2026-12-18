@@ -9,8 +9,5 @@
     "termsOfService": "https://www.sonexlabs.com/terms"
   },
   "providerCountry": "IN",
-  "category": "media_voice",
-  "inferenceRegions": [
-    "Asia"
-  ]
+  "category": "media_voice"
 }
