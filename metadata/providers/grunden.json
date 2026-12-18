@@ -1,0 +1,17 @@
+{
+  "name": "Grunden",
+  "description": "Grunden provides a zero-retention AI assistant and an OpenAI-compatible API on Grunden-operated GPU clusters in Sweden and the Nordics.",
+  "urls": {
+    "homepage": "https://grunden.ai/",
+    "docs": "https://grunden.ai/docs",
+    "pricing": "https://grunden.ai/pricing/",
+    "privacyPolicy": "https://grunden.ai/privacy/",
+    "termsOfService": "https://grunden.ai/terms/",
+    "console": "https://core.grunden.ai/"
+  },
+  "providerCountry": "SE",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
