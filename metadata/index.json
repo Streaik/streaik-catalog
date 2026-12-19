@@ -282,6 +282,10 @@
       "sha256": "4e2ff5277704b493056051738685b0a968176950ac3e1bcbd39c01e01cb5daf3"
     },
     {
+      "file": "models/providers/khayaai.json",
+      "sha256": "a9a50c073d8e61553aa205a0c15058ec75da99a7a5f0b5726a7c4136a0bd10c5"
+    },
+    {
       "file": "models/providers/krutrim.json",
       "sha256": "90b6c107a128cf02bf03a13da6aaa95b3ec849956f114eba0333b2e2fcd7cf29"
     },
@@ -1859,7 +1863,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4e2b527df53377b18a1e24baad7761c865e4c4dbae207c615218aac72616d265"
+      "sha256": "e1b6f37ca93864b67c0264ca0c90519b10c3ddb124e1d34f9a380460b7527266"
     },
     {
       "file": "providers/infer.json",
@@ -1980,6 +1984,10 @@
     {
       "file": "providers/keyplex.json",
       "sha256": "983d1342f26888301f4ed213e5b3f9a5b942d126a6ef56285c665e9f5b3d92c1"
+    },
+    {
+      "file": "providers/khayaai.json",
+      "sha256": "3cc2576fea18a794972e47a06a69d3e6ca549f057cc671f68a1ec2c98bf6f1e1"
     },
     {
       "file": "providers/kilo.json",
