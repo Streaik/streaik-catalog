@@ -1534,6 +1534,10 @@
       "sha256": "61c8e94ac12727d44a0bdfc26e79ea026404191efb426f55120c772a9d52f560"
     },
     {
+      "file": "providers/everruns.json",
+      "sha256": "8c6a48fbde74cb7872337cc80fda7d576396799e6c4f21f5cd932d6b7f0b4c7d"
+    },
+    {
       "file": "providers/everypixellabs.json",
       "sha256": "770c51982f9822cc8f7e1c80ee14ee25cae0f7e7cd67ad9b695c6019905f6e44"
     },
@@ -1887,7 +1891,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0322e6cff63a9c8cd583ec2aee28a7f22d82b64538e34b8b7fe416b34ceb9df4"
+      "sha256": "3ac16b6db5f6bc1c16e5e4aef2fbc5ec4ff4a232b08e1f2a45ad92b54c5f2703"
     },
     {
       "file": "providers/infer.json",

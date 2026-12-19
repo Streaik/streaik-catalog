@@ -1,0 +1,13 @@
+{
+  "name": "Everruns",
+  "description": "Open-source framework and durable runtime for building, running, and self-hosting AI agents in Rust.",
+  "urls": {
+    "homepage": "https://everruns.com",
+    "docs": "https://everruns.com/docs/",
+    "console": "https://app.everruns.com",
+    "termsOfService": "https://everruns.com/terms/",
+    "privacyPolicy": "https://everruns.com/privacy/"
+  },
+  "providerCountry": "UA",
+  "category": "app_tools"
+}
