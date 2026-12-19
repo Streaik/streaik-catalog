@@ -2978,5 +2978,9 @@
   {
     "id": "trelis",
     "file": "trelis.json"
+  },
+  {
+    "id": "voicely",
+    "file": "voicely.json"
   }
 ]

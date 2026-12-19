@@ -1,0 +1,14 @@
+{
+  "name": "Voicely",
+  "description": "Browser-based and API text-to-speech platform for creators and developers, focused on Urdu, Hindi, English, and multilingual speech output.",
+  "urls": {
+    "homepage": "https://tryvoicely.com",
+    "docs": "https://tryvoicely.com/developers/api",
+    "console": "https://tryvoicely.com/api-access",
+    "pricing": "https://tryvoicely.com/pricing",
+    "privacyPolicy": "https://tryvoicely.com/privacy",
+    "termsOfService": "https://tryvoicely.com/terms"
+  },
+  "providerCountry": "PK",
+  "category": "media_voice"
+}

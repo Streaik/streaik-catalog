@@ -1835,7 +1835,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "99a54b23350dbbf7bc630f9b44e43ab7a8390f26765ff2cdb8de0d31944a606d"
+      "sha256": "4081858ecd517dc7ec5c0d32143def0a44043da9a4687618cc18864db8115dce"
     },
     {
       "file": "providers/infer.json",
@@ -3520,6 +3520,10 @@
     {
       "file": "providers/voiceai.json",
       "sha256": "96928c6a32ef74375128b0445000d9910f162a18f89bf06001187eb48e0f9ff6"
+    },
+    {
+      "file": "providers/voicely.json",
+      "sha256": "bc005e7d1d98c9f05a035e5730f1d6fcaa2a8e915c5f1c03a6bda37fba8a122f"
     },
     {
       "file": "providers/voicemaker.json",
