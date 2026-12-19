@@ -2990,5 +2990,9 @@
   {
     "id": "everlit",
     "file": "everlit.json"
+  },
+  {
+    "id": "tabbly",
+    "file": "tabbly.json"
   }
 ]
