@@ -1,0 +1,12 @@
+{
+  "name": "LunoAssist",
+  "description": "Hosted API and runtime for AI agents with sessions, tools, memory, and SSE streaming.",
+  "urls": {
+    "homepage": "https://lunoassist.com",
+    "docs": "https://developer.lunoassist.com",
+    "pricing": "https://iqtholding.solutions/applications/luno-assistant",
+    "privacyPolicy": "https://iqtholding.solutions/privacy-policy",
+    "termsOfService": "https://iqtholding.solutions/terms-of-service"
+  },
+  "category": "app_tools"
+}

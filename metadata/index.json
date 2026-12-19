@@ -1899,7 +1899,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0770d9e166892caf8056577d68bcd61dab9c36fdd2423228ab94683c02e3d87b"
+      "sha256": "59c9d30af606f8b2639a70149d47a5fa73fc879177b1154f4bed2c815073cffb"
     },
     {
       "file": "providers/infer.json",
@@ -2232,6 +2232,10 @@
     {
       "file": "providers/luminoai.json",
       "sha256": "3ff77d0365c7e659dc14bee3a63fcec996b025c41787cf5b6814e78f81adbca4"
+    },
+    {
+      "file": "providers/lunoassist.json",
+      "sha256": "e8afbf12f80690a4b2e30db5e57d13e9664a25e31c16473debdd382cd07c6858"
     },
     {
       "file": "providers/lunos.json",
