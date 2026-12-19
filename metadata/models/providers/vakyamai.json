@@ -1,0 +1,16 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "vakyamai/raaga-v1",
+      "object": "model",
+      "owned_by": "VakyamAI",
+      "name": "Raaga V1",
+      "type": "speech",
+      "description": "Multilingual Indian text-to-speech model supporting HTTP, HTTP streaming, and realtime WebSocket synthesis.",
+      "tags": [
+        "realtime"
+      ]
+    }
+  ]
+}
