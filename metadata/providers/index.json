@@ -3042,5 +3042,9 @@
   {
     "id": "readspeaker",
     "file": "readspeaker.json"
+  },
+  {
+    "id": "neuronai",
+    "file": "neuronai.json"
   }
 ]

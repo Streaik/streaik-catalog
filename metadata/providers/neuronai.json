@@ -1,0 +1,14 @@
+{
+  "name": "NeuronAI",
+  "description": "Uzbek voice and language AI platform with text-to-speech, speech-to-text, OpenAI-compatible chat completions, embeddings, and reranking.",
+  "urls": {
+    "homepage": "https://neuronai.uz",
+    "docs": "https://docs.neuronai.uz/api/reference/",
+    "console": "https://my.neuronai.uz",
+    "termsOfService": "https://neuronai.uz/uz/terms/",
+    "privacyPolicy": "https://neuronai.uz/uz/privacy-policy/",
+    "pricing": "https://neuronai.uz/uz/pricing/"
+  },
+  "providerCountry": "UZ",
+  "category": "media_voice"
+}

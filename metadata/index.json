@@ -1883,7 +1883,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "44b96c546fadbd7b3d8ba42f9c23f6e93f40dd0c8ac0ef1078a001a8fca81316"
+      "sha256": "16db3c461a0cf2589bc2a86df81fcb2785f6c3e8df35d7852693db707d617adc"
     },
     {
       "file": "providers/infer.json",
@@ -2508,6 +2508,10 @@
     {
       "file": "providers/neuralwatt.json",
       "sha256": "2a13c3e191736b3ee77d8ff704e63511fa4c21a3169d7c1bdab46af2e013731a"
+    },
+    {
+      "file": "providers/neuronai.json",
+      "sha256": "4a58cf48ab13ae51321d39ae3f100d8f63acf5968c0d7f86151feea0a1540acd"
     },
     {
       "file": "providers/nexosai.json",
