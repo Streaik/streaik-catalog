@@ -274,6 +274,10 @@
       "sha256": "90b6c107a128cf02bf03a13da6aaa95b3ec849956f114eba0333b2e2fcd7cf29"
     },
     {
+      "file": "models/providers/langbasepipe.json",
+      "sha256": "f9d0332e66f3b4732ea3dcaec11e97dfe8eae5c390a8bb3e40e08e4649b7e220"
+    },
+    {
       "file": "models/providers/lelapaai.json",
       "sha256": "cec60625b9d3ace8ad7ca1df23e25398869fd4c7cf2c88c1637582c8c41f84a1"
     },
@@ -316,6 +320,10 @@
     {
       "file": "models/providers/prunaai.json",
       "sha256": "7bb5f3eb272c0139d977f30986a09a85b26c876fc72eabe7f7f5c89fda38feae"
+    },
+    {
+      "file": "models/providers/rebytemodels.json",
+      "sha256": "352c600969c879d6cf83e79bb4c553daf1ff9901b9596677b374e4efb01f0693"
     },
     {
       "file": "models/providers/replicate.json",
