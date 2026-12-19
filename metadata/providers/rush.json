@@ -1,0 +1,14 @@
+{
+  "name": "Rush",
+  "description": "Cloud platform for defining, running, and governing AI agent sessions, each in its own isolated computer with full run records.",
+  "urls": {
+    "homepage": "https://getrush.ai",
+    "docs": "https://getrush.ai/docs",
+    "console": "https://cloud.getrush.ai",
+    "pricing": "https://getrush.ai/pricing",
+    "privacyPolicy": "https://getrush.ai/legal/privacy",
+    "termsOfService": "https://getrush.ai/legal/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
