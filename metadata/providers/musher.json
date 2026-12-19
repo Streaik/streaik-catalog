@@ -1,0 +1,14 @@
+{
+  "name": "Musher",
+  "description": "Musher runs full-stack applications and agents as one system, including deployments and inference gateways.",
+  "urls": {
+    "homepage": "https://musher.dev",
+    "docs": "https://docs.musher.dev",
+    "console": "https://console.musher.dev",
+    "pricing": "https://musher.dev/pricing",
+    "privacyPolicy": "https://musher.dev/privacy",
+    "termsOfService": "https://musher.dev/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
