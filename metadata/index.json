@@ -1154,6 +1154,10 @@
       "sha256": "019821bfb22732dfbf2d0254000cf69c2289bffd47b341f5af5a250981caa39a"
     },
     {
+      "file": "providers/cadenya.json",
+      "sha256": "85dfcf31b7aa193db1b69526c9bb7275b9f64b832952019f389faab2e9ab5332"
+    },
+    {
       "file": "providers/cailos.json",
       "sha256": "120994a6999f62e7223e4a16c24f269b688e3f51a17d9ce542c411b6d9fca5f5"
     },
@@ -1891,7 +1895,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "3ac16b6db5f6bc1c16e5e4aef2fbc5ec4ff4a232b08e1f2a45ad92b54c5f2703"
+      "sha256": "13f9a8c0fb66ba067b8e79bc053f03e4f6d6a65cdca93c781acdc8467b46e7f3"
     },
     {
       "file": "providers/infer.json",
