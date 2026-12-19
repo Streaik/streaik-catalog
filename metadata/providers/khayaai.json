@@ -1,0 +1,14 @@
+{
+  "name": "KhayaAI",
+  "description": "Machine translation, text-to-speech, and speech recognition APIs for African languages.",
+  "urls": {
+    "homepage": "https://www.khaya.ai",
+    "docs": "https://docs.khaya.ai",
+    "console": "https://app.khaya.ai",
+    "pricing": "https://www.khaya.ai/pricing",
+    "privacyPolicy": "https://www.khaya.ai/privacy-policy",
+    "termsOfService": "https://www.khaya.ai/terms-and-conditions"
+  },
+  "providerCountry": "GH",
+  "category": "model_provider"
+}

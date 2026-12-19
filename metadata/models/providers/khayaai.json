@@ -1,0 +1,32 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "khayaai/translation",
+      "object": "model",
+      "owned_by": "KhayaAI",
+      "name": "Khaya Translation",
+      "type": "language",
+      "description": "Machine translation between English and supported African languages.",
+      "tags": [
+        "translate"
+      ]
+    },
+    {
+      "id": "khayaai/text-to-speech",
+      "object": "model",
+      "owned_by": "KhayaAI",
+      "name": "Khaya Text-to-Speech",
+      "type": "speech",
+      "description": "Text-to-speech synthesis in 32+ African languages and dialects."
+    },
+    {
+      "id": "khayaai/speech-recognition",
+      "object": "model",
+      "owned_by": "KhayaAI",
+      "name": "Khaya Speech Recognition",
+      "type": "transcription",
+      "description": "Automatic speech recognition with word-level timing for supported African languages."
+    }
+  ]
+}
