@@ -2994,5 +2994,9 @@
   {
     "id": "tabbly",
     "file": "tabbly.json"
+  },
+  {
+    "id": "ditfa",
+    "file": "ditfa.json"
   }
 ]

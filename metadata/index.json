@@ -1402,6 +1402,10 @@
       "sha256": "5df1f353d9e27762f1cceb7669e1ee20272efaa66662348970fc4f04ebad76de"
     },
     {
+      "file": "providers/ditfa.json",
+      "sha256": "639ec8c786e160e9a57d6a00769fcbd7dedef4f8cfab4dd1049e6cfc8fec9fdc"
+    },
+    {
       "file": "providers/docketrouter.json",
       "sha256": "cf6c3a3f21e2d7b6d22fe2eaba3280447f4140a566a8b3fa6688895285e89e7b"
     },
@@ -1843,7 +1847,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "058247cbcc23add3e2afcc9f99aece73ea89650afcf1dde90a0cf11f455aa17f"
+      "sha256": "0fa5f953d48695af161583124c869b95534cad36bb7061a7cc14eb9f7d61dbe2"
     },
     {
       "file": "providers/infer.json",

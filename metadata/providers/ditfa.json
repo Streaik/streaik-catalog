@@ -1,0 +1,26 @@
+{
+  "name": "Ditfa",
+  "description": "OpenAI-compatible model gateway and AI workspace by Ditfa.",
+  "urls": {
+    "homepage": "https://ditfa.com",
+    "docs": "https://ditfa.com/docs/api",
+    "console": "https://platform.ditfa.com",
+    "termsOfService": "https://ditfa.com/terms",
+    "privacyPolicy": "https://ditfa.com/privacy",
+    "pricing": "https://ditfa.com/models"
+  },
+  "providerCountry": "OM",
+  "category": "gateway_router",
+  "apiBaseUrl": "https://gateway.ditfa.com",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ],
+    "speech": [
+      "/v1/audio/speech"
+    ],
+    "transcription": [
+      "/v1/audio/transcriptions"
+    ]
+  }
+}
