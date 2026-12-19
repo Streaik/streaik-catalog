@@ -1,0 +1,16 @@
+{
+  "name": "MayaResearch",
+  "description": "Streaming text-to-speech API for Indian languages with low-latency HTTP and WebSocket synthesis.",
+  "urls": {
+    "homepage": "https://www.mayaresearch.ai",
+    "docs": "https://docs.mayaresearch.ai",
+    "console": "https://www.mayaresearch.ai/studio/developers",
+    "termsOfService": "https://www.mayaresearch.ai/terms"
+  },
+  "providerCountry": "IN",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Asia",
+    "Americas"
+  ]
+}

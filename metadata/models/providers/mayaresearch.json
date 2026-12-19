@@ -1,0 +1,35 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "mayaresearch/maya-2-native",
+      "object": "model",
+      "owned_by": "Maya Research",
+      "name": "Maya 2 Native",
+      "type": "speech",
+      "description": "Default TTS model with HTTP and WebSocket support for realtime speech synthesis.",
+      "tags": [
+        "realtime"
+      ]
+    },
+    {
+      "id": "mayaresearch/maya-2-native-emotional",
+      "object": "model",
+      "owned_by": "Maya Research",
+      "name": "Maya 2 Native Emotional",
+      "type": "speech",
+      "description": "TTS model with inline emotion tags, available on HTTP and WebSocket transports.",
+      "tags": [
+        "realtime"
+      ]
+    },
+    {
+      "id": "mayaresearch/maya-2-global",
+      "object": "model",
+      "owned_by": "Maya Research",
+      "name": "Maya 2 Global",
+      "type": "speech",
+      "description": "HTTP-only TTS model for global coverage via POST /v1/tts."
+    }
+  ]
+}
