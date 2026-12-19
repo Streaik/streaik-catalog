@@ -1794,6 +1794,10 @@
       "sha256": "5204c73374f4fbe4efec8923ef68f20e9fefcc75460968fe9b5c5d118192d0c2"
     },
     {
+      "file": "providers/hoppouai.json",
+      "sha256": "458bc3fee24674a6e0637f3a7468558f330ab011f95cfdafa14bf68121ab9be4"
+    },
+    {
       "file": "providers/horayai.json",
       "sha256": "1670560c014f272bbdd0a316bed8472afc3d31a35d872ce437363037cc75fd1b"
     },
@@ -1871,7 +1875,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "6b39b15bdbdaea39d16378d254de8f61461872f1e0a48d61a73d8b2835e8f230"
+      "sha256": "5c885fb0e432ee662461508296f4369243562a4700f03ee5d268b30d4e0757f6"
     },
     {
       "file": "providers/infer.json",
