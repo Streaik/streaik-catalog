@@ -1,0 +1,24 @@
+{
+  "name": "Aria",
+  "description": "OpenAI-compatible model gateway with smart routing, plus hosted agent runtime and Linux workspaces.",
+  "urls": {
+    "homepage": "https://entelic.io",
+    "docs": "https://entelic.io/model-api",
+    "pricing": "https://entelic.io/pricing",
+    "privacyPolicy": "https://entelic.io/privacy",
+    "termsOfService": "https://entelic.io/terms",
+    "console": "https://entelic.io/dashboard"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "World"
+  ],
+  "apiBaseUrl": "https://api.entelic.io",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/messages"
+    ]
+  }
+}
