@@ -1,0 +1,25 @@
+{
+  "name": "PlungeAI",
+  "description": "OpenAI-compatible model gateway with one API key for multi-provider language and embedding access plus execution planes for tools, agents, workflows, MCP, discovery, and traces.",
+  "urls": {
+    "homepage": "https://www.plungeai.com",
+    "docs": "https://www.plungeai.com/docs",
+    "pricing": "https://www.plungeai.com/pricing",
+    "privacyPolicy": "https://www.plungeai.com/privacy",
+    "termsOfService": "https://www.plungeai.com/terms",
+    "console": "https://dashboard.plungeai.com"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "apiBaseUrl": "https://api.plungeai.com",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/messages",
+      "/v1/completions"
+    ],
+    "embedding": [
+      "/v1/embeddings"
+    ]
+  }
+}
