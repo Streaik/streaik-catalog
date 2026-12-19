@@ -1911,7 +1911,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c40db101436a95b1ee68423ced7d66c9454e87d193dd0e8d5ea1372b76f32a56"
+      "sha256": "625d317b69b167b7466efcdece7ab71cf96a55fc717148cca4e45a201644cb72"
     },
     {
       "file": "providers/infer.json",
@@ -2400,6 +2400,10 @@
     {
       "file": "providers/mljunction.json",
       "sha256": "77b97d57ca494441ea638784fa5262a81cf803d155448fb1334e937faab023b1"
+    },
+    {
+      "file": "providers/mobilerun.json",
+      "sha256": "4c2815ab4900c8ea6a809dd6fad488d2ce216f135b527295d479645f325700e2"
     },
     {
       "file": "providers/modal.json",

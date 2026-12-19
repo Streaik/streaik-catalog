@@ -3090,5 +3090,9 @@
   {
     "id": "musher",
     "file": "musher.json"
+  },
+  {
+    "id": "mobilerun",
+    "file": "mobilerun.json"
   }
 ]
