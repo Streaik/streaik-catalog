@@ -1690,6 +1690,10 @@
       "sha256": "b21dcc13be69f0750662a62e5988265a65390e989674ccf6bae9ddc151d1c6f1"
     },
     {
+      "file": "providers/hamsa.json",
+      "sha256": "e13c7c426a1a6482aad367f3df3f957101c933ae3eea9382edc62b674f78a728"
+    },
+    {
       "file": "providers/hanzo.json",
       "sha256": "d8b016fa2675b47d60342f798b9249d6bc6802cdcf6c50bce8da9546cb2bec0c"
     },
@@ -1827,7 +1831,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9a4d9e272744fd635592fcabdcac97507a65a1de52b07d26df06a803b3d3fe8f"
+      "sha256": "20ca1c50a77d84200fd5707eea63f14db2407c07accb806b577d13b09177710f"
     },
     {
       "file": "providers/infer.json",

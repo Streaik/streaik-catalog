@@ -2962,5 +2962,9 @@
   {
     "id": "vakyamai",
     "file": "vakyamai.json"
+  },
+  {
+    "id": "hamsa",
+    "file": "hamsa.json"
   }
 ]
