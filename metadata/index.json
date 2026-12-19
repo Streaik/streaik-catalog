@@ -1086,6 +1086,10 @@
       "sha256": "c283fcf5552af8bf3a6e9f6e5a496a17a960c6fe14a28a7746964d89e292c4f8"
     },
     {
+      "file": "providers/botnoi.json",
+      "sha256": "906b38f0348740cacadf2c01d496ccc9b814be7ed0f2d052616bb373222310cf"
+    },
+    {
       "file": "providers/botverse.json",
       "sha256": "c10e084122963b2746119542102889657e3dbe6a9d90b36e0ead260cc7925430"
     },
@@ -1863,7 +1867,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e1b6f37ca93864b67c0264ca0c90519b10c3ddb124e1d34f9a380460b7527266"
+      "sha256": "fa0587ef226955ccbad07b6893cd1321690ca8608d757a6dc1b51d6607833eaf"
     },
     {
       "file": "providers/infer.json",
