@@ -1,0 +1,14 @@
+{
+  "name": "mobilerun",
+  "description": "Cloud Android and iOS phones for AI agents, with device automation, phone numbers, inboxes, and API-driven task execution.",
+  "urls": {
+    "homepage": "https://mobilerun.ai",
+    "docs": "https://docs.mobilerun.ai",
+    "console": "https://cloud.mobilerun.ai",
+    "pricing": "https://mobilerun.ai/pricing",
+    "privacyPolicy": "https://mobilerun.ai/privacy",
+    "termsOfService": "https://mobilerun.ai/terms"
+  },
+  "providerCountry": "DE",
+  "category": "app_tools"
+}
