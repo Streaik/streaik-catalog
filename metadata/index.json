@@ -1831,7 +1831,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "227d3e36f1b74914fd59c77847a0852c44e999de4f0b9e2587c4d607be26c550"
+      "sha256": "d7b928f4d1978f2ef3964f99ebebecdc2dc0c4f4c38990c45087a757212134b9"
     },
     {
       "file": "providers/infer.json",
@@ -3380,6 +3380,10 @@
     {
       "file": "providers/tokenspend.json",
       "sha256": "6fb510894eb43f644c6535559ebf709d70c076e384374e63de8d2deef180eb83"
+    },
+    {
+      "file": "providers/trelis.json",
+      "sha256": "9b103cde384eb404cd00b74ce5b9136d96ff6e7bc858fc3bcfccd45ccd7faba9"
     },
     {
       "file": "providers/truefoundry.json",
