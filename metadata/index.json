@@ -1867,7 +1867,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "fa0587ef226955ccbad07b6893cd1321690ca8608d757a6dc1b51d6607833eaf"
+      "sha256": "2e6048377024b7a780c32da976ac2b40c6242c0f297619fdbe495c3b814dbc3f"
     },
     {
       "file": "providers/infer.json",
@@ -1916,6 +1916,10 @@
     {
       "file": "providers/interfaze.json",
       "sha256": "14d277680210e818b5668d52d050cdf7236a0ccb78e8415adc591f58073d68b8"
+    },
+    {
+      "file": "providers/intron.json",
+      "sha256": "f72a15f142367d031dd23e7c504245e521b7595e62aff1183391b26e0c127c29"
     },
     {
       "file": "providers/inworld.json",
