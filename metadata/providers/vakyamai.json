@@ -1,0 +1,14 @@
+{
+  "name": "VakyamAI",
+  "description": "Expressive, low-latency Indian language text-to-speech API powered by Raaga V1.",
+  "urls": {
+    "homepage": "https://vakyam.ai",
+    "docs": "https://docs.vakyam.ai",
+    "pricing": "https://vakyam.ai/pricing",
+    "console": "https://dashboard.vakyam.ai",
+    "privacyPolicy": "https://vakyam.ai/privacy",
+    "termsOfService": "https://vakyam.ai/terms"
+  },
+  "providerCountry": "IN",
+  "category": "media_voice"
+}

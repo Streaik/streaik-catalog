@@ -2958,5 +2958,9 @@
   {
     "id": "flexai",
     "file": "flexai.json"
+  },
+  {
+    "id": "vakyamai",
+    "file": "vakyamai.json"
   }
 ]
