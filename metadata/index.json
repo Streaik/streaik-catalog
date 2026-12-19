@@ -790,6 +790,10 @@
       "sha256": "b2913fb49698618c794ecad650378655814b8f8b066afe94e867475e19ff6a72"
     },
     {
+      "file": "providers/agrouter.json",
+      "sha256": "3310df7ed4bce6e0079f03b04862b9ca760da9b2b67ea62efa8f8ab7849d8f25"
+    },
+    {
       "file": "providers/ai21.json",
       "sha256": "e514b5a8ee1b5d2ea6212724bc8dec1e0a77739f977b7e91bf84175f895228bc"
     },
@@ -964,6 +968,10 @@
     {
       "file": "providers/arceeai.json",
       "sha256": "547b95c0549b3f942331b3cd4e51bee25e776d6d518afb477affac1e03d451bb"
+    },
+    {
+      "file": "providers/aria.json",
+      "sha256": "526beb2fadf572dc49e4a7f13b8007c134a5352e6205b9d7be80165609450a86"
     },
     {
       "file": "providers/arklabs.json",
@@ -1903,7 +1911,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "59c9d30af606f8b2639a70149d47a5fa73fc879177b1154f4bed2c815073cffb"
+      "sha256": "5f14c0d5270c52f021d817a9dcb53f91a4a6ec76102266eef3602b542026c75d"
     },
     {
       "file": "providers/infer.json",

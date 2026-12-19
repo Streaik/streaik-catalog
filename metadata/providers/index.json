@@ -3078,5 +3078,13 @@
   {
     "id": "plungeai",
     "file": "plungeai.json"
+  },
+  {
+    "id": "agrouter",
+    "file": "agrouter.json"
+  },
+  {
+    "id": "aria",
+    "file": "aria.json"
   }
 ]

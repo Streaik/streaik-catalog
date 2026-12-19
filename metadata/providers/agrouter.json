@@ -1,0 +1,16 @@
+{
+  "name": "AGRouter",
+  "description": "Gateway router with one endpoint for OpenAI- and Anthropic-compatible model access plus cross-provider failover.",
+  "urls": {
+    "homepage": "https://agrouter.ai",
+    "docs": "https://agrouter.ai/docs",
+    "console": "https://agrouter.ai/console",
+    "pricing": "https://agrouter.ai/pricing",
+    "privacyPolicy": "https://agrouter.ai/privacy",
+    "termsOfService": "https://agrouter.ai/terms"
+  },
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "World"
+  ]
+}
