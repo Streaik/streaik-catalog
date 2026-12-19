@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EvomLabs speech settings",
+  "type": "object",
+  "properties": {
+    "cfg_value": {
+      "title": "CFG value",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 4
+    },
+    "dit_steps": {
+      "title": "DIT steps",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 64
+    }
+  }
+}

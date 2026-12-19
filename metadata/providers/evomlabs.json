@@ -1,0 +1,12 @@
+{
+  "name": "EvomLabs",
+  "description": "Voice AI platform for text-to-speech, speech-to-text, realtime streaming, and voice cloning.",
+  "urls": {
+    "homepage": "https://evomlabs.com",
+    "docs": "https://studio.evomlabs.com/docs",
+    "console": "https://studio.evomlabs.com",
+    "pricing": "https://evomlabs.com/en/pricing"
+  },
+  "providerCountry": "VN",
+  "category": "media_voice"
+}

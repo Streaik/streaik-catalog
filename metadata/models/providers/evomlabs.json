@@ -1,0 +1,23 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "evomlabs/loli-2.0",
+      "object": "model",
+      "owned_by": "EvomLabs",
+      "name": "Loli 2.0",
+      "type": "transcription",
+      "description": "Speech-to-text model for batch and realtime transcription.",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "evomlabs/loly-3.5",
+      "object": "model",
+      "owned_by": "EvomLabs",
+      "name": "Loly 3.5",
+      "type": "speech",
+      "description": "Text-to-speech model for batch generation and realtime streaming.",
+      "tags": ["realtime"]
+    }
+  ]
+}

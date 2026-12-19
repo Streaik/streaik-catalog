@@ -42,6 +42,10 @@
       "sha256": "4522781c1f4e02fa8d9c33bed9acf46a688683ef183db3c10ce2ca9f4a78706f"
     },
     {
+      "file": "forms/evomlabs/speech.json",
+      "sha256": "5f1e490d3db6fc333d63aa5a811666b096490237001a56c977612af6a4757ed3"
+    },
+    {
       "file": "forms/gladia/transcription.json",
       "sha256": "26c6a66f4d33c38450e7cbb31163f0a322bd92b51f81e1bca40aa3f5167e84e2"
     },
@@ -240,6 +244,10 @@
     {
       "file": "models/providers/evidencemd.json",
       "sha256": "23856f776ca692c4e3fa940c06d9a8a222cf58d9d91677b3196813e02ac9f48a"
+    },
+    {
+      "file": "models/providers/evomlabs.json",
+      "sha256": "4445db4287b0b43856b918ff725de2df3562253cb979d22a5abf89f22bdfa41d"
     },
     {
       "file": "models/providers/exa.json",
@@ -1514,6 +1522,10 @@
       "sha256": "99bdf17370b3aaac648b72f88e0784b56c4b091afcad7a946ba678c99db58f1e"
     },
     {
+      "file": "providers/evomlabs.json",
+      "sha256": "a517e453dbe6066b6305d86dc775193d78ae909f68af89a5789b9f01d2d3747d"
+    },
+    {
       "file": "providers/evroc.json",
       "sha256": "fc1c2a7ab3093334480fc97e1dd848084d57909024695eb91a7024244259180c"
     },
@@ -1847,7 +1859,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "567e7cd0c34dfbf4135fe9f557dd7219f7af9a93ad142bdbc9d42f12b2ec6f33"
+      "sha256": "4e2b527df53377b18a1e24baad7761c865e4c4dbae207c615218aac72616d265"
     },
     {
       "file": "providers/infer.json",
