@@ -1875,7 +1875,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "044295bf361cd56455c079839d122dbd9c63dcc3251521865e47e93c7f11f4b3"
+      "sha256": "3d9819fe8ec47e173faca7e2a052128eb38dcb1b83feada8d9b4cf0a17054b5e"
     },
     {
       "file": "providers/infer.json",
@@ -3240,6 +3240,10 @@
     {
       "file": "providers/speechmatics.json",
       "sha256": "621684a505e517306f0c47afaaa3568fedb88bec220d8ce98db3aa7af512f09e"
+    },
+    {
+      "file": "providers/speko.json",
+      "sha256": "16b86121223c4e96ff6e321bb6ef93b697f0ae30871796c9496bcef7fca8c8ff"
     },
     {
       "file": "providers/sproutsdata.json",

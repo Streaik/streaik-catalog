@@ -3030,5 +3030,9 @@
   {
     "id": "mihuai",
     "file": "mihuai.json"
+  },
+  {
+    "id": "speko",
+    "file": "speko.json"
   }
 ]
