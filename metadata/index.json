@@ -318,6 +318,10 @@
       "sha256": "65ad0cdf3d8a7e8df7f1d2d063c4994bcbd1b5c2764cb7783ea2465c96b54876"
     },
     {
+      "file": "models/providers/monica.json",
+      "sha256": "a0c61dc457fd33cd5c9d1a97b30f90f4312fcb70f671d22dcf2e18781c71ed18"
+    },
+    {
       "file": "models/providers/nabrah.json",
       "sha256": "f6b6b4c27c5c8a80ecb3caf96004e8351f01d24a5bdd314bef4aa6d8fba39ad8"
     },
