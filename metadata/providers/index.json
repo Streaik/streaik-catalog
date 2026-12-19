@@ -3018,5 +3018,9 @@
   {
     "id": "intron",
     "file": "intron.json"
+  },
+  {
+    "id": "mayaresearch",
+    "file": "mayaresearch.json"
   }
 ]
