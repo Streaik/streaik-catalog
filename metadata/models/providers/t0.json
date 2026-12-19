@@ -1,0 +1,45 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "t0/light",
+      "object": "model",
+      "owned_by": "T0",
+      "name": "light",
+      "type": "language",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
+      "id": "t0/flash",
+      "object": "model",
+      "owned_by": "T0",
+      "name": "flash",
+      "type": "language",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
+      "id": "t0/core",
+      "object": "model",
+      "owned_by": "T0",
+      "name": "core",
+      "type": "language",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
+      "id": "t0/max",
+      "object": "model",
+      "owned_by": "T0",
+      "name": "max",
+      "type": "language",
+      "tags": [
+        "agent"
+      ]
+    }
+  ]
+}

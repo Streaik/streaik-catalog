@@ -1,0 +1,13 @@
+{
+  "name": "T0",
+  "description": "Hosted, sandboxed AI coding-agent sessions over a REST API with persistent Linux workspaces and model access included.",
+  "urls": {
+    "homepage": "https://t0.sikasio.com",
+    "docs": "https://t0.sikasio.com/docs",
+    "console": "https://t0.sikasio.com/dashboard",
+    "pricing": "https://t0.sikasio.com/pricing",
+    "privacyPolicy": "https://t0.sikasio.com/privacy",
+    "termsOfService": "https://t0.sikasio.com/terms"
+  },
+  "category": "app_tools"
+}

@@ -390,6 +390,10 @@
       "sha256": "e3301bfefc85fc4a9d22ab0aecf67d137f48ac1443d9eed95140708f9017d80e"
     },
     {
+      "file": "models/providers/t0.json",
+      "sha256": "92c46eb25b486c707599fd62cafb1f75ddca833b734e9b350d0a453bdde99271"
+    },
+    {
       "file": "models/providers/tapas.json",
       "sha256": "e8e7fcddd1318994234b1cd264c619331173a27c6c28857d4a5d096eb0e20711"
     },
@@ -1883,7 +1887,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "16db3c461a0cf2589bc2a86df81fcb2785f6c3e8df35d7852693db707d617adc"
+      "sha256": "0322e6cff63a9c8cd583ec2aee28a7f22d82b64538e34b8b7fe416b34ceb9df4"
     },
     {
       "file": "providers/infer.json",
@@ -3344,6 +3348,10 @@
     {
       "file": "providers/synthetic.json",
       "sha256": "f57eff8e6bf1ac7cc10b1d317e6dcc567c37fc9543ba9097bdf9582caf9160a9"
+    },
+    {
+      "file": "providers/t0.json",
+      "sha256": "3ef7df80d94a3af206e011d8824ec7307872fd58434dfaa6ec93f4012694bcfa"
     },
     {
       "file": "providers/tabbly.json",
