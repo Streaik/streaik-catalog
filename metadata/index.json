@@ -898,6 +898,10 @@
       "sha256": "732b60f3ba83b2e3266fdb1f6e9a3773bb9b0279d9b2886a106f66bb8d14630f"
     },
     {
+      "file": "providers/amp.json",
+      "sha256": "9583d8798f8fa1d6003569b4d761c855bff3ebe61b3241ba473728865f185cb0"
+    },
+    {
       "file": "providers/ampersand.json",
       "sha256": "b1d46d26a52565e081c133e840d3d4aa6f57b24b6037d565f7005a2850cb96e3"
     },
@@ -1895,7 +1899,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "13f9a8c0fb66ba067b8e79bc053f03e4f6d6a65cdca93c781acdc8467b46e7f3"
+      "sha256": "f96ca2e9e1a070153653cb884d09babea1beb59edc908b5e0bdb50e1ff1537e4"
     },
     {
       "file": "providers/infer.json",
