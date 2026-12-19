@@ -966,6 +966,10 @@
       "sha256": "547b95c0549b3f942331b3cd4e51bee25e776d6d518afb477affac1e03d451bb"
     },
     {
+      "file": "providers/aria.json",
+      "sha256": "526beb2fadf572dc49e4a7f13b8007c134a5352e6205b9d7be80165609450a86"
+    },
+    {
       "file": "providers/arklabs.json",
       "sha256": "765a02e1c243110328850d84b9172c831f41662ba58a3ee8080fb1fb4c9127d9"
     },
@@ -1903,7 +1907,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e553f184eb8b224b80f499eb3d5141e07d555ed773544e91beef8cc5cafaa828"
+      "sha256": "5f14c0d5270c52f021d817a9dcb53f91a4a6ec76102266eef3602b542026c75d"
     },
     {
       "file": "providers/infer.json",
