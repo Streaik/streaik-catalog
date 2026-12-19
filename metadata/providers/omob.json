@@ -1,0 +1,14 @@
+{
+  "name": "OMOB",
+  "description": "Managed agent platform for long-horizon autonomous workflows with sessions, tools, identity, and organization-level billing.",
+  "urls": {
+    "homepage": "https://omob.app",
+    "docs": "https://omob.app/docs",
+    "console": "https://omob.app/studio",
+    "pricing": "https://omob.app/pricing",
+    "privacyPolicy": "https://omob.app/privacy",
+    "termsOfService": "https://omob.app/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}

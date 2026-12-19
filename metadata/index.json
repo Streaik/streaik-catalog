@@ -1899,7 +1899,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f96ca2e9e1a070153653cb884d09babea1beb59edc908b5e0bdb50e1ff1537e4"
+      "sha256": "580de4baa18df4f46f4b3aad9601ba76ebe4c9a732987b09227dfacc2b7338f2"
     },
     {
       "file": "providers/infer.json",
@@ -2648,6 +2648,10 @@
     {
       "file": "providers/omniakey.json",
       "sha256": "dc0bdb4792f039368c12807154da6273e5a11c82bc7f56f7929decd20b2b61bb"
+    },
+    {
+      "file": "providers/omob.json",
+      "sha256": "edb57196e1880bccc780d5acff62b8bce4b551aaeac855a237e86deab6a74ec5"
     },
     {
       "file": "providers/oneinfer.json",
