@@ -3038,5 +3038,9 @@
   {
     "id": "aderra",
     "file": "aderra.json"
+  },
+  {
+    "id": "readspeaker",
+    "file": "readspeaker.json"
   }
 ]

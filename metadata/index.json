@@ -1879,7 +1879,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5cedc1d0c2d715f667b08ab368e0222ad88e001cd11029b5b1099240e41dd67a"
+      "sha256": "44b96c546fadbd7b3d8ba42f9c23f6e93f40dd0c8ac0ef1078a001a8fca81316"
     },
     {
       "file": "providers/infer.json",
@@ -2896,6 +2896,10 @@
     {
       "file": "providers/raxai.json",
       "sha256": "5c9da8ec92d4c0a8b5eeafb4d64344898397607f2fce50619e7a3efb0df008e2"
+    },
+    {
+      "file": "providers/readspeaker.json",
+      "sha256": "f002aae4fd8380a89a8f1c5de0ff027f9bb90311fcf8096984338b49999fe36a"
     },
     {
       "file": "providers/rebytemodels.json",
