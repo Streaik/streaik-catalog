@@ -718,6 +718,10 @@
       "sha256": "b9cb8b7bdb3d6d80ab1e42dc0623b0ba158bb4341fa1af20fa1f808ce05a645b"
     },
     {
+      "file": "providers/aderra.json",
+      "sha256": "18b7b0a42edc504fdda3a581be71ac360bc3569bcc35886e9b5e86c6d0795802"
+    },
+    {
       "file": "providers/aether.json",
       "sha256": "88c656de3e3b5c59df75e40be43fc5781919f29b6dc76563bfc33521c0a48926"
     },
@@ -1875,7 +1879,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "3d9819fe8ec47e173faca7e2a052128eb38dcb1b83feada8d9b4cf0a17054b5e"
+      "sha256": "5cedc1d0c2d715f667b08ab368e0222ad88e001cd11029b5b1099240e41dd67a"
     },
     {
       "file": "providers/infer.json",
