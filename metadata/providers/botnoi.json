@@ -1,0 +1,32 @@
+{
+  "name": "Botnoi",
+  "description": "Thailand's AI media platform for text-to-speech, speech-to-text, voicebot calls, and developer APIs.",
+  "icons": [
+    {
+      "src": "https://voice.botnoi.ai/assets/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://voice.botnoi.ai",
+    "docs": "https://voice.botnoi.ai/developer/api",
+    "pricing": "https://voice.botnoi.ai/pricing",
+    "console": "https://voice.botnoi.ai/developer/api",
+    "termsOfService": "https://voice.botnoi.ai/terms",
+    "privacyPolicy": "https://voice.botnoi.ai/privacy"
+  },
+  "providerCountry": "TH",
+  "category": "media_voice",
+  "apiBaseUrl": "https://api-voice.botnoi.ai",
+  "endpoints": {
+    "speech": [
+      "/openapi/v1/generate_audio",
+      "/openapi/v1/generate_audio_v2",
+      "/openapi/v1/generate_audio_v4"
+    ],
+    "transcription": [
+      "/api/genai/gensub_json",
+      "/api/genai/gensub_upload",
+      "/api/genai/ws/asr"
+    ]
+  }
+}

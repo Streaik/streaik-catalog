@@ -328,6 +328,10 @@
     "file": "botverse.json"
   },
   {
+    "id": "botnoi",
+    "file": "botnoi.json"
+  },
+  {
     "id": "pixserp",
     "file": "pixserp.json"
   },
