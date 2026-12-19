@@ -1899,7 +1899,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "580de4baa18df4f46f4b3aad9601ba76ebe4c9a732987b09227dfacc2b7338f2"
+      "sha256": "704ee1f815e260851d781fd5c8b1380867da96d99a1182c213a4254c232a5726"
     },
     {
       "file": "providers/infer.json",
@@ -3072,6 +3072,10 @@
     {
       "file": "providers/runway.json",
       "sha256": "aa677ffe36dd72f0060258f2595d6e2fc10f893e029035e0de96089828a4957b"
+    },
+    {
+      "file": "providers/rush.json",
+      "sha256": "29303051f3e4588e3d1837e48cb6c278f903c7da8c3ed372180ac07288176249"
     },
     {
       "file": "providers/sailresearch.json",

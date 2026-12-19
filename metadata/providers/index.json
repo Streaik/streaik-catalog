@@ -3066,5 +3066,9 @@
   {
     "id": "omob",
     "file": "omob.json"
+  },
+  {
+    "id": "rush",
+    "file": "rush.json"
   }
 ]
