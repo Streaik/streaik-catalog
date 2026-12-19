@@ -1899,7 +1899,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "704ee1f815e260851d781fd5c8b1380867da96d99a1182c213a4254c232a5726"
+      "sha256": "0770d9e166892caf8056577d68bcd61dab9c36fdd2423228ab94683c02e3d87b"
     },
     {
       "file": "providers/infer.json",
@@ -2840,6 +2840,10 @@
     {
       "file": "providers/plori.json",
       "sha256": "386709218e964b877d9eb836c84bfa1b4947a8d964c5a8b917ca3e098881291f"
+    },
+    {
+      "file": "providers/plungeai.json",
+      "sha256": "5327242d3468d631a01f5d1d8e7972605d01c995551b58d56c37faf7e5c63a36"
     },
     {
       "file": "providers/poe.json",
