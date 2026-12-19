@@ -786,6 +786,10 @@
       "sha256": "b2913fb49698618c794ecad650378655814b8f8b066afe94e867475e19ff6a72"
     },
     {
+      "file": "providers/agrouter.json",
+      "sha256": "3310df7ed4bce6e0079f03b04862b9ca760da9b2b67ea62efa8f8ab7849d8f25"
+    },
+    {
       "file": "providers/ai21.json",
       "sha256": "e514b5a8ee1b5d2ea6212724bc8dec1e0a77739f977b7e91bf84175f895228bc"
     },
@@ -1899,7 +1903,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "59c9d30af606f8b2639a70149d47a5fa73fc879177b1154f4bed2c815073cffb"
+      "sha256": "e553f184eb8b224b80f499eb3d5141e07d555ed773544e91beef8cc5cafaa828"
     },
     {
       "file": "providers/infer.json",
