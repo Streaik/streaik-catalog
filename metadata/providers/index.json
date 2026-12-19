@@ -2982,5 +2982,9 @@
   {
     "id": "voicely",
     "file": "voicely.json"
+  },
+  {
+    "id": "hasabai",
+    "file": "hasabai.json"
   }
 ]
