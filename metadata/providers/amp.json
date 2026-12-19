@@ -1,0 +1,13 @@
+{
+  "name": "Amp",
+  "description": "Amp is a coding agent and development environment built for the frontier.",
+  "urls": {
+    "homepage": "https://ampcode.com",
+    "docs": "https://ampcode.com/docs",
+    "pricing": "https://ampcode.com/pricing",
+    "privacyPolicy": "https://ampcode.com/privacy-policy",
+    "termsOfService": "https://ampcode.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}

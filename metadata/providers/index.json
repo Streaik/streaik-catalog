@@ -3058,5 +3058,9 @@
   {
     "id": "cadenya",
     "file": "cadenya.json"
+  },
+  {
+    "id": "amp",
+    "file": "amp.json"
   }
 ]
