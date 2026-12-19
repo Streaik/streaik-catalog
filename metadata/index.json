@@ -319,7 +319,7 @@
     },
     {
       "file": "models/providers/monica.json",
-      "sha256": "a0c61dc457fd33cd5c9d1a97b30f90f4312fcb70f671d22dcf2e18781c71ed18"
+      "sha256": "67f1d2b96ab742f138bea71030d1d2cafc387125e2b71babba9bafc2a10ec9b8"
     },
     {
       "file": "models/providers/nabrah.json",
@@ -1911,7 +1911,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5f14c0d5270c52f021d817a9dcb53f91a4a6ec76102266eef3602b542026c75d"
+      "sha256": "c40db101436a95b1ee68423ced7d66c9454e87d193dd0e8d5ea1372b76f32a56"
     },
     {
       "file": "providers/infer.json",
@@ -2468,6 +2468,10 @@
     {
       "file": "providers/murfai.json",
       "sha256": "a06b80566cdf0118e872a4f2ab361b801564cf2cec78796fc9db16a05be36037"
+    },
+    {
+      "file": "providers/musher.json",
+      "sha256": "16f9da571ef4830e1fd32390bedc3fccc2292162955995d60d78bfcf8684f69c"
     },
     {
       "file": "providers/mycoai.json",
