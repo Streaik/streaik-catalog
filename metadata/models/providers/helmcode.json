@@ -1,0 +1,19 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "helmcode/flux-2-klein",
+      "object": "model",
+      "owned_by": "Helmcode",
+      "name": "FLUX.2 Klein",
+      "type": "image"
+    },
+    {
+      "id": "helmcode/qwen-image-2.1",
+      "object": "model",
+      "owned_by": "Helmcode",
+      "name": "Qwen Image 2.1",
+      "type": "image"
+    }
+  ]
+}

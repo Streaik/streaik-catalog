@@ -258,6 +258,10 @@
       "sha256": "78c50eac3aed548d8fd73104e471145d2f29a1ba7a9b62bb7e728871ee49a328"
     },
     {
+      "file": "models/providers/helmcode.json",
+      "sha256": "1a389159160b337a4e86e41bc307e15d428175442147dfb6aead50c12fe16b7c"
+    },
+    {
       "file": "models/providers/hyperresearch.json",
       "sha256": "56b68774339401b925c8373258f3fe99e52a20aad5d11a11badc9b5270ec372b"
     },
@@ -511,11 +515,11 @@
     },
     {
       "file": "pricing/providers/google.json",
-      "sha256": "8ccd8bad3612c1a2b127de764b7bde02a20231992ebc80a8bbf6ca8f0a7a043e"
+      "sha256": "022082bd090256b5d20e0cbc4ff2b37d6847d7dfa94ee3b6707b3cd6415edad2"
     },
     {
       "file": "pricing/providers/google/batch.json",
-      "sha256": "07454f5ea26f57a5ac61970773d09f09045e99c9dee034af54fb9e8076b5d291"
+      "sha256": "b447e505f72b095158b2f13eeaf06ab75848bfb0a737d6c47bd202823c60084c"
     },
     {
       "file": "pricing/providers/google/contributor.json",
@@ -523,11 +527,11 @@
     },
     {
       "file": "pricing/providers/google/flex.json",
-      "sha256": "5757bbdd2be72270c4efafdf87f85979c4c75726d2943a204e6b9f8fdb1dea10"
+      "sha256": "d58bcb4bfe5017c201c1e9ebcb9a71ee60da3ca9a5929cb57493c58434b2953d"
     },
     {
       "file": "pricing/providers/google/priority.json",
-      "sha256": "cdf510274764c6c0d8468f3467b3be3335af4f5b1c8c5352d50a95235db083a5"
+      "sha256": "5a0c95d3fdcdf957872ebe19951f3a747693417910ff92d2dbd57f951316bda4"
     },
     {
       "file": "pricing/providers/greenpt.json",
