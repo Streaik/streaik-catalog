@@ -1,0 +1,21 @@
+{
+  "name": "Everlit",
+  "description": "Audio publishing and text-to-speech platform with MCP and REST APIs for narrated articles, podcasts, and social video.",
+  "urls": {
+    "homepage": "https://everlit.audio",
+    "docs": "https://everlit.audio/docs/tts-api",
+    "pricing": "https://everlit.audio/api#pricing",
+    "console": "https://studio.everlit.audio",
+    "termsOfService": "https://everlit.audio/legal/tos",
+    "privacyPolicy": "https://everlit.audio/legal/privacy"
+  },
+  "providerCountry": "US",
+  "category": "media_voice",
+  "apiBaseUrl": "https://api.everlit.audio",
+  "endpoints": {
+    "speech": [
+      "/v1/speech",
+      "/v1/audio/speech"
+    ]
+  }
+}

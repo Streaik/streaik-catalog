@@ -1494,6 +1494,10 @@
       "sha256": "45cac2811816bac55ebc960c7e4dde41700c3e9f0e299fb442646757ac790349"
     },
     {
+      "file": "providers/everlit.json",
+      "sha256": "61c8e94ac12727d44a0bdfc26e79ea026404191efb426f55120c772a9d52f560"
+    },
+    {
       "file": "providers/everypixellabs.json",
       "sha256": "770c51982f9822cc8f7e1c80ee14ee25cae0f7e7cd67ad9b695c6019905f6e44"
     },
@@ -1839,7 +1843,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9e18388f5458aab777c455312254db29975e5a96b742686208a3686ddf614edd"
+      "sha256": "f99f9d4be0c5d82a46fccf63649e76a160ad569f73300ce3fe3fb5fb334eda6f"
     },
     {
       "file": "providers/infer.json",
