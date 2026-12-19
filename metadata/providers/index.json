@@ -2970,5 +2970,9 @@
   {
     "id": "shunyalabs",
     "file": "shunyalabs.json"
+  },
+  {
+    "id": "trelis",
+    "file": "trelis.json"
   }
 ]

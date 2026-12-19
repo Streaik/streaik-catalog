@@ -1,0 +1,14 @@
+{
+  "name": "Trelis",
+  "description": "Hosted speech and agent-security APIs for transcription, speaker separation, text-to-speech, and pre-execution tool-call guard checks.",
+  "urls": {
+    "homepage": "https://trelis.com",
+    "docs": "https://api.trelis.com/docs",
+    "console": "https://console.trelis.com",
+    "pricing": "https://trelis.com/api/",
+    "privacyPolicy": "https://trelis.com/privacy-policy/",
+    "termsOfService": "https://trelis.com/terms-of-service/"
+  },
+  "providerCountry": "IE",
+  "category": "media_voice"
+}
