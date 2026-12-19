@@ -2986,5 +2986,9 @@
   {
     "id": "hasabai",
     "file": "hasabai.json"
+  },
+  {
+    "id": "everlit",
+    "file": "everlit.json"
   }
 ]
