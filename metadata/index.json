@@ -422,6 +422,10 @@
       "sha256": "e6c40cc6bfa58521ef4384185a07797e0d56f58601eb21824be11e31e2afe1e3"
     },
     {
+      "file": "models/providers/zoom.json",
+      "sha256": "7df781b7d5f44bff1946db742ba7d78a15e56e893aa340f605c776615f2291e2"
+    },
+    {
       "file": "pricing/providers/abacusai.json",
       "sha256": "21686e052c71ce1a2dce3f35ba1dde58f304617069eed4dc8aac2b27fd9699d9"
     },
