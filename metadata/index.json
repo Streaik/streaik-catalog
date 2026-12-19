@@ -515,7 +515,7 @@
     },
     {
       "file": "pricing/providers/google.json",
-      "sha256": "022082bd090256b5d20e0cbc4ff2b37d6847d7dfa94ee3b6707b3cd6415edad2"
+      "sha256": "99bbe93abe391082d8ae3f8190bd9020c6bd8ff1673fcfb7d27436f31b91052b"
     },
     {
       "file": "pricing/providers/google/batch.json",
@@ -583,7 +583,7 @@
     },
     {
       "file": "pricing/providers/openai.json",
-      "sha256": "15b936f4aa3f1eb333ac9404f5d1f039521ac9b1638b58734d820441d47af74b"
+      "sha256": "31d5ac8216f6eb44851a91830e5f552a5a41353eb5c98188232b034a684e3c6b"
     },
     {
       "file": "pricing/providers/openai/flex.json",

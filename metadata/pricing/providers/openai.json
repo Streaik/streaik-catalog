@@ -137,6 +137,11 @@
       "input": "0.00000002"
     }
   },
+  "openai/gpt-transcribe": {
+    "pricing": {
+      "input": "0.000075"
+    }
+  },
   "openai/text-embedding-3-large": {
     "pricing": {
       "input": "0.00000013"

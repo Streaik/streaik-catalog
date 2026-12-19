@@ -135,6 +135,12 @@
       "output": "0.0000075"
     }
   },
+  "google/gemini-3.5-transcribe": {
+    "pricing": {
+      "input": "0.000002",
+      "output": "0.000012"
+    }
+  },
   "google/gemini-transcribe-live-1": {
     "pricing": {
       "input": "0.0000025",
@@ -192,6 +198,18 @@
     "pricing": {
       "input": "0.000001",
       "output": "0.00002"
+    }
+  },
+  "google/gemini-3.8-flash-tts": {
+    "pricing": {
+      "input": "0.0000005",
+      "output": "0.000009"
+    }
+  },
+  "google/gemini-3.8-flash-lite-tts": {
+    "pricing": {
+      "input": "0.0000005",
+      "output": "0.000006"
     }
   },
   "google/gemini-omni-1.2-flash": {
