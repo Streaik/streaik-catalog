@@ -1831,7 +1831,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d7b928f4d1978f2ef3964f99ebebecdc2dc0c4f4c38990c45087a757212134b9"
+      "sha256": "99a54b23350dbbf7bc630f9b44e43ab7a8390f26765ff2cdb8de0d31944a606d"
     },
     {
       "file": "providers/infer.json",
@@ -2404,6 +2404,10 @@
     {
       "file": "providers/nataris.json",
       "sha256": "fbba0d3ca6ad11e43e297bd7e722019dadde4d072aaa2289b1a30d34263d8f67"
+    },
+    {
+      "file": "providers/navana.json",
+      "sha256": "46034b30da1177578047f5f45085a8dedc45c2961a8be90884ad921063fcad52"
     },
     {
       "file": "providers/navyai.json",

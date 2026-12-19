@@ -1,0 +1,13 @@
+{
+  "name": "Navana",
+  "description": "Bodhi speech platform for Indian-language speech-to-text and text-to-speech APIs with streaming and non-streaming modes.",
+  "urls": {
+    "homepage": "https://navana.ai",
+    "docs": "https://docs.navana.ai",
+    "console": "https://platform.navana.ai",
+    "privacyPolicy": "https://navana.ai/privacy-policy",
+    "termsOfService": "https://navana.ai/terms"
+  },
+  "providerCountry": "IN",
+  "category": "media_voice"
+}
