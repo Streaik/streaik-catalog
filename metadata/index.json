@@ -1706,6 +1706,10 @@
       "sha256": "f84199733b8f3853e18a748e8bd63435562e072645341b14a87053e09fadef69"
     },
     {
+      "file": "providers/hasabai.json",
+      "sha256": "1e6739ca89d6040dcdf65fdf973a89f90ecf2910e334d17f793c5c1b3665f7be"
+    },
+    {
       "file": "providers/hatzai.json",
       "sha256": "cd9c8b094ee358f3165e83975b1818dfe2da9f6292c3741604e4c36e32aac2a1"
     },
@@ -1835,7 +1839,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4081858ecd517dc7ec5c0d32143def0a44043da9a4687618cc18864db8115dce"
+      "sha256": "9e18388f5458aab777c455312254db29975e5a96b742686208a3686ddf614edd"
     },
     {
       "file": "providers/infer.json",
