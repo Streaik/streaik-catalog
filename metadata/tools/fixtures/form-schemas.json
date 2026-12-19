@@ -31,6 +31,7 @@
     "forms/deepgram/transcription/tag/realtime.json": { "valid": { "language": "en" }, "invalid": { "language": ["en"] } },
     "forms/elevenlabs/speech.json": { "valid": { "stability": 0, "use_speaker_boost": false }, "invalid": { "similarity_boost": 1.01 } },
     "forms/elevenlabs/transcription/tag/realtime.json": { "valid": { "language_code": "en" }, "invalid": { "language_code": "english" } },
+    "forms/evomlabs/speech.json": { "valid": { "cfg_value": 2, "dit_steps": 10 }, "invalid": { "dit_steps": 65 } },
     "forms/gladia/transcription.json": { "valid": { "language_config": { "languages": ["en"], "code_switching": false } }, "invalid": { "custom_vocabulary_config": { "vocabulary": "Streaik" } } },
     "forms/gladia/transcription/tag/realtime.json": { "valid": { "language_config": { "languages": ["en"] } }, "invalid": { "language_config": { "languages": true } } },
     "forms/google/audio.json": { "valid": { "uses": 100, "bidiGenerateContentSetup": { "inputAudioTranscription": {} } }, "invalid": { "uses": 101 } },
