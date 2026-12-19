@@ -23,7 +23,7 @@ Providers:
   Never use `World` as a fallback for unknown inference locations.
 
 Forms:
-- The goal is not to reproduce complete provider API references. Only expose provider-specific options that are not already covered by our native protocols and provide meaningful value to client applications. Keep forms minimal, relevant, and focused on useful configuration options. Never duplicate native protocol parameters or expose internal implementation details.
+- The goal is not to reproduce complete provider API references. Only expose provider-specific options that are not already covered by our native protocols and provide meaningful value for end users in client applications. Keep forms minimal, relevant, and focused on useful configuration options. Never duplicate native protocol parameters or expose internal implementation details.
 
 Pricing:
 - Only use the four existing properties when they accurately represent pricing. Complex or custom pricing belongs in the backend provider code.
