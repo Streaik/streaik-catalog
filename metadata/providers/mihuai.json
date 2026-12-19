@@ -1,0 +1,17 @@
+{
+  "name": "MihuAI",
+  "description": "AI contact center platform for voice and messaging agents, with APIs for calls, campaigns, contacts, webhooks, and analytics.",
+  "urls": {
+    "homepage": "https://mihu.ai",
+    "docs": "https://developers.mihu.ai/introduction",
+    "console": "https://app.mihu.ai",
+    "privacyPolicy": "https://mihu.ai/privacy",
+    "termsOfService": "https://mihu.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "Europe",
+    "Asia"
+  ]
+}

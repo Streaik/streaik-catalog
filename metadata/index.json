@@ -1875,7 +1875,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5c885fb0e432ee662461508296f4369243562a4700f03ee5d268b30d4e0757f6"
+      "sha256": "044295bf361cd56455c079839d122dbd9c63dcc3251521865e47e93c7f11f4b3"
     },
     {
       "file": "providers/infer.json",
@@ -2316,6 +2316,10 @@
     {
       "file": "providers/miapi.json",
       "sha256": "5f05925ed55fe02af5fc71e8103ea52cfc2b40eb5058e6d528752fe8422c6281"
+    },
+    {
+      "file": "providers/mihuai.json",
+      "sha256": "59be958eb3fa474f982d64610d1e0ecc95057491efc59926f913cdd97fe89737"
     },
     {
       "file": "providers/mimicxai.json",
