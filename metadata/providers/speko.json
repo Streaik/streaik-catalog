@@ -1,0 +1,17 @@
+{
+  "name": "Speko",
+  "description": "Complete voice AI platform and router for speech-to-text, text-to-speech, language models, and phone agents.",
+  "urls": {
+    "homepage": "https://speko.com",
+    "docs": "https://docs.speko.ai",
+    "pricing": "https://speko.com/pricing",
+    "privacyPolicy": "https://speko.com/privacy-policy",
+    "termsOfService": "https://speko.com/terms-of-service",
+    "console": "https://platform.speko.ai"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}

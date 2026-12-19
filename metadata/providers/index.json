@@ -328,6 +328,10 @@
     "file": "botverse.json"
   },
   {
+    "id": "botnoi",
+    "file": "botnoi.json"
+  },
+  {
     "id": "pixserp",
     "file": "pixserp.json"
   },
@@ -2992,6 +2996,10 @@
     "file": "hasabai.json"
   },
   {
+    "id": "hoppouai",
+    "file": "hoppouai.json"
+  },
+  {
     "id": "everlit",
     "file": "everlit.json"
   },
@@ -3006,5 +3014,33 @@
   {
     "id": "zeligate",
     "file": "zeligate.json"
+  },
+  {
+    "id": "khayaai",
+    "file": "khayaai.json"
+  },
+  {
+    "id": "intron",
+    "file": "intron.json"
+  },
+  {
+    "id": "mayaresearch",
+    "file": "mayaresearch.json"
+  },
+  {
+    "id": "mihuai",
+    "file": "mihuai.json"
+  },
+  {
+    "id": "speko",
+    "file": "speko.json"
+  },
+  {
+    "id": "aderra",
+    "file": "aderra.json"
+  },
+  {
+    "id": "readspeaker",
+    "file": "readspeaker.json"
   }
 ]

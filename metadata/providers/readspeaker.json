@@ -1,0 +1,15 @@
+{
+  "name": "ReadSpeaker",
+  "description": "Text-to-speech API and voice technology platform with 90 languages and 300 voices for cloud, on-premise, and embedded deployments.",
+  "urls": {
+    "homepage": "https://www.readspeaker.com",
+    "docs": "https://www.readspeaker.com/products/speechcloud-api/",
+    "pricing": "https://www.readspeaker.com/pricing/",
+    "privacyPolicy": "https://www.readspeaker.com/privacy/"
+  },
+  "providerCountry": "SE",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}

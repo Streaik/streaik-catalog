@@ -1,0 +1,19 @@
+{
+  "name": "Aderra",
+  "description": "Aderra is a private AI gateway with OpenAI- and Anthropic-compatible APIs for chat, images, video, and speech.",
+  "icons": [
+    {
+      "src": "https://aderra.ai/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://aderra.ai",
+    "docs": "https://aderra.ai/docs/api/",
+    "console": "https://aderra.ai/developers",
+    "termsOfService": "https://aderra.ai/terms",
+    "privacyPolicy": "https://aderra.ai/privacy",
+    "pricing": "https://aderra.ai/docs/api/pricing/"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}

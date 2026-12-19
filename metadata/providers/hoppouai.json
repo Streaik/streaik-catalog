@@ -1,0 +1,11 @@
+{
+  "name": "HoppouAI",
+  "description": "OpenAI-compatible text-to-speech and speech-to-text APIs with streaming, voice cloning, and WebSocket support.",
+  "urls": {
+    "homepage": "https://hoppou.ai",
+    "docs": "https://hoppou.ai/api-docs",
+    "console": "https://hoppou.ai/api-portal"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}

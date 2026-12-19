@@ -286,6 +286,10 @@
       "sha256": "4e2ff5277704b493056051738685b0a968176950ac3e1bcbd39c01e01cb5daf3"
     },
     {
+      "file": "models/providers/khayaai.json",
+      "sha256": "a9a50c073d8e61553aa205a0c15058ec75da99a7a5f0b5726a7c4136a0bd10c5"
+    },
+    {
       "file": "models/providers/krutrim.json",
       "sha256": "90b6c107a128cf02bf03a13da6aaa95b3ec849956f114eba0333b2e2fcd7cf29"
     },
@@ -300,6 +304,10 @@
     {
       "file": "models/providers/lumaai.json",
       "sha256": "e936acb25a6bd0450002d0006845b5a16bea7ffa36624ac43bdc4e6b087e3922"
+    },
+    {
+      "file": "models/providers/mayaresearch.json",
+      "sha256": "62377e927f2833b9465052d7eac92ab1636f1007e87b2601ee9d8103eae6c7f0"
     },
     {
       "file": "models/providers/minimax.json",
@@ -714,6 +722,10 @@
       "sha256": "b9cb8b7bdb3d6d80ab1e42dc0623b0ba158bb4341fa1af20fa1f808ce05a645b"
     },
     {
+      "file": "providers/aderra.json",
+      "sha256": "18b7b0a42edc504fdda3a581be71ac360bc3569bcc35886e9b5e86c6d0795802"
+    },
+    {
       "file": "providers/aether.json",
       "sha256": "88c656de3e3b5c59df75e40be43fc5781919f29b6dc76563bfc33521c0a48926"
     },
@@ -1084,6 +1096,10 @@
     {
       "file": "providers/blockrun.json",
       "sha256": "c283fcf5552af8bf3a6e9f6e5a496a17a960c6fe14a28a7746964d89e292c4f8"
+    },
+    {
+      "file": "providers/botnoi.json",
+      "sha256": "906b38f0348740cacadf2c01d496ccc9b814be7ed0f2d052616bb373222310cf"
     },
     {
       "file": "providers/botverse.json",
@@ -1786,6 +1802,10 @@
       "sha256": "5204c73374f4fbe4efec8923ef68f20e9fefcc75460968fe9b5c5d118192d0c2"
     },
     {
+      "file": "providers/hoppouai.json",
+      "sha256": "458bc3fee24674a6e0637f3a7468558f330ab011f95cfdafa14bf68121ab9be4"
+    },
+    {
       "file": "providers/horayai.json",
       "sha256": "1670560c014f272bbdd0a316bed8472afc3d31a35d872ce437363037cc75fd1b"
     },
@@ -1863,7 +1883,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4e2b527df53377b18a1e24baad7761c865e4c4dbae207c615218aac72616d265"
+      "sha256": "44b96c546fadbd7b3d8ba42f9c23f6e93f40dd0c8ac0ef1078a001a8fca81316"
     },
     {
       "file": "providers/infer.json",
@@ -1912,6 +1932,10 @@
     {
       "file": "providers/interfaze.json",
       "sha256": "14d277680210e818b5668d52d050cdf7236a0ccb78e8415adc591f58073d68b8"
+    },
+    {
+      "file": "providers/intron.json",
+      "sha256": "f72a15f142367d031dd23e7c504245e521b7595e62aff1183391b26e0c127c29"
     },
     {
       "file": "providers/inworld.json",
@@ -1984,6 +2008,10 @@
     {
       "file": "providers/keyplex.json",
       "sha256": "983d1342f26888301f4ed213e5b3f9a5b942d126a6ef56285c665e9f5b3d92c1"
+    },
+    {
+      "file": "providers/khayaai.json",
+      "sha256": "3cc2576fea18a794972e47a06a69d3e6ca549f057cc671f68a1ec2c98bf6f1e1"
     },
     {
       "file": "providers/kilo.json",
@@ -2254,6 +2282,10 @@
       "sha256": "c8cd68a77590c6f7eeb700b38ac36d14061855fb21d8e5bcb860cb053c60e25e"
     },
     {
+      "file": "providers/mayaresearch.json",
+      "sha256": "702ba97693de08267857e7aba4c5a1a9e67ce18079770da5d0119d4e1490e617"
+    },
+    {
       "file": "providers/megallm.json",
       "sha256": "8deed780db60e36a62a11a8aaaa44210a1de3436ef61c4d7435d4e26f44af711"
     },
@@ -2292,6 +2324,10 @@
     {
       "file": "providers/miapi.json",
       "sha256": "5f05925ed55fe02af5fc71e8103ea52cfc2b40eb5058e6d528752fe8422c6281"
+    },
+    {
+      "file": "providers/mihuai.json",
+      "sha256": "59be958eb3fa474f982d64610d1e0ecc95057491efc59926f913cdd97fe89737"
     },
     {
       "file": "providers/mimicxai.json",
@@ -2866,6 +2902,10 @@
       "sha256": "5c9da8ec92d4c0a8b5eeafb4d64344898397607f2fce50619e7a3efb0df008e2"
     },
     {
+      "file": "providers/readspeaker.json",
+      "sha256": "f002aae4fd8380a89a8f1c5de0ff027f9bb90311fcf8096984338b49999fe36a"
+    },
+    {
       "file": "providers/rebytemodels.json",
       "sha256": "d51f6d2433975f7196d6ed3e79d7eefbeb53c18beb2b382eee2edd830aef59b7"
     },
@@ -3212,6 +3252,10 @@
     {
       "file": "providers/speechmatics.json",
       "sha256": "621684a505e517306f0c47afaaa3568fedb88bec220d8ce98db3aa7af512f09e"
+    },
+    {
+      "file": "providers/speko.json",
+      "sha256": "16b86121223c4e96ff6e321bb6ef93b697f0ae30871796c9496bcef7fca8c8ff"
     },
     {
       "file": "providers/sproutsdata.json",
