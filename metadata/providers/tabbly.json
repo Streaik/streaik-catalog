@@ -1,0 +1,17 @@
+{
+  "name": "Tabbly",
+  "description": "Voice AI platform and text-to-speech API for multilingual, real-time conversational audio.",
+  "urls": {
+    "homepage": "https://www.tabbly.io",
+    "docs": "https://tts.tabbly.io/docs",
+    "pricing": "https://www.tabbly.io/pricing",
+    "privacyPolicy": "https://www.tabbly.io/privacy",
+    "termsOfService": "https://www.tabbly.io/terms"
+  },
+  "providerCountry": "IN",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Asia",
+    "Americas"
+  ]
+}

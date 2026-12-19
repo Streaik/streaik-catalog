@@ -1843,7 +1843,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f99f9d4be0c5d82a46fccf63649e76a160ad569f73300ce3fe3fb5fb334eda6f"
+      "sha256": "058247cbcc23add3e2afcc9f99aece73ea89650afcf1dde90a0cf11f455aa17f"
     },
     {
       "file": "providers/infer.json",
@@ -3276,6 +3276,10 @@
     {
       "file": "providers/synthetic.json",
       "sha256": "f57eff8e6bf1ac7cc10b1d317e6dcc567c37fc9543ba9097bdf9582caf9160a9"
+    },
+    {
+      "file": "providers/tabbly.json",
+      "sha256": "b88fa94e1d8dde3de40e54ee8f74603b5801812732f6becf382971804b2ff5bf"
     },
     {
       "file": "providers/tapas.json",
