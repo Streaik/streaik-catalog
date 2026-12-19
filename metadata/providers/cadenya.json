@@ -1,0 +1,17 @@
+{
+  "name": "Cadenya",
+  "description": "Cadenya is the agent runtime that layers tools, agents, and objectives so you can test safely and improve quickly.",
+  "urls": {
+    "homepage": "https://cadenya.com",
+    "docs": "https://cadenya.com/docs",
+    "console": "https://app.cadenya.com",
+    "pricing": "https://cadenya.com/pricing",
+    "privacyPolicy": "https://cadenya.com/legal/privacy",
+    "termsOfService": "https://cadenya.com/legal/subscription"
+  },
+  "providerCountry": "US",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}
