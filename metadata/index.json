@@ -166,6 +166,10 @@
       "sha256": "46f7ebfcd7e48bf7532cad835af2be1d0a56ba7ebe38fc294fa4b8bef34dd963"
     },
     {
+      "file": "forms/zeligate/speech.json",
+      "sha256": "171cc492b81e6c45d6ddcdff3bcb25897b5e8772234762cd8a23e02767159bce"
+    },
+    {
       "file": "forms/zerog/language.json",
       "sha256": "0bfbaa25c05179b940018c8156fb4b51adc4f68aaacb57af1e8b59edc0a398f7"
     },
@@ -247,7 +251,7 @@
     },
     {
       "file": "models/providers/evomlabs.json",
-      "sha256": "4445db4287b0b43856b918ff725de2df3562253cb979d22a5abf89f22bdfa41d"
+      "sha256": "e3e375ed63143812d8a4bb1b4ba44a17344ce6d6115477047013aab117385ca5"
     },
     {
       "file": "models/providers/exa.json",

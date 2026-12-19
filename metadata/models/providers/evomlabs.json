@@ -7,8 +7,7 @@
       "owned_by": "EvomLabs",
       "name": "Loli 2.0",
       "type": "transcription",
-      "description": "Speech-to-text model for batch and realtime transcription.",
-      "tags": ["realtime"]
+      "description": "Speech-to-text model for batch and progressive file transcription."
     },
     {
       "id": "evomlabs/loly-3.5",
