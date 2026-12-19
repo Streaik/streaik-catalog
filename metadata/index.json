@@ -1847,7 +1847,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0fa5f953d48695af161583124c869b95534cad36bb7061a7cc14eb9f7d61dbe2"
+      "sha256": "567e7cd0c34dfbf4135fe9f557dd7219f7af9a93ad142bdbc9d42f12b2ec6f33"
     },
     {
       "file": "providers/infer.json",
@@ -3660,6 +3660,10 @@
     {
       "file": "providers/zebracat.json",
       "sha256": "bf57b648602bc1dab3a375b1f000e02fd18f5f068315b50a8f36000bb1108d8a"
+    },
+    {
+      "file": "providers/zeligate.json",
+      "sha256": "47132faf1639cd2673dec545c868990c15ae928a55347f5f84e380b9c5a1146a"
     },
     {
       "file": "providers/zenlayer.json",
