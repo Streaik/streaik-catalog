@@ -1,0 +1,13 @@
+{
+  "name": "ShunyaLabs",
+  "description": "Multilingual speech recognition, text-to-speech, and voice-agent APIs with cloud and self-hosted deployment options.",
+  "urls": {
+    "homepage": "https://www.shunyalabs.ai",
+    "docs": "https://www.shunyalabs.ai/docs",
+    "pricing": "https://www.shunyalabs.ai/pricing",
+    "privacyPolicy": "https://www.shunyalabs.ai/privacy-policy",
+    "termsOfService": "https://www.shunyalabs.ai/terms-conditions"
+  },
+  "providerCountry": "IN",
+  "category": "media_voice"
+}

@@ -2966,5 +2966,9 @@
   {
     "id": "hamsa",
     "file": "hamsa.json"
+  },
+  {
+    "id": "shunyalabs",
+    "file": "shunyalabs.json"
   }
 ]
