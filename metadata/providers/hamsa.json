@@ -1,0 +1,17 @@
+{
+  "name": "Hamsa",
+  "description": "Arabic-first voice AI APIs for speech-to-text, text-to-speech, and voice agents.",
+  "urls": {
+    "homepage": "https://tryhamsa.com",
+    "docs": "https://docs.tryhamsa.com",
+    "console": "https://agents.tryhamsa.com",
+    "pricing": "https://tryhamsa.com/pricing"
+  },
+  "providerCountry": "AE",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Asia",
+    "Europe"
+  ],
+  "apiBaseUrl": "https://api.tryhamsa.com"
+}
