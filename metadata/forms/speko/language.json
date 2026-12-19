@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Speko chat",
+  "type": "object",
+  "properties": {
+    "intent": {
+      "title": "Routing",
+      "type": "object",
+      "properties": {
+        "language": { "title": "Language", "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$" },
+        "region": { "title": "Region", "enum": ["global", "us-east4", "europe-west3", "asia-southeast1"] },
+        "optimizeFor": { "title": "Optimize", "enum": ["balanced", "accuracy", "latency", "cost"] }
+      },
+      "required": ["language"]
+    },
+    "reasoningEffort": { "title": "Effort", "enum": ["none", "minimal", "low", "medium", "high", "xhigh"] },
+    "maxToolHops": { "title": "Tool hops", "type": "integer", "minimum": 1, "maximum": 16 },
+    "constraints": { "title": "Constraints", "type": "object", "properties": {
+      "allowedProviders": { "type": "object", "properties": { "llm": { "title": "Providers", "type": "array", "items": { "type": "string" } } } }
+    } }
+  }
+}

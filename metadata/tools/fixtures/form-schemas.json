@@ -15,6 +15,9 @@
     { "context": { "provider": "openai", "type": "video" }, "schema": null }
   ],
   "validation": {
+    "forms/aderra/video.json": { "valid": { "mode": "upscale", "source_video_ref": "372" }, "invalid": { "mode": "unknown" } },
+    "forms/ditfa/language.json": { "valid": { "allow_paid": false }, "invalid": { "allow_paid": "true" } },
+    "forms/speko/language.json": { "valid": { "intent": { "language": "en-US", "optimizeFor": "latency" } }, "invalid": { "intent": { "language": "en_us" } } },
     "forms/anthropic/language.json": {
       "valid": { "anthropic-beta": ["new-beta"], "thinking": { "type": "enabled", "budget_tokens": 1024, "future": [1, null] }, "tools": [{ "type": "future-tool", "max_uses": "opaque" }] },
       "invalid": { "thinking": { "type": "enabled" } }

@@ -2,6 +2,10 @@
   "version": 1,
   "files": [
     {
+      "file": "forms/aderra/video.json",
+      "sha256": "f98edf55dbea0523e12d3930f9dc092b9cc0276bac89cf5fd044a12a84d37759"
+    },
+    {
       "file": "forms/anthropic/language.json",
       "sha256": "6cd6c9eed7a72a5d2b17df2acc481d1a14af6bd9bbdc7b2065dce6af2ce2bebe"
     },
@@ -32,6 +36,10 @@
     {
       "file": "forms/deepgram/transcription/tag/realtime.json",
       "sha256": "caa5ad1422f586230c1254755d36688a5434b67f9f6ee4ff82478ad23f66fefa"
+    },
+    {
+      "file": "forms/ditfa/language.json",
+      "sha256": "6acd011c97d3d6b3b42a9fc07beba686c6490b04e7b073112ab8d058041b1479"
     },
     {
       "file": "forms/elevenlabs/speech.json",
@@ -148,6 +156,10 @@
     {
       "file": "forms/spacexsi/audio.json",
       "sha256": "2867240d8e48555cbff3b641d60e29cea9f53110a2b5ab01188dd03f076d090d"
+    },
+    {
+      "file": "forms/speko/language.json",
+      "sha256": "a1daeb1a94a5880ab322d69ee2012c294e94fcb05638ff5a17a03e356108003e"
     },
     {
       "file": "forms/together/language.json",
