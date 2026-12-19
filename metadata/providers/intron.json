@@ -1,0 +1,13 @@
+{
+  "name": "Intron",
+  "description": "Intron provides speech-to-text and text-to-speech APIs optimized for African languages, accents, and code-switching.",
+  "urls": {
+    "homepage": "https://www.intron.io/",
+    "docs": "https://docs.voice.intron.io/docs/index/introduction",
+    "console": "https://voice.intron.io/",
+    "privacyPolicy": "https://www.intron.io/wp-content/uploads/2024/05/Revised-Introns-Privacy-Policy.pdf",
+    "termsOfService": "https://www.intron.io/wp-content/uploads/2023/12/Intron-Transcribe-App.pdf"
+  },
+  "providerCountry": "NG",
+  "category": "media_voice"
+}
