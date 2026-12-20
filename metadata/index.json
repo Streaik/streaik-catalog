@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "a4064cdb6b93040cb3c45fcfeb7a19c6d02d7762716a198f5c30abee259d5252"
+      "sha256": "35a8213f611a8dfb73d0b586860a1eb89dd6cfcf5b90e85ac057bc579ff46cbd"
     },
     {
       "file": "forms/aderra/image.json",
@@ -174,6 +174,10 @@
       "sha256": "9c3bbd722607ff41952fba2ace7cc13f3ffbf87106a6f1cc9066f799e14a5c95"
     },
     {
+      "file": "forms/openai/transcription/model/gpt-live-transcribe.json",
+      "sha256": "1077bb3533450858136cc3fabf593a1b8aaec42944deec02addea76ec69ef6c4"
+    },
+    {
       "file": "forms/openai/transcription/model/whisper-1.json",
       "sha256": "d0c6216590810c7c09db35277d11849ba527987e86354fc943060d0a32d49c02"
     },
@@ -212,6 +216,10 @@
     {
       "file": "forms/spacexsi/audio.json",
       "sha256": "2867240d8e48555cbff3b641d60e29cea9f53110a2b5ab01188dd03f076d090d"
+    },
+    {
+      "file": "forms/speechmatics/transcription/model/melia-1.json",
+      "sha256": "6c7cc49ce7cf6e15a3a22637c260679b19000ff6372f4592c4b0f8dda815dce4"
     },
     {
       "file": "forms/speechmatics/transcription/tag/realtime.json",

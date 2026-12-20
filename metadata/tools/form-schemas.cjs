@@ -31,10 +31,10 @@ function registeredForms(registrations, files, readSchema) {
       new Set(routes).size === routes.length, `Invalid routes for ${id}`);
     assert.ok(scope !== 'route' || routes.length === 1 && routeKey(routes[0]) === selector, `Route selector does not match ${id}`);
     for (const list of [models, modelPrefixes]) {
-      assert.ok(list === undefined || scope === undefined && Array.isArray(list) && list.length && list.every(model =>
+      assert.ok(list === undefined || (scope === undefined || scope === 'model') && Array.isArray(list) && list.length && list.every(model =>
         typeof model === 'string' && model.startsWith(`${provider}/`) && portablePath(list === modelPrefixes ? `${model}0` : model)), `Invalid model scope for ${id}`);
     }
-    return { id, provider, type, routes, models: scope === 'model' ? [`${provider}/${selector}`] : models, modelPrefixes,
+    return { id, provider, type, routes, models: scope === 'model' ? [`${provider}/${selector}`, ...(models ?? [])] : models, modelPrefixes,
       tag: scope === 'tag' ? selector : undefined, priority: scope === 'model' || models || modelPrefixes ? 3 : scope === 'tag' ? 2 : scope === 'route' ? 1 : 0,
       ...(readSchema && { schema: readSchema(id) }) };
   });

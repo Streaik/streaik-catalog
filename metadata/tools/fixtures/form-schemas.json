@@ -214,6 +214,1252 @@
         "route": "websocket"
       },
       "schema": "forms/deepgram/speech/route/websocket.json"
+    },
+    {
+      "context": {
+        "provider": "aderra",
+        "type": "image",
+        "route": "/api/images",
+        "model": "aderra/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/aderra/image.json"
+    },
+    {
+      "context": {
+        "provider": "aderra",
+        "type": "image",
+        "route": "/v1/images/generations",
+        "model": "aderra/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/aderra/image.json"
+    },
+    {
+      "context": {
+        "provider": "aderra",
+        "type": "image",
+        "route": "/v1/images/edits",
+        "model": "aderra/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/aderra/image.json"
+    },
+    {
+      "context": {
+        "provider": "aderra",
+        "type": "video",
+        "route": "/api/videos",
+        "model": "aderra/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/aderra/video.json"
+    },
+    {
+      "context": {
+        "provider": "anthropic",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "anthropic/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/anthropic/language.json"
+    },
+    {
+      "context": {
+        "provider": "anthropic",
+        "type": "language",
+        "route": "/v1/messages",
+        "model": "anthropic/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/anthropic/language.json"
+    },
+    {
+      "context": {
+        "provider": "breadtts",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "breadtts/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/breadtts/speech.json"
+    },
+    {
+      "context": {
+        "provider": "breadtts",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "breadtts/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/breadtts/speech.json"
+    },
+    {
+      "context": {
+        "provider": "breadtts",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "breadtts/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/breadtts/speech.json"
+    },
+    {
+      "context": {
+        "provider": "breadtts",
+        "type": "speech",
+        "route": "websocket",
+        "model": "breadtts/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/breadtts/speech.json"
+    },
+    {
+      "context": {
+        "provider": "breadtts",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "breadtts/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/breadtts/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "breadtts",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "breadtts/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/breadtts/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "breadtts",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "breadtts/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/breadtts/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "breadtts",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "breadtts/form-fixture",
+        "tags": [
+          "realtime"
+        ]
+      },
+      "schema": "forms/breadtts/transcription/tag/realtime.json"
+    },
+    {
+      "context": {
+        "provider": "cartesia",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "cartesia/transcription/realtime/manual/ink-whisper",
+        "tags": []
+      },
+      "schema": "forms/cartesia/transcription/model/transcription/realtime/manual/ink-whisper.json"
+    },
+    {
+      "context": {
+        "provider": "cerebras",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "cerebras/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/cerebras/language.json"
+    },
+    {
+      "context": {
+        "provider": "cerebras",
+        "type": "language",
+        "route": "/v1/chat/completions",
+        "model": "cerebras/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/cerebras/language.json"
+    },
+    {
+      "context": {
+        "provider": "deepgram",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "deepgram/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/deepgram/speech.json"
+    },
+    {
+      "context": {
+        "provider": "deepgram",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "deepgram/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/deepgram/speech.json"
+    },
+    {
+      "context": {
+        "provider": "deepgram",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "deepgram/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/deepgram/speech.json"
+    },
+    {
+      "context": {
+        "provider": "deepgram",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "deepgram/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/deepgram/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "deepgram",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "deepgram/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/deepgram/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "ditfa",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "ditfa/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/ditfa/language.json"
+    },
+    {
+      "context": {
+        "provider": "ditfa",
+        "type": "language",
+        "route": "/v1/chat/completions",
+        "model": "ditfa/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/ditfa/language.json"
+    },
+    {
+      "context": {
+        "provider": "ditfa",
+        "type": "language",
+        "route": "/v1/messages",
+        "model": "ditfa/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/ditfa/language.json"
+    },
+    {
+      "context": {
+        "provider": "ditfa",
+        "type": "language",
+        "route": "/v1/responses",
+        "model": "ditfa/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/ditfa/language.json"
+    },
+    {
+      "context": {
+        "provider": "elevenlabs",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "elevenlabs/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/elevenlabs/speech.json"
+    },
+    {
+      "context": {
+        "provider": "elevenlabs",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "elevenlabs/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/elevenlabs/speech.json"
+    },
+    {
+      "context": {
+        "provider": "elevenlabs",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "elevenlabs/form-fixture",
+        "tags": [
+          "realtime"
+        ]
+      },
+      "schema": "forms/elevenlabs/transcription/tag/realtime.json"
+    },
+    {
+      "context": {
+        "provider": "evomlabs",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "evomlabs/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/evomlabs/speech.json"
+    },
+    {
+      "context": {
+        "provider": "evomlabs",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "evomlabs/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/evomlabs/speech.json"
+    },
+    {
+      "context": {
+        "provider": "evomlabs",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "evomlabs/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/evomlabs/speech.json"
+    },
+    {
+      "context": {
+        "provider": "fishaudio",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "fishaudio/transcribe-stream-2",
+        "tags": []
+      },
+      "schema": "forms/fishaudio/transcription/model/transcribe-stream-2.json"
+    },
+    {
+      "context": {
+        "provider": "gladia",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "gladia/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/gladia/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "gladia",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "gladia/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/gladia/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "gladia",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "gladia/form-fixture",
+        "tags": [
+          "realtime"
+        ]
+      },
+      "schema": "forms/gladia/transcription/tag/realtime.json"
+    },
+    {
+      "context": {
+        "provider": "google",
+        "type": "audio",
+        "route": "google",
+        "model": "google/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/google/audio.json"
+    },
+    {
+      "context": {
+        "provider": "google",
+        "type": "audio",
+        "route": "google-interactions",
+        "model": "google/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/google/audio.json"
+    },
+    {
+      "context": {
+        "provider": "google",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "google/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/google/language.json"
+    },
+    {
+      "context": {
+        "provider": "google",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "google/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/google/speech.json"
+    },
+    {
+      "context": {
+        "provider": "google",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "google/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/google/speech.json"
+    },
+    {
+      "context": {
+        "provider": "google",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "google/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/google/speech.json"
+    },
+    {
+      "context": {
+        "provider": "google",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "google/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/google/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "imagerouter",
+        "type": "image",
+        "route": "/api/images",
+        "model": "imagerouter/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/imagerouter/image.json"
+    },
+    {
+      "context": {
+        "provider": "imagerouter",
+        "type": "image",
+        "route": "/v1/images/generations",
+        "model": "imagerouter/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/imagerouter/image.json"
+    },
+    {
+      "context": {
+        "provider": "imagerouter",
+        "type": "image",
+        "route": "/v1/images/edits",
+        "model": "imagerouter/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/imagerouter/image.json"
+    },
+    {
+      "context": {
+        "provider": "khayaai",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "khayaai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/khayaai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "khayaai",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "khayaai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/khayaai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "khayaai",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "khayaai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/khayaai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "khayaai",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "khayaai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/khayaai/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "khayaai",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "khayaai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/khayaai/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "khayaai",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "khayaai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/khayaai/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "mayaresearch",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "mayaresearch/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/mayaresearch/speech.json"
+    },
+    {
+      "context": {
+        "provider": "mayaresearch",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "mayaresearch/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/mayaresearch/speech.json"
+    },
+    {
+      "context": {
+        "provider": "mayaresearch",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "mayaresearch/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/mayaresearch/speech.json"
+    },
+    {
+      "context": {
+        "provider": "navana",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "navana/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/navana/speech.json"
+    },
+    {
+      "context": {
+        "provider": "navana",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "navana/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/navana/speech.json"
+    },
+    {
+      "context": {
+        "provider": "navana",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "navana/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/navana/speech.json"
+    },
+    {
+      "context": {
+        "provider": "navana",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "navana/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/navana/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "navana",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "navana/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/navana/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "navana",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "navana/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/navana/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "image",
+        "route": "/api/images",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/image.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "image",
+        "route": "/v1/images/generations",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/image.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "image",
+        "route": "/v1/images/edits",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/image.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "image",
+        "route": "/api/images",
+        "model": "openai/dall-e-3",
+        "tags": []
+      },
+      "schema": "forms/openai/image/model/dall-e-3.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "image",
+        "route": "/v1/images/generations",
+        "model": "openai/dall-e-3",
+        "tags": []
+      },
+      "schema": "forms/openai/image/model/dall-e-3.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "image",
+        "route": "/v1/images/edits",
+        "model": "openai/dall-e-3",
+        "tags": []
+      },
+      "schema": "forms/openai/image/model/dall-e-3.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/language.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "language",
+        "route": "/v1/responses",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/language.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "openai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openai/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "openai/gpt-4o-transcribe-diarize",
+        "tags": []
+      },
+      "schema": "forms/openai/transcription/model/gpt-4o-transcribe-diarize.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "openai/gpt-4o-transcribe-diarize",
+        "tags": []
+      },
+      "schema": "forms/openai/transcription/model/gpt-4o-transcribe-diarize.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "openai/gpt-4o-transcribe-diarize",
+        "tags": []
+      },
+      "schema": "forms/openai/transcription/model/gpt-4o-transcribe-diarize.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "openai/gpt-live-transcribe",
+        "tags": []
+      },
+      "schema": "forms/openai/transcription/model/gpt-live-transcribe.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "openai/whisper-1",
+        "tags": []
+      },
+      "schema": "forms/openai/transcription/model/whisper-1.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "openai/whisper-1",
+        "tags": []
+      },
+      "schema": "forms/openai/transcription/model/whisper-1.json"
+    },
+    {
+      "context": {
+        "provider": "openai",
+        "type": "transcription",
+        "route": "webrtc",
+        "model": "openai/form-fixture",
+        "tags": [
+          "realtime"
+        ]
+      },
+      "schema": "forms/openai/transcription/tag/realtime.json"
+    },
+    {
+      "context": {
+        "provider": "openrouter",
+        "type": "image",
+        "route": "/api/images",
+        "model": "openrouter/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openrouter/image.json"
+    },
+    {
+      "context": {
+        "provider": "openrouter",
+        "type": "image",
+        "route": "/v1/images/generations",
+        "model": "openrouter/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openrouter/image.json"
+    },
+    {
+      "context": {
+        "provider": "openrouter",
+        "type": "image",
+        "route": "/v1/images/edits",
+        "model": "openrouter/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openrouter/image.json"
+    },
+    {
+      "context": {
+        "provider": "palabraai",
+        "type": "speech",
+        "route": "websocket",
+        "model": "palabraai/tts",
+        "tags": []
+      },
+      "schema": "forms/palabraai/speech/model/tts.json"
+    },
+    {
+      "context": {
+        "provider": "palabraai",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "palabraai/form-fixture",
+        "tags": [
+          "realtime"
+        ]
+      },
+      "schema": "forms/palabraai/transcription/tag/realtime.json"
+    },
+    {
+      "context": {
+        "provider": "sandai",
+        "type": "video",
+        "route": "/api/videos",
+        "model": "sandai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/sandai/video.json"
+    },
+    {
+      "context": {
+        "provider": "smallestai",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "smallestai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/smallestai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "smallestai",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "smallestai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/smallestai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "smallestai",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "smallestai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/smallestai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "smallestai",
+        "type": "speech",
+        "route": "websocket",
+        "model": "smallestai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/smallestai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "smallestai",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "smallestai/pulse",
+        "tags": []
+      },
+      "schema": "forms/smallestai/transcription/model/pulse.json"
+    },
+    {
+      "context": {
+        "provider": "soniox",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "soniox/form-fixture",
+        "tags": [
+          "realtime"
+        ]
+      },
+      "schema": "forms/soniox/transcription/tag/realtime.json"
+    },
+    {
+      "context": {
+        "provider": "spacexsi",
+        "type": "audio",
+        "route": "spacexsi",
+        "model": "spacexsi/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/spacexsi/audio.json"
+    },
+    {
+      "context": {
+        "provider": "speechmatics",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "speechmatics/melia-1",
+        "tags": []
+      },
+      "schema": "forms/speechmatics/transcription/model/melia-1.json"
+    },
+    {
+      "context": {
+        "provider": "speechmatics",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "speechmatics/form-fixture",
+        "tags": [
+          "realtime"
+        ]
+      },
+      "schema": "forms/speechmatics/transcription/tag/realtime.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/language.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "language",
+        "route": "/v1/chat/completions",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/language.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "language",
+        "route": "/v1/messages",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/language.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "language",
+        "route": "/v1/responses",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/language.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/speech.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/speech.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/speech.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "speko",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "speko/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/speko/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "together",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "together/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/together/language.json"
+    },
+    {
+      "context": {
+        "provider": "together",
+        "type": "language",
+        "route": "/v1/chat/completions",
+        "model": "together/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/together/language.json"
+    },
+    {
+      "context": {
+        "provider": "voicemaker",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "voicemaker/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/voicemaker/language.json"
+    },
+    {
+      "context": {
+        "provider": "voicemaker",
+        "type": "language",
+        "route": "/v1/chat/completions",
+        "model": "voicemaker/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/voicemaker/language.json"
+    },
+    {
+      "context": {
+        "provider": "voicemaker",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "voicemaker/translate",
+        "tags": []
+      },
+      "schema": "forms/voicemaker/language/model/translate.json"
+    },
+    {
+      "context": {
+        "provider": "voicemaker",
+        "type": "language",
+        "route": "/v1/chat/completions",
+        "model": "voicemaker/translate",
+        "tags": []
+      },
+      "schema": "forms/voicemaker/language/model/translate.json"
+    },
+    {
+      "context": {
+        "provider": "voicemaker",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "voicemaker/transcribe",
+        "tags": []
+      },
+      "schema": "forms/voicemaker/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "voicemaker",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "voicemaker/transcribe",
+        "tags": []
+      },
+      "schema": "forms/voicemaker/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "voicemaker",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "voicemaker/transcribe",
+        "tags": []
+      },
+      "schema": "forms/voicemaker/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "voicemaker",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "voicemaker/form-fixture",
+        "tags": [
+          "realtime"
+        ]
+      },
+      "schema": "forms/voicemaker/transcription/tag/realtime.json"
+    },
+    {
+      "context": {
+        "provider": "voicemaker",
+        "type": "video",
+        "route": "/api/videos",
+        "model": "voicemaker/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/voicemaker/video.json"
+    },
+    {
+      "context": {
+        "provider": "zeligate",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "zeligate/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/zeligate/speech.json"
+    },
+    {
+      "context": {
+        "provider": "zeligate",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "zeligate/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/zeligate/speech.json"
+    },
+    {
+      "context": {
+        "provider": "zeligate",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "zeligate/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/zeligate/speech.json"
+    },
+    {
+      "context": {
+        "provider": "zeligate",
+        "type": "speech",
+        "route": "websocket",
+        "model": "zeligate/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/zeligate/speech.json"
+    },
+    {
+      "context": {
+        "provider": "zerog",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "zerog/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/zerog/language.json"
+    },
+    {
+      "context": {
+        "provider": "zerog",
+        "type": "language",
+        "route": "/v1/chat/completions",
+        "model": "zerog/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/zerog/language.json"
     }
   ],
   "validation": {
@@ -959,6 +2205,36 @@
       },
       "invalid": {
         "sample_rate": 18000
+      }
+    },
+    "forms/openai/transcription/model/gpt-live-transcribe.json": {
+      "valid": {
+        "audio": {
+          "input": {
+            "transcription": {
+              "languages": [
+                "nl"
+              ]
+            }
+          }
+        }
+      },
+      "invalid": {
+        "audio": {
+          "input": {
+            "transcription": {
+              "languages": "nl"
+            }
+          }
+        }
+      }
+    },
+    "forms/speechmatics/transcription/model/melia-1.json": {
+      "valid": {
+        "region": "eu"
+      },
+      "invalid": {
+        "region": "unknown"
       }
     }
   },

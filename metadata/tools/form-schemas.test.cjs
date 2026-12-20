@@ -48,6 +48,8 @@ test('the schema selection fixtures resolve against the published manifest', () 
   for (const { context, schema } of fixtures.selection) {
     assert.equal(resolveRegisteredForm(forms, context)?.id ?? null, schema, JSON.stringify(context));
   }
+  for (const form of forms) for (const route of form.routes)
+    assert.ok(fixtures.selection.some(({ context, schema }) => schema === form.id && context.route === route), `${form.id} is missing a selection fixture for ${route}`);
 });
 
 test('client output checks report the selected schema and failing field', () => {
@@ -64,7 +66,7 @@ test('client output checks apply the active model and realtime schemas', () => {
 
   const live = { provider: 'openai', type: 'transcription', model: 'openai/gpt-live-transcribe', tags: ['realtime'], route: 'websocket' };
   const output = languages => ({ audio: { input: { transcription: { languages } } } });
-  assert.equal(assertFormOutput(live, output(['nl'])), 'forms/openai/transcription/tag/realtime.json');
+  assert.equal(assertFormOutput(live, output(['nl'])), 'forms/openai/transcription/model/gpt-live-transcribe.json');
   assert.throws(() => assertFormOutput(live, output('nl')), /\/audio\/input\/transcription\/languages must be array/);
 });
 

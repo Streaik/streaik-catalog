@@ -1,0 +1,6 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Speechmatics multilingual transcription settings",
+  "type": "object",
+  "properties": { "region": { "title": "Region", "enum": ["global", "eu", "us", "au"] } }
+}
