@@ -1,48 +1,29 @@
 # Provider form schemas
 
-The catalog is the source of truth for the **editable subset** of provider-native options, not the complete provider API. Catalog schemas describe a form projection: the provider fields the client owns, using the same JSON names and values the existing adapter writes, not an entire request, protocol envelope, or preferences file. Application settings, media files, credentials, and transport behavior are outside the schema. Client adapters still own request construction and the gateway remains a pass-through.
+Every provider-specific editor requires a registered schema. The catalog describes the editable subset of a provider's native configuration, not the complete API, app preferences, request envelope, UI layout or workflow. Clients render standard JSON Schema fields by default. A client may explicitly override presentation for a registered form, for example to retain a skill picker or a native tool editor. An override cannot create a form where the catalog does not resolve one.
 
-## Lookup
+## Registration and selection
 
-Use the provider's catalog ID and the active form's type (`language`, `image`, `video`, `speech`, `transcription`, or `audio` for duplex voice). Use the **form surface**, not necessarily the model's raw type: a real-time-only `audio` model can have a `speech` form on the speech page. These files do not grant a model or route any capabilities.
+Register each form in [the form registrations](../metadata/form-registrations.json). The key is its stable manifest path and the value lists the exact logical endpoints or protocol keys that can use the form. Use the actual operation route, not a deployment URL or a route inferred from a model tag. For instance, `/api/transcriptions` is a batch request, `websocket` is a realtime request, and the OpenAI `live` and `realtime` duplex protocols are distinct. The form surface can differ from the model's catalog type: a realtime speech form is still a `speech` form.
 
-Lookup proceeds in this order. A match selects **one** self-contained schema; do not merge schemas or layers.
+After checking provider, surface, and route, selection uses the following order. A match selects one self-contained schema; schemas are not merged.
 
-| Priority | Manifest path | Match |
+| Priority | Registration path | Selector |
 | --- | --- | --- |
-| 1 | `forms/<provider>/<type>/model/<model suffix>.json` | Exact provider-qualified model ID; strip the matching provider prefix once. |
-| 2 | `forms/<provider>/<type>/tag/<tag>.json` | An existing model tag, for example `realtime`. Two distinct matching tags are a configuration error, not a tie broken by array order. |
-| 3 | `forms/<provider>/<type>/route/<route key>.json` | Existing active client route, e.g. `/v1/images/edits` becomes `v1/images/edits`; a protocol key such as `websocket` needs no transformation. |
-| 4 | `forms/<provider>/<type>.json` | Base schema. |
+| 1 | `forms/<provider>/<surface>/model/<suffix>.json` | Exact qualified model ID. A base-path registration can also supply `models` and/or `modelPrefixes` alongside `routes` for a model family. |
+| 2 | `forms/<provider>/<surface>/tag/<tag>.json` | Exact catalog tag for the active model. |
+| 3 | `forms/<provider>/<surface>/route/<route key>.json` | A route-specific override; the registered route must agree with the path. |
+| 4 | `forms/<provider>/<surface>.json` | An explicitly registered default on those routes only. |
 
-Selectors match exactly. Route keys and model suffixes may have multiple slash-delimited segments consisting of letters, digits, periods, underscores and hyphens; unsafe/nonportable segments, URLs, and query strings are not selectors. Look up paths in the manifest, not the filesystem or network based on user input. A surface that exists only in real time can have a tag schema and no base. In contract tests, a missing or ambiguous match fails the covered case. Resolve per active model, not by unioning the schemas for all candidates in an agent or a global preferences tab.
+A missing match means no provider editor. Ambiguous registrations, unresolved schema references, and unregistered schema files fail catalog checks. Do not select by capability guesses, filename probing, route URL prefixes, or array order. Bulk editing should use the same schema for every edited target; model-specific settings stay with the applicable model. Forms do not grant capabilities or negotiate transports.
 
-Pass tags for the active operation. For example, a dual-mode transcription model may carry `realtime`, but pass that tag to the selector only when editing its real-time form. The file form must still resolve to the file schema. Only create an exact model override if it applies to all uses of that model on the selected form surface.
+## Authoring
 
-For example, Google transcription uses its [base schema](../metadata/forms/google/transcription.json) for file settings and the [real-time schema](../metadata/forms/google/transcription/tag/realtime.json) for models tagged `realtime`. No new provider/model metadata field or tag is needed. An exact override also works when the upstream model list is fetched dynamically and there is no static model entry to edit.
+- Use Draft 7, short titles, native property names and values, and local references under `definitions`. Use standard schema keywords only; don't add UI extensions.
+- Leave unknown properties open. Patch the original configuration when the user explicitly edits a value. Do not project the entire draft into the schema, auto-fill its defaults, coerce provider values, or delete unknown siblings and inactive fields.
+- Keep normalization of shared request primitives and protocol work such as multipart encoding, session and header negotiation, tool policies, and replay in the existing adapters. Keep credentials, attachments, device controls, and app workflow outside the provider schema. The gateway must neither load form applicability nor validate native requests against form schemas.
+- A new generic field for an already-supported route should require a catalog change and the normal directory sync, not a gateway release. Adding a new native transport is a separate adapter change.
 
-## Coverage inventory
+## Publication and tests
 
-| Form surface | Web | Windows | Catalog scope |
-| --- | --- | --- | --- |
-| Language | OpenAI, Anthropic, Google, Cerebras, Together | OpenAI, Anthropic | Provider tabs in chat and agents. OpenAI covers Responses and the managed session fields; Anthropic covers Messages fields and header controls. GPT-OSS and Google agent model eligibility still comes from the client. |
-| Image | OpenAI, ImageRouter, OpenRouter | OpenAI | Output, generation/edit options, and the DALL·E 3 override. File pickers and route/model eligibility for input fidelity, GIF and SVG stay in the clients. |
-| Video | Shared settings only | Shared settings only | No provider-specific form and no placeholder schema. |
-| Speech | OpenAI, Google, Deepgram, ElevenLabs, PalabraAI | OpenAI, Google, Deepgram, ElevenLabs | OpenAI speech and real-time-only speech; Google speaker/voice mapping; Deepgram and ElevenLabs provider fields; PalabraAI real-time voice/language. Shared speech controls on other transports don't define a provider form. |
-| File transcription | OpenAI, Deepgram, Gladia, Google | OpenAI | Includes Whisper and diarization overrides. Deepgram uses `keyterm` on Nova 3 and `keywords` on earlier models; validate the active field. |
-| Real-time transcription | OpenAI, Google, Gladia, Deepgram, AssemblyAI, ElevenLabs, Soniox, Mistral, DeepL, PalabraAI | OpenAI language; Google and Mistral transport only | Google edits language codes, vocabulary, and mode. Other schemas describe only the language field the adapter sends. DeepL and AssemblyAI Universal Streaming do not send the generic live-language field and have no form schema for it. |
-| Duplex real-time audio | OpenAI GPT Realtime and GPT Live, Google, SpaceXSI | No equivalent provider form | OpenAI uses the `live` protocol variant for GPT Live. Client model/agent pickers and gateway negotiation stay in the client. |
-
-The existing controls and adapters remain the source of active-field selection and transport-specific mappings. For example, take the active OpenAI image model's `quality`, not both quality preferences, and map OpenAI's live transcription language control to `audio.input.transcription.language` or `languages` as its adapter does. Do not feed a preferences object directly to a schema.
-
-## Authoring and adoption
-
-- Use JSON Schema Draft 7. Describe only the options the forms edit, with short `title` annotations, types, choices, and constraints. Leave additional properties open at **every level**. Use local references under `definitions` only. An unstructured JSON editor can simply declare the shape it edits; don't enumerate the provider's entire contract.
-- Validate a projection of the active form. In tests, also assert that edited keys are present and have the expected values: a schema that leaves unknown properties open cannot catch every dropped or renamed field.
-- If interactive validation is added later, report field errors in place and block invalid edits, not an unrelated save with a pre-existing legacy value. Compare issues against the baseline and the edited fields, including fields coupled by a rule; don't revalidate inactive variants as though they were active.
-- A form projection is not storage. Apply explicit leaf edits to the original draft; do not replace a branch with its projection, clear hidden fields, insert schema defaults, coerce types, or strip unknown keys, array items, or data from other providers. Untouched legacy values stay intact. An explicit disable or reset can clear the selected control's owned data, not an opaque sibling. Keep secrets, file pickers, dynamic catalogs, and workflow actions in client code.
-- Regenerate the [catalog manifest](../metadata/index.json) after changing a schema. Add positive and negative examples to the [shared fixtures](../metadata/tools/fixtures/form-schemas.json).
-
-## Client contract tests
-
-Web and Windows use the [same validator](../metadata/tools/validate-form-output.cjs) in tests only. CI checks out the catalog's default branch; local tests read your sibling checkout (update it when you want the latest, or point `STREAIK_CATALOG_DIR` at another checkout). There are no pinned copies, provider calls, or changes to runtime validation or gateway pass-through. See the client READMEs for commands and coverage.
+Regenerate the [catalog manifest](../metadata/index.json) after catalog edits. The existing Web and Windows provider-directory sync scripts include the same registrations and schemas in their existing snapshots; there is no separate runtime download. Add selection cases and positive/negative output examples to [the shared fixtures](../metadata/tools/fixtures/form-schemas.json). The client tests run the selection cases against the bundled directory and use [the shared validator](../metadata/tools/validate-form-output.cjs) to check edited projections. Tests should also check exact values at the request boundary so a missing field cannot appear to pass solely because schemas are open.

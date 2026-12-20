@@ -1,7 +1,6 @@
 const assert = require('node:assert/strict');
 
 const draft7 = 'http://json-schema.org/draft-07/schema#';
-const providerId = /^[a-z][a-z0-9_-]*$/;
 const formType = /^[a-z][a-z0-9-]*$/;
 const safeSegment = /^(?!con(?:\.|$)|prn(?:\.|$)|aux(?:\.|$)|nul(?:\.|$)|(?:com|lpt)[1-9](?:\.|$))[a-z0-9](?:[a-z0-9._-]*[a-z0-9_-])?$/i;
 const portablePath = value => typeof value === 'string' && value.split('/').every(part => safeSegment.test(part));
@@ -22,20 +21,34 @@ function formSchemaFiles(files, providers) {
   }
 }
 
-function resolveFormSchema(files, { provider, type, model, tags = [], route }) {
-  if (typeof provider !== 'string' || !providerId.test(provider) || typeof type !== 'string' || !formType.test(type)) return;
-  const root = `forms/${provider}/${type}`;
-  const prefix = `${provider}/`;
-  const modelKey = typeof model === 'string' && model.startsWith(prefix) && model.slice(prefix.length);
-  if (portablePath(modelKey) && files.has(`${root}/model/${modelKey}.json`)) return `${root}/model/${modelKey}.json`;
+function registeredForms(registrations, files, readSchema) {
+  assert.deepEqual(Object.keys(registrations).sort(), [...files].sort(), 'Unregistered or missing form schemas');
+  return Object.entries(registrations).map(([id, registration]) => {
+    const [, provider, type, scope, ...tail] = id.slice(0, -5).split('/');
+    const selector = tail.join('/');
+    const { routes, models, modelPrefixes } = Array.isArray(registration) ? { routes: registration } : registration;
+    assert.ok(Array.isArray(routes) && routes.length && routes.every(route => portablePath(routeKey(route))) &&
+      new Set(routes).size === routes.length, `Invalid routes for ${id}`);
+    assert.ok(scope !== 'route' || routes.length === 1 && routeKey(routes[0]) === selector, `Route selector does not match ${id}`);
+    for (const list of [models, modelPrefixes]) {
+      assert.ok(list === undefined || scope === undefined && Array.isArray(list) && list.length && list.every(model =>
+        typeof model === 'string' && model.startsWith(`${provider}/`) && portablePath(list === modelPrefixes ? `${model}0` : model)), `Invalid model scope for ${id}`);
+    }
+    return { id, provider, type, routes, models: scope === 'model' ? [`${provider}/${selector}`] : models, modelPrefixes,
+      tag: scope === 'tag' ? selector : undefined, priority: scope === 'model' || models || modelPrefixes ? 3 : scope === 'tag' ? 2 : scope === 'route' ? 1 : 0,
+      ...(readSchema && { schema: readSchema(id) }) };
+  });
+}
 
-  const matchedTags = [...new Set(tags)].filter(tag => typeof tag === 'string' && formType.test(tag) && files.has(`${root}/tag/${tag}.json`));
-  assert.ok(matchedTags.length <= 1, `Ambiguous provider form schema for ${provider}/${type}: ${matchedTags.sort().join(', ')}`);
-  if (matchedTags.length) return `${root}/tag/${matchedTags[0]}.json`;
-
-  const path = routeKey(route);
-  if (portablePath(path) && files.has(`${root}/route/${path}.json`)) return `${root}/route/${path}.json`;
-  if (files.has(`${root}.json`)) return `${root}.json`;
+function resolveRegisteredForm(forms, { provider, type, model, tags = [], route }) {
+  if (!route || (model && !model.startsWith(`${provider}/`))) return;
+  const matches = forms.filter(form => form.provider === provider && form.type === type && form.routes.includes(route) &&
+    (!form.tag || tags.includes(form.tag)) && (!form.models && !form.modelPrefixes || form.models?.includes(model) ||
+      form.modelPrefixes?.some(prefix => model?.startsWith(prefix))));
+  const priority = Math.max(...matches.map(form => form.priority));
+  const winners = matches.filter(form => form.priority === priority);
+  assert.ok(winners.length <= 1, `Ambiguous provider form for ${provider}/${type}/${route}: ${winners.map(form => form.id).join(', ')}`);
+  return winners[0];
 }
 
 function checkFormSchema(schema, file) {
@@ -61,4 +74,4 @@ function checkFormSchema(schema, file) {
   inspect(schema);
 }
 
-module.exports = { checkFormSchema, formSchemaFiles, resolveFormSchema };
+module.exports = { checkFormSchema, formSchemaFiles, registeredForms, resolveRegisteredForm };

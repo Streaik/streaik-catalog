@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Aderra music settings",
+  "type": "object",
+  "properties": {
+    "style": { "title": "Style", "type": "string" },
+    "lyrics": { "title": "Lyrics", "type": "string" },
+    "instrumental": { "title": "Instrumental", "type": "boolean" },
+    "duration": { "title": "Duration", "type": "integer", "minimum": 5, "maximum": 240 },
+    "extras": { "title": "Extras", "type": "object" }
+  }
+}

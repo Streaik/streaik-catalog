@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Speko transcription settings",
+  "type": "object",
+  "properties": {
+    "intent": { "title": "Routing", "type": "object", "properties": {
+      "language": { "title": "Language", "type": "string" },
+      "region": { "title": "Region", "enum": ["global", "us-east4", "europe-west3", "asia-southeast1"] },
+      "optimizeFor": { "title": "Optimize", "enum": ["balanced", "accuracy", "latency", "cost"] }
+    } },
+    "sttOptions": { "title": "Transcription", "type": "object", "properties": {
+      "diarization": { "title": "Speakers", "type": "boolean" },
+      "smartFormat": { "title": "Formatting", "type": "boolean" }
+    } }
+  }
+}

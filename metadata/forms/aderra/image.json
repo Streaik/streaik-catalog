@@ -1,0 +1,6 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Aderra image settings",
+  "type": "object",
+  "properties": { "maxPriceMicro": { "title": "Price cap", "type": "string", "pattern": "^[0-9]{1,18}$" } }
+}

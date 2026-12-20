@@ -2,6 +2,18 @@
   "version": 1,
   "files": [
     {
+      "file": "form-registrations.json",
+      "sha256": "a4064cdb6b93040cb3c45fcfeb7a19c6d02d7762716a198f5c30abee259d5252"
+    },
+    {
+      "file": "forms/aderra/image.json",
+      "sha256": "cfc2a8284ead1e2fa5e462b4bbab18d23c49115b48aaf6b92be5bcb527591b54"
+    },
+    {
+      "file": "forms/aderra/language.json",
+      "sha256": "200bc9b318917fb3f9db7cfdcbc15ab18c57242fb923767f3ad05ac31fef2b53"
+    },
+    {
       "file": "forms/aderra/video.json",
       "sha256": "f98edf55dbea0523e12d3930f9dc092b9cc0276bac89cf5fd044a12a84d37759"
     },
@@ -10,16 +22,24 @@
       "sha256": "6cd6c9eed7a72a5d2b17df2acc481d1a14af6bd9bbdc7b2065dce6af2ce2bebe"
     },
     {
-      "file": "forms/assemblyai/transcription/model/assemblyai-stt-3-7-realtime.json",
-      "sha256": "b67339b3deb0b651b536993dde9a2379f578a977454da36b86363bce34d437a1"
+      "file": "forms/assemblyai/transcription/model/universal-3-6-pro.json",
+      "sha256": "aff0a83224a569841b6375287249d5c115fbc7f62e9b0edcef40092fe7baf6bc"
     },
     {
       "file": "forms/breadtts/speech.json",
-      "sha256": "d44dfb72572aa588c0b2faaee26566f7eb4472cf8d606d9adf7ff509450f289e"
+      "sha256": "92f704f721dc1956f622341115e14cdc28ae94837c27890aac95a9f0853b879e"
     },
     {
       "file": "forms/breadtts/transcription.json",
       "sha256": "e464a909cc322bf19d39bb9d57aabe67695fc8ca0b3f5001ac1ac44ec0b71f84"
+    },
+    {
+      "file": "forms/breadtts/transcription/tag/realtime.json",
+      "sha256": "884c89f9fb9f62215f56b140cf3bcc83eba1fa7eb579cc65a3eb1622ab8e2cc7"
+    },
+    {
+      "file": "forms/cartesia/transcription/model/transcription/realtime/manual/ink-whisper.json",
+      "sha256": "ffbefd46958daa5e1bddeaf289c4483e6ab1c4ab2b821bd98a14bdc94699feaa"
     },
     {
       "file": "forms/cerebras/language.json",
@@ -28,6 +48,10 @@
     {
       "file": "forms/deepgram/speech.json",
       "sha256": "a6320b84ed38c6bc72b7899409378b8235fb29aaa29172a12645613d58204adb"
+    },
+    {
+      "file": "forms/deepgram/speech/route/websocket.json",
+      "sha256": "2c45c77f53c1f0b46b7777e37467a34cad3b00663466bb100caabfd9c3ccda48"
     },
     {
       "file": "forms/deepgram/transcription.json",
@@ -43,7 +67,7 @@
     },
     {
       "file": "forms/elevenlabs/speech.json",
-      "sha256": "888b54773777f34719d1e13347c08c0846c0e5e21793a0f8256a02bc3cd43ef7"
+      "sha256": "c76a9787583a57ea871f5edc513bf9eb56176c420a38a9668377016278821d69"
     },
     {
       "file": "forms/elevenlabs/transcription/tag/realtime.json",
@@ -52,6 +76,10 @@
     {
       "file": "forms/evomlabs/speech.json",
       "sha256": "5f1e490d3db6fc333d63aa5a811666b096490237001a56c977612af6a4757ed3"
+    },
+    {
+      "file": "forms/fishaudio/transcription/model/transcribe-stream-2.json",
+      "sha256": "6e280faf4e2bdaae0e2e03c649c499c5ae7fe10e68551f393caf12c0a86677bc"
     },
     {
       "file": "forms/gladia/transcription.json",
@@ -86,8 +114,28 @@
       "sha256": "9700137d86e5ea1b2e8f28e2580c058ef7f5057b41a5e893cbc171398511fcfd"
     },
     {
+      "file": "forms/khayaai/speech.json",
+      "sha256": "654335b5c960f2569a9528f977ed5e673f6a7a040478dd4b376e95a713814730"
+    },
+    {
+      "file": "forms/khayaai/transcription.json",
+      "sha256": "16d728158bbbea09abb14f819e812fa5b6b899352cc57bca6b520177de64dfd0"
+    },
+    {
+      "file": "forms/mayaresearch/speech.json",
+      "sha256": "1e5e77544828e5ccdc5d2938a920cc4f0bd6cf5b6cc0ad6c48d025e0dfe64f4b"
+    },
+    {
       "file": "forms/mistral/transcription/tag/realtime.json",
       "sha256": "98a1841eb0e889757c4345674ea687f00c1d64706030c7209788f562d42f2259"
+    },
+    {
+      "file": "forms/navana/speech.json",
+      "sha256": "d74b2f4e224925c97a32d92bd720ebbbaebeba94327d5ead94fab2cccbdc939c"
+    },
+    {
+      "file": "forms/navana/transcription.json",
+      "sha256": "afdfa8d210334b8cfc7cbddf5d38ddc516c54310d8c03846faf1c34774e1a305"
     },
     {
       "file": "forms/openai/audio.json",
@@ -150,6 +198,14 @@
       "sha256": "9421922b7455ad73730f6b8f725eed9fb1706523b922261a15df9a4ff3ead1ad"
     },
     {
+      "file": "forms/smallestai/speech.json",
+      "sha256": "8c7f7cbec58b7285c2208a533ad76ab329a4abfecac79fc4baa58cb2e78b6439"
+    },
+    {
+      "file": "forms/smallestai/transcription/model/pulse.json",
+      "sha256": "fa4f806db9109975a013d44cd73c5f04ef80ec466dfad94a9ed54bef962c69c5"
+    },
+    {
       "file": "forms/soniox/transcription/tag/realtime.json",
       "sha256": "8980b21fa0fa599ef990c0698f462998e514ce7964c1709fead34968d1a8f11e"
     },
@@ -158,8 +214,20 @@
       "sha256": "2867240d8e48555cbff3b641d60e29cea9f53110a2b5ab01188dd03f076d090d"
     },
     {
+      "file": "forms/speechmatics/transcription/tag/realtime.json",
+      "sha256": "6063260423a57c738242a3fbfdb5aa911e5c0460dc28f9e2e4367e88e3c53f39"
+    },
+    {
       "file": "forms/speko/language.json",
       "sha256": "a1daeb1a94a5880ab322d69ee2012c294e94fcb05638ff5a17a03e356108003e"
+    },
+    {
+      "file": "forms/speko/speech.json",
+      "sha256": "6783f430f74e5f61a6dd39239957f5f583b842384a4ee4ea04e86e4fbb90b594"
+    },
+    {
+      "file": "forms/speko/transcription.json",
+      "sha256": "32e26f71eef21f602a0f0d5c30ec67a55380ab918d1b2a3a1b983de0733b5667"
     },
     {
       "file": "forms/together/language.json",
@@ -172,6 +240,14 @@
     {
       "file": "forms/voicemaker/language/model/translate.json",
       "sha256": "01f3c975e41f9be12219736fd3505bc43bdd1647147983804a5818732a7cc3d0"
+    },
+    {
+      "file": "forms/voicemaker/transcription.json",
+      "sha256": "308c640429273881f6fc002f0fe9696dc68a5585340343cc3f23a7fb9ebdb146"
+    },
+    {
+      "file": "forms/voicemaker/transcription/tag/realtime.json",
+      "sha256": "64a370610b4d79e337928fe110e27dcc35a7325867c633088a4a105696edfe33"
     },
     {
       "file": "forms/voicemaker/video.json",

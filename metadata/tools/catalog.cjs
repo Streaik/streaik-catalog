@@ -3,7 +3,7 @@ const { createHash } = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const { validateProviderEndpoints } = require('./provider-endpoints.cjs');
-const { checkFormSchema, formSchemaFiles } = require('./form-schemas.cjs');
+const { checkFormSchema, formSchemaFiles, registeredForms } = require('./form-schemas.cjs');
 
 const root = path.resolve(__dirname, '..');
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8').replace(/\r\n/g, '\n');
@@ -33,7 +33,17 @@ const display = files('providers').sort();
 assert.deepEqual(display, [...references].sort(), 'Unindexed or missing provider files');
 const forms = files('forms');
 formSchemaFiles(forms, ids);
-const names = ['provider.schema.json', ...display, ...files('models'), ...files('pricing'), ...forms].sort();
+const registrations = 'form-registrations.json';
+const entries = registeredForms(JSON.parse(read(registrations)), forms);
+// Selectors at the same priority must be disjoint for any eligible operation.
+for (const [index, a] of entries.entries()) for (const b of entries.slice(index + 1)) {
+  if (a.provider !== b.provider || a.type !== b.type || a.priority !== b.priority || !a.routes.some(route => b.routes.includes(route))) continue;
+  const matches = (entry, model) => entry.models?.includes(model) || entry.modelPrefixes?.some(prefix => model.startsWith(prefix));
+  if (a.priority === 3 && ![...(a.models ?? []), ...(a.modelPrefixes ?? [])].some(model => matches(b, model)) &&
+      ![...(b.models ?? []), ...(b.modelPrefixes ?? [])].some(model => matches(a, model))) continue;
+  assert.fail(`Ambiguous form registrations: ${a.id}, ${b.id}`);
+}
+const names = ['provider.schema.json', registrations, ...display, ...files('models'), ...files('pricing'), ...forms].sort();
 const manifest = { version: 1, files: names.map((file) => {
   const content = read(file);
   const value = JSON.parse(content);

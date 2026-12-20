@@ -2,14 +2,16 @@ const assert = require('node:assert/strict');
 const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
 const Ajv = require('ajv');
-const { checkFormSchema, resolveFormSchema } = require('./form-schemas.cjs');
+const { checkFormSchema, registeredForms, resolveRegisteredForm } = require('./form-schemas.cjs');
 
 const forms = new Set(require('../index.json').files.map(({ file }) => file).filter(file => file.startsWith('forms/')));
 const ajv = new Ajv({ strict: true, strictTypes: false, allErrors: true, ownProperties: true });
 const validators = new Map();
 
+const registrations = registeredForms(require('../form-registrations.json'), forms);
+
 function assertFormOutput(context, output) {
-  const file = resolveFormSchema(forms, context);
+  const file = resolveRegisteredForm(registrations, context)?.id;
   assert.ok(file, `No catalog form schema for ${JSON.stringify(context)}`);
 
   let validate = validators.get(file);

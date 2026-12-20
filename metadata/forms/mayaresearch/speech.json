@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Maya Research speech settings",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "enum": ["hi", "te", "bn", "gu", "kn", "ml", "mr", "or", "pa", "ta", "en"] },
+    "sample_rate": { "title": "Sample rate", "enum": [8000, 16000, 24000] },
+    "encoding": { "title": "Encoding", "enum": ["pcm_s16le", "mulaw"] }
+  }
+}

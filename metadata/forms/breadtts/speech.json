@@ -4,6 +4,7 @@
   "type": "object",
   "properties": {
     "normalize": { "title": "Normalize", "type": "boolean" },
+    "sample_rate": { "title": "Sample rate", "type": "integer", "minimum": 8000, "maximum": 48000 },
     "chunk_silence_ms": { "title": "Pause (ms)", "type": "integer", "minimum": 0, "maximum": 2000 },
     "pronunciations": {
       "title": "Pronunciations", "type": "array", "maxItems": 100,

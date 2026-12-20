@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Deepgram realtime speech settings",
+  "type": "object",
+  "properties": {
+    "sample_rate": { "title": "Sample rate", "enum": [8000, 16000, 24000, 32000, 48000] },
+    "mip_opt_out": { "title": "Opt out of model improvement", "type": "boolean" }
+  }
+}

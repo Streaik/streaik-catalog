@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
 const Ajv = require('ajv');
-const { checkFormSchema, formSchemaFiles, resolveFormSchema } = require('./form-schemas.cjs');
+const { checkFormSchema, formSchemaFiles, registeredForms, resolveRegisteredForm } = require('./form-schemas.cjs');
 const { assertFormOutput } = require('./validate-form-output.cjs');
 const fixtures = require('./fixtures/form-schemas.json');
 const formFiles = new Set(require('../index.json').files.map(({ file }) => file).filter(file => file.startsWith('forms/')));
@@ -44,32 +44,33 @@ for (const [file, { valid, invalid }] of Object.entries(fixtures.validation)) {
 }
 
 test('the schema selection fixtures resolve against the published manifest', () => {
+  const forms = registeredForms(require('../form-registrations.json'), formFiles);
   for (const { context, schema } of fixtures.selection) {
-    assert.equal(resolveFormSchema(formFiles, context) ?? null, schema, JSON.stringify(context));
+    assert.equal(resolveRegisteredForm(forms, context)?.id ?? null, schema, JSON.stringify(context));
   }
 });
 
 test('client output checks report the selected schema and failing field', () => {
-  const context = { provider: 'anthropic', type: 'language', model: 'anthropic/fixture' };
+  const context = { provider: 'anthropic', type: 'language', model: 'anthropic/fixture', route: '/api/chat' };
   assert.equal(assertFormOutput(context, { max_tokens: 2048 }), 'forms/anthropic/language.json');
   assert.throws(() => assertFormOutput(context, { max_tokens: '2048' }), /anthropic\/language\.json[\s\S]*\/max_tokens must be integer/);
   assert.throws(() => assertFormOutput({ ...context, type: 'video' }, {}), /No catalog form schema/);
 });
 
 test('client output checks apply the active model and realtime schemas', () => {
-  const image = { provider: 'openai', type: 'image', model: 'openai/dall-e-3' };
+  const image = { provider: 'openai', type: 'image', model: 'openai/dall-e-3', route: '/api/images' };
   assert.equal(assertFormOutput(image, { quality: 'hd' }), 'forms/openai/image/model/dall-e-3.json');
   assert.throws(() => assertFormOutput(image, { quality: 'high' }), /\/quality must be equal/);
 
-  const live = { provider: 'openai', type: 'transcription', model: 'openai/gpt-live-transcribe', tags: ['realtime'] };
+  const live = { provider: 'openai', type: 'transcription', model: 'openai/gpt-live-transcribe', tags: ['realtime'], route: 'websocket' };
   const output = languages => ({ audio: { input: { transcription: { languages } } } });
   assert.equal(assertFormOutput(live, output(['nl'])), 'forms/openai/transcription/tag/realtime.json');
   assert.throws(() => assertFormOutput(live, output('nl')), /\/audio\/input\/transcription\/languages must be array/);
 });
 
 test('Google speech and live audio share single-speaker output but only TTS accepts multi-speaker output', () => {
-  const tts = { provider: 'google', type: 'speech', model: 'google/gemini-3.8-flash-tts' };
-  const live = { provider: 'google', type: 'audio', model: 'google/gemini-live-1', tags: ['realtime'] };
+  const tts = { provider: 'google', type: 'speech', model: 'google/gemini-3.8-flash-tts', route: '/api/speech' };
+  const live = { provider: 'google', type: 'audio', model: 'google/gemini-live-1', tags: ['realtime'], route: 'google' };
   const output = speech_config => ({ generation_config: { speech_config } });
   const single = output([{ voice: 'voicekey_custom', language: 'nl-NL' }]);
   const multi = output({ speakers: [{ speaker: 'Alex', voice: 'Kore' }, { speaker: 'Jo', voice: 'Puck' }] });
@@ -101,15 +102,16 @@ test('model, tag, route and base have deterministic precedence', () => {
   const files = new Set([model, realtime, other, route, base]);
   const context = { provider: 'example', type: 'transcription', model: 'example/group/model.v2', tags: ['realtime', 'other'], route: '/v1/audio/transcriptions' };
   assert.doesNotThrow(() => formSchemaFiles(files, new Set(['example'])));
-  assert.equal(resolveFormSchema(files, context), model);
-  files.delete(model);
+  const forms = registeredForms(Object.fromEntries([...files].map(file => [file, [context.route]])), files);
+  assert.equal(resolveRegisteredForm(forms, context)?.id, model);
+  forms.splice(forms.findIndex(form => form.id === model), 1);
   for (const tags of [context.tags, [...context.tags].reverse()]) {
-    assert.throws(() => resolveFormSchema(files, { ...context, tags }), /Ambiguous.*other, realtime/);
+    assert.throws(() => resolveRegisteredForm(forms, { ...context, tags }), /Ambiguous.*realtime.*other/);
   }
-  assert.equal(resolveFormSchema(files, { ...context, tags: ['realtime'] }), realtime);
-  assert.equal(resolveFormSchema(files, { ...context, tags: [] }), route);
-  assert.equal(resolveFormSchema(files, { ...context, tags: [], route: '//v1/audio/transcriptions' }), base);
-  assert.equal(resolveFormSchema(files, { ...context, tags: [], route: '/v1/audio/transcriptions?stream=true' }), base);
+  assert.equal(resolveRegisteredForm(forms, { ...context, tags: ['realtime'] })?.id, realtime);
+  assert.equal(resolveRegisteredForm(forms, { ...context, tags: [] })?.id, route);
+  assert.equal(resolveRegisteredForm(forms, { ...context, tags: [], route: '//v1/audio/transcriptions' }), undefined);
+  assert.equal(resolveRegisteredForm(forms, { ...context, tags: [], route: '/v1/audio/transcriptions?stream=true' }), undefined);
 });
 
 test('catalog checks reject invalid, nonportable, or unknown bindings', () => {

@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Speko speech settings",
+  "type": "object",
+  "properties": {
+    "intent": { "title": "Routing", "type": "object", "properties": {
+      "language": { "title": "Language", "type": "string", "maxLength": 35 },
+      "region": { "title": "Region", "enum": ["global", "us-east4", "europe-west3", "asia-southeast1"] },
+      "optimizeFor": { "title": "Optimize", "enum": ["balanced", "accuracy", "latency", "cost"] }
+    } },
+    "workload": { "title": "Workload", "enum": ["conversation", "transcription", "narration"] }
+  }
+}

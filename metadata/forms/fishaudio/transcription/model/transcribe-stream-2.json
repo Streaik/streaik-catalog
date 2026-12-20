@@ -1,0 +1,6 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Fish Audio real-time transcription settings",
+  "type": "object",
+  "properties": { "language_hints": { "title": "Language", "type": "array", "maxItems": 1, "items": { "type": "string" } } }
+}

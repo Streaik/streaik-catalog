@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Navana speech settings",
+  "type": "object",
+  "properties": {
+    "lang": { "title": "Language", "enum": ["bn", "en", "gu", "hi", "kn", "ml", "mr", "or", "ta", "te"] },
+    "output_format": { "title": "Encoding", "enum": ["8000:pcm16", "16000:pcm16", "24000:pcm16", "8000:float32", "16000:float32", "24000:float32"] },
+    "num_step": { "title": "Steps", "type": "integer", "minimum": 1, "maximum": 100 },
+    "romanized": { "title": "Romanized", "type": "boolean" }
+  }
+}
