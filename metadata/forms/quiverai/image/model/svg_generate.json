@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "QuiverAI generation settings",
+  "type": "object",
+  "properties": {
+    "reasoning_effort": {
+      "title": "Reasoning effort",
+      "enum": ["low", "medium", "high", "xhigh"]
+    },
+    "instructions": {
+      "title": "Style instructions",
+      "type": "string"
+    }
+  }
+}

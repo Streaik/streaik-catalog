@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "QuiverAI vectorization settings",
+  "type": "object",
+  "properties": {
+    "reasoning_effort": {
+      "title": "Reasoning effort",
+      "enum": ["low", "medium", "high", "xhigh"]
+    },
+    "auto_crop": {
+      "title": "Auto crop",
+      "type": "boolean"
+    }
+  }
+}

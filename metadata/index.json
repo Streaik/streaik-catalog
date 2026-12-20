@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "62eec34f826b048b312cf9b6aa2e3a5fbe49f8be8e490e41886e524c2216f601"
+      "sha256": "550babbaf910f28b1c78909a2152af6f9395f426205a6e1138ebec668c5bb5f7"
     },
     {
       "file": "forms/aderra/image.json",
@@ -200,6 +200,22 @@
     {
       "file": "forms/palabraai/transcription/tag/realtime.json",
       "sha256": "3e42222235d5edd3dda44b3f62d74e835f6fba89ae196f1a08d02638a96095fb"
+    },
+    {
+      "file": "forms/quiverai/image/model/svg_animate.json",
+      "sha256": "6f8ba8637a0185f076c30efdf270dc2718929431071466c90763633d41184460"
+    },
+    {
+      "file": "forms/quiverai/image/model/svg_edit.json",
+      "sha256": "b035c464400a58a64403735c8229dda06d6e149fb106381899e6c43b8e612eaa"
+    },
+    {
+      "file": "forms/quiverai/image/model/svg_generate.json",
+      "sha256": "349ddc15fce5db851fd4733d128607023e5eb8ce37ec1cb6df6d21a5f9501cf7"
+    },
+    {
+      "file": "forms/quiverai/image/model/svg_vectorize.json",
+      "sha256": "91e4ba9e85277d9849fcad30db5d8a47d9593342471361078858aed346d2f219"
     },
     {
       "file": "forms/sandai/video.json",

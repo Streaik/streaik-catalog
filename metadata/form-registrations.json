@@ -1,4 +1,44 @@
 {
+  "forms/quiverai/image/model/svg_generate.json": {
+    "routes": [
+      "/api/images",
+      "/v1/images/generations",
+      "/v1/images/edits"
+    ],
+    "modelPrefixes": [
+      "quiverai/svg_generate/"
+    ]
+  },
+  "forms/quiverai/image/model/svg_vectorize.json": {
+    "routes": [
+      "/api/images",
+      "/v1/images/generations",
+      "/v1/images/edits"
+    ],
+    "modelPrefixes": [
+      "quiverai/svg_vectorize/"
+    ]
+  },
+  "forms/quiverai/image/model/svg_edit.json": {
+    "routes": [
+      "/api/images",
+      "/v1/images/generations",
+      "/v1/images/edits"
+    ],
+    "modelPrefixes": [
+      "quiverai/svg_edit/"
+    ]
+  },
+  "forms/quiverai/image/model/svg_animate.json": {
+    "routes": [
+      "/api/images",
+      "/v1/images/generations",
+      "/v1/images/edits"
+    ],
+    "modelPrefixes": [
+      "quiverai/svg_animate/"
+    ]
+  },
   "forms/aderra/image.json": [
     "/api/images",
     "/v1/images/generations",
