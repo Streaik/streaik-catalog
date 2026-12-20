@@ -1,0 +1,17 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "navana/tts", "object": "model", "owned_by": "Navana", "name": "Navana Text-to-Speech", "type": "speech" },
+    { "id": "navana/bn-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Bengali", "type": "transcription" },
+    { "id": "navana/en-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · English", "type": "transcription" },
+    { "id": "navana/gu-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Gujarati", "type": "transcription" },
+    { "id": "navana/hi-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Hindi", "type": "transcription" },
+    { "id": "navana/hi-en-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Hinglish", "type": "transcription" },
+    { "id": "navana/kn-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Kannada", "type": "transcription" },
+    { "id": "navana/ml-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Malayalam", "type": "transcription" },
+    { "id": "navana/mr-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Marathi", "type": "transcription" },
+    { "id": "navana/or-general-v3-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Odia", "type": "transcription" },
+    { "id": "navana/ta-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Tamil", "type": "transcription" },
+    { "id": "navana/te-banking-v2-8khz", "object": "model", "owned_by": "Navana", "name": "Navana Transcription · Telugu", "type": "transcription" }
+  ]
+}

@@ -319,7 +319,7 @@
     },
     {
       "file": "models/providers/mayaresearch.json",
-      "sha256": "62377e927f2833b9465052d7eac92ab1636f1007e87b2601ee9d8103eae6c7f0"
+      "sha256": "3c6b937b478bdf67b85a631abaa63e12f6ab3e2d33b92071eaaa8deddf43b779"
     },
     {
       "file": "models/providers/minimax.json",
@@ -340,6 +340,10 @@
     {
       "file": "models/providers/nataris.json",
       "sha256": "f87a754e88efd3128c552b4417980e06c1c7c0654aa4dfb39c1e2558517f8d37"
+    },
+    {
+      "file": "models/providers/navana.json",
+      "sha256": "e8b8b75152b0c655a3dfc45b5d86f669a6ab98c39049e5f371097e40ea0c80c1"
     },
     {
       "file": "models/providers/nexusify.json",
