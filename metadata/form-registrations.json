@@ -1,68 +1,303 @@
 {
-  "forms/aderra/image.json": ["/api/images", "/v1/images/generations", "/v1/images/edits"],
-  "forms/aderra/language.json": {"routes": ["/api/chat"], "modelPrefixes": ["aderra/aderra-music-", "aderra/lyria-3.", "aderra/lyria-3-", "aderra/ace-step-"], "models": ["aderra/aderra-music"]},
-  "forms/aderra/video.json": ["/api/videos"],
-  "forms/anthropic/language.json": ["/api/chat", "/v1/messages"],
-  "forms/assemblyai/transcription/model/universal-3-6-pro.json": ["websocket"],
-  "forms/breadtts/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech", "websocket"],
-  "forms/breadtts/transcription.json": ["/api/transcriptions", "/api/transcriptions/stream", "/v1/audio/transcriptions"],
-  "forms/breadtts/transcription/tag/realtime.json": ["websocket"],
-  "forms/cartesia/transcription/model/transcription/realtime/manual/ink-whisper.json": ["websocket"],
-  "forms/cerebras/language.json": ["/api/chat", "/v1/chat/completions"],
-  "forms/deepgram/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech"],
-  "forms/deepgram/speech/route/websocket.json": ["websocket"],
-  "forms/deepgram/transcription.json": ["/api/transcriptions", "/api/transcriptions/stream", "/v1/audio/transcriptions"],
-  "forms/deepgram/transcription/tag/realtime.json": ["websocket"],
-  "forms/ditfa/language.json": ["/api/chat", "/v1/chat/completions", "/v1/messages", "/v1/responses"],
-  "forms/elevenlabs/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech"],
-  "forms/elevenlabs/transcription/tag/realtime.json": ["websocket"],
-  "forms/evomlabs/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech"],
-  "forms/fishaudio/transcription/model/transcribe-stream-2.json": ["websocket"],
-  "forms/gladia/transcription.json": ["/api/transcriptions", "/api/transcriptions/stream"],
-  "forms/gladia/transcription/tag/realtime.json": ["websocket"],
-  "forms/google/audio.json": ["google", "google-interactions"],
-  "forms/google/language.json": ["/api/chat"],
-  "forms/google/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech"],
-  "forms/google/transcription.json": ["/api/transcriptions", "/api/transcriptions/stream"],
-  "forms/google/transcription/tag/realtime.json": ["websocket"],
-  "forms/imagerouter/image.json": ["/api/images", "/v1/images/generations", "/v1/images/edits"],
-  "forms/khayaai/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech"],
-  "forms/khayaai/transcription.json": ["/api/transcriptions", "/api/transcriptions/stream", "/v1/audio/transcriptions"],
-  "forms/mayaresearch/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech"],
-  "forms/mistral/transcription/tag/realtime.json": ["websocket"],
-  "forms/navana/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech"],
-  "forms/navana/transcription.json": ["/api/transcriptions", "/api/transcriptions/stream", "/v1/audio/transcriptions"],
-  "forms/openai/audio.json": ["realtime"],
-  "forms/openai/audio/route/live.json": ["live"],
-  "forms/openai/image.json": ["/api/images", "/v1/images/generations", "/v1/images/edits"],
-  "forms/openai/image/model/dall-e-3.json": ["/api/images", "/v1/images/generations", "/v1/images/edits"],
-  "forms/openai/language.json": ["/api/chat", "/v1/responses"],
-  "forms/openai/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech"],
-  "forms/openai/speech/route/websocket.json": ["websocket"],
-  "forms/openai/transcription.json": ["/api/transcriptions", "/api/transcriptions/stream", "/v1/audio/transcriptions"],
-  "forms/openai/transcription/model/gpt-4o-transcribe-diarize.json": ["/api/transcriptions", "/api/transcriptions/stream", "/v1/audio/transcriptions"],
-  "forms/openai/transcription/model/gpt-live-transcribe.json": { "routes": ["websocket"], "modelPrefixes": ["openai/gpt-live-transcribe-"] },
-  "forms/openai/transcription/model/whisper-1.json": ["/api/transcriptions", "/api/transcriptions/stream", "/v1/audio/transcriptions"],
-  "forms/openai/transcription/tag/realtime.json": ["websocket", "webrtc"],
-  "forms/openrouter/image.json": ["/api/images", "/v1/images/generations", "/v1/images/edits"],
-  "forms/palabraai/speech/model/tts.json": ["websocket"],
-  "forms/palabraai/transcription/tag/realtime.json": ["websocket"],
-  "forms/sandai/video.json": ["/api/videos"],
-  "forms/smallestai/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech", "websocket"],
-  "forms/smallestai/transcription/model/pulse.json": ["websocket"],
-  "forms/soniox/transcription/tag/realtime.json": ["websocket"],
-  "forms/spacexsi/audio.json": ["spacexsi"],
-  "forms/speechmatics/transcription/model/melia-1.json": { "routes": ["websocket"], "models": ["speechmatics/oak-1"] },
-  "forms/speechmatics/transcription/tag/realtime.json": ["websocket"],
-  "forms/speko/language.json": ["/api/chat", "/v1/chat/completions", "/v1/messages", "/v1/responses"],
-  "forms/speko/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech"],
-  "forms/speko/transcription.json": ["/api/transcriptions", "/api/transcriptions/stream", "/v1/audio/transcriptions"],
-  "forms/together/language.json": ["/api/chat", "/v1/chat/completions"],
-  "forms/voicemaker/language.json": ["/api/chat", "/v1/chat/completions"],
-  "forms/voicemaker/language/model/translate.json": ["/api/chat", "/v1/chat/completions"],
-  "forms/voicemaker/transcription.json": {"routes": ["/api/transcriptions", "/api/transcriptions/stream", "/v1/audio/transcriptions"], "models": ["voicemaker/transcribe"]},
-  "forms/voicemaker/transcription/tag/realtime.json": ["websocket"],
-  "forms/voicemaker/video.json": ["/api/videos"],
-  "forms/zeligate/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech", "websocket"],
-  "forms/zerog/language.json": ["/api/chat", "/v1/chat/completions"]
+  "forms/aderra/image.json": [
+    "/api/images",
+    "/v1/images/generations",
+    "/v1/images/edits"
+  ],
+  "forms/aderra/language.json": {
+    "routes": [
+      "/api/chat"
+    ],
+    "modelPrefixes": [
+      "aderra/aderra-music-",
+      "aderra/lyria-3.",
+      "aderra/lyria-3-",
+      "aderra/ace-step-"
+    ],
+    "models": [
+      "aderra/aderra-music"
+    ]
+  },
+  "forms/aderra/video.json": [
+    "/api/videos"
+  ],
+  "forms/beastlabai/language.json": [
+    "/api/chat",
+    "/v1/chat/completions",
+    "/v1/responses"
+  ],
+  "forms/anthropic/language.json": [
+    "/api/chat",
+    "/v1/messages"
+  ],
+  "forms/assemblyai/transcription/model/universal-3-6-pro.json": [
+    "websocket"
+  ],
+  "forms/breadtts/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech",
+    "websocket"
+  ],
+  "forms/breadtts/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/breadtts/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/cartesia/transcription/model/transcription/realtime/manual/ink-whisper.json": [
+    "websocket"
+  ],
+  "forms/cerebras/language.json": [
+    "/api/chat",
+    "/v1/chat/completions"
+  ],
+  "forms/deepgram/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/deepgram/speech/route/websocket.json": [
+    "websocket"
+  ],
+  "forms/deepgram/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/deepgram/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/ditfa/language.json": [
+    "/api/chat",
+    "/v1/chat/completions",
+    "/v1/messages",
+    "/v1/responses"
+  ],
+  "forms/elevenlabs/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/elevenlabs/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/evomlabs/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/fishaudio/transcription/model/transcribe-stream-2.json": [
+    "websocket"
+  ],
+  "forms/gladia/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream"
+  ],
+  "forms/gladia/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/google/audio.json": [
+    "google",
+    "google-interactions"
+  ],
+  "forms/google/language.json": [
+    "/api/chat"
+  ],
+  "forms/google/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/google/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream"
+  ],
+  "forms/google/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/imagerouter/image.json": [
+    "/api/images",
+    "/v1/images/generations",
+    "/v1/images/edits"
+  ],
+  "forms/khayaai/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/khayaai/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/mayaresearch/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/mistral/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/navana/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/navana/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/openai/audio.json": [
+    "realtime"
+  ],
+  "forms/openai/audio/route/live.json": [
+    "live"
+  ],
+  "forms/openai/image.json": [
+    "/api/images",
+    "/v1/images/generations",
+    "/v1/images/edits"
+  ],
+  "forms/openai/image/model/dall-e-3.json": [
+    "/api/images",
+    "/v1/images/generations",
+    "/v1/images/edits"
+  ],
+  "forms/openai/language.json": [
+    "/api/chat",
+    "/v1/responses"
+  ],
+  "forms/openai/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/openai/speech/route/websocket.json": [
+    "websocket"
+  ],
+  "forms/openai/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/openai/transcription/model/gpt-4o-transcribe-diarize.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/openai/transcription/model/gpt-live-transcribe.json": {
+    "routes": [
+      "websocket"
+    ],
+    "modelPrefixes": [
+      "openai/gpt-live-transcribe-"
+    ]
+  },
+  "forms/openai/transcription/model/whisper-1.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/openai/transcription/tag/realtime.json": [
+    "websocket",
+    "webrtc"
+  ],
+  "forms/openrouter/image.json": [
+    "/api/images",
+    "/v1/images/generations",
+    "/v1/images/edits"
+  ],
+  "forms/palabraai/speech/model/tts.json": [
+    "websocket"
+  ],
+  "forms/palabraai/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/sandai/video.json": [
+    "/api/videos"
+  ],
+  "forms/smallestai/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech",
+    "websocket"
+  ],
+  "forms/smallestai/transcription/model/pulse.json": [
+    "websocket"
+  ],
+  "forms/soniox/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/spacexsi/audio.json": [
+    "spacexsi"
+  ],
+  "forms/speechmatics/transcription/model/melia-1.json": {
+    "routes": [
+      "websocket"
+    ],
+    "models": [
+      "speechmatics/oak-1"
+    ]
+  },
+  "forms/speechmatics/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/speko/language.json": [
+    "/api/chat",
+    "/v1/chat/completions",
+    "/v1/messages",
+    "/v1/responses"
+  ],
+  "forms/speko/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/speko/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/together/language.json": [
+    "/api/chat",
+    "/v1/chat/completions"
+  ],
+  "forms/voicemaker/language.json": [
+    "/api/chat",
+    "/v1/chat/completions"
+  ],
+  "forms/voicemaker/language/model/translate.json": [
+    "/api/chat",
+    "/v1/chat/completions"
+  ],
+  "forms/voicemaker/transcription.json": {
+    "routes": [
+      "/api/transcriptions",
+      "/api/transcriptions/stream",
+      "/v1/audio/transcriptions"
+    ],
+    "models": [
+      "voicemaker/transcribe"
+    ]
+  },
+  "forms/voicemaker/transcription/tag/realtime.json": [
+    "websocket"
+  ],
+  "forms/voicemaker/video.json": [
+    "/api/videos"
+  ],
+  "forms/zeligate/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech",
+    "websocket"
+  ],
+  "forms/zerog/language.json": [
+    "/api/chat",
+    "/v1/chat/completions"
+  ]
 }

@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "35a8213f611a8dfb73d0b586860a1eb89dd6cfcf5b90e85ac057bc579ff46cbd"
+      "sha256": "62eec34f826b048b312cf9b6aa2e3a5fbe49f8be8e490e41886e524c2216f601"
     },
     {
       "file": "forms/aderra/image.json",
@@ -24,6 +24,10 @@
     {
       "file": "forms/assemblyai/transcription/model/universal-3-6-pro.json",
       "sha256": "aff0a83224a569841b6375287249d5c115fbc7f62e9b0edcef40092fe7baf6bc"
+    },
+    {
+      "file": "forms/beastlabai/language.json",
+      "sha256": "e2fd133f10956668876e67d49d1c3bc9cd657878a10fcd1944bdc74ddb78ca5e"
     },
     {
       "file": "forms/breadtts/speech.json",
@@ -155,7 +159,7 @@
     },
     {
       "file": "forms/openai/language.json",
-      "sha256": "b617cbd422ed4482a32666c7e54643c3e5576657d0f51939f5ea3e96a560bdf5"
+      "sha256": "d4794f15adb9ae646aea8ba3efb06478a6cce8ed7d1c04a43deec50aab5d6170"
     },
     {
       "file": "forms/openai/speech.json",

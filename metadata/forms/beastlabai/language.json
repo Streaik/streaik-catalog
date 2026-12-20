@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BeastLab settings",
+  "type": "object",
+  "properties": {
+    "reasoning_effort": {
+      "title": "Reasoning effort",
+      "enum": ["low", "medium", "high", "vhigh", "xhigh", "yolo"]
+    },
+    "web_search_options": {
+      "title": "Web search",
+      "type": "object",
+      "properties": {
+        "search_context_size": {
+          "title": "Search context size",
+          "enum": ["low", "medium", "high"]
+        }
+      }
+    }
+  }
+}
