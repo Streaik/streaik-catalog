@@ -3138,5 +3138,9 @@
   {
     "id": "primalabs",
     "file": "primalabs.json"
+  },
+  {
+    "id": "confidentialrouter",
+    "file": "confidentialrouter.json"
   }
 ]
