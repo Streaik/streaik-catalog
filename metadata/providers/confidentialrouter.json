@@ -1,0 +1,14 @@
+{
+  "name": "ConfidentialRouter",
+  "description": "OpenAI-compatible confidential LLM router that publishes attestation evidence and supports client-side verification with Gatekeeper before sending prompts.",
+  "urls": {
+    "homepage": "https://router.superprotocol.com",
+    "docs": "https://docs.router.superprotocol.com",
+    "console": "https://console.router.superprotocol.com",
+    "pricing": "https://router.superprotocol.com",
+    "privacyPolicy": "https://router.superprotocol.com/privacy",
+    "termsOfService": "https://router.superprotocol.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}

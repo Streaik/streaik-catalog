@@ -1502,6 +1502,10 @@
       "sha256": "fad195855cd9d58d35e37351891f634e9a5bc90fb39bb4b0b5430934fe52aba4"
     },
     {
+      "file": "providers/confidentialrouter.json",
+      "sha256": "0fb63766a6d6df787c61dfe156ccdb7ef6853159a4856d40962bdf567931c8d8"
+    },
+    {
       "file": "providers/connect0.json",
       "sha256": "98911af771121c8c22f7277e4820149697da9f48692bd03a0567c4f0152ff029"
     },
@@ -2087,7 +2091,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "3f3a738b264ed93177c9577ec0512c8df3f452195863d4af170f360ff78dd545"
+      "sha256": "c8fbbb50fe19fdee4eb922724a8584db8250f85cec365c85368999c145c59264"
     },
     {
       "file": "providers/infer.json",
