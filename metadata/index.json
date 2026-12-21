@@ -2103,7 +2103,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ffc2d4c3f3cbeac02de1c299c5a7a696a6a20d2aeb4492862b27781649a3ca5a"
+      "sha256": "8c490caf414eec781f4c8c0a98234b543a65a7fd3ad48fb81045f220a1953f1e"
     },
     {
       "file": "providers/infer.json",
@@ -3452,6 +3452,10 @@
     {
       "file": "providers/simplismart.json",
       "sha256": "9eb33f057223c4503df4b15b1e58e7fdfe7874658612741937626f9878a02e16"
+    },
+    {
+      "file": "providers/simular.json",
+      "sha256": "725b64d3be9714b288610060d32861e078fd6c8c2a095480633726b11f451f7b"
     },
     {
       "file": "providers/sippulseai.json",
