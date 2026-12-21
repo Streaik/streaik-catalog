@@ -1,0 +1,14 @@
+{
+  "xinference/deepseek-v4.1-flash": {
+    "pricing": {
+      "input": "0.0000003",
+      "output": "0.0000012"
+    }
+  },
+  "xinference/glm-5.3": {
+    "pricing": {
+      "input": "0.0000014",
+      "output": "0.0000044"
+    }
+  }
+}
