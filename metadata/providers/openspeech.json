@@ -1,0 +1,12 @@
+{
+  "name": "OpenSpeech",
+  "description": "Prepaid text-to-speech studio and API for generating MP3 or WAV recordings with model presets and voice selection.",
+  "urls": {
+    "homepage": "https://www.openspeech.dev",
+    "docs": "https://app.openspeech.dev/docs",
+    "pricing": "https://app.openspeech.dev/pricing",
+    "console": "https://app.openspeech.dev/studio",
+    "privacyPolicy": "https://app.openspeech.dev/privacy"
+  },
+  "category": "media_voice"
+}

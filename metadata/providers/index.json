@@ -3098,5 +3098,9 @@
   {
     "id": "protoface",
     "file": "protoface.json"
+  },
+  {
+    "id": "openspeech",
+    "file": "openspeech.json"
   }
 ]
