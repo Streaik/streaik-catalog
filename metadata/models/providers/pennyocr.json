@@ -1,0 +1,19 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "pennyocr/pennyocr-markdown",
+      "object": "model",
+      "owned_by": "PennyOCR",
+      "name": "PennyOCR Markdown",
+      "type": "language"
+    },
+    {
+      "id": "pennyocr/pennyocr-text",
+      "object": "model",
+      "owned_by": "PennyOCR",
+      "name": "PennyOCR Text",
+      "type": "language"
+    }
+  ]
+}

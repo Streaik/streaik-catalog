@@ -3146,5 +3146,9 @@
   {
     "id": "synap402",
     "file": "synap402.json"
+  },
+  {
+    "id": "pennyocr",
+    "file": "pennyocr.json"
   }
 ]
