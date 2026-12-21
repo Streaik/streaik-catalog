@@ -1686,6 +1686,10 @@
       "sha256": "355992cedbe779a327a5973159429cbac57ae4b9cbb3b7184d69d3268e47618d"
     },
     {
+      "file": "providers/easyagent.json",
+      "sha256": "194b73358954abd05a7d06ad89f00892108a88bd42f043329dde8b616fe477e1"
+    },
+    {
       "file": "providers/echo.json",
       "sha256": "c7abb33a27457647603473226a9cd5c87b5f58fc50c8e4f6e6a25770c0957eed"
     },
@@ -2115,7 +2119,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4371348768f0ca70fa24858134125912218b5bc4d157ec5747a1a5f1f2f2e818"
+      "sha256": "a81c91c0b7183ec944d6c9d9f24330d6680c2ad6a4f2bb5657a01a79bc29009e"
     },
     {
       "file": "providers/infer.json",
@@ -3800,6 +3804,10 @@
     {
       "file": "providers/twelvelabs.json",
       "sha256": "caf2f6920c937eb01bbb9286cad9cd80dbd87b847a4c7b4ef6f82ee83871460e"
+    },
+    {
+      "file": "providers/twigg.json",
+      "sha256": "af9310d28647877bfe39e0afbc7caa65b152e1065454b0a19a99e7915c0c85fc"
     },
     {
       "file": "providers/typecast.json",
