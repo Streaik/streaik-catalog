@@ -1,0 +1,14 @@
+{
+  "name": "PennyOCR",
+  "description": "OCR API for PDFs and images with Markdown or plain-text extraction.",
+  "urls": {
+    "homepage": "https://pennyocr.com/",
+    "docs": "https://pennyocr.com/docs/",
+    "console": "https://pennyocr.com/dashboard/",
+    "pricing": "https://pennyocr.com/ocr-api-pricing/",
+    "privacyPolicy": "https://pennyocr.com/privacy/",
+    "termsOfService": "https://pennyocr.com/terms/"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
