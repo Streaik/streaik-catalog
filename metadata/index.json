@@ -2087,7 +2087,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c05811c4c341bd1a2eb3fd28d9b3b9b3afaf78ab237913f03804b830bc7e06f4"
+      "sha256": "15dde1d8ca053f9fa77e546e54c332389b110e67fb0d5ce1977905e74490bba9"
     },
     {
       "file": "providers/infer.json",
@@ -3080,6 +3080,10 @@
     {
       "file": "providers/predictionguard.json",
       "sha256": "3a70aa7e08bb5045e178352a1df3dc1a0c6630d2a9ed7c2193137517af88e1c9"
+    },
+    {
+      "file": "providers/primalabs.json",
+      "sha256": "be5fdba2ce7d5c494a6ef522d5d9b578044621e0fa6e26139ed5689a193c5b69"
     },
     {
       "file": "providers/primeintellect.json",
