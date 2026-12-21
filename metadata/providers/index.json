@@ -3186,5 +3186,9 @@
   {
     "id": "easyagent",
     "file": "easyagent.json"
+  },
+  {
+    "id": "audome",
+    "file": "audome.json"
   }
 ]

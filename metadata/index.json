@@ -1222,6 +1222,10 @@
       "sha256": "edb352032ccda8bd808e3359dc793447831d680923573cb153c8ec39bb0c61ff"
     },
     {
+      "file": "providers/audome.json",
+      "sha256": "466d008c64683ac1b14caff8e1d71bda862d2fc976fbc6870b850e8613072328"
+    },
+    {
       "file": "providers/augure.json",
       "sha256": "266ae7ad78432e1c296343958d220609bf59211ce2671f3182ff5f4e69842f7f"
     },
@@ -2119,7 +2123,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a81c91c0b7183ec944d6c9d9f24330d6680c2ad6a4f2bb5657a01a79bc29009e"
+      "sha256": "5dded4ce4e74faa6829e79a13b72174f3ea1551dda07a927dc5d6819483407a0"
     },
     {
       "file": "providers/infer.json",
