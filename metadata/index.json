@@ -2063,7 +2063,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "db81f644e04039273c0f4c05253108f3e9a00250ac97612a6a8a2e49be5ca117"
+      "sha256": "cf3c438623159eb85cfca3af7bca201c19a8fb00300ac187a5cf73d194fd88bf"
     },
     {
       "file": "providers/infer.json",
@@ -2880,6 +2880,10 @@
     {
       "file": "providers/openrouter.json",
       "sha256": "e629a21dc7b590c8639c5356dba4c781732d50630ee6bd15c8fec6b7b4c49db0"
+    },
+    {
+      "file": "providers/openspeech.json",
+      "sha256": "a459a928089004ea91c5fcbe4761fb05387deb50ef54f6d55128d6086c42307d"
     },
     {
       "file": "providers/opinference.json",
