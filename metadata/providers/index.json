@@ -3186,5 +3186,13 @@
   {
     "id": "easyagent",
     "file": "easyagent.json"
+  },
+  {
+    "id": "audome",
+    "file": "audome.json"
+  },
+  {
+    "id": "omnidimension",
+    "file": "omnidimension.json"
   }
 ]

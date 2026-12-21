@@ -1226,6 +1226,10 @@
       "sha256": "edb352032ccda8bd808e3359dc793447831d680923573cb153c8ec39bb0c61ff"
     },
     {
+      "file": "providers/audome.json",
+      "sha256": "466d008c64683ac1b14caff8e1d71bda862d2fc976fbc6870b850e8613072328"
+    },
+    {
       "file": "providers/augure.json",
       "sha256": "266ae7ad78432e1c296343958d220609bf59211ce2671f3182ff5f4e69842f7f"
     },
@@ -2123,7 +2127,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a81c91c0b7183ec944d6c9d9f24330d6680c2ad6a4f2bb5657a01a79bc29009e"
+      "sha256": "018607dadb23c9b5fc2ee9c16578ab283ec5b925930d70b8f790d2eee0049892"
     },
     {
       "file": "providers/infer.json",
@@ -2892,6 +2896,10 @@
     {
       "file": "providers/omniakey.json",
       "sha256": "dc0bdb4792f039368c12807154da6273e5a11c82bc7f56f7929decd20b2b61bb"
+    },
+    {
+      "file": "providers/omnidimension.json",
+      "sha256": "d4aea864f00ee2214fe8620a63bc36efa7f1fd8c2460ed756dd4783c3e6521c9"
     },
     {
       "file": "providers/omob.json",

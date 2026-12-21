@@ -1,0 +1,14 @@
+{
+  "name": "Audome",
+  "description": "OpenAI-compatible gateway for language, image, voice, music, sound effects, transcription, video, and Audome-first models on a prepaid credit balance.",
+  "urls": {
+    "homepage": "https://audome.io/developers",
+    "docs": "https://audome.io/developers/docs",
+    "console": "https://audome.io/developers/console",
+    "pricing": "https://audome.io/developers#pricing",
+    "privacyPolicy": "https://audome.io/privacy",
+    "termsOfService": "https://audome.io/terms"
+  },
+  "providerCountry": "BH",
+  "category": "gateway_router"
+}

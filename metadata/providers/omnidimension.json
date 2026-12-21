@@ -1,0 +1,17 @@
+{
+  "name": "OmniDimension",
+  "description": "Build, test, deploy, and monitor conversational AI voice agents with no-code tools and APIs.",
+  "urls": {
+    "homepage": "https://omnidim.io",
+    "docs": "https://docs.omnidim.io/docs",
+    "console": "https://omnidim.io/api-management",
+    "pricing": "https://omnidim.io/pricing",
+    "privacyPolicy": "https://omnidim.io/privacy-policy",
+    "termsOfService": "https://omnidim.io/terms-of-use"
+  },
+  "providerCountry": "US",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}
