@@ -1,0 +1,17 @@
+{
+  "name": "StellarBase",
+  "description": "European AI platform with managed inference APIs (StellarCloud) and anonymization gateway APIs (StellarGate).",
+  "urls": {
+    "homepage": "https://www.stellarbase.ai",
+    "docs": "https://www.stellarbase.ai/docs/inference/api-reference",
+    "pricing": "https://www.stellarbase.ai/pricing/api",
+    "privacyPolicy": "https://www.stellarbase.ai/legal/privacy-policy",
+    "termsOfService": "https://www.stellarbase.ai/legal/terms-of-use",
+    "console": "https://app.stellarbase.ai"
+  },
+  "providerCountry": "CZ",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}

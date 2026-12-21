@@ -3114,5 +3114,9 @@
   {
     "id": "amanai",
     "file": "amanai.json"
+  },
+  {
+    "id": "stellarbase",
+    "file": "stellarbase.json"
   }
 ]
