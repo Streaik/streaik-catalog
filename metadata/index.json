@@ -2087,7 +2087,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "158304b0e7d135775aaf086a9d0528a3afdb967217bb093844fff31158a7e91b"
+      "sha256": "4983d6abf3c9ef88739ddccb23dcdc766c3dc40c0e8a103920abbdcf8efde0f2"
     },
     {
       "file": "providers/infer.json",
@@ -3456,6 +3456,10 @@
     {
       "file": "providers/sonexlabs.json",
       "sha256": "6f7cb1cba1d9236d21e40bef70d5439eccb86d27c4f4c186ab966df04b7eb7d6"
+    },
+    {
+      "file": "providers/sonilo.json",
+      "sha256": "1fa82e22f7a1e865da9ad0fc652bd1f2c7ba36abd5e7c5694787e339a7549c11"
     },
     {
       "file": "providers/soniox.json",

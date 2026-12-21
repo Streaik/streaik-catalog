@@ -3122,5 +3122,9 @@
   {
     "id": "openocr",
     "file": "openocr.json"
+  },
+  {
+    "id": "sonilo",
+    "file": "sonilo.json"
   }
 ]
