@@ -1522,6 +1522,10 @@
       "sha256": "9757137195326965077aad64552bf8c755ae5e06e66fcc54180d3c58695df2f7"
     },
     {
+      "file": "providers/commandagi.json",
+      "sha256": "dc8374c17ee4ed464a9943a9ff91cc1363bed5a02778cc68ae23e3db79dc2cbb"
+    },
+    {
       "file": "providers/commandcode.json",
       "sha256": "a4dad162820124d1689802165b6023141acd76d85df073b69e94f98597578f20"
     },
@@ -2139,7 +2143,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5509be0e981f13964dd63cdbe7fc9622db1ae44b79aec5d2965714a019379e70"
+      "sha256": "67cef9caa49bbb1575fbd7dab03d5d12a21d2503d41a20c91c9d7125f5533e16"
     },
     {
       "file": "providers/infer.json",

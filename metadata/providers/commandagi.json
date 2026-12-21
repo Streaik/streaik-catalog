@@ -1,0 +1,16 @@
+{
+  "name": "CommandAGI",
+  "description": "Platform for agentic operations across software, data, and physical systems, with hosted MCP and a unified HTTP API.",
+  "urls": {
+    "homepage": "https://commandagi.com",
+    "docs": "https://commandagi.com/docs",
+    "pricing": "https://commandagi.com/pricing",
+    "privacyPolicy": "https://commandagi.com/legal/privacy",
+    "termsOfService": "https://commandagi.com/legal/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "World"
+  ]
+}
