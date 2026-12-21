@@ -3102,5 +3102,9 @@
   {
     "id": "spero",
     "file": "spero.json"
+  },
+  {
+    "id": "protoface",
+    "file": "protoface.json"
   }
 ]

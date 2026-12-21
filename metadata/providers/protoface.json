@@ -1,0 +1,19 @@
+{
+  "name": "Protoface",
+  "description": "Unified AI inference platform for frontier LLM, media, and realtime avatar models.",
+  "icons": [
+    {
+      "src": "https://framerusercontent.com/images/vDtkGLRJlmRYkxEUOBtoOxlJ5w.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.protoface.com",
+    "docs": "https://docs.protoface.com",
+    "pricing": "https://www.protoface.com/pricing",
+    "privacyPolicy": "https://www.protoface.com/terms/privacy-policy",
+    "termsOfService": "https://www.protoface.com/terms/terms-and-conditions",
+    "console": "https://app.protoface.com"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}
