@@ -2095,7 +2095,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "319573084e37693c4c08b799679b4afad5f6500fc3f6ccf1224326a1a876064b"
+      "sha256": "6b4857b708a6a9737496ec19969f93b3af6653dba4546e9e195015bc8a4e9721"
     },
     {
       "file": "providers/infer.json",
@@ -2684,6 +2684,10 @@
     {
       "file": "providers/nagaai.json",
       "sha256": "fce01a24261ebe6e21818b67811f7ebbf8685ee9823406963b5d63be1bd0f3cd"
+    },
+    {
+      "file": "providers/naive.json",
+      "sha256": "a51016338c1553ac42fab243ec72355fb791aba82bf1b67c5d4c0e139f027ebe"
     },
     {
       "file": "providers/nanogpt.json",
