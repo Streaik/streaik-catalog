@@ -1,0 +1,14 @@
+{
+  "name": "Twigg",
+  "description": "Hosted conversation storage, context assembly, and model routing for multi-provider LLM workflows via one API.",
+  "urls": {
+    "homepage": "https://twigg.ai",
+    "docs": "https://twigg.ai/docs/api.md",
+    "pricing": "https://twigg.ai/pricing",
+    "privacyPolicy": "https://twigg.ai/privacy-policy",
+    "termsOfService": "https://twigg.ai/terms-of-service",
+    "console": "https://twigg.ai/dashboard/api-keys"
+  },
+  "providerCountry": "GB",
+  "category": "gateway_router"
+}

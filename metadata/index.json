@@ -2111,7 +2111,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4371348768f0ca70fa24858134125912218b5bc4d157ec5747a1a5f1f2f2e818"
+      "sha256": "169a93d56fcef875c034d72c78690e48665f4e459324e08fa9f9631a15953c9c"
     },
     {
       "file": "providers/infer.json",
@@ -3796,6 +3796,10 @@
     {
       "file": "providers/twelvelabs.json",
       "sha256": "caf2f6920c937eb01bbb9286cad9cd80dbd87b847a4c7b4ef6f82ee83871460e"
+    },
+    {
+      "file": "providers/twigg.json",
+      "sha256": "af9310d28647877bfe39e0afbc7caa65b152e1065454b0a19a99e7915c0c85fc"
     },
     {
       "file": "providers/typecast.json",
