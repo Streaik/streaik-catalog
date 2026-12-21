@@ -3130,5 +3130,9 @@
   {
     "id": "sonilo",
     "file": "sonilo.json"
+  },
+  {
+    "id": "primalabs",
+    "file": "primalabs.json"
   }
 ]
