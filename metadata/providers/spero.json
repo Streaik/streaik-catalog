@@ -1,0 +1,14 @@
+{
+  "name": "Spero",
+  "description": "Speech-to-text and text-to-speech API with OpenAI-compatible audio endpoints.",
+  "urls": {
+    "homepage": "https://spero.audio",
+    "docs": "https://spero.audio/docs",
+    "pricing": "https://spero.audio/pricing",
+    "privacyPolicy": "https://spero.audio/privacy",
+    "termsOfService": "https://spero.audio/terms",
+    "console": "https://spero.audio/dashboard"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}

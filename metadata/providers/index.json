@@ -3098,5 +3098,9 @@
   {
     "id": "watsonx",
     "file": "watsonx.json"
+  },
+  {
+    "id": "spero",
+    "file": "spero.json"
   }
 ]
