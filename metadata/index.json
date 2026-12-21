@@ -1578,6 +1578,10 @@
       "sha256": "87c51cd2c8362a2111f61c575be0c0f0486f84c5624868182af97dd95272ad26"
     },
     {
+      "file": "providers/deprocess.json",
+      "sha256": "df22045ca3c57b01288d2a618aab81c4245cf83d6e97d9b1c81efbed18e6fe97"
+    },
+    {
       "file": "providers/devicai.json",
       "sha256": "55b6a8dce55ccb3643a0d75f03c5ccf25bf9e99f8fa90f8090753af45a706e5c"
     },
@@ -2043,7 +2047,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c439445023a756611b6e068a495cf1643f68d52b527eff7b0cce61d5320b214b"
+      "sha256": "c049256202417888ba15b60b964a44092c7a76f09e7099b8657bf4dda7ba2dd4"
     },
     {
       "file": "providers/infer.json",

@@ -1,0 +1,26 @@
+{
+  "name": "DeProcess",
+  "description": "OpenAI-compatible AI network for transcription, embeddings, chat, and batch jobs across data centers, GPU providers, and idle computers.",
+  "urls": {
+    "homepage": "https://deprocess.ai/",
+    "docs": "https://deprocess.ai/docs",
+    "pricing": "https://deprocess.ai/docs#pricing"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "World"
+  ],
+  "apiBaseUrl": "https://api.deprocess.ai",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ],
+    "transcription": [
+      "/v1/audio/transcriptions"
+    ],
+    "embedding": [
+      "/v1/embeddings"
+    ]
+  }
+}
