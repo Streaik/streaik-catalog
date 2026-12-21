@@ -1,0 +1,20 @@
+{
+  "name": "Synap402",
+  "description": "Open-model inference through one OpenAI-compatible API.",
+  "urls": {
+    "homepage": "https://synap402.com",
+    "docs": "https://synap402.com/docs",
+    "pricing": "https://synap402.com/pricing",
+    "privacyPolicy": "https://synap402.com/privacy.html",
+    "termsOfService": "https://synap402.com/terms.html",
+    "console": "https://synap402.com/account.html"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "apiBaseUrl": "https://synap402.com",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ]
+  }
+}

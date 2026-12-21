@@ -2091,7 +2091,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c8fbbb50fe19fdee4eb922724a8584db8250f85cec365c85368999c145c59264"
+      "sha256": "0d432bc38033b122baa2945139ee3aed32e1a27515415bf4c88295e361edea72"
     },
     {
       "file": "providers/infer.json",
@@ -3592,6 +3592,10 @@
     {
       "file": "providers/swarms.json",
       "sha256": "b5fb811d363d763c79b86fc6497fdea2c37e4ce9eca74077ec3eeb0cf6d3d703"
+    },
+    {
+      "file": "providers/synap402.json",
+      "sha256": "aa10a1b451b0201cae00ed950e59f3621fb43d95368719a72cc2545ea806cce5"
     },
     {
       "file": "providers/synexa.json",
