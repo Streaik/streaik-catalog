@@ -2087,7 +2087,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "839eb8a94c1c91b93537f8527926ec44e385960c26a7899ae38813ce4ecffbb1"
+      "sha256": "158304b0e7d135775aaf086a9d0528a3afdb967217bb093844fff31158a7e91b"
     },
     {
       "file": "providers/infer.json",
@@ -2908,6 +2908,10 @@
     {
       "file": "providers/openlimits.json",
       "sha256": "3aa553cd37302fa4ab72939ce77ee979ff3d485f204701ae19672190c61f04da"
+    },
+    {
+      "file": "providers/openocr.json",
+      "sha256": "09a15f141b9382dc9d77379f7fb2c6ddf72a9584af098ebf1007468430eb0ffa"
     },
     {
       "file": "providers/openrouter.json",

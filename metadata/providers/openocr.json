@@ -1,0 +1,14 @@
+{
+  "name": "OpenOCR",
+  "description": "Unified OCR API for extracting text from images and documents across multiple OCR engines.",
+  "urls": {
+    "homepage": "https://open-ocr.com",
+    "docs": "https://open-ocr.com/docs",
+    "console": "https://open-ocr.com/dashboard",
+    "pricing": "https://open-ocr.com/pricing",
+    "privacyPolicy": "https://open-ocr.com/privacy",
+    "termsOfService": "https://open-ocr.com/terms"
+  },
+  "category": "app_tools",
+  "apiBaseUrl": "https://api.open-ocr.com"
+}
