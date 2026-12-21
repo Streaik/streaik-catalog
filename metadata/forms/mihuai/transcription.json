@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MihuAI transcription settings",
+  "type": "object",
+  "properties": {
+    "mode": { "title": "Mode", "enum": ["fast", "normal"] },
+    "normalize": { "title": "Normalize text", "type": "boolean" },
+    "hints": { "title": "Turkish phrase hints", "type": "string" },
+    "diarize": { "title": "Label speakers", "type": "boolean" },
+    "max_speakers": { "title": "Max speakers", "type": "integer", "minimum": 1 },
+    "voice_isolation": { "title": "Isolate voice", "type": "boolean" }
+  }
+}

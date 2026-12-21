@@ -10,17 +10,5 @@
   "category": "inference_compute",
   "inferenceRegions": [
     "World"
-  ],
-  "apiBaseUrl": "https://api.deprocess.ai",
-  "endpoints": {
-    "language": [
-      "/v1/chat/completions"
-    ],
-    "transcription": [
-      "/v1/audio/transcriptions"
-    ],
-    "embedding": [
-      "/v1/embeddings"
-    ]
-  }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "MihuAI",
-  "description": "AI contact center platform for voice and messaging agents, with APIs for calls, campaigns, contacts, webhooks, and analytics.",
+  "description": "AI contact center platform with Umay speech recognition and Ses speech synthesis, including regional audio APIs and custom voices.",
   "urls": {
     "homepage": "https://mihu.ai",
     "docs": "https://developers.mihu.ai/introduction",

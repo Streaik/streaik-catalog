@@ -1,5 +1,12 @@
 {
   "selection": [
+    { "context": { "provider": "mihuai", "type": "speech", "model": "mihuai/mihu-ses-v1/alp", "tags": ["voice"], "route": "/api/chat" }, "schema": "forms/mihuai/speech.json" },
+    { "context": { "provider": "mihuai", "type": "speech", "model": "mihuai/mihu-ses-v1", "route": "/api/speech" }, "schema": "forms/mihuai/speech.json" },
+    { "context": { "provider": "mihuai", "type": "speech", "model": "mihuai/mihu-ses-v1", "route": "/api/speech/stream" }, "schema": "forms/mihuai/speech.json" },
+    { "context": { "provider": "mihuai", "type": "speech", "model": "mihuai/mihu-ses-v1", "route": "/v1/audio/speech" }, "schema": "forms/mihuai/speech.json" },
+    { "context": { "provider": "mihuai", "type": "transcription", "model": "mihuai/umay", "route": "/api/chat" }, "schema": "forms/mihuai/transcription.json" },
+    { "context": { "provider": "mihuai", "type": "transcription", "model": "mihuai/umay", "route": "/api/transcriptions" }, "schema": "forms/mihuai/transcription.json" },
+    { "context": { "provider": "mihuai", "type": "transcription", "model": "mihuai/umay", "route": "/v1/audio/transcriptions" }, "schema": "forms/mihuai/transcription.json" },
     {
       "context": {
         "provider": "google",
@@ -1463,6 +1470,14 @@
     }
   ],
   "validation": {
+    "forms/mihuai/speech.json": {
+      "valid": { "normalize": false, "pronunciations": true, "verify": false },
+      "invalid": { "verify": "true" }
+    },
+    "forms/mihuai/transcription.json": {
+      "valid": { "mode": "normal", "max_speakers": 3, "diarize": true, "hints": "İzmir", "voice_isolation": false },
+      "invalid": { "mode": "auto", "max_speakers": 0 }
+    },
     "forms/aderra/video.json": {
       "valid": {
         "mode": "upscale",

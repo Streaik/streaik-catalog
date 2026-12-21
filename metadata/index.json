@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "550babbaf910f28b1c78909a2152af6f9395f426205a6e1138ebec668c5bb5f7"
+      "sha256": "a11600210dd7f9530ae46c734e29dba700fa54c0004071db4cc104331a86d779"
     },
     {
       "file": "forms/aderra/image.json",
@@ -128,6 +128,14 @@
     {
       "file": "forms/mayaresearch/speech.json",
       "sha256": "1e5e77544828e5ccdc5d2938a920cc4f0bd6cf5b6cc0ad6c48d025e0dfe64f4b"
+    },
+    {
+      "file": "forms/mihuai/speech.json",
+      "sha256": "53faf90aaa2536fa6ec1bc3cbf243f7458f4b07d93ef44e82c381af5f65ac057"
+    },
+    {
+      "file": "forms/mihuai/transcription.json",
+      "sha256": "904e1ec90b7800577f159f70af40b7808ea576fa5c0ab19bf6db30ef1e27e3f1"
     },
     {
       "file": "forms/mistral/transcription/tag/realtime.json",
@@ -1579,7 +1587,7 @@
     },
     {
       "file": "providers/deprocess.json",
-      "sha256": "df22045ca3c57b01288d2a618aab81c4245cf83d6e97d9b1c81efbed18e6fe97"
+      "sha256": "7c5dc90415ed9c40c7de529530ae6a2b7cb65581701d4e280a45d9d0988d0b1e"
     },
     {
       "file": "providers/devicai.json",
@@ -2491,7 +2499,7 @@
     },
     {
       "file": "providers/mihuai.json",
-      "sha256": "8586ca5e07b3294e84d65dd8c8dd04f85aa0dba44ddb9dd07bf79ba0636d67a5"
+      "sha256": "a71e600d01db2009082e8d2c551cd339d6084e897f4dcb78eeca72ca95b48065"
     },
     {
       "file": "providers/mimicxai.json",
