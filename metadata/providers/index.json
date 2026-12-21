@@ -3174,5 +3174,9 @@
   {
     "id": "latentstack",
     "file": "latentstack.json"
+  },
+  {
+    "id": "cloudecodes",
+    "file": "cloudecodes.json"
   }
 ]

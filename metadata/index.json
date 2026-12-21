@@ -1474,6 +1474,10 @@
       "sha256": "8ca384ca1ae193818d0b02d0bf5dd0c397114c2b8c0125f347e2eb3c611b7529"
     },
     {
+      "file": "providers/cloudecodes.json",
+      "sha256": "9074aa447206c97f0e77334bbd31e21d4d8133757e334b4ee390831a128d5761"
+    },
+    {
       "file": "providers/cloudferro.json",
       "sha256": "e6d68a6f6f31b57552b54955fa5cd527e61edc94e93eff1d84938200aadf032e"
     },
@@ -2107,7 +2111,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "fa83ff09983376be3638234dd65e0ca134ab1a8ddbadc8eba10c7f04f42712ec"
+      "sha256": "4371348768f0ca70fa24858134125912218b5bc4d157ec5747a1a5f1f2f2e818"
     },
     {
       "file": "providers/infer.json",
