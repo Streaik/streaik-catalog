@@ -3142,5 +3142,9 @@
   {
     "id": "confidentialrouter",
     "file": "confidentialrouter.json"
+  },
+  {
+    "id": "synap402",
+    "file": "synap402.json"
   }
 ]
