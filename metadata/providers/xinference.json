@@ -1,0 +1,17 @@
+{
+  "name": "Xinference",
+  "description": "OpenAI-compatible model API for frontier open models with published per-token pricing and Australian sovereign hosting.",
+  "urls": {
+    "homepage": "https://xinference.co",
+    "docs": "https://cloud.xinference.co/en/model-api-docs",
+    "console": "https://cloud.xinference.co/en/login",
+    "pricing": "https://xinference.co/pricing",
+    "privacyPolicy": "https://xinference.co/privacy-policy",
+    "termsOfService": "https://xinference.co/terms-of-service"
+  },
+  "providerCountry": "SG",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Oceania"
+  ]
+}
