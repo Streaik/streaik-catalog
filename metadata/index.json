@@ -2087,7 +2087,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4983d6abf3c9ef88739ddccb23dcdc766c3dc40c0e8a103920abbdcf8efde0f2"
+      "sha256": "c05811c4c341bd1a2eb3fd28d9b3b9b3afaf78ab237913f03804b830bc7e06f4"
     },
     {
       "file": "providers/infer.json",
@@ -3728,6 +3728,10 @@
     {
       "file": "providers/trustedrouter.json",
       "sha256": "e4f39c463a368d9deda74d7e60eef86f88c61139c02efb1ab3e889ab88b0d741"
+    },
+    {
+      "file": "providers/trustedtokens.json",
+      "sha256": "f1b6e03a960f4c45b8723a467fb9a207ee033e84c999121d52fdc42515d42084"
     },
     {
       "file": "providers/ttsreader.json",

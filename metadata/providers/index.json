@@ -760,6 +760,10 @@
     "file": "trustedrouter.json"
   },
   {
+    "id": "trustedtokens",
+    "file": "trustedtokens.json"
+  },
+  {
     "id": "nouswise",
     "file": "nouswise.json"
   },

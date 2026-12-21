@@ -1,0 +1,28 @@
+{
+  "name": "TrustedTokens",
+  "description": "Sovereign AI inference platform by TNG with OpenAI-compatible and Anthropic-compatible APIs on TNG-operated infrastructure in Germany.",
+  "urls": {
+    "homepage": "https://trustedtokens.eu",
+    "docs": "https://trustedtokens.eu/docs",
+    "pricing": "https://trustedtokens.eu/pricing",
+    "privacyPolicy": "https://trustedtokens.eu/privacy-policy",
+    "termsOfService": "https://trustedtokens.eu/terms-of-service",
+    "console": "https://trustedtokens.eu/usage"
+  },
+  "providerCountry": "DE",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ],
+  "apiBaseUrl": "https://api.trustedtokens.eu",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/anthropic/v1/messages"
+    ],
+    "embedding": [
+      "/v1/embeddings"
+    ]
+  }
+}
