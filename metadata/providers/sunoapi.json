@@ -9,6 +9,12 @@
   "category": "media_voice",
   "urls": {
     "homepage": "https://sunoapi.org",
-    "docs": "https://docs.sunoapi.org"
-  }
+    "docs": "https://docs.sunoapi.org",
+    "termsOfService": "https://sunoapi.org/terms-of-use",
+    "privacyPolicy": "https://sunoapi.org/privacy-policy"
+  },
+  "country": "US",
+  "inferenceRegions": [
+    "World"
+  ]
 }
