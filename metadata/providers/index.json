@@ -3166,5 +3166,9 @@
   {
     "id": "clichefactory",
     "file": "clichefactory.json"
+  },
+  {
+    "id": "simular",
+    "file": "simular.json"
   }
 ]

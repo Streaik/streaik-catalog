@@ -1,0 +1,14 @@
+{
+  "name": "Simular",
+  "description": "Simular builds autonomous computer agents. Its Sai API lets developers send plain-language tasks to run on cloud or connected personal computers.",
+  "urls": {
+    "homepage": "https://www.simular.ai",
+    "docs": "https://platform.simular.ai/documentation",
+    "console": "https://platform.simular.ai",
+    "pricing": "https://platform.simular.ai/pricing",
+    "privacyPolicy": "https://www.simular.ai/privacy-policy",
+    "termsOfService": "https://www.simular.ai/terms-of-use"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
