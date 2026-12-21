@@ -8,17 +8,13 @@
   ],
   "urls": {
     "homepage": "https://blade.sh",
-    "docs": "https://blade.sh/docs/api-reference/"
+    "termsOfService": "https://blade.sh/legal",
+    "pricing": "https://blade.sh/models/pricing",
+    "privacyPolicy": "https://blade.sh/legal/privacy",
+    "docs": "https://blade.sh/docs/api-reference"
   },
   "inferenceRegions": [
     "Europe"
   ],
-  "category": "gateway_router",
-  "apiBaseUrl": "https://api.models.blade.sh/v1",
-  "endpoints": {
-    "language": [
-      "/v1/chat/completions",
-      "/v1/responses"
-    ]
-  }
+  "category": "gateway_router"
 }

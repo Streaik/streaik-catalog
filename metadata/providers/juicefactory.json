@@ -3,17 +3,12 @@
   "description": "Open text, vision and embedding models on owned hardware in Sweden. OpenAI-compatible inference without request logging or training on customer data.",
   "urls": {
     "homepage": "https://juicefactory.ai",
+    "pricing": "https://juicefactory.ai/#pricing",
     "docs": "https://juicefactory.ai/en/tech"
   },
   "providerCountry": "SE",
   "inferenceRegions": [
     "Europe"
   ],
-  "category": "inference_compute",
-  "apiBaseUrl": "https://api.juicefactory.ai",
-  "endpoints": {
-    "language": [
-      "/v1/chat/completions"
-    ]
-  }
+  "category": "inference_compute"
 }
