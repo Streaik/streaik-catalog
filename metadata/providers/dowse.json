@@ -1,0 +1,16 @@
+{
+  "name": "Dowse",
+  "description": "Search and AI-answer API with web search, page extraction, crawling, and MCP access through one key.",
+  "urls": {
+    "homepage": "https://dowse.dev",
+    "docs": "https://dowse.dev/docs",
+    "console": "https://dowse.dev/dashboard",
+    "pricing": "https://dowse.dev/pricing",
+    "privacyPolicy": "https://dowse.dev/privacy",
+    "termsOfService": "https://dowse.dev/terms"
+  },
+  "category": "search_data",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}

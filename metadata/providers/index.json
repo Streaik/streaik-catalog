@@ -2288,6 +2288,10 @@
     "file": "blade.json"
   },
   {
+    "id": "commandagi",
+    "file": "commandagi.json"
+  },
+  {
     "id": "commandcode",
     "file": "commandcode.json"
   },
@@ -3194,5 +3198,25 @@
   {
     "id": "omnidimension",
     "file": "omnidimension.json"
+  },
+  {
+    "id": "vidmanai",
+    "file": "vidmanai.json"
+  },
+  {
+    "id": "incord",
+    "file": "incord.json"
+  },
+  {
+    "id": "dowse",
+    "file": "dowse.json"
+  },
+  {
+    "id": "scispace",
+    "file": "scispace.json"
+  },
+  {
+    "id": "clatterlabs",
+    "file": "clatterlabs.json"
   }
 ]

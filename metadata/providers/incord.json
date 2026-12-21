@@ -1,0 +1,38 @@
+{
+  "name": "Incord",
+  "description": "OpenAI-compatible cloud routing API (Manthan) with hosted memory, agent, and multimodal services.",
+  "urls": {
+    "homepage": "https://incord.ai",
+    "docs": "https://incord.ai/api",
+    "pricing": "https://incord.ai/pricing",
+    "privacyPolicy": "https://incord.ai/privacy",
+    "termsOfService": "https://incord.ai/terms",
+    "console": "https://incord.ai/dashboard"
+  },
+  "providerCountry": "AU",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "World"
+  ],
+  "apiBaseUrl": "https://api.incord.ai",
+  "endpoints": {
+    "language": [
+      "/v1/cloud/chat/completions"
+    ],
+    "embedding": [
+      "/v1/cloud/embeddings"
+    ],
+    "reranking": [
+      "/v1/cloud/rerank"
+    ],
+    "speech": [
+      "/v1/cloud/audio/speech"
+    ],
+    "transcription": [
+      "/v1/cloud/audio/transcriptions"
+    ],
+    "video": [
+      "/v1/cloud/video/generate"
+    ]
+  }
+}

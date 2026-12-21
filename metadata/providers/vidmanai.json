@@ -1,0 +1,17 @@
+{
+  "name": "VidmanAI",
+  "description": "Sovereign AI platform operated in India with an OpenAI-compatible API for model routing, multimodal inference, and enterprise deployments.",
+  "urls": {
+    "homepage": "https://vidman.ai",
+    "docs": "https://docs.vidman.ai",
+    "pricing": "https://vidman.ai/pricing-calculator/",
+    "console": "https://platform.vidman.ai",
+    "privacyPolicy": "https://vidman.ai/privacy/",
+    "termsOfService": "https://vidman.ai/terms/"
+  },
+  "providerCountry": "IN",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}
