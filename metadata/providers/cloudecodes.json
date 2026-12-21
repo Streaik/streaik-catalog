@@ -1,0 +1,17 @@
+{
+  "name": "CloudeCodes",
+  "description": "Managed AI agent platform for per-user sandboxed execution, durable sessions, Skills, artifacts, and API-based workflow embedding.",
+  "icons": [
+    {
+      "src": "https://cloude.codes/brand/cloude-codes-icon.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://cloude.codes",
+    "docs": "https://cloude.codes/agent-api/docs",
+    "pricing": "https://cloude.codes/en/pricing",
+    "privacyPolicy": "https://cloude.codes/en/privacy-policy",
+    "termsOfService": "https://cloude.codes/en/terms-of-service"
+  },
+  "category": "app_tools"
+}
