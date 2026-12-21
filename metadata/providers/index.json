@@ -2288,6 +2288,10 @@
     "file": "blade.json"
   },
   {
+    "id": "commandagi",
+    "file": "commandagi.json"
+  },
+  {
     "id": "commandcode",
     "file": "commandcode.json"
   },
