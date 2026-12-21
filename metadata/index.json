@@ -450,10 +450,6 @@
       "sha256": "e8b8b75152b0c655a3dfc45b5d86f669a6ab98c39049e5f371097e40ea0c80c1"
     },
     {
-      "file": "models/providers/nexusify.json",
-      "sha256": "857592f92ddbe5243a6f990db28a5415823c1ce75c3943170dc00b174b9771c7"
-    },
-    {
       "file": "models/providers/nousresearch.json",
       "sha256": "b26388ac1863b6cd5803eb125dd91ab9ebbb9810d56dd074a78ad700345997b4"
     },
@@ -2043,7 +2039,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "625d317b69b167b7466efcdece7ab71cf96a55fc717148cca4e45a201644cb72"
+      "sha256": "59f0dcf130308dc1b3f2845146f308703b33ff3d9c0b4b9fa36551c54aa7d21d"
     },
     {
       "file": "providers/infer.json",
@@ -2692,10 +2688,6 @@
     {
       "file": "providers/nextbit.json",
       "sha256": "a63a6cdae9407fb2cb1ac95415f2ce0c09c9685da3ef6544e7e5a64ef22c68d0"
-    },
-    {
-      "file": "providers/nexusify.json",
-      "sha256": "09462dcf4551659d07647e238774f215817b4083411ced4cfdd1e808e06877a4"
     },
     {
       "file": "providers/niavoice.json",

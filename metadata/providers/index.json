@@ -1498,11 +1498,7 @@
   {
     "id": "tokenlab",
     "file": "tokenlab.json"
-  },
-  {
-    "id": "nexusify",
-    "file": "nexusify.json"
-  },
+  }, 
   {
     "id": "napster",
     "file": "napster.json"
