@@ -1,0 +1,48 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "mansa/mansa-ai",
+      "object": "model",
+      "owned_by": "Mansa",
+      "name": "Mansa AI",
+      "type": "language",
+      "description": "Multilingual chat model for African languages with optional web search and web fetch tools."
+    },
+    {
+      "id": "mansa/translate",
+      "object": "model",
+      "owned_by": "Mansa",
+      "name": "Mansa Translate",
+      "type": "language",
+      "description": "Text translation between supported African languages and English.",
+      "tags": [
+        "translate"
+      ]
+    },
+    {
+      "id": "mansa/transcribe",
+      "object": "model",
+      "owned_by": "Mansa",
+      "name": "Mansa Transcribe",
+      "type": "transcription",
+      "description": "Speech-to-text transcription for uploaded audio files, base64 audio, or remote audio URLs."
+    },
+    {
+      "id": "mansa/tts",
+      "object": "model",
+      "owned_by": "Mansa",
+      "name": "Mansa TTS",
+      "type": "speech",
+      "description": "Text-to-speech synthesis in supported African languages and English voices."
+    },
+    {
+      "id": "mansa/voice-agents",
+      "object": "model",
+      "owned_by": "Mansa",
+      "name": "Mansa Voice Agents",
+      "type": "speech",
+      "description": "Hosted and embeddable real-time voice agents with session APIs and webhook support."
+    }
+  ]
+}
