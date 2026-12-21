@@ -438,6 +438,10 @@
       "sha256": "e936acb25a6bd0450002d0006845b5a16bea7ffa36624ac43bdc4e6b087e3922"
     },
     {
+      "file": "models/providers/mansa.json",
+      "sha256": "eda5504f5da4ad29dd90ea8182a7539f51d6cc7da29b9258a3d3594f77833433"
+    },
+    {
       "file": "models/providers/mayaresearch.json",
       "sha256": "3c6b937b478bdf67b85a631abaa63e12f6ab3e2d33b92071eaaa8deddf43b779"
     },
@@ -740,6 +744,10 @@
     {
       "file": "pricing/providers/llmbase.json",
       "sha256": "0f44ad8a091162086062875ac66246013a53bc7d77043509003779cba7702573"
+    },
+    {
+      "file": "pricing/providers/mansa.json",
+      "sha256": "568a696cc2fe2259c0c59d2c9d1121fba16a9616e0dde394b8e6c4ff0016cee3"
     },
     {
       "file": "pricing/providers/menavoice.json",
@@ -2071,7 +2079,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "b136fb1b970b83eea4e6bc418707b7b62dd14ce5b6bd72e5951f7c7bfa70327b"
+      "sha256": "6e1350f7d7cea4afa93b33ec4ee47412e0ebff404e6c59f4e86254028d2a2603"
     },
     {
       "file": "providers/infer.json",
@@ -2444,6 +2452,10 @@
     {
       "file": "providers/mangoboost.json",
       "sha256": "759c59c5f129aec3947804831d871c4dc393f61e60ec3ed21239942203dedf8a"
+    },
+    {
+      "file": "providers/mansa.json",
+      "sha256": "8de84a31945777e8b638ef117bb3dbc2226415f8a98e8141803ac2ef39b8570b"
     },
     {
       "file": "providers/manus.json",

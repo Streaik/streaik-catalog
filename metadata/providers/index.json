@@ -3106,5 +3106,9 @@
   {
     "id": "menavoice",
     "file": "menavoice.json"
+  },
+  {
+    "id": "mansa",
+    "file": "mansa.json"
   }
 ]

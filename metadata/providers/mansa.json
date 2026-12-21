@@ -1,0 +1,14 @@
+{
+  "name": "Mansa",
+  "description": "African language AI platform with multilingual chat, translation, transcription, text-to-speech, and voice agent APIs.",
+  "urls": {
+    "homepage": "https://www.mymansa.ai",
+    "docs": "https://platform.mymansa.ai/docs",
+    "console": "https://platform.mymansa.ai",
+    "pricing": "https://platform.mymansa.ai/docs/pricing",
+    "privacyPolicy": "https://www.mymansa.ai/privacy",
+    "termsOfService": "https://www.mymansa.ai/terms"
+  },
+  "providerCountry": "GH",
+  "category": "model_provider"
+}

@@ -1,0 +1,28 @@
+{
+  "mansa/mansa-ai": {
+    "pricing": {
+      "input": "0.000002",
+      "output": "0.000005"
+    }
+  },
+  "mansa/translate": {
+    "pricing": {
+      "input": "0.0001"
+    }
+  },
+  "mansa/transcribe": {
+    "pricing": {
+      "input": "0.0027777778"
+    }
+  },
+  "mansa/tts": {
+    "pricing": {
+      "input": "0.0001"
+    }
+  },
+  "mansa/voice-agents": {
+    "pricing": {
+      "input": "0.0033333333"
+    }
+  }
+}
