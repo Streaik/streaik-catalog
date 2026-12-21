@@ -2055,7 +2055,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "dd1a5e557f9720b93a403892b25b9883e7802b4e67c86014cf386558cac785b6"
+      "sha256": "0e760284f1013695ad9fd64a23fe367ac3e0688fcbab61cbadf6c35f16c7fca2"
     },
     {
       "file": "providers/infer.json",
@@ -3448,6 +3448,10 @@
     {
       "file": "providers/speko.json",
       "sha256": "16b86121223c4e96ff6e321bb6ef93b697f0ae30871796c9496bcef7fca8c8ff"
+    },
+    {
+      "file": "providers/spero.json",
+      "sha256": "b16072a2b3b2b7c28fa1a5e5352d382ef510e491d9a8ff6ee3bd5fe399b71c5a"
     },
     {
       "file": "providers/sproutsdata.json",
