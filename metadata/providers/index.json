@@ -3206,5 +3206,9 @@
   {
     "id": "dowse",
     "file": "dowse.json"
+  },
+  {
+    "id": "scispace",
+    "file": "scispace.json"
   }
 ]

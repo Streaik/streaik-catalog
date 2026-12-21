@@ -2135,7 +2135,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "437fad07eed32ae025503bf61c11455ed44048ab730812f5fdae1588ccadf009"
+      "sha256": "624063d193e275ccf5fa0af5e01efdeeba2a59950808ea514aa7f089e56befeb"
     },
     {
       "file": "providers/infer.json",
@@ -3412,6 +3412,10 @@
     {
       "file": "providers/schatziai.json",
       "sha256": "3e11814bc105b3970fbce7625470c80e4cf172ef26b3b0a7bc12916bcd27cda0"
+    },
+    {
+      "file": "providers/scispace.json",
+      "sha256": "480e0b47fdf6db89f6a0044c7d02b0ba20bd9f493cf7362ec41844ae5f8e30c3"
     },
     {
       "file": "providers/scrapellm.json",
