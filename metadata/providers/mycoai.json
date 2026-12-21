@@ -10,6 +10,8 @@
     "homepage": "https://mycoai.dev",
     "docs": "https://mycoai.dev/en/guides",
     "pricing": "https://mycoai.dev/en/pricing",
+    "privacyPolicy": "https://mycoai.dev/en/legal/privacy",
+    "termsOfService": "https://mycoai.dev/en/legal/terms",
     "console": "https://mycoai.dev/en/dashboard"
   },
   "category": "gateway_router",
