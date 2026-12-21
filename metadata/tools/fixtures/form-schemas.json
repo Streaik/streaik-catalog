@@ -1,5 +1,37 @@
 {
   "selection": [
+    {
+      "context": { "provider": "everruns", "type": "language", "model": "everruns/agent_fixture", "route": "/api/chat" },
+      "schema": "forms/everruns/language.json"
+    },
+    {
+      "context": { "provider": "everruns", "type": "language", "model": "everruns/agent_fixture", "route": "/v1/chat/completions" },
+      "schema": "forms/everruns/language.json"
+    },
+    {
+      "context": { "provider": "everruns", "type": "language", "model": "everruns/agent_fixture", "route": "/v1/messages" },
+      "schema": "forms/everruns/language.json"
+    },
+    {
+      "context": { "provider": "everruns", "type": "language", "model": "everruns/agent_fixture", "route": "/v1/responses" },
+      "schema": "forms/everruns/language.json"
+    },
+    {
+      "context": { "provider": "t0", "type": "language", "model": "t0/core", "route": "/api/chat" },
+      "schema": "forms/t0/language.json"
+    },
+    {
+      "context": { "provider": "t0", "type": "language", "model": "t0/core", "route": "/v1/chat/completions" },
+      "schema": "forms/t0/language.json"
+    },
+    {
+      "context": { "provider": "t0", "type": "language", "model": "t0/core", "route": "/v1/messages" },
+      "schema": "forms/t0/language.json"
+    },
+    {
+      "context": { "provider": "t0", "type": "language", "model": "t0/core", "route": "/v1/responses" },
+      "schema": "forms/t0/language.json"
+    },
     { "context": { "provider": "mihuai", "type": "speech", "model": "mihuai/mihu-ses-v1/alp", "tags": ["voice"], "route": "/api/chat" }, "schema": "forms/mihuai/speech.json" },
     { "context": { "provider": "mihuai", "type": "speech", "model": "mihuai/mihu-ses-v1", "route": "/api/speech" }, "schema": "forms/mihuai/speech.json" },
     { "context": { "provider": "mihuai", "type": "speech", "model": "mihuai/mihu-ses-v1", "route": "/api/speech/stream" }, "schema": "forms/mihuai/speech.json" },
@@ -7,6 +39,21 @@
     { "context": { "provider": "mihuai", "type": "transcription", "model": "mihuai/umay", "route": "/api/chat" }, "schema": "forms/mihuai/transcription.json" },
     { "context": { "provider": "mihuai", "type": "transcription", "model": "mihuai/umay", "route": "/api/transcriptions" }, "schema": "forms/mihuai/transcription.json" },
     { "context": { "provider": "mihuai", "type": "transcription", "model": "mihuai/umay", "route": "/v1/audio/transcriptions" }, "schema": "forms/mihuai/transcription.json" },
+    { "context": { "provider": "beastlabai", "type": "language", "model": "beastlabai/beast-nano", "route": "/api/chat" }, "schema": "forms/beastlabai/language.json" },
+    { "context": { "provider": "beastlabai", "type": "language", "model": "beastlabai/beast-nano", "route": "/v1/chat/completions" }, "schema": "forms/beastlabai/language.json" },
+    { "context": { "provider": "beastlabai", "type": "language", "model": "beastlabai/beast-nano", "route": "/v1/responses" }, "schema": "forms/beastlabai/language.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_generate", "route": "/api/images" }, "schema": "forms/quiverai/image/model/svg_generate.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_generate/fixture", "route": "/v1/images/generations" }, "schema": "forms/quiverai/image/model/svg_generate.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_generate/fixture", "route": "/v1/images/edits" }, "schema": "forms/quiverai/image/model/svg_generate.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_vectorize", "route": "/api/images" }, "schema": "forms/quiverai/image/model/svg_vectorize.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_vectorize/fixture", "route": "/v1/images/generations" }, "schema": "forms/quiverai/image/model/svg_vectorize.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_vectorize/fixture", "route": "/v1/images/edits" }, "schema": "forms/quiverai/image/model/svg_vectorize.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_edit", "route": "/api/images" }, "schema": "forms/quiverai/image/model/svg_edit.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_edit/fixture", "route": "/v1/images/generations" }, "schema": "forms/quiverai/image/model/svg_edit.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_edit/fixture", "route": "/v1/images/edits" }, "schema": "forms/quiverai/image/model/svg_edit.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_animate", "route": "/api/images" }, "schema": "forms/quiverai/image/model/svg_animate.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_animate/fixture", "route": "/v1/images/generations" }, "schema": "forms/quiverai/image/model/svg_animate.json" },
+    { "context": { "provider": "quiverai", "type": "image", "model": "quiverai/svg_animate/fixture", "route": "/v1/images/edits" }, "schema": "forms/quiverai/image/model/svg_animate.json" },
     {
       "context": {
         "provider": "google",
@@ -1470,6 +1517,14 @@
     }
   ],
   "validation": {
+    "forms/everruns/language.json": {
+      "valid": { "title": "Review" },
+      "invalid": { "title": 42 }
+    },
+    "forms/t0/language.json": {
+      "valid": { "name": "Workspace", "idle_timeout": 600, "ttl": 1800 },
+      "invalid": { "idle_timeout": 0 }
+    },
     "forms/mihuai/speech.json": {
       "valid": { "normalize": false, "pronunciations": true, "verify": false },
       "invalid": { "verify": "true" }
@@ -1477,6 +1532,26 @@
     "forms/mihuai/transcription.json": {
       "valid": { "mode": "normal", "max_speakers": 3, "diarize": true, "hints": "İzmir", "voice_isolation": false },
       "invalid": { "mode": "auto", "max_speakers": 0 }
+    },
+    "forms/beastlabai/language.json": {
+      "valid": { "reasoning_effort": "yolo", "web_search_options": { "search_context_size": "medium" } },
+      "invalid": { "web_search_options": { "search_context_size": "large" } }
+    },
+    "forms/quiverai/image/model/svg_generate.json": {
+      "valid": { "reasoning_effort": "xhigh", "instructions": "Use a two-color palette" },
+      "invalid": { "instructions": 42 }
+    },
+    "forms/quiverai/image/model/svg_vectorize.json": {
+      "valid": { "reasoning_effort": "high", "auto_crop": false },
+      "invalid": { "auto_crop": "false" }
+    },
+    "forms/quiverai/image/model/svg_edit.json": {
+      "valid": { "reasoning_effort": "medium", "max_review_steps": 5 },
+      "invalid": { "max_review_steps": 6 }
+    },
+    "forms/quiverai/image/model/svg_animate.json": {
+      "valid": { "reasoning_effort": "xhigh" },
+      "invalid": { "reasoning_effort": "vhigh" }
     },
     "forms/aderra/video.json": {
       "valid": {

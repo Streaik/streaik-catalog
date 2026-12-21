@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "a11600210dd7f9530ae46c734e29dba700fa54c0004071db4cc104331a86d779"
+      "sha256": "1166afba2c0075aba28fec449d8b68a099d33bfa916d0c5371bd71e53c12c6c4"
     },
     {
       "file": "forms/aderra/image.json",
@@ -76,6 +76,10 @@
     {
       "file": "forms/elevenlabs/transcription/tag/realtime.json",
       "sha256": "4522781c1f4e02fa8d9c33bed9acf46a688683ef183db3c10ce2ca9f4a78706f"
+    },
+    {
+      "file": "forms/everruns/language.json",
+      "sha256": "ed1afb9c2a5ebf873a8fe369edd5ff2f6a2e176e7d9b77563edf2061a35a7d4c"
     },
     {
       "file": "forms/evomlabs/speech.json",
@@ -264,6 +268,10 @@
     {
       "file": "forms/speko/transcription.json",
       "sha256": "32e26f71eef21f602a0f0d5c30ec67a55380ab918d1b2a3a1b983de0733b5667"
+    },
+    {
+      "file": "forms/t0/language.json",
+      "sha256": "393413d1a6427a44f9a59b6b6ea0a3887ec91a681b796476f1f8a0ef53661002"
     },
     {
       "file": "forms/together/language.json",
@@ -2035,7 +2043,7 @@
     },
     {
       "file": "providers/ilmu.json",
-      "sha256": "a3c2ec5f3c21263fd39ee5f61689334809995f2543e91c119c56482d0d3dc904"
+      "sha256": "d274aacdc714154862465679d9ec94d6d14493d3d19dbcd4fdd1dfe01aeea59f"
     },
     {
       "file": "providers/imagerouter.json",

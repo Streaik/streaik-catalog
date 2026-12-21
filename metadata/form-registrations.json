@@ -1,4 +1,16 @@
 {
+  "forms/everruns/language.json": [
+    "/api/chat",
+    "/v1/chat/completions",
+    "/v1/messages",
+    "/v1/responses"
+  ],
+  "forms/t0/language.json": [
+    "/api/chat",
+    "/v1/chat/completions",
+    "/v1/messages",
+    "/v1/responses"
+  ],
   "forms/quiverai/image/model/svg_generate.json": {
     "routes": [
       "/api/images",
