@@ -965,6 +965,14 @@
       "schema": "forms/openai/language.json"
     },
     {
+      "context": { "provider": "openai", "type": "language", "route": "/api/chat", "model": "openai/gpt-audio-1.5", "tags": [] },
+      "schema": "forms/openai/language/model/gpt-audio-1.5.json"
+    },
+    {
+      "context": { "provider": "openai", "type": "language", "route": "/v1/responses", "model": "openai/gpt-audio-1.5", "tags": [] },
+      "schema": "forms/openai/language/model/gpt-audio-1.5.json"
+    },
+    {
       "context": {
         "provider": "openai",
         "type": "language",
@@ -1951,6 +1959,15 @@
       "invalid": {
         "quality": "high"
       }
+    },
+    "forms/openai/language/model/gpt-audio-1.5.json": {
+      "valid": { "modalities": ["text", "audio"], "audio": { "format": "pcm16", "voice": { "id": "voice_fixture" } } },
+      "invalid": [
+        { "modalities": ["text", "audio"] },
+        { "modalities": ["text"], "audio": { "format": "pcm16", "voice": "alloy" } },
+        { "modalities": ["text", "audio"], "audio": { "format": "ogg", "voice": "alloy" } },
+        { "modalities": ["text", "audio"], "audio": { "format": "pcm16", "voice": { "id": "" } } }
+      ]
     },
     "forms/openai/language.json": {
       "valid": {

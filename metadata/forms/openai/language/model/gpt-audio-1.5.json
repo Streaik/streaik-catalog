@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "modalities": {
+      "title": "Output",
+      "default": ["text"],
+      "oneOf": [
+        { "title": "Text", "const": ["text"] },
+        { "title": "Text + Audio", "const": ["text", "audio"] }
+      ]
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "voice": {
+          "title": "Voice",
+          "oneOf": [
+            { "type": "string", "minLength": 1, "examples": ["alloy", "ash", "ballad", "coral", "echo", "fable", "nova", "onyx", "sage", "shimmer", "verse", "marin", "cedar"] },
+            { "type": "object", "properties": { "id": { "type": "string", "minLength": 1 } }, "required": ["id"] }
+          ]
+        },
+        "format": { "title": "Format", "enum": ["wav", "aac", "mp3", "flac", "opus", "pcm16"] }
+      },
+      "required": ["voice", "format"]
+    }
+  },
+  "if": { "required": ["modalities"], "properties": { "modalities": { "const": ["text", "audio"] } } },
+  "then": { "properties": { "audio": {} }, "required": ["audio"] },
+  "else": { "properties": { "audio": false } }
+}

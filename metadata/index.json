@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "78a5f91600bd982b01f7de58da2bee9f7790d304dbb1a80887777965f8e94bfc"
+      "sha256": "b673e03bece0b507d45c4030259a9bbf4094b10d67c300817d9bca0874ca48cd"
     },
     {
       "file": "forms/aderra/image.json",
@@ -184,6 +184,10 @@
     {
       "file": "forms/openai/language.json",
       "sha256": "d4794f15adb9ae646aea8ba3efb06478a6cce8ed7d1c04a43deec50aab5d6170"
+    },
+    {
+      "file": "forms/openai/language/model/gpt-audio-1.5.json",
+      "sha256": "3e8e988625a4a7f3dec5e653b786938bb28d72bf2330103a2a32919145d108f6"
     },
     {
       "file": "forms/openai/speech.json",

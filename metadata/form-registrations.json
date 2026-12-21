@@ -225,6 +225,10 @@
     "/api/chat",
     "/v1/responses"
   ],
+  "forms/openai/language/model/gpt-audio-1.5.json": [
+    "/api/chat",
+    "/v1/responses"
+  ],
   "forms/openai/speech.json": [
     "/api/speech",
     "/api/speech/stream",
