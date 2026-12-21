@@ -1,0 +1,14 @@
+{
+  "name": "Naive",
+  "description": "Autonomous company infrastructure for AI agents, including tool gateway access, hosted agent teams, and business templates.",
+  "urls": {
+    "homepage": "https://usenaive.ai",
+    "docs": "https://usenaive.ai/docs",
+    "console": "https://developers.usenaive.ai",
+    "pricing": "https://usenaive.ai/pricing",
+    "privacyPolicy": "https://usenaive.ai/privacy",
+    "termsOfService": "https://usenaive.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
