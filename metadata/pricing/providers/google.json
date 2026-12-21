@@ -1,5 +1,5 @@
 {
-   "google/gemini-4-neon": {
+  "google/gemini-4-neon": {
     "pricing": {
       "input": "0.000003",
       "input_cache_read": "0.00000015",
@@ -7,6 +7,13 @@
     }
   },
   "google/gemini-helium": {
+    "pricing": {
+      "input": "0.0000015",
+      "input_cache_read": "0.000000075",
+      "output": "0.0000075"
+    }
+  },
+  "google/gemini-4-helium": {
     "pricing": {
       "input": "0.0000015",
       "input_cache_read": "0.000000075",
