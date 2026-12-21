@@ -3075,7 +3075,7 @@
     },
     {
       "file": "providers/pinecone.json",
-      "sha256": "642bbce86768196c0540a15cb47004911695ecd891be7fb6786bd1261b41288c"
+      "sha256": "b7559cc10b44151a53c6ebbcf93b6721b426362921c021def025b18299200ddc"
     },
     {
       "file": "providers/pioneer.json",
