@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "1166afba2c0075aba28fec449d8b68a099d33bfa916d0c5371bd71e53c12c6c4"
+      "sha256": "ba9955139caa822d8b3b6f0f2879253abdbe492ba5f820551af712bf8c983a89"
     },
     {
       "file": "forms/aderra/image.json",
@@ -132,6 +132,10 @@
     {
       "file": "forms/mayaresearch/speech.json",
       "sha256": "1e5e77544828e5ccdc5d2938a920cc4f0bd6cf5b6cc0ad6c48d025e0dfe64f4b"
+    },
+    {
+      "file": "forms/menavoice/speech.json",
+      "sha256": "d34d20e393e76fddc3e008b9460f16cf8b810af108dfb574ca88dc53315d2d44"
     },
     {
       "file": "forms/mihuai/speech.json",

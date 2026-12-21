@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MenaVoice speech settings",
+  "type": "object",
+  "properties": {
+    "dialectId": { "title": "Dialect", "type": "string" },
+    "segments": {
+      "title": "Dialogue",
+      "type": "array",
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "required": ["text"],
+        "properties": {
+          "text": { "title": "Text", "type": "string", "maxLength": 5000 },
+          "voiceId": { "title": "Voice", "type": "string" },
+          "dialectId": { "title": "Dialect", "type": "string" }
+        }
+      }
+    }
+  }
+}

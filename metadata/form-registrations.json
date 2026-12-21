@@ -329,6 +329,11 @@
     "/api/chat",
     "/v1/chat/completions"
   ],
+  "forms/menavoice/speech.json": [
+    "/api/chat",
+    "/api/speech",
+    "/v1/audio/speech"
+  ],
   "forms/voicemaker/language.json": [
     "/api/chat",
     "/v1/chat/completions"
