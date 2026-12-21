@@ -3094,5 +3094,9 @@
   {
     "id": "xinference",
     "file": "xinference.json"
+  },
+  {
+    "id": "deprocess",
+    "file": "deprocess.json"
   }
 ]
