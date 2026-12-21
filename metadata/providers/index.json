@@ -3090,5 +3090,13 @@
   {
     "id": "mobilerun",
     "file": "mobilerun.json"
+  },
+  {
+    "id": "xinference",
+    "file": "xinference.json"
+  },
+  {
+    "id": "deprocess",
+    "file": "deprocess.json"
   }
 ]
