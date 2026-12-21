@@ -3118,5 +3118,9 @@
   {
     "id": "stellarbase",
     "file": "stellarbase.json"
+  },
+  {
+    "id": "openocr",
+    "file": "openocr.json"
   }
 ]
