@@ -1,9 +1,16 @@
 {
   "name": "ImageRouter",
   "description": "Gateway for image generation, editing, and video generation models.",
-  "urls": { "homepage": "https://imagerouter.io", "docs": "https://docs.imagerouter.io", "pricing": "https://imagerouter.io/pricing" },
-  "providerCountry": "HU",
+  "urls": {
+    "homepage": "https://imagerouter.io",
+    "docs": "https://docs.imagerouter.io",
+    "privacyPolicy": "https://docs.imagerouter.io/privacy",
+    "termsOfService": "https://imagerouter.io/terms",
+    "pricing": "https://imagerouter.io/pricing"
+  },
+  "providerCountry": "EE",
   "category": "media_voice",
-  "inferenceRegions": ["World"],
-  "apiBaseUrl": "https://api.imagerouter.io"
+  "inferenceRegions": [
+    "World"
+  ]
 }

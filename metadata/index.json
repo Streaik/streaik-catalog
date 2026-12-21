@@ -2039,7 +2039,7 @@
     },
     {
       "file": "providers/imagerouter.json",
-      "sha256": "9a4689f4ffe261b0dc3d460a79b2583c7b8a60f2a28e3b954ebffd5ba07ee3f8"
+      "sha256": "0ab8bc778d98c5a12f248d40161850eb876eab973430244af0c501356992cce2"
     },
     {
       "file": "providers/impossibl.json",
@@ -2439,7 +2439,7 @@
     },
     {
       "file": "providers/maritacaai.json",
-      "sha256": "0d3e4eecab0973e469fd4f361a9dac8b19520098be3d5cc9ae293a53142fad60"
+      "sha256": "3dec5996b1d006586f13624e82ea8adc2d7f66507755a37eedd30a6092c47c09"
     },
     {
       "file": "providers/martian.json",
@@ -3459,7 +3459,7 @@
     },
     {
       "file": "providers/standardcompute.json",
-      "sha256": "5be4f4a19e5b25b8923a6eadd1a48f1891ac810610798afca8701e4b28d6ec4a"
+      "sha256": "3e6e7c33f18ac2534605c5bedcfce7fcfd5f5234eef17bfd14244c93a6e11b33"
     },
     {
       "file": "providers/stealthgpt.json",
