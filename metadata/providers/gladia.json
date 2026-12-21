@@ -1,15 +1,15 @@
 {
   "headers": {
-    "Region": "eu, us, or classic"
+    "Region": "eu or us"
   },
   "name": "Gladia",
   "description": "Prerecorded and live speech-to-text with timestamps, diarization, and audio intelligence.",
   "category": "model_provider",
   "providerCountry": "FR",
-  "inferenceRegions": ["Europe"],
+  "inferenceRegions": ["Europe", "Americas"],
   "urls": {
     "homepage": "https://www.gladia.io",
-    "docs": "https://docs.gladia.io",
+    "docs": "https://eu.docs.gladia.io",
     "pricing": "https://www.gladia.io/pricing",
     "console": "https://app.gladia.io"
   }

@@ -4,10 +4,22 @@
   "type": "object",
   "properties": {
     "language_config": {
+      "title": "Language",
       "type": "object",
       "properties": {
-        "languages": { "title": "Language", "type": "array", "maxItems": 1, "items": { "type": "string" } }
+        "languages": { "title": "Languages", "type": "array", "items": { "type": "string" } },
+        "code_switching": { "title": "Code switching", "type": "boolean" }
       }
+    },
+    "profile": {
+      "title": "Profile",
+      "type": "string",
+      "oneOf": [
+        { "const": "fast", "title": "Fast" },
+        { "const": "medium", "title": "Medium" },
+        { "const": "balanced", "title": "Balanced" },
+        { "const": "precise", "title": "Precise" }
+      ]
     }
   }
 }

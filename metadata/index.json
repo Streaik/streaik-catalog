@@ -95,11 +95,11 @@
     },
     {
       "file": "forms/gladia/transcription.json",
-      "sha256": "26c6a66f4d33c38450e7cbb31163f0a322bd92b51f81e1bca40aa3f5167e84e2"
+      "sha256": "2862db2790f0211f3e7bcf74399d53204ea98821d03b93ff994a20cee769b482"
     },
     {
       "file": "forms/gladia/transcription/tag/realtime.json",
-      "sha256": "8603a39b742354a01610c03277f42ab1f9b59c8cced81b840f8571451df1068d"
+      "sha256": "66a0c4f2600216511d2c4b95babde61592b2e90c7ad32d5b0fc417009dfbd730"
     },
     {
       "file": "forms/google/audio.json",
@@ -1903,7 +1903,7 @@
     },
     {
       "file": "providers/gladia.json",
-      "sha256": "44b4d42e03540429d19492dcfab2c4cb76ae08af38913b566f39c5992a4ae0b8"
+      "sha256": "26c600326f0ccf6de9dda8204a03c533358ed7dfcdc6cba5e59238c365122340"
     },
     {
       "file": "providers/glio.json",

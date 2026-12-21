@@ -617,7 +617,7 @@
         "provider": "gladia",
         "type": "transcription",
         "route": "/api/transcriptions",
-        "model": "gladia/form-fixture",
+        "model": "gladia/solaria-1",
         "tags": []
       },
       "schema": "forms/gladia/transcription.json"
@@ -627,8 +627,8 @@
         "provider": "gladia",
         "type": "transcription",
         "route": "/api/transcriptions/stream",
-        "model": "gladia/form-fixture",
-        "tags": []
+        "model": "gladia/solaria-3",
+        "tags": ["realtime"]
       },
       "schema": "forms/gladia/transcription.json"
     },
@@ -637,7 +637,7 @@
         "provider": "gladia",
         "type": "transcription",
         "route": "websocket",
-        "model": "gladia/form-fixture",
+        "model": "gladia/solaria-3",
         "tags": [
           "realtime"
         ]
@@ -1776,7 +1776,10 @@
             "en"
           ],
           "code_switching": false
-        }
+        },
+        "diarization": true,
+        "custom_vocabulary": true,
+        "custom_vocabulary_config": { "vocabulary": ["Streaik"] }
       },
       "invalid": {
         "custom_vocabulary_config": {
@@ -1788,14 +1791,14 @@
       "valid": {
         "language_config": {
           "languages": [
-            "en"
-          ]
-        }
+            "en", "nl"
+          ],
+          "code_switching": true
+        },
+        "profile": "precise"
       },
       "invalid": {
-        "language_config": {
-          "languages": true
-        }
+        "profile": "unsupported"
       }
     },
     "forms/google/audio.json": {
