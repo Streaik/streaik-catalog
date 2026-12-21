@@ -1,0 +1,10 @@
+{
+  "name": "SciSpace",
+  "description": "AI research platform for literature search, scientific analysis, and task-based follow-up workflows.",
+  "urls": {
+    "homepage": "https://scispace.com",
+    "pricing": "https://scispace.com/pricing"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
