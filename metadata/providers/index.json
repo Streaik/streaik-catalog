@@ -1326,11 +1326,7 @@
   {
     "id": "eagm",
     "file": "eagm.json"
-  },
-  {
-    "id": "setapp",
-    "file": "setapp.json"
-  },
+  }, 
   {
     "id": "verbatik",
     "file": "verbatik.json"
@@ -1350,11 +1346,7 @@
   {
     "id": "brainiall",
     "file": "brainiall.json"
-  },
-  {
-    "id": "surfercloud",
-    "file": "surfercloud.json"
-  },
+  }, 
   {
     "id": "openlimits",
     "file": "openlimits.json"

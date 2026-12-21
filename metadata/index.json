@@ -2063,7 +2063,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9b4486b24cc1204c96cb1d5bf6a14d3d577c6a3b8691e16790c71c9d4a22b49f"
+      "sha256": "db81f644e04039273c0f4c05253108f3e9a00250ac97612a6a8a2e49be5ca117"
     },
     {
       "file": "providers/infer.json",
@@ -3334,10 +3334,6 @@
       "sha256": "7a9a49288439288272de590278f63ad75696da879d15573b8607de9383d633bb"
     },
     {
-      "file": "providers/setapp.json",
-      "sha256": "58bc9dc09cb3c84717c5b055048a06b2d72b0840d03bcce7c30a38d5c4c7d648"
-    },
-    {
       "file": "providers/sference.json",
       "sha256": "64d46bfafe7b1f1da938fcde95091d395ec874d9680dde40b2c4c347ae8f04f8"
     },
@@ -3524,10 +3520,6 @@
     {
       "file": "providers/sunoapi.json",
       "sha256": "985c2bdb9e91f32af5d747dfac36a8fc75d058af83bb407001b7178bee252ab1"
-    },
-    {
-      "file": "providers/surfercloud.json",
-      "sha256": "f40ac0af7f4fd8b5dea25895b365721701023464ace2e609317cd7e93d3d87e5"
     },
     {
       "file": "providers/surplusintelligence.json",
