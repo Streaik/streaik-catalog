@@ -1682,6 +1682,10 @@
       "sha256": "ab830660907dfaee149f9df8a0a176a2911e103875215d56d4f2173cdcc147e4"
     },
     {
+      "file": "providers/dowse.json",
+      "sha256": "fb056a490ac834d7d6e64e111ec10179a9ff8082aab521574e47e67c670ac684"
+    },
+    {
       "file": "providers/dust.json",
       "sha256": "75fbfcb833fa0a1ee64c15874bba14979fdb674689a3489fc3dced3d3c508481"
     },
@@ -2131,7 +2135,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "1bf0fa04e4d1275d23038300c9e8690ecc91a91e8056d48ed54534933aefdd81"
+      "sha256": "437fad07eed32ae025503bf61c11455ed44048ab730812f5fdae1588ccadf009"
     },
     {
       "file": "providers/infer.json",
