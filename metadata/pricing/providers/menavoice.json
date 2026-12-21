@@ -1,0 +1,27 @@
+{
+  "menavoice/flash": {
+    "pricing": {
+      "input": "0.000025"
+    }
+  },
+  "menavoice/pro": {
+    "pricing": {
+      "input": "0.000025"
+    }
+  },
+  "menavoice/v2": {
+    "pricing": {
+      "input": "0.000025"
+    }
+  },
+  "menavoice/clone": {
+    "pricing": {
+      "input": "0.000025"
+    }
+  },
+  "menavoice/speech-to-text": {
+    "pricing": {
+      "output": "0.000025"
+    }
+  }
+}

@@ -442,6 +442,10 @@
       "sha256": "3c6b937b478bdf67b85a631abaa63e12f6ab3e2d33b92071eaaa8deddf43b779"
     },
     {
+      "file": "models/providers/menavoice.json",
+      "sha256": "e7b89c753a14ebeb373d2e1b610e3f4bde1880be19ea28f0cf1a4094f36694be"
+    },
+    {
       "file": "models/providers/minimax.json",
       "sha256": "a6f82850539020e9cba74170be2e45ce1c3dccfe6af827dd06bddf5c4d426693"
     },
@@ -736,6 +740,10 @@
     {
       "file": "pricing/providers/llmbase.json",
       "sha256": "0f44ad8a091162086062875ac66246013a53bc7d77043509003779cba7702573"
+    },
+    {
+      "file": "pricing/providers/menavoice.json",
+      "sha256": "5735ece05278c2b8af99219e835e2278bcd66f665822652b914d655967e8fe2d"
     },
     {
       "file": "pricing/providers/minimax.json",
@@ -2063,7 +2071,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "cf3c438623159eb85cfca3af7bca201c19a8fb00300ac187a5cf73d194fd88bf"
+      "sha256": "b136fb1b970b83eea4e6bc418707b7b62dd14ce5b6bd72e5951f7c7bfa70327b"
     },
     {
       "file": "providers/infer.json",
@@ -2480,6 +2488,10 @@
     {
       "file": "providers/memoryrouter.json",
       "sha256": "2e6022e9e82b87725d64a5e2a1325db6eafa5364cea0d9c110c2db6e9f123cf8"
+    },
+    {
+      "file": "providers/menavoice.json",
+      "sha256": "620f8f820e8df577c0f185397f91c3e240e37cfeaf0721ba4c78c72ab190173b"
     },
     {
       "file": "providers/meragpt.json",
