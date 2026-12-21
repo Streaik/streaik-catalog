@@ -3162,5 +3162,9 @@
   {
     "id": "veralens",
     "file": "veralens.json"
+  },
+  {
+    "id": "clichefactory",
+    "file": "clichefactory.json"
   }
 ]
