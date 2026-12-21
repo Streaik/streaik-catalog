@@ -3170,5 +3170,9 @@
   {
     "id": "simular",
     "file": "simular.json"
+  },
+  {
+    "id": "latentstack",
+    "file": "latentstack.json"
   }
 ]

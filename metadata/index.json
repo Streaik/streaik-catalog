@@ -2107,7 +2107,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "8c490caf414eec781f4c8c0a98234b543a65a7fd3ad48fb81045f220a1953f1e"
+      "sha256": "fa83ff09983376be3638234dd65e0ca134ab1a8ddbadc8eba10c7f04f42712ec"
     },
     {
       "file": "providers/infer.json",
@@ -2288,6 +2288,10 @@
     {
       "file": "providers/lara.json",
       "sha256": "502b681c67351f841670b5ac642e1acae1709c883359c1f67a1da25d33e135f6"
+    },
+    {
+      "file": "providers/latentstack.json",
+      "sha256": "0f5997d11321e09f41dfd13d60738dead72a2e36a258e6ac86ed5b9ed198d02d"
     },
     {
       "file": "providers/lazu.json",

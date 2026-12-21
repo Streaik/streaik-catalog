@@ -1,0 +1,14 @@
+{
+  "name": "LatentStack",
+  "description": "Enterprise AI software stack with a policy-controlled gateway, team apps, and hosted coding agents.",
+  "urls": {
+    "homepage": "https://latentstack.dev",
+    "docs": "https://latentstack.dev/docs",
+    "console": "https://latentstack.dev/login"
+  },
+  "providerCountry": "IN",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "World"
+  ]
+}
