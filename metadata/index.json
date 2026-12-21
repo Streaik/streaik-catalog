@@ -2126,8 +2126,12 @@
       "sha256": "ed54166f3e86f2460599e1edec845ede39b3bf09a1f18bbf359895fa449b6c93"
     },
     {
+      "file": "providers/incord.json",
+      "sha256": "0889c1c09ec3cdfdeaf6b01c53486f34dfdeb04a77c52ccbe6057eb3eee0e09b"
+    },
+    {
       "file": "providers/index.json",
-      "sha256": "756eccec422c8efe65e067914db1c4869112349a3534bfc5a6a1d9a344136203"
+      "sha256": "1bf0fa04e4d1275d23038300c9e8690ecc91a91e8056d48ed54534933aefdd81"
     },
     {
       "file": "providers/infer.json",
