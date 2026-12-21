@@ -1682,6 +1682,10 @@
       "sha256": "355992cedbe779a327a5973159429cbac57ae4b9cbb3b7184d69d3268e47618d"
     },
     {
+      "file": "providers/easyagent.json",
+      "sha256": "194b73358954abd05a7d06ad89f00892108a88bd42f043329dde8b616fe477e1"
+    },
+    {
       "file": "providers/echo.json",
       "sha256": "c7abb33a27457647603473226a9cd5c87b5f58fc50c8e4f6e6a25770c0957eed"
     },
@@ -2111,7 +2115,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "169a93d56fcef875c034d72c78690e48665f4e459324e08fa9f9631a15953c9c"
+      "sha256": "a81c91c0b7183ec944d6c9d9f24330d6680c2ad6a4f2bb5657a01a79bc29009e"
     },
     {
       "file": "providers/infer.json",
