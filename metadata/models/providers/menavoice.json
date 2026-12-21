@@ -1,0 +1,45 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "menavoice/flash",
+      "object": "model",
+      "owned_by": "MenaVoice",
+      "name": "MenaVoice 1v",
+      "type": "speech",
+      "description": "Fast and consistent Arabic text-to-speech model (quality: flash)."
+    },
+    {
+      "id": "menavoice/pro",
+      "object": "model",
+      "owned_by": "MenaVoice",
+      "name": "MenaVoice 1.5",
+      "type": "speech",
+      "description": "Richer studio-style Arabic text-to-speech model for narration and ads (quality: pro)."
+    },
+    {
+      "id": "menavoice/v2",
+      "object": "model",
+      "owned_by": "MenaVoice",
+      "name": "MenaVoice 2",
+      "type": "speech",
+      "description": "Most expressive Arabic text-to-speech model with more natural delivery (quality: v2)."
+    },
+    {
+      "id": "menavoice/clone",
+      "object": "model",
+      "owned_by": "MenaVoice",
+      "name": "MenaVoice Clone",
+      "type": "speech",
+      "description": "Voice-library cloning model that speaks using a cloned or saved community voice (quality: clone)."
+    },
+    {
+      "id": "menavoice/speech-to-text",
+      "object": "model",
+      "owned_by": "MenaVoice",
+      "name": "MenaVoice Speech to Text",
+      "type": "transcription",
+      "description": "Arabic-first speech-to-text model with automatic language detection."
+    }
+  ]
+}

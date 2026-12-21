@@ -1,0 +1,13 @@
+{
+  "name": "MenaVoice",
+  "description": "Arabic-first voice platform for text-to-speech, speech-to-text, and voice cloning via web app and REST API.",
+  "urls": {
+    "homepage": "https://menavoice.ai",
+    "docs": "https://docs.menavoice.ai",
+    "pricing": "https://docs.menavoice.ai/models/pricing-and-rate-limits",
+    "console": "https://app.menavoice.ai",
+    "privacyPolicy": "https://menavoice.ai/ar/privacy",
+    "termsOfService": "https://menavoice.ai/ar/terms"
+  },
+  "category": "media_voice"
+}

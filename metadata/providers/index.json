@@ -3102,5 +3102,9 @@
   {
     "id": "openspeech",
     "file": "openspeech.json"
+  },
+  {
+    "id": "menavoice",
+    "file": "menavoice.json"
   }
 ]
