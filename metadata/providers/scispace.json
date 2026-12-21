@@ -1,9 +1,11 @@
 {
   "name": "SciSpace",
-  "description": "AI research platform for literature search, scientific analysis, and task-based follow-up workflows.",
+  "description": "Research agent for literature reviews, cited answers, and research artifacts, with support for follow-up tasks.",
   "urls": {
     "homepage": "https://scispace.com",
-    "pricing": "https://scispace.com/pricing"
+    "docs": "https://platform.scispace.com/docs",
+    "pricing": "https://platform.scispace.com/docs/pricing",
+    "console": "https://platform.scispace.com/dashboard"
   },
   "providerCountry": "US",
   "category": "app_tools"

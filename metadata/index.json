@@ -3419,7 +3419,7 @@
     },
     {
       "file": "providers/scispace.json",
-      "sha256": "480e0b47fdf6db89f6a0044c7d02b0ba20bd9f493cf7362ec41844ae5f8e30c3"
+      "sha256": "ccc62f17cba98c3a17e7cc8c9afcd10ce562903860026c1d644a5f36a3352ecf"
     },
     {
       "file": "providers/scrapellm.json",
