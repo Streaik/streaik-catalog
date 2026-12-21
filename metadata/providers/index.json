@@ -3182,5 +3182,9 @@
   {
     "id": "twigg",
     "file": "twigg.json"
+  },
+  {
+    "id": "easyagent",
+    "file": "easyagent.json"
   }
 ]

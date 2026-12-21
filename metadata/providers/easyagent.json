@@ -1,0 +1,13 @@
+{
+  "name": "EasyAgent",
+  "description": "Build AI agents for sales, support, and automation, then run them with connected apps, knowledge bases, and scheduled workflows.",
+  "urls": {
+    "homepage": "https://www.easyagentforyou.com",
+    "docs": "https://www.easyagentforyou.com/docs",
+    "pricing": "https://www.easyagentforyou.com/pricing",
+    "console": "https://dashboard.easyagentforyou.com",
+    "privacyPolicy": "https://www.easyagentforyou.com/privacy",
+    "termsOfService": "https://www.easyagentforyou.com/terms"
+  },
+  "category": "app_tools"
+}
