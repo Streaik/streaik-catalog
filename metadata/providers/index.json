@@ -3190,5 +3190,9 @@
   {
     "id": "audome",
     "file": "audome.json"
+  },
+  {
+    "id": "omnidimension",
+    "file": "omnidimension.json"
   }
 ]

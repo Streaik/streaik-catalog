@@ -2123,7 +2123,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5dded4ce4e74faa6829e79a13b72174f3ea1551dda07a927dc5d6819483407a0"
+      "sha256": "018607dadb23c9b5fc2ee9c16578ab283ec5b925930d70b8f790d2eee0049892"
     },
     {
       "file": "providers/infer.json",
@@ -2892,6 +2892,10 @@
     {
       "file": "providers/omniakey.json",
       "sha256": "dc0bdb4792f039368c12807154da6273e5a11c82bc7f56f7929decd20b2b61bb"
+    },
+    {
+      "file": "providers/omnidimension.json",
+      "sha256": "d4aea864f00ee2214fe8620a63bc36efa7f1fd8c2460ed756dd4783c3e6521c9"
     },
     {
       "file": "providers/omob.json",
