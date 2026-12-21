@@ -727,7 +727,7 @@
     },
     {
       "file": "pricing/providers/google.json",
-      "sha256": "99bbe93abe391082d8ae3f8190bd9020c6bd8ff1673fcfb7d27436f31b91052b"
+      "sha256": "bce90e7f05ca3023144f78a1fcc49f7a83ade70d0e197f11dbf2f589f2c56484"
     },
     {
       "file": "pricing/providers/google/batch.json",
@@ -739,11 +739,11 @@
     },
     {
       "file": "pricing/providers/google/flex.json",
-      "sha256": "d58bcb4bfe5017c201c1e9ebcb9a71ee60da3ca9a5929cb57493c58434b2953d"
+      "sha256": "90081641c5097608fef61fabc9b15c9441a59774af82b1a1b02c8c4093adfeb6"
     },
     {
       "file": "pricing/providers/google/priority.json",
-      "sha256": "5a0c95d3fdcdf957872ebe19951f3a747693417910ff92d2dbd57f951316bda4"
+      "sha256": "3c850eec7cbd40a34219ed87525d1428a32a3b3613b9d3b7b3a3069a28adc030"
     },
     {
       "file": "pricing/providers/greenpt.json",
@@ -2127,7 +2127,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "018607dadb23c9b5fc2ee9c16578ab283ec5b925930d70b8f790d2eee0049892"
+      "sha256": "756eccec422c8efe65e067914db1c4869112349a3534bfc5a6a1d9a344136203"
     },
     {
       "file": "providers/infer.json",
@@ -3904,6 +3904,10 @@
     {
       "file": "providers/vibekit.json",
       "sha256": "5dfae468b1542bd73a6514b212fca0442aa6bd1443307ab727a510c4e4a66391"
+    },
+    {
+      "file": "providers/vidmanai.json",
+      "sha256": "3668a0f6f7597684fe8be6147eb5c5e33690fc68f212ccba7a924bb420048be1"
     },
     {
       "file": "providers/vidu.json",

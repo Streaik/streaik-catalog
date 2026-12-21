@@ -3194,5 +3194,9 @@
   {
     "id": "omnidimension",
     "file": "omnidimension.json"
+  },
+  {
+    "id": "vidmanai",
+    "file": "vidmanai.json"
   }
 ]
