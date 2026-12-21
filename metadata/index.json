@@ -2083,7 +2083,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ab7b6df07c25a28181cc0941e3e758e0646f0bae4d370fecca2c0bafd21a95e3"
+      "sha256": "839eb8a94c1c91b93537f8527926ec44e385960c26a7899ae38813ce4ecffbb1"
     },
     {
       "file": "providers/infer.json",
@@ -3508,6 +3508,10 @@
     {
       "file": "providers/stealthgpt.json",
       "sha256": "c06e2439a4710827962562b4e84051e0fe329057f594da5845b3a3b3b2735672"
+    },
+    {
+      "file": "providers/stellarbase.json",
+      "sha256": "924fa191e58908e66dfde1dc844202ce078b3ac584e7c9d8bad00ab8e5ea671b"
     },
     {
       "file": "providers/stepfun.json",
