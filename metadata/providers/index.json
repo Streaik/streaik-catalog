@@ -3214,9 +3214,5 @@
   {
     "id": "scispace",
     "file": "scispace.json"
-  },
-  {
-    "id": "clatterlabs",
-    "file": "clatterlabs.json"
   }
 ]

@@ -1458,10 +1458,6 @@
       "sha256": "e8c8e05bcde16794f9078aaf51ab60b1fb7be02a7b58dbb5f47822de2be0bbc3"
     },
     {
-      "file": "providers/clatterlabs.json",
-      "sha256": "3da49fd77bcbe8afa7d4bf69152ad6f84b1f0435b09acbeb3dae6ed7344f1283"
-    },
-    {
       "file": "providers/clauddy.json",
       "sha256": "11f62414ec1b4bc57e4a5c20d6c42bfa48e100ba75d329f3933cc83ffcb3688d"
     },
@@ -2143,7 +2139,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "67cef9caa49bbb1575fbd7dab03d5d12a21d2503d41a20c91c9d7125f5533e16"
+      "sha256": "5301944e56f10fcdbef3bc991e3115d7ecf3b465d6decabf17697ac9c102ae3c"
     },
     {
       "file": "providers/infer.json",
