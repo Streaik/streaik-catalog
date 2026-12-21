@@ -1239,7 +1239,7 @@
     },
     {
       "file": "providers/blade.json",
-      "sha256": "82ce363e8424d0e87a731963e21313bec9532467cc5c22b64e55ad0ef5a9a5d8"
+      "sha256": "ca1114fd76acb853802ff786209bfb628c7f07aeb8c68e4eb0c8892534165ec6"
     },
     {
       "file": "providers/blink.json",
@@ -1659,7 +1659,7 @@
     },
     {
       "file": "providers/embyai.json",
-      "sha256": "d2bb08689227e8d83511b516d45f8f3871022303f739b236600af43403618f9b"
+      "sha256": "f1ea5dcb57355efcfbd6961b5442a4881889bd8eb8b2f5aaaedd26b4433cbd54"
     },
     {
       "file": "providers/empiriolabsai.json",
@@ -2159,7 +2159,7 @@
     },
     {
       "file": "providers/juicefactory.json",
-      "sha256": "2dc7cb8199d6b2b844485cc20443d52d04705b76b0a1d22f61d32e766480a5d7"
+      "sha256": "3b208d87a0725e7c4e62fd751f9bf90c41c7a4560a8aa8bf56a0f7b74d1a3db6"
     },
     {
       "file": "providers/kalpalabs.json",
@@ -3063,7 +3063,7 @@
     },
     {
       "file": "providers/radiance.json",
-      "sha256": "c3d933db6b399adaccfedfbe3eae70fce831aae3d96bcbbcbea9790d492bbf52"
+      "sha256": "e15a7f6bb118be549666a137b51a53cd5b3d885129310a91af70689a57c86b41"
     },
     {
       "file": "providers/radient.json",
