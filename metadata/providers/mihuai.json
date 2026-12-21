@@ -8,6 +8,9 @@
     "privacyPolicy": "https://mihu.ai/privacy",
     "termsOfService": "https://mihu.ai/terms"
   },
+  "headers": {
+    "Region": "eu or tr"
+  },
   "providerCountry": "US",
   "category": "app_tools",
   "inferenceRegions": [

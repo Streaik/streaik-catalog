@@ -3094,5 +3094,9 @@
   {
     "id": "deprocess",
     "file": "deprocess.json"
+  },
+  {
+    "id": "watsonx",
+    "file": "watsonx.json"
   }
 ]

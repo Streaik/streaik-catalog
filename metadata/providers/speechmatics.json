@@ -6,6 +6,9 @@
       "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/SM-Icon-Dark_Cyan1000.png"
     }
   ],
+  "headers": {
+    "Region": "eu1, eu2, us1, us2, or au1"
+  },
   "urls": {
     "homepage": "https://www.speechmatics.com",
     "docs": "https://docs.speechmatics.com",

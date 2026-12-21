@@ -1,4 +1,7 @@
 {
+  "headers": {
+    "Region": "ap-southeast-1, cn-beijing, or cn-hongkong"
+  },
   "name": "Alibaba",
   "description": "Discover Alibaba Cloud's reliable cloud computing services for businesses of all sizes. Improve security and performance with our advanced cloud technologies.",
   "icons": [

@@ -1,0 +1,13 @@
+{
+  "name": "watsonx",
+  "description": "IBM watsonx™ provides multiple integrated experiences to focus on the core workflows for building custom generative AI solutions.",
+  "headers": {
+    "Region": "us-south, eu-de, eu-gb, jp-tok, au-syd, or ca-tor"
+  },
+  "urls": {
+    "homepage": "https://www.ibm.com/watsonx",
+    "docs": "https://cloud.ibm.com/apidocs/watsonx-ai"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute"
+}

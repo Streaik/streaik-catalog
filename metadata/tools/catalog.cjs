@@ -48,7 +48,18 @@ const manifest = { version: 1, files: names.map((file) => {
   const content = read(file);
   const value = JSON.parse(content);
   assert.ok(value && typeof value === 'object', `Invalid JSON document: ${file}`);
-  if (file.startsWith('providers/') && file !== 'providers/index.json') validateProviderEndpoints(value, file);
+  if (file.startsWith('providers/') && file !== 'providers/index.json') {
+    validateProviderEndpoints(value, file);
+    if (Object.hasOwn(value, 'headers')) {
+      assert.ok(value.headers && typeof value.headers === 'object' && !Array.isArray(value.headers), `Invalid headers in ${file}`);
+      const seen = new Set(['key', 'token', 'secret', 'authorization', 'cookie', 'apikey']);
+      for (const [name, hint] of Object.entries(value.headers)) {
+        assert.match(name, /^[A-Za-z][A-Za-z0-9]{0,63}$/, `Invalid header field in ${file}`);
+        assert.ok(typeof hint === 'string' && !seen.has(name.toLowerCase()), `Invalid or reserved header field ${name} in ${file}`);
+        seen.add(name.toLowerCase());
+      }
+    }
+  }
   if (file.startsWith('forms/')) checkFormSchema(value, file);
   return { file, sha256: createHash('sha256').update(content).digest('hex') };
 }) };

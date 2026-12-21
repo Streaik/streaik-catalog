@@ -1,4 +1,7 @@
 {
+  "headers": {
+    "Region": "eu, us, or global"
+  },
   "name": "Gradium",
   "description": "Text-to-Speech, Speech-to-Text, and Speech-to-Speech AI models.",
   "icons": [

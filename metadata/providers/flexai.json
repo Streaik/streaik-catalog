@@ -1,4 +1,7 @@
 {
+  "headers": {
+    "Region": "us or eu"
+  },
   "name": "FlexAI",
   "description": "Open-model inference infrastructure with an OpenAI-compatible API, dynamic model discovery, and token-based billing.",
   "urls": {

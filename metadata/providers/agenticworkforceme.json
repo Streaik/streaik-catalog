@@ -1,4 +1,7 @@
 {
+  "headers": {
+    "TenantId": "AgenticWorkforceME tenant ID"
+  },
   "name": "AgenticWorkforceME",
   "description": "Governed AI agents with conversation threads, one-off runs and human approvals.",
   "urls": {

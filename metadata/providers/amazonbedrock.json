@@ -1,4 +1,7 @@
 {
+  "headers": {
+    "Region": "AWS region, e.g. us-east-1"
+  },
   "name": "AmazonBedrock",
   "description": "The platform for building generative AI applications and agents at production scale.",
   "icons": [

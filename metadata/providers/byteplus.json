@@ -6,6 +6,9 @@
       "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJpF-GaGgjh9vGom4cCE4O3c83d7YSogg-uQ&s"
     }
   ],
+  "headers": {
+    "Region": "ap-southeast or eu-west"
+  },
   "urls": {
     "homepage": "https://www.byteplus.com",
     "docs": "https://docs.byteplus.com",

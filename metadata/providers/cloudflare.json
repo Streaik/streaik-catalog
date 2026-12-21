@@ -1,9 +1,17 @@
 {
   "name": "Cloudflare",
-  "description": "Run serverless AI models on Cloudflare's global network.",
+  "description": "Run machine learning models, powered by serverless GPUs, on Cloudflare's global network.",
   "urls": {
     "homepage": "https://www.cloudflare.com",
-    "docs": "https://developers.cloudflare.com/workers-ai/"
+    "docs": "https://developers.cloudflare.com/workers-ai/",
+    "termsOfService": "https://www.cloudflare.com/terms/",
+    "privacyPolicy": "https://www.cloudflare.com/privacypolicy/",
+    "pricing": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "console": "https://dash.cloudflare.com/"
   },
+  "headers": {
+    "AccountId": "Enter your Cloudflare account ID"
+  },
+  "providerCountry": "US",
   "category": "inference_compute"
 }

@@ -1,4 +1,7 @@
 {
+  "headers": {
+    "Region": "eu, us, or classic"
+  },
   "name": "Gladia",
   "description": "Prerecorded and live speech-to-text with timestamps, diarization, and audio intelligence.",
   "category": "model_provider",

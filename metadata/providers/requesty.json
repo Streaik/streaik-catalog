@@ -1,4 +1,7 @@
 {
+  "headers": {
+    "Region": "eu or global"
+  },
   "name": "Requesty",
   "description": "Govern and optimize your LLMs with Requesty's unified gateway. Enterprise-grade routing, governance controls, cost management, and 80% savings for AI teams.",
   "icons": [

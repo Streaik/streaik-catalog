@@ -45,6 +45,12 @@
     },
     "providerCountry": { "type": "string" },
     "inferenceRegions": { "type": "array", "items": { "type": "string" } },
+    "headers": {
+      "description": "Required gateway HeaderAuth settings, mapped from field name to an optional input hint. Not upstream headers.",
+      "type": "object",
+      "propertyNames": { "pattern": "^[A-Za-z][A-Za-z0-9]{0,63}$" },
+      "additionalProperties": { "type": "string" }
+    },
     "category": { "enum": ["model_provider", "gateway_router", "inference_compute", "media_voice", "search_data", "app_tools"] },
     "apiBaseUrl": { "type": "string" },
     "endpoints": {
