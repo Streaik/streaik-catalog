@@ -2099,7 +2099,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "7f45c0adb38e1d1f6e1fef80f2e988300b710253d752063b2978cb77c470f3e4"
+      "sha256": "3447f2b6a1603d73ec535b15638522d48c33ab06b343313aa8408f5dea12893a"
     },
     {
       "file": "providers/infer.json",
@@ -3028,6 +3028,10 @@
     {
       "file": "providers/payperq.json",
       "sha256": "60cb4dc1e64322610a9552bf1e5010d2db39bb8dcc0fec32cb9bc0fb30dca972"
+    },
+    {
+      "file": "providers/pdfluent.json",
+      "sha256": "f4b5093534b271bf5d7f58522265cad6993fdd2a30b3ee34976d7e54d3cbcb6d"
     },
     {
       "file": "providers/pennyocr.json",
