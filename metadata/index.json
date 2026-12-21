@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "23d856d2c6f3a810581502acd3087c05528879fc8d92df791480c61baee265b5"
+      "sha256": "78a5f91600bd982b01f7de58da2bee9f7790d304dbb1a80887777965f8e94bfc"
     },
     {
       "file": "forms/aderra/image.json",
@@ -48,6 +48,10 @@
     {
       "file": "forms/cerebras/language.json",
       "sha256": "02ac2c9a359e29009dc8a508b2234f107fcb15a2cd96e269b8591e69f673e973"
+    },
+    {
+      "file": "forms/cloudecodes/language.json",
+      "sha256": "46ac1ffa3b2b9a4e53f420e2146fbf0218b5cff88a337667af110d211d31ce4e"
     },
     {
       "file": "forms/deepgram/speech.json",

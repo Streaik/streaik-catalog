@@ -1,5 +1,9 @@
 {
   "selection": [
+    { "context": { "provider": "cloudecodes", "type": "language", "model": "cloudecodes/agent", "route": "/api/chat" }, "schema": "forms/cloudecodes/language.json" },
+    { "context": { "provider": "cloudecodes", "type": "language", "model": "cloudecodes/agent", "route": "/v1/chat/completions" }, "schema": "forms/cloudecodes/language.json" },
+    { "context": { "provider": "cloudecodes", "type": "language", "model": "cloudecodes/agent", "route": "/v1/messages" }, "schema": "forms/cloudecodes/language.json" },
+    { "context": { "provider": "cloudecodes", "type": "language", "model": "cloudecodes/agent", "route": "/v1/responses" }, "schema": "forms/cloudecodes/language.json" },
     { "context": { "provider": "mansa", "type": "language", "model": "mansa/mansa-ai", "route": "/api/chat" }, "schema": "forms/mansa/language.json" },
     { "context": { "provider": "mansa", "type": "language", "model": "mansa/mansa-ai", "route": "/v1/chat/completions" }, "schema": "forms/mansa/language.json" },
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/flash/layla", "tags": ["voice"], "route": "/api/chat" }, "schema": "forms/menavoice/speech.json" },
@@ -1522,6 +1526,10 @@
     }
   ],
   "validation": {
+    "forms/cloudecodes/language.json": {
+      "valid": { "projectId": "sample-project" },
+      "invalid": { "projectId": 42 }
+    },
     "forms/mansa/language.json": {
       "valid": { "tools": [{ "type": "web_fetch" }] },
       "invalid": { "tools": [{ "type": "function" }] }
