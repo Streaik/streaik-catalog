@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "valyu/deepresearch/fast", "object": "model", "owned_by": "Valyu", "name": "Valyu Deep Research Fast", "type": "language" },
+    { "id": "valyu/deepresearch/standard", "object": "model", "owned_by": "Valyu", "name": "Valyu Deep Research Standard", "type": "language" },
+    { "id": "valyu/deepresearch/heavy", "object": "model", "owned_by": "Valyu", "name": "Valyu Deep Research Heavy", "type": "language" },
+    { "id": "valyu/deepresearch/max", "object": "model", "owned_by": "Valyu", "name": "Valyu Deep Research Max", "type": "language" },
+    { "id": "valyu/answer/all", "object": "model", "owned_by": "Valyu", "name": "Valyu Answer All", "type": "language" },
+    { "id": "valyu/answer/web", "object": "model", "owned_by": "Valyu", "name": "Valyu Answer Web", "type": "language" },
+    { "id": "valyu/answer/proprietary", "object": "model", "owned_by": "Valyu", "name": "Valyu Answer Proprietary", "type": "language" },
+    { "id": "valyu/answer/news", "object": "model", "owned_by": "Valyu", "name": "Valyu Answer News", "type": "language" }
+  ]
+}

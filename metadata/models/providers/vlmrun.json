@@ -1,0 +1,12 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "vlmrun/vlmrun-orion-2", "object": "model", "owned_by": "VLMRun", "name": "vlmrun-orion-2", "type": "language" },
+    { "id": "vlmrun/vlmrun-orion-2:auto", "object": "model", "owned_by": "VLMRun", "name": "vlmrun-orion-2:auto", "type": "language" },
+    { "id": "vlmrun/vlmrun-orion-2:pro", "object": "model", "owned_by": "VLMRun", "name": "vlmrun-orion-2:pro", "type": "language" },
+    { "id": "vlmrun/vlmrun-orion-1", "object": "model", "owned_by": "VLMRun", "name": "vlmrun-orion-1", "type": "language" },
+    { "id": "vlmrun/vlmrun-orion-1:auto", "object": "model", "owned_by": "VLMRun", "name": "vlmrun-orion-1:auto", "type": "language" },
+    { "id": "vlmrun/vlmrun-orion-1:fast", "object": "model", "owned_by": "VLMRun", "name": "vlmrun-orion-1:fast", "type": "language" },
+    { "id": "vlmrun/vlmrun-orion-1:pro", "object": "model", "owned_by": "VLMRun", "name": "vlmrun-orion-1:pro", "type": "language" }
+  ]
+}

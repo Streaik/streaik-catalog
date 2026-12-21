@@ -526,6 +526,10 @@
       "sha256": "7b67ee4f9598d486b85fafef1e45268a37b9753e0a3c06aad37c452d37843721"
     },
     {
+      "file": "models/providers/thaura.json",
+      "sha256": "bb1ce9fcca11f2450624e46ca892fd94e4335d13f8fd4f1ae8a7e1e7b04967e9"
+    },
+    {
       "file": "models/providers/tierup.json",
       "sha256": "6d5baf18f20a123522481395db3dd6ee1fd4041c5bb12afd26695353317bbe71"
     },
@@ -542,6 +546,10 @@
       "sha256": "0fd7f5a4a766f93d2f7d7f1c52a9afb0a4a00f9f72cfe463271ed86e2f5390a0"
     },
     {
+      "file": "models/providers/valyu.json",
+      "sha256": "9dbb1358c82a5735f21fcb4590aafab3eca9f7b297dff7f9679115e5cee729d4"
+    },
+    {
       "file": "models/providers/vanceai.json",
       "sha256": "79893c2bab3f5c510af72653d38f3728e18bfe77f073dba3f73686271edecff8"
     },
@@ -556,6 +564,10 @@
     {
       "file": "models/providers/vidu.json",
       "sha256": "d96ce60b699d451f7efef1bdeebda2fd337efad7f7c25d5d75cbfd18bfa0aacd"
+    },
+    {
+      "file": "models/providers/vlmrun.json",
+      "sha256": "d2c3f2f69e7c21a7261c7e53edfccb279d0abd0acc1113deae00151c600b2080"
     },
     {
       "file": "models/providers/youcom.json",
@@ -2599,7 +2611,7 @@
     },
     {
       "file": "providers/mycoai.json",
-      "sha256": "2feec32969aedea821e69ce94f4f0f931c99793e1145d65aededf93bc79373db"
+      "sha256": "661c88686e3210b70ee2f79fd4b6a99a1150a26295e792e6e05e922ac2bd029b"
     },
     {
       "file": "providers/myrouter.json",
@@ -2607,7 +2619,7 @@
     },
     {
       "file": "providers/nabrah.json",
-      "sha256": "18f4ee2fea65b9f4878fd1533ac2574daa807a764f8dc0203ccadf940544090c"
+      "sha256": "7fddfaa9a450bd7c54eec1565ae92cd6561d5e9782367ccf119b6b705a33263b"
     },
     {
       "file": "providers/naceai.json",
