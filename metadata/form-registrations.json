@@ -1,4 +1,5 @@
 {
+  "forms/mansa/language.json": ["/api/chat", "/v1/chat/completions"],
   "forms/everruns/language.json": [
     "/api/chat",
     "/v1/chat/completions",

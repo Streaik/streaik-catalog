@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Mansa chat settings",
+  "type": "object",
+  "properties": {
+    "tools": {
+      "title": "Web tools",
+      "oneOf": [
+        { "title": "Off", "const": [] },
+        { "title": "Web search", "const": [{ "type": "web_search" }] },
+        { "title": "Web fetch", "const": [{ "type": "web_fetch" }] },
+        { "title": "Web search and fetch", "const": "auto" }
+      ]
+    }
+  }
+}

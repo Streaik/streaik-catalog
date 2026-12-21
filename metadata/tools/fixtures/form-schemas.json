@@ -1,5 +1,7 @@
 {
   "selection": [
+    { "context": { "provider": "mansa", "type": "language", "model": "mansa/mansa-ai", "route": "/api/chat" }, "schema": "forms/mansa/language.json" },
+    { "context": { "provider": "mansa", "type": "language", "model": "mansa/mansa-ai", "route": "/v1/chat/completions" }, "schema": "forms/mansa/language.json" },
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/flash/layla", "tags": ["voice"], "route": "/api/chat" }, "schema": "forms/menavoice/speech.json" },
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/pro/noura", "tags": ["voice"], "route": "/api/speech" }, "schema": "forms/menavoice/speech.json" },
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/v2", "route": "/v1/audio/speech" }, "schema": "forms/menavoice/speech.json" },
@@ -1520,6 +1522,10 @@
     }
   ],
   "validation": {
+    "forms/mansa/language.json": {
+      "valid": { "tools": [{ "type": "web_fetch" }] },
+      "invalid": { "tools": [{ "type": "function" }] }
+    },
     "forms/everruns/language.json": {
       "valid": { "title": "Review" },
       "invalid": { "title": 42 }
