@@ -498,6 +498,10 @@
       "sha256": "a68c9aeefb92409a7c961a604924d80d73c2bb6384bb3b24caccf4fa9a009a96"
     },
     {
+      "file": "models/providers/parallel.json",
+      "sha256": "a2e85cabb7934ad95df572a44c2e9d6d9b8a04fadde0efa1ffa1f9d25d142c79"
+    },
+    {
       "file": "models/providers/pennyocr.json",
       "sha256": "bf839dfaf0547a02fdffaf837fc0ea50b6cf9b2f3a4936e04a48096b9c5532ef"
     },
@@ -512,6 +516,10 @@
     {
       "file": "models/providers/rebytemodels.json",
       "sha256": "352c600969c879d6cf83e79bb4c553daf1ff9901b9596677b374e4efb01f0693"
+    },
+    {
+      "file": "models/providers/relaxai.json",
+      "sha256": "41ed2bd9d55fbeb9b5b80a93af68e3edc528e3f17268cf2d53d3a46924c8b15a"
     },
     {
       "file": "models/providers/replicate.json",

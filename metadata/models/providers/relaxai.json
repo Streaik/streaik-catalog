@@ -1,0 +1,12 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "relaxai/voxtral-small-24b-2507",
+      "name": "Voxtral-Small-24B-2507",
+      "type": "transcription",
+      "owned_by": "RelaxAI",
+      "object": "model"
+    }
+  ]
+}
