@@ -1,0 +1,17 @@
+{
+  "name": "OpenRelay",
+  "description": "OpenAI- and Anthropic-compatible inference delivery network with hosted models and dedicated GPU compute.",
+  "urls": {
+    "homepage": "https://openrelay.inc",
+    "docs": "https://docs.openrelay.inc",
+    "pricing": "https://docs.openrelay.inc/docs/inference/pricing",
+    "privacyPolicy": "https://openrelay.inc/privacy",
+    "termsOfService": "https://openrelay.inc/terms",
+    "console": "https://app.openrelay.inc"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}
