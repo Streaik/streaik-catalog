@@ -1,0 +1,13 @@
+{
+  "name": "ClicheFactory",
+  "description": "Schema-validated document extraction API for PDFs, scans, Office files, and emails.",
+  "urls": {
+    "homepage": "https://clichefactory.com/",
+    "docs": "https://clichefactory.com/developer/api/",
+    "pricing": "https://clichefactory.com/developer/pricing/",
+    "privacyPolicy": "https://clichefactory.com/legal/privacy/",
+    "termsOfService": "https://clichefactory.com/legal/tos/"
+  },
+  "providerCountry": "SI",
+  "category": "app_tools"
+}

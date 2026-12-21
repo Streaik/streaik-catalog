@@ -1458,6 +1458,10 @@
       "sha256": "7469c76259d6931e39b1162a7f62526184a7ae390901c6d4cdc3fdbc7cae25ad"
     },
     {
+      "file": "providers/clichefactory.json",
+      "sha256": "5b878c31b0c505f10648a59099175fafe5b475ab97338a8997e0733c63f46bb2"
+    },
+    {
       "file": "providers/cline.json",
       "sha256": "ffefb536f437bff800cf15fc216479a551554de3f483c13bbd32a5c2f41be1d7"
     },
@@ -2099,7 +2103,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "3447f2b6a1603d73ec535b15638522d48c33ab06b343313aa8408f5dea12893a"
+      "sha256": "ffc2d4c3f3cbeac02de1c299c5a7a696a6a20d2aeb4492862b27781649a3ca5a"
     },
     {
       "file": "providers/infer.json",
