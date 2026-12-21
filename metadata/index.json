@@ -1058,6 +1058,10 @@
       "sha256": "31f210be65164bd180b58f812fa843f8fc12f48f4a3bc674b9a15409ba415407"
     },
     {
+      "file": "providers/amanai.json",
+      "sha256": "fe366c32058a437e02208d2a72f4ff26d679844bc73c029be55561b07d79c076"
+    },
+    {
       "file": "providers/amazonbedrock.json",
       "sha256": "585a4eb899eba7769785fda593240917f7fa8834ea7684488cc3f8ac953f9439"
     },
@@ -2079,7 +2083,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "6e1350f7d7cea4afa93b33ec4ee47412e0ebff404e6c59f4e86254028d2a2603"
+      "sha256": "ab7b6df07c25a28181cc0941e3e758e0646f0bae4d370fecca2c0bafd21a95e3"
     },
     {
       "file": "providers/infer.json",

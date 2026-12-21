@@ -1,0 +1,14 @@
+{
+  "name": "Amanai",
+  "description": "OpenAI- and Anthropic-compatible AI gateway with prepaid per-token billing across chat, media, realtime, embeddings, rerank, and typed decision APIs.",
+  "urls": {
+    "homepage": "https://amanai.sh",
+    "docs": "https://amanai.sh/docs/reference",
+    "console": "https://amanai.sh/dashboard",
+    "pricing": "https://amanai.sh/docs/billing",
+    "termsOfService": "https://amanai.sh/legal/terms",
+    "privacyPolicy": "https://amanai.sh/legal/privacy"
+  },
+  "providerCountry": "ID",
+  "category": "gateway_router"
+}
