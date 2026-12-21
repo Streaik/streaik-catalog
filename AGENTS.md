@@ -24,6 +24,7 @@ Providers:
 
 Forms:
 - The goal is not to reproduce complete provider API references. Only expose provider-specific options that are not already covered by our native protocols and provide meaningful value for end users in client applications. Keep forms minimal, relevant, and focused on useful configuration options. Never duplicate native protocol parameters or expose internal implementation details.
+- Expose only provider-specific settings with meaningful end-user value. Broader forms are justified by genuinely useful capabilities, never by API completeness alone.
 
 Pricing:
 - Only use the four existing properties when they accurately represent pricing. Complex or custom pricing belongs in the backend provider code.
