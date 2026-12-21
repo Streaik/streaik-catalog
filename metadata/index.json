@@ -2047,7 +2047,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c049256202417888ba15b60b964a44092c7a76f09e7099b8657bf4dda7ba2dd4"
+      "sha256": "7450fa4e8c0770503966707bba515a15365bad126956b9a811648a9b5b6caf95"
     },
     {
       "file": "providers/infer.json",
@@ -2348,10 +2348,6 @@
     {
       "file": "providers/lovelyrouter.json",
       "sha256": "f738e2528085334b0eb74913e9b53ffee506a148496b7c6d15c7fdebce3e52c6"
-    },
-    {
-      "file": "providers/lovo.json",
-      "sha256": "4e721db8e1777176cecd3a0091473986874d9462822dc9911cab347e01f72e06"
     },
     {
       "file": "providers/loynd.json",
