@@ -3110,5 +3110,9 @@
   {
     "id": "mansa",
     "file": "mansa.json"
+  },
+  {
+    "id": "amanai",
+    "file": "amanai.json"
   }
 ]
