@@ -3154,5 +3154,9 @@
   {
     "id": "naive",
     "file": "naive.json"
+  },
+  {
+    "id": "veralens",
+    "file": "veralens.json"
   }
 ]

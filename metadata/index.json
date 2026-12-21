@@ -586,6 +586,10 @@
       "sha256": "7530788ddedb1ed61724a2a3399a4f2163f882ca679a0764729df9bbb828921b"
     },
     {
+      "file": "models/providers/veralens.json",
+      "sha256": "209e15fce9c9317678533385715564100fed77a05f38d5889a1f75c42aab6106"
+    },
+    {
       "file": "models/providers/verbatik.json",
       "sha256": "54bb0e87c06000af36bddf7fa99b0e0778b050be38a58f86a6aa52a3045e8c3c"
     },
@@ -2095,7 +2099,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "6b4857b708a6a9737496ec19969f93b3af6653dba4546e9e195015bc8a4e9721"
+      "sha256": "7f45c0adb38e1d1f6e1fef80f2e988300b710253d752063b2978cb77c470f3e4"
     },
     {
       "file": "providers/infer.json",
@@ -3828,6 +3832,10 @@
     {
       "file": "providers/venice.json",
       "sha256": "967b8bd9c0f9d840cc9de117ca4c188d921329cb5ddad4600bc4457b3eb26932"
+    },
+    {
+      "file": "providers/veralens.json",
+      "sha256": "025113a94a98ca8f7ee027394d7c0ae1b3b7d094cce23d725d17d2e57d04b58f"
     },
     {
       "file": "providers/verbatik.json",

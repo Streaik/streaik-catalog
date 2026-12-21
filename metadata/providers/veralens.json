@@ -1,0 +1,13 @@
+{
+  "name": "Veralens",
+  "description": "Asynchronous document extraction API that returns schema-checked JSON, Markdown, or plaintext from images, PDFs, and office files.",
+  "urls": {
+    "homepage": "https://veralens.ai",
+    "docs": "https://veralens.ai/docs",
+    "console": "https://veralens.ai/p/jobs",
+    "pricing": "https://veralens.ai/docs/pricing",
+    "privacyPolicy": "https://veralens.ai/privacy",
+    "termsOfService": "https://veralens.ai/terms"
+  },
+  "category": "app_tools"
+}

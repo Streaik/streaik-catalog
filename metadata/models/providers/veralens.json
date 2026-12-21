@@ -1,0 +1,21 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "veralens/vera-1.0-high",
+      "object": "model",
+      "owned_by": "Veralens",
+      "name": "vera-1.0-high",
+      "type": "language",
+      "description": "Default engine for dense scans, complex layouts, and strict schemas."
+    },
+    {
+      "id": "veralens/vera-1.0-low",
+      "object": "model",
+      "owned_by": "Veralens",
+      "name": "vera-1.0-low",
+      "type": "language",
+      "description": "Lower-cost engine for simpler documents and high-volume extraction."
+    }
+  ]
+}
