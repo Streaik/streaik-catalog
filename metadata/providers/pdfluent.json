@@ -1,0 +1,18 @@
+{
+  "name": "PDFluent",
+  "description": "Hosted PDF extraction and document operations API for converting, merging, splitting, OCR, form fill, redaction, and structured Markdown/JSON output.",
+  "urls": {
+    "homepage": "https://pdfluent.com",
+    "docs": "https://pdfluent.com/docs/api/",
+    "console": "https://console.pdfluent.com/",
+    "pricing": "https://pdfluent.com/pricing/",
+    "privacyPolicy": "https://pdfluent.com/privacy/",
+    "termsOfService": "https://pdfluent.com/legal/hosted-terms/"
+  },
+  "providerCountry": "NL",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "Europe",
+    "Americas"
+  ]
+}

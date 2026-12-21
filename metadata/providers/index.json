@@ -3152,6 +3152,10 @@
     "file": "pennyocr.json"
   },
   {
+    "id": "pdfluent",
+    "file": "pdfluent.json"
+  },
+  {
     "id": "naive",
     "file": "naive.json"
   },
