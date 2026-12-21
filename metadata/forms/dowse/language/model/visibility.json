@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Dowse Visibility settings",
+  "type": "object",
+  "properties": {
+    "country": { "type": "string", "title": "Country code", "pattern": "^[A-Za-z]{2}$" }
+  }
+}

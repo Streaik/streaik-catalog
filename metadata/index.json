@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "b673e03bece0b507d45c4030259a9bbf4094b10d67c300817d9bca0874ca48cd"
+      "sha256": "af6295974e6e4d4953a9b34496681646f3c820a30d4bf9433eebef9cce0eab44"
     },
     {
       "file": "forms/aderra/image.json",
@@ -72,6 +72,22 @@
     {
       "file": "forms/ditfa/language.json",
       "sha256": "6acd011c97d3d6b3b42a9fc07beba686c6490b04e7b073112ab8d058041b1479"
+    },
+    {
+      "file": "forms/dowse/language/model/extract.json",
+      "sha256": "efaf22ece078e948d43955839437afd6b7f9e903a3facaca2f595411eff095df"
+    },
+    {
+      "file": "forms/dowse/language/model/parse.json",
+      "sha256": "94eb4c04af410fb7d8cdd10e27aad8b5cde893f0ff358ebf1c366226f7b42fa2"
+    },
+    {
+      "file": "forms/dowse/language/model/research.json",
+      "sha256": "9fe80f7db99a89812b35625f14010fab8e5412dc70879b7383a9a391b60c06c9"
+    },
+    {
+      "file": "forms/dowse/language/model/visibility.json",
+      "sha256": "3e8b0671193601bcf2b231f8752b046c96b083fd9108bafc795d01a8eac33bdd"
     },
     {
       "file": "forms/elevenlabs/speech.json",
@@ -372,6 +388,10 @@
     {
       "file": "models/providers/deepbricks.json",
       "sha256": "c7feb1837772b6b2131b29ca3bf8365fe8eab57e05378b54b5248718b9537c51"
+    },
+    {
+      "file": "models/providers/dowse.json",
+      "sha256": "0ed39a3e3a6b62f6102a3d5e5a0c1678f054538f24f7297165a1d754664cb4ad"
     },
     {
       "file": "models/providers/ecoia.json",

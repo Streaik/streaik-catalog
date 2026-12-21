@@ -1,5 +1,15 @@
 {
   "forms/mansa/language.json": ["/api/chat", "/v1/chat/completions"],
+  "forms/dowse/language/model/extract.json": ["/api/chat", "/v1/chat/completions", "/v1/messages", "/v1/responses"],
+  "forms/dowse/language/model/parse.json": ["/api/chat", "/v1/chat/completions", "/v1/messages", "/v1/responses"],
+  "forms/dowse/language/model/visibility.json": {
+    "routes": ["/api/chat", "/v1/chat/completions", "/v1/messages", "/v1/responses"],
+    "modelPrefixes": ["dowse/visibility/"]
+  },
+  "forms/dowse/language/model/research.json": {
+    "routes": ["/api/chat", "/v1/chat/completions", "/v1/messages", "/v1/responses"],
+    "modelPrefixes": ["dowse/research/"]
+  },
   "forms/cloudecodes/language.json": ["/api/chat", "/v1/chat/completions", "/v1/messages", "/v1/responses"],
   "forms/everruns/language.json": [
     "/api/chat",

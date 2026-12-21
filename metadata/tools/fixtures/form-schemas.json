@@ -1,5 +1,21 @@
 {
   "selection": [
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/extract", "route": "/api/chat" }, "schema": "forms/dowse/language/model/extract.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/extract", "route": "/v1/chat/completions" }, "schema": "forms/dowse/language/model/extract.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/extract", "route": "/v1/messages" }, "schema": "forms/dowse/language/model/extract.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/extract", "route": "/v1/responses" }, "schema": "forms/dowse/language/model/extract.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/parse", "route": "/api/chat" }, "schema": "forms/dowse/language/model/parse.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/parse", "route": "/v1/chat/completions" }, "schema": "forms/dowse/language/model/parse.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/parse", "route": "/v1/messages" }, "schema": "forms/dowse/language/model/parse.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/parse", "route": "/v1/responses" }, "schema": "forms/dowse/language/model/parse.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/visibility/google", "route": "/api/chat" }, "schema": "forms/dowse/language/model/visibility.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/visibility/chatgpt", "route": "/v1/chat/completions" }, "schema": "forms/dowse/language/model/visibility.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/visibility/ai_mode", "route": "/v1/messages" }, "schema": "forms/dowse/language/model/visibility.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/visibility/bing", "route": "/v1/responses" }, "schema": "forms/dowse/language/model/visibility.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/research/deep", "route": "/api/chat" }, "schema": "forms/dowse/language/model/research.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/research/high", "route": "/v1/chat/completions" }, "schema": "forms/dowse/language/model/research.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/research/medium", "route": "/v1/messages" }, "schema": "forms/dowse/language/model/research.json" },
+    { "context": { "provider": "dowse", "type": "language", "model": "dowse/research/low", "route": "/v1/responses" }, "schema": "forms/dowse/language/model/research.json" },
     { "context": { "provider": "cloudecodes", "type": "language", "model": "cloudecodes/agent", "route": "/api/chat" }, "schema": "forms/cloudecodes/language.json" },
     { "context": { "provider": "cloudecodes", "type": "language", "model": "cloudecodes/agent", "route": "/v1/chat/completions" }, "schema": "forms/cloudecodes/language.json" },
     { "context": { "provider": "cloudecodes", "type": "language", "model": "cloudecodes/agent", "route": "/v1/messages" }, "schema": "forms/cloudecodes/language.json" },
@@ -1534,6 +1550,22 @@
     }
   ],
   "validation": {
+    "forms/dowse/language/model/extract.json": {
+      "valid": { "extract_depth": "basic", "main_content": true },
+      "invalid": { "extract_depth": "deep", "main_content": "yes" }
+    },
+    "forms/dowse/language/model/parse.json": {
+      "valid": { "format": "markdown", "max_chars": 8000 },
+      "invalid": { "format": "html", "max_chars": "8000" }
+    },
+    "forms/dowse/language/model/visibility.json": {
+      "valid": { "country": "NL" },
+      "invalid": { "country": "NLD" }
+    },
+    "forms/dowse/language/model/research.json": {
+      "valid": { "output": "report", "urls": ["https://example.com"], "exclude_domains": ["example.org"] },
+      "invalid": { "output": "html", "urls": "https://example.com" }
+    },
     "forms/cloudecodes/language.json": {
       "valid": { "projectId": "sample-project" },
       "invalid": { "projectId": 42 }

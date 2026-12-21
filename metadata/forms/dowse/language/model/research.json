@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Dowse Research settings",
+  "type": "object",
+  "properties": {
+    "output": { "type": "string", "title": "Output", "enum": ["answer", "report"], "description": "Deep always returns a report." },
+    "urls": { "type": "array", "title": "Starting URLs", "maxItems": 10, "items": { "type": "string" } },
+    "include_domains": { "type": "array", "title": "Include domains", "maxItems": 20, "items": { "type": "string" } },
+    "exclude_domains": { "type": "array", "title": "Exclude domains", "maxItems": 20, "items": { "type": "string" } }
+  }
+}

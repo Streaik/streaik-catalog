@@ -1,0 +1,24 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "dowse/extract", "object": "model", "owned_by": "Dowse", "name": "Extract", "type": "language" },
+    { "id": "dowse/parse", "object": "model", "owned_by": "Dowse", "name": "Parse", "type": "language" },
+    { "id": "dowse/visibility/chatgpt", "object": "model", "owned_by": "Dowse", "name": "ChatGPT Visibility", "type": "language" },
+    { "id": "dowse/visibility/google", "object": "model", "owned_by": "Dowse", "name": "Google AI Overview Visibility", "type": "language" },
+    { "id": "dowse/visibility/ai_mode", "object": "model", "owned_by": "Dowse", "name": "Google AI Mode Visibility", "type": "language" },
+    { "id": "dowse/visibility/bing_ai", "object": "model", "owned_by": "Dowse", "name": "Copilot Search Visibility", "type": "language" },
+    { "id": "dowse/visibility/gemini", "object": "model", "owned_by": "Dowse", "name": "Gemini Visibility", "type": "language" },
+    { "id": "dowse/visibility/naver_ai", "object": "model", "owned_by": "Dowse", "name": "Naver AI Briefing Visibility", "type": "language" },
+    { "id": "dowse/visibility/baidu_ai", "object": "model", "owned_by": "Dowse", "name": "Baidu AI Visibility", "type": "language" },
+    { "id": "dowse/visibility/ddg_assist", "object": "model", "owned_by": "Dowse", "name": "DuckDuckGo Search Assist Visibility", "type": "language" },
+    { "id": "dowse/visibility/duck_ai", "object": "model", "owned_by": "Dowse", "name": "Duck.ai Visibility", "type": "language" },
+    { "id": "dowse/visibility/brave_ai", "object": "model", "owned_by": "Dowse", "name": "Brave Answer with AI Visibility", "type": "language" },
+    { "id": "dowse/visibility/reddit_answers", "object": "model", "owned_by": "Dowse", "name": "Reddit Answers Visibility", "type": "language" },
+    { "id": "dowse/visibility/meta_ai", "object": "model", "owned_by": "Dowse", "name": "Meta AI Visibility", "type": "language" },
+    { "id": "dowse/visibility/bing", "object": "model", "owned_by": "Dowse", "name": "Bing Search Visibility", "type": "language" },
+    { "id": "dowse/research/low", "object": "model", "owned_by": "Dowse", "name": "Research Low", "type": "language", "tags": ["agent"] },
+    { "id": "dowse/research/medium", "object": "model", "owned_by": "Dowse", "name": "Research Medium", "type": "language", "tags": ["agent"] },
+    { "id": "dowse/research/high", "object": "model", "owned_by": "Dowse", "name": "Research High", "type": "language", "tags": ["agent"] },
+    { "id": "dowse/research/deep", "object": "model", "owned_by": "Dowse", "name": "Research Deep", "type": "language", "tags": ["agent"] }
+  ]
+}
