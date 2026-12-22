@@ -606,6 +606,10 @@
       "sha256": "8b88e64b07f286050e711b1bcc6b376b0f81223a8175a1cff213ad09ee7d1489"
     },
     {
+      "file": "models/providers/uncensoredchat.json",
+      "sha256": "5995b0e1f7c3c90bfa001df4176c8b5a55516db3852f46633dabf10cc43e5825"
+    },
+    {
       "file": "models/providers/upstage.json",
       "sha256": "0815fd1ca02f2da556fc5ea4229503c937637c43d2df7c75fb430419afe3dcb7"
     },
@@ -642,6 +646,14 @@
       "sha256": "d2c3f2f69e7c21a7261c7e53edfccb279d0abd0acc1113deae00151c600b2080"
     },
     {
+      "file": "models/providers/webcrawlerapi.json",
+      "sha256": "d7931d3552854ec9b613c85cf7790290522094474248964a73ce09ddbc9abdfe"
+    },
+    {
+      "file": "models/providers/websearchapi.json",
+      "sha256": "b1b428143b0fb9fce4392c1836e4b655e4ac2f2dbec7a0c0e89d8fc5e3ca8805"
+    },
+    {
       "file": "models/providers/youcom.json",
       "sha256": "a4ba54c3c068ba6faced1be5067b9f7f32f53196dd8a4e8d543a3117b3c3651e"
     },
@@ -671,7 +683,7 @@
     },
     {
       "file": "pricing/providers/anthropic.json",
-      "sha256": "526dfe72df7f14979a87588a113b93d452ffa7c1d39f2f771ddf5366ede18a0f"
+      "sha256": "152720f1456d5d2b35c189daf4752d87f2c483a9c5a35dc663cff82fe9811962"
     },
     {
       "file": "pricing/providers/arklabs.json",
