@@ -2616,6 +2616,10 @@
     "file": "telnyx.json"
   },
   {
+    "id": "telenow",
+    "file": "telenow.json"
+  },
+  {
     "id": "stabilityai",
     "file": "stabilityai.json"
   },
