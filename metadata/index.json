@@ -486,6 +486,10 @@
       "sha256": "e7b89c753a14ebeb373d2e1b610e3f4bde1880be19ea28f0cf1a4094f36694be"
     },
     {
+      "file": "models/providers/miapi.json",
+      "sha256": "8dab70ba51e4e12d6ecc3b60b744f4c987e54787a96b6870010b0166db95e399"
+    },
+    {
       "file": "models/providers/minimax.json",
       "sha256": "a6f82850539020e9cba74170be2e45ce1c3dccfe6af827dd06bddf5c4d426693"
     },
