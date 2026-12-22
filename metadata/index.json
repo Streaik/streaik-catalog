@@ -19,7 +19,7 @@
     },
     {
       "file": "forms/anthropic/language.json",
-      "sha256": "6cd6c9eed7a72a5d2b17df2acc481d1a14af6bd9bbdc7b2065dce6af2ce2bebe"
+      "sha256": "767dca55029751b9d7141c3ba4ee30b6033ea965e6bc00601b093c098e448ecb"
     },
     {
       "file": "forms/assemblyai/transcription/model/universal-3-6-pro.json",
@@ -727,7 +727,7 @@
     },
     {
       "file": "pricing/providers/cohere.json",
-      "sha256": "b91ca98d74f4affb710ecdf139f207a55fae91df41711164b2ef0f37cad05682"
+      "sha256": "73eeae5afbe0e1910b41804ba29008e97b95783a247083399f165f9f8ec976e0"
     },
     {
       "file": "pricing/providers/deepbricks.json",

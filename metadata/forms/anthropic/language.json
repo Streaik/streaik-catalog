@@ -12,7 +12,7 @@
       "type": "object",
       "properties": {
         "type": { "title": "Mode", "enum": ["adaptive", "enabled", "disabled"] },
-        "display": { "title": "Display", "enum": ["summarized", "omitted", "updates"] },
+        "display": { "title": "Display", "enum": ["summarized", "omitted", "updates", "titles"] },
         "block_binding": {
           "type": "object",
           "properties": { "prefix_mismatch_behavior": { "title": "Prefix mismatch", "enum": ["error", "drop_block"] } }
