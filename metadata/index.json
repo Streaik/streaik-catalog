@@ -2183,7 +2183,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c543ed810cde438e76352c1cc906fb19611a1b57b7f3964c1198fcc37a487118"
+      "sha256": "b6f70df03c92573a8dfba2847a361580a872de493f449f0fc1504950d3cd655f"
     },
     {
       "file": "providers/infer.json",
@@ -2428,6 +2428,10 @@
     {
       "file": "providers/llama.json",
       "sha256": "a923744e71192a9d10ade60629d49ab8554c804578fe6403466e6f1bfaf57627"
+    },
+    {
+      "file": "providers/llm4agents.json",
+      "sha256": "b47cf3ad90971894736e7881437b3264500fb50bfbbd03e1e0b5508aec774eb6"
     },
     {
       "file": "providers/llm7.json",
