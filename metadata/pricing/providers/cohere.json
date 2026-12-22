@@ -4,6 +4,11 @@
       "input": "0.0015"
     }
   },
+  "cohere/parse-v5.1": {
+    "pricing": {
+      "input": "0.001"
+    }
+  },
   "cohere/command-r7b-12-2024": {
     "pricing": {
       "input": "0.0000000375",
