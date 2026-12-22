@@ -1290,6 +1290,10 @@
       "sha256": "a019bb6b6b132e2acb318cc9c2d5b65b0180b89667ed8cd7db1bbab32e9be84d"
     },
     {
+      "file": "providers/authoric.json",
+      "sha256": "5f13754d7ccbff3d656c9287971fa08d5a2377ce9fe3d6f5512c15c87ca4dc85"
+    },
+    {
       "file": "providers/avian.json",
       "sha256": "3c24f3ac372fbc5dbc80d2e777f4694d300e942fcbc44d14eb3f868bc7945de0"
     },
@@ -2191,7 +2195,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "67cd6e74fdfff6d844c5d3e93cb037315924b4ef25b85cb31fdf60b20db84637"
+      "sha256": "2147265862f1106a942a7e2bf83354b6f50b942d10dfa279880da849115129db"
     },
     {
       "file": "providers/infer.json",

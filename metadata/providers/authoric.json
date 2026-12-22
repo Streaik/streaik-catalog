@@ -1,0 +1,12 @@
+{
+  "name": "Authoric",
+  "description": "A governed runtime for building and running agents that act within a configured application.",
+  "headers": {
+    "AppUid": "App UID"
+  },
+  "urls": {
+    "homepage": "https://authoric.ai",
+    "docs": "https://docs.authoric.ai/docs/agents/rest-api"
+  },
+  "category": "app_tools"
+}
