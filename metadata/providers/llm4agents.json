@@ -1,0 +1,9 @@
+{
+  "name": "LLM4Agents",
+  "description": "OpenAI-compatible gateway for multi-model inference with integrated MCP tools for scraping, search, images, and agent operations.",
+  "urls": {
+    "homepage": "https://llm4agents.com",
+    "docs": "https://api.llm4agents.com/docs"
+  },
+  "category": "gateway_router"
+}
