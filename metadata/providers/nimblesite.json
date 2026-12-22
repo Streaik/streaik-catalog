@@ -1,0 +1,14 @@
+{
+  "name": "Nimblesite",
+  "description": "Prepaid Agents as a Service platform for building stateful HTTP agents with built-in memory, tool execution, multi-tenancy, and managed sandboxes.",
+  "urls": {
+    "homepage": "https://www.nimblesite.ai",
+    "docs": "https://www.nimblesite.ai/docs/",
+    "console": "https://app.nimblesite.ai",
+    "pricing": "https://www.nimblesite.ai/pricing/",
+    "privacyPolicy": "https://www.nimblesite.ai/privacy/",
+    "termsOfService": "https://www.nimblesite.co/terms/"
+  },
+  "providerCountry": "AU",
+  "category": "app_tools"
+}

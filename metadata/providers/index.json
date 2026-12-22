@@ -3226,5 +3226,9 @@
   {
     "id": "llm4agents",
     "file": "llm4agents.json"
+  },
+  {
+    "id": "nimblesite",
+    "file": "nimblesite.json"
   }
 ]

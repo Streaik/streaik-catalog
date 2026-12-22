@@ -2183,7 +2183,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "b6f70df03c92573a8dfba2847a361580a872de493f449f0fc1504950d3cd655f"
+      "sha256": "67cd6e74fdfff6d844c5d3e93cb037315924b4ef25b85cb31fdf60b20db84637"
     },
     {
       "file": "providers/infer.json",
@@ -2852,6 +2852,10 @@
     {
       "file": "providers/niavoice.json",
       "sha256": "b6888bc147449879db1ae58c4929be35815f35c3d43f7cea5895c7bd9a86d320"
+    },
+    {
+      "file": "providers/nimblesite.json",
+      "sha256": "358ff09a79f6abe00bdc3c3191345fae6cf8187ad2c74b7a1badc9fc9331ee56"
     },
     {
       "file": "providers/nimbleway.json",
