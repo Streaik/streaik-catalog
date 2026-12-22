@@ -1,17 +1,14 @@
 {
   "name": "Zebracat",
-  "description": "Level up your video game with our AI video generator. Utilize powerful AI technology to produce eye-catching videos in minutes with Zebracat.",
+  "description": "Generate videos from ideas, scripts, or URLs, and create AI images and voice-over scripts.",
   "urls": {
     "homepage": "https://www.zebracat.ai",
-    "console": "https://studio.zebracat.ai/login/",
+    "console": "https://studio.zebracat.ai/developers",
     "docs": "https://docs.zebracat.ai",
     "pricing": "https://www.zebracat.ai/api",
     "privacyPolicy": "https://www.zebracat.ai/privacy-policy",
     "termsOfService": "https://www.zebracat.ai/terms-and-conditions"
   },
   "providerCountry": "DE",
-  "category": "media_voice",
-  "inferenceRegions": [
-    "World"
-  ]
+  "category": "media_voice"
 }

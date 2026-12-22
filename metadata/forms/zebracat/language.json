@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Zebracat script",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string" },
+    "duration": { "title": "Duration", "type": "number" },
+    "mood": { "title": "Mood", "type": "string" },
+    "prompt_style": { "title": "Prompt style", "type": "string" }
+  }
+}

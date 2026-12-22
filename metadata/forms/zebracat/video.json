@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Zebracat video",
+  "type": "object",
+  "properties": {
+    "preset": { "title": "Preset", "type": "string" },
+    "voice_id": { "title": "Voice ID", "type": "string" },
+    "style_id": { "title": "Visual style ID", "type": "string" },
+    "options": {
+      "title": "Video options",
+      "type": "object",
+      "properties": {
+        "language": { "title": "Language", "type": "string" },
+        "media_type": {
+          "title": "Media type",
+          "enum": ["ai_video", "ai_image_video", "brainrot", "stock", "motion_graphics", "animation_3d", "avatar"]
+        },
+        "audio_mode": { "title": "Audio mode", "enum": ["narration", "dialogue", "silent"] },
+        "quality": { "title": "Quality", "enum": ["quick", "balanced", "cinematic", "auto"] }
+      }
+    }
+  }
+}

@@ -25,6 +25,11 @@
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/flash/layla", "tags": ["voice"], "route": "/api/chat" }, "schema": "forms/menavoice/speech.json" },
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/pro/noura", "tags": ["voice"], "route": "/api/speech" }, "schema": "forms/menavoice/speech.json" },
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/v2", "route": "/v1/audio/speech" }, "schema": "forms/menavoice/speech.json" },
+    { "context": { "provider": "zebracat", "type": "language", "model": "zebracat/script-generator", "route": "/api/chat" }, "schema": "forms/zebracat/language.json" },
+    { "context": { "provider": "zebracat", "type": "language", "model": "zebracat/script-generator", "route": "/v1/chat/completions" }, "schema": "forms/zebracat/language.json" },
+    { "context": { "provider": "zebracat", "type": "language", "model": "zebracat/script-generator", "route": "/v1/messages" }, "schema": "forms/zebracat/language.json" },
+    { "context": { "provider": "zebracat", "type": "language", "model": "zebracat/script-generator", "route": "/v1/responses" }, "schema": "forms/zebracat/language.json" },
+    { "context": { "provider": "zebracat", "type": "video", "model": "zebracat/idea", "route": "/api/videos" }, "schema": "forms/zebracat/video.json" },
     {
       "context": { "provider": "everruns", "type": "language", "model": "everruns/agent_fixture", "route": "/api/chat" },
       "schema": "forms/everruns/language.json"
@@ -1550,6 +1555,14 @@
     }
   ],
   "validation": {
+    "forms/zebracat/language.json": {
+      "valid": { "language": "english", "duration": 30, "mood": "informative" },
+      "invalid": { "duration": "30" }
+    },
+    "forms/zebracat/video.json": {
+      "valid": { "style_id": "style_fixture", "options": { "media_type": "stock", "quality": "cinematic", "audio_mode": "silent" } },
+      "invalid": { "options": { "quality": "high" } }
+    },
     "forms/dowse/language/model/extract.json": {
       "valid": { "extract_depth": "basic", "main_content": true },
       "invalid": { "extract_depth": "deep", "main_content": "yes" }

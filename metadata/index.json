@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "af6295974e6e4d4953a9b34496681646f3c820a30d4bf9433eebef9cce0eab44"
+      "sha256": "c0c78ef87e4e2e0241578069158f28ce33541ff0888500d7dc42c7ec87cacb76"
     },
     {
       "file": "forms/aderra/image.json",
@@ -328,6 +328,14 @@
     {
       "file": "forms/voicemaker/video.json",
       "sha256": "46f7ebfcd7e48bf7532cad835af2be1d0a56ba7ebe38fc294fa4b8bef34dd963"
+    },
+    {
+      "file": "forms/zebracat/language.json",
+      "sha256": "911620ca4d7a87c6bc5fea7de3d9d4a85baafd422c6690f88a2ca3bfa74a403a"
+    },
+    {
+      "file": "forms/zebracat/video.json",
+      "sha256": "ec1f6c6795074f4998857d4ac05a7a89ece685426921a980ef2975b1c71f51fd"
     },
     {
       "file": "forms/zeligate/speech.json",
@@ -4147,7 +4155,7 @@
     },
     {
       "file": "providers/zebracat.json",
-      "sha256": "bf57b648602bc1dab3a375b1f000e02fd18f5f068315b50a8f36000bb1108d8a"
+      "sha256": "10cb9432f0f645fd76a5f056252be6a0861df1076661d240251ed9d9608a3f2b"
     },
     {
       "file": "providers/zeligate.json",
