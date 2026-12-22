@@ -2183,7 +2183,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5301944e56f10fcdbef3bc991e3115d7ecf3b465d6decabf17697ac9c102ae3c"
+      "sha256": "1e4e6196eacc743d9c1553facc7eb2e1078179fd0205de7b37d441d8a268247b"
     },
     {
       "file": "providers/infer.json",
@@ -4064,6 +4064,10 @@
     {
       "file": "providers/wellsaid.json",
       "sha256": "2cfb3513450443e01f939db62786b98035e76b140043d0ef5c7de1f1fe826bdc"
+    },
+    {
+      "file": "providers/whissle.json",
+      "sha256": "f06f6f69c027fe000f99e2ba574a81fe89010c00f05d905160a899324af77f4a"
     },
     {
       "file": "providers/wiro.json",
