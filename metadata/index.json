@@ -2183,7 +2183,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "1e4e6196eacc743d9c1553facc7eb2e1078179fd0205de7b37d441d8a268247b"
+      "sha256": "c543ed810cde438e76352c1cc906fb19611a1b57b7f3964c1198fcc37a487118"
     },
     {
       "file": "providers/infer.json",
@@ -3748,6 +3748,10 @@
     {
       "file": "providers/teamday.json",
       "sha256": "2e1d9305b6fa07ee15689d53dfbb3b9a5372628bff5102e4b2f3441e83332345"
+    },
+    {
+      "file": "providers/telenow.json",
+      "sha256": "f522b3cb73a63aafa070fed4f42f05a90252d324662764041959f51d84714bf2"
     },
     {
       "file": "providers/telnyx.json",

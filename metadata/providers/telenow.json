@@ -1,0 +1,16 @@
+{
+  "name": "Telenow",
+  "description": "Build and run AI voice and chat agents for phone, web, and WhatsApp with telephony, campaigns, and analytics in one platform.",
+  "urls": {
+    "homepage": "https://telenow.ai",
+    "docs": "https://telenow.ai/docs",
+    "pricing": "https://telenow.ai/pricing",
+    "privacyPolicy": "https://telenow.ai/privacy/",
+    "termsOfService": "https://telenow.ai/terms/"
+  },
+  "providerCountry": "IN",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}
