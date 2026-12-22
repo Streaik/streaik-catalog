@@ -1,0 +1,12 @@
+{
+  "name": "Whissle",
+  "description": "Many streams in. Synchronous Intelligence out. Build and run AI voice agents with integrated speech, language, and operations workflows.",
+  "urls": {
+    "homepage": "https://www.whissle.ai",
+    "docs": "https://www.whissle.ai/docs",
+    "pricing": "https://www.whissle.ai/pricing",
+    "privacyPolicy": "https://www.whissle.ai/privacy",
+    "termsOfService": "https://www.whissle.ai/terms"
+  },
+  "category": "media_voice"
+}
