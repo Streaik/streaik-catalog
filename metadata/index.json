@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "df97db2d8e3d8724757ba4c2046962c528f99f4b176b45955726687f49533636"
+      "sha256": "665a7aeffe9239fd8e27f1b6d09ae0be616a4c410302bee19c73c1494376aa3f"
     },
     {
       "file": "forms/aderra/image.json",
@@ -308,6 +308,10 @@
     {
       "file": "forms/speko/transcription.json",
       "sha256": "32e26f71eef21f602a0f0d5c30ec67a55380ab918d1b2a3a1b983de0733b5667"
+    },
+    {
+      "file": "forms/spero/transcription.json",
+      "sha256": "ce15453a32638662a0a87beb5ca6d871dc343f56b08851d7f93711ed92701f4a"
     },
     {
       "file": "forms/t0/language.json",

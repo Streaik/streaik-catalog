@@ -109,6 +109,11 @@
     "/api/transcriptions/stream",
     "/v1/audio/transcriptions"
   ],
+  "forms/spero/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
   "forms/breadtts/transcription/tag/realtime.json": [
     "websocket"
   ],

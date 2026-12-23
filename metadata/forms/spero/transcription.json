@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Spero transcription settings",
+  "type": "object",
+  "properties": {
+    "transcription_mode": {
+      "title": "Mode",
+      "type": "string",
+      "enum": ["verbatim", "clean", "verbatim_latin"]
+    },
+    "smart_format": { "title": "Smart formatting", "type": "boolean" }
+  }
+}

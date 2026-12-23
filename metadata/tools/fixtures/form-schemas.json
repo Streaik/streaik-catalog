@@ -1,5 +1,17 @@
 {
   "selection": [
+    {
+      "context": { "provider": "spero", "type": "transcription", "model": "spero/odesa-1-pro", "route": "/api/transcriptions" },
+      "schema": "forms/spero/transcription.json"
+    },
+    {
+      "context": { "provider": "spero", "type": "transcription", "model": "spero/odesa-1-fast", "route": "/api/transcriptions/stream" },
+      "schema": "forms/spero/transcription.json"
+    },
+    {
+      "context": { "provider": "spero", "type": "transcription", "model": "spero/odesa-1-mini", "route": "/v1/audio/transcriptions" },
+      "schema": "forms/spero/transcription.json"
+    },
     { "context": { "provider": "dowse", "type": "language", "model": "dowse/extract", "route": "/api/chat" }, "schema": "forms/dowse/language/model/extract.json" },
     { "context": { "provider": "dowse", "type": "language", "model": "dowse/extract", "route": "/v1/chat/completions" }, "schema": "forms/dowse/language/model/extract.json" },
     { "context": { "provider": "dowse", "type": "language", "model": "dowse/extract", "route": "/v1/messages" }, "schema": "forms/dowse/language/model/extract.json" },
@@ -1567,6 +1579,10 @@
     }
   ],
   "validation": {
+    "forms/spero/transcription.json": {
+      "valid": { "transcription_mode": "clean", "smart_format": true },
+      "invalid": { "transcription_mode": "unknown", "smart_format": "true" }
+    },
     "forms/zebracat/language.json": {
       "valid": { "language": "english", "duration": 30, "mood": "informative" },
       "invalid": { "duration": "30" }
