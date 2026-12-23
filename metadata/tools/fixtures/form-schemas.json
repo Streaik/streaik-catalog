@@ -610,6 +610,30 @@
       "schema": "forms/elevenlabs/transcription/tag/realtime.json"
     },
     {
+      "context": { "provider": "everlit", "type": "speech", "route": "/api/speech", "model": "everlit/speech/669", "tags": ["voice"] },
+      "schema": "forms/everlit/speech.json"
+    },
+    {
+      "context": { "provider": "everlit", "type": "speech", "route": "/api/speech/stream", "model": "everlit/speech/669", "tags": ["voice"] },
+      "schema": "forms/everlit/speech.json"
+    },
+    {
+      "context": { "provider": "everlit", "type": "speech", "route": "/v1/audio/speech", "model": "everlit/speech/669", "tags": ["voice"] },
+      "schema": "forms/everlit/speech.json"
+    },
+    {
+      "context": { "provider": "tabbly", "type": "speech", "route": "/api/speech", "model": "tabbly/tabbly-tts-1/My clone", "tags": ["voice"] },
+      "schema": "forms/tabbly/speech.json"
+    },
+    {
+      "context": { "provider": "tabbly", "type": "speech", "route": "/api/speech/stream", "model": "tabbly/tabbly-tts-1/My clone", "tags": ["voice"] },
+      "schema": "forms/tabbly/speech.json"
+    },
+    {
+      "context": { "provider": "tabbly", "type": "speech", "route": "/v1/audio/speech", "model": "tabbly/tabbly-tts-1", "tags": [] },
+      "schema": "forms/tabbly/speech.json"
+    },
+    {
       "context": {
         "provider": "evomlabs",
         "type": "speech",
@@ -1823,6 +1847,14 @@
       "invalid": {
         "language_code": "english"
       }
+    },
+    "forms/everlit/speech.json": {
+      "valid": { "bitrate": 128, "paragraph_pause": 0, "pronunciations": { "Streaik": "streak" } },
+      "invalid": { "paragraph_pause": 6 }
+    },
+    "forms/tabbly/speech.json": {
+      "valid": { "language": "hi", "normalize": false, "seed": 0, "temperature": 0.8, "top_k": 32, "repetition_penalty": 1.1 },
+      "invalid": { "language": "xx", "seed": 0.2 }
     },
     "forms/evomlabs/speech.json": {
       "valid": {

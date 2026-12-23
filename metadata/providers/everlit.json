@@ -10,12 +10,5 @@
     "privacyPolicy": "https://everlit.audio/legal/privacy"
   },
   "providerCountry": "US",
-  "category": "media_voice",
-  "apiBaseUrl": "https://api.everlit.audio",
-  "endpoints": {
-    "speech": [
-      "/v1/speech",
-      "/v1/audio/speech"
-    ]
-  }
+  "category": "media_voice"
 }

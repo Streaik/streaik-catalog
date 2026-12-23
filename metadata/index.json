@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "665a7aeffe9239fd8e27f1b6d09ae0be616a4c410302bee19c73c1494376aa3f"
+      "sha256": "11bbd308f6b78451b957847a445e56bc3b0e253c5823cf38067f9ab47ba55e15"
     },
     {
       "file": "forms/aderra/image.json",
@@ -96,6 +96,10 @@
     {
       "file": "forms/elevenlabs/transcription/tag/realtime.json",
       "sha256": "4522781c1f4e02fa8d9c33bed9acf46a688683ef183db3c10ce2ca9f4a78706f"
+    },
+    {
+      "file": "forms/everlit/speech.json",
+      "sha256": "a377e2ecbdb34a5b4b409661eb641cf7b7c518621b80088fc26bfcbb43bee49a"
     },
     {
       "file": "forms/everruns/language.json",
@@ -316,6 +320,10 @@
     {
       "file": "forms/t0/language.json",
       "sha256": "393413d1a6427a44f9a59b6b6ea0a3887ec91a681b796476f1f8a0ef53661002"
+    },
+    {
+      "file": "forms/tabbly/speech.json",
+      "sha256": "4712c948748c5bd0ff3c65ab96715b4c0c6f1d1cabaade420b81c04fd6c60614"
     },
     {
       "file": "forms/thaura/language.json",
@@ -1851,7 +1859,7 @@
     },
     {
       "file": "providers/everlit.json",
-      "sha256": "61c8e94ac12727d44a0bdfc26e79ea026404191efb426f55120c772a9d52f560"
+      "sha256": "fa0686f4a22bc004508428407c4ad91173088883b243b35f87156170d475d08e"
     },
     {
       "file": "providers/everruns.json",

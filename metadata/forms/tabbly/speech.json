@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tabbly speech settings",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string", "enum": ["as", "bn", "en", "gu", "hi", "kn", "ml", "mr", "or", "pa", "ta", "te"] },
+    "normalize": { "title": "Normalize text", "type": "boolean" },
+    "seed": { "title": "Seed", "type": "integer" },
+    "temperature": { "title": "Temperature", "type": "number" },
+    "top_k": { "title": "Top K", "type": "integer" },
+    "repetition_penalty": { "title": "Repetition penalty", "type": "number" }
+  }
+}
