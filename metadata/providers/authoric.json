@@ -6,7 +6,10 @@
   },
   "urls": {
     "homepage": "https://authoric.ai",
-    "docs": "https://docs.authoric.ai/docs/agents/rest-api"
+    "console": "https://app.authoric.ai",
+    "pricing": "https://authoric.ai/pricing",
+    "privacyPolicy": "https://authoric.ai/privacy",
+    "docs": "https://docs.authoric.ai"
   },
   "category": "app_tools"
 }
