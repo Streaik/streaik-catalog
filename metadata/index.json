@@ -19,7 +19,7 @@
     },
     {
       "file": "forms/anthropic/language.json",
-      "sha256": "767dca55029751b9d7141c3ba4ee30b6033ea965e6bc00601b093c098e448ecb"
+      "sha256": "2d4b9e593204a49a1315524d165fc310f8b32dcd10c328f873a9548901b349cb"
     },
     {
       "file": "forms/assemblyai/transcription/model/universal-3-6-pro.json",

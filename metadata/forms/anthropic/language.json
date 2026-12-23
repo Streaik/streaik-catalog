@@ -6,6 +6,10 @@
     "anthropic-version": { "title": "API version", "enum": ["2026-10-21", "2023-06-01"] },
     "anthropic-beta": { "title": "API betas", "anyOf": [{ "type": "string" }, { "$ref": "#/definitions/strings" }] },
     "max_tokens": { "title": "Maximum output tokens", "type": "integer", "minimum": 1, "maximum": 2147483647 },
+    "resumption": {
+      "title": "Resumption", "type": "object", "required": ["type"],
+      "properties": { "type": { "const": "enabled" } }
+    },
     "cache_control": { "$ref": "#/definitions/cache" },
     "thinking": {
       "title": "Thinking",
