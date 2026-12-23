@@ -47,6 +47,22 @@
     { "context": { "provider": "zebracat", "type": "language", "model": "zebracat/script-generator", "route": "/v1/responses" }, "schema": "forms/zebracat/language.json" },
     { "context": { "provider": "zebracat", "type": "video", "model": "zebracat/idea", "route": "/api/videos" }, "schema": "forms/zebracat/video.json" },
     {
+      "context": { "provider": "amp", "type": "language", "model": "amp/anthropic/claude-fixture", "route": "/api/chat" },
+      "schema": "forms/amp/language.json"
+    },
+    {
+      "context": { "provider": "amp", "type": "language", "model": "amp/external-agent:fixture", "route": "/v1/chat/completions" },
+      "schema": "forms/amp/language.json"
+    },
+    {
+      "context": { "provider": "amp", "type": "language", "model": "amp/anthropic/claude-fixture", "route": "/v1/messages" },
+      "schema": "forms/amp/language.json"
+    },
+    {
+      "context": { "provider": "amp", "type": "language", "model": "amp/anthropic/claude-fixture", "route": "/v1/responses" },
+      "schema": "forms/amp/language.json"
+    },
+    {
       "context": { "provider": "everruns", "type": "language", "model": "everruns/agent_fixture", "route": "/api/chat" },
       "schema": "forms/everruns/language.json"
     },
@@ -1662,6 +1678,10 @@
     "forms/mansa/language.json": {
       "valid": { "tools": [{ "type": "web_fetch" }] },
       "invalid": { "tools": [{ "type": "function" }] }
+    },
+    "forms/amp/language.json": {
+      "valid": { "project": "team/repo", "reasoningEffort": "high", "speed": "fast", "visibility": "private", "orbSandbox": "isolated" },
+      "invalid": { "reasoningEffort": "extreme", "speed": "slow", "visibility": "public" }
     },
     "forms/everruns/language.json": {
       "valid": { "title": "Review" },

@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "872eaf139c32e47dc79b51d1d424780457f72b119ffacb228b0ecab08646ba9b"
+      "sha256": "f97d1a61f7a22842c2e580339c2c038df4b23e95437332ad249a83af9e343943"
     },
     {
       "file": "forms/aderra/image.json",
@@ -16,6 +16,10 @@
     {
       "file": "forms/aderra/video.json",
       "sha256": "f98edf55dbea0523e12d3930f9dc092b9cc0276bac89cf5fd044a12a84d37759"
+    },
+    {
+      "file": "forms/amp/language.json",
+      "sha256": "b9476ced6e8771937b5ebf9c0fa3c3b054110e04c6a7eca2c0d913edc722292c"
     },
     {
       "file": "forms/anthropic/language.json",
