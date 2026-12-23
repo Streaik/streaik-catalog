@@ -15,18 +15,5 @@
     "privacyPolicy": "https://voice.botnoi.ai/privacy"
   },
   "providerCountry": "TH",
-  "category": "media_voice",
-  "apiBaseUrl": "https://api-voice.botnoi.ai",
-  "endpoints": {
-    "speech": [
-      "/openapi/v1/generate_audio",
-      "/openapi/v1/generate_audio_v2",
-      "/openapi/v1/generate_audio_v4"
-    ],
-    "transcription": [
-      "/api/genai/gensub_json",
-      "/api/genai/gensub_upload",
-      "/api/genai/ws/asr"
-    ]
-  }
+  "category": "media_voice"
 }
