@@ -1,0 +1,11 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "modelslab/cogvideox", "object": "model", "owned_by": "ModelsLab", "name": "CogVideoX", "type": "video" },
+    { "id": "modelslab/wanx", "object": "model", "owned_by": "ModelsLab", "name": "WanX", "type": "video" },
+    { "id": "modelslab/wan2.2", "object": "model", "owned_by": "ModelsLab", "name": "Wan 2.2", "type": "video" },
+    { "id": "modelslab/ltx-2.3", "object": "model", "owned_by": "ModelsLab", "name": "LTX 2.3", "type": "video" },
+    { "id": "modelslab/music_gen", "object": "model", "owned_by": "ModelsLab", "name": "Music Gen", "type": "speech" },
+    { "id": "modelslab/sfx", "object": "model", "owned_by": "ModelsLab", "name": "Sound Effects", "type": "speech" }
+  ]
+}

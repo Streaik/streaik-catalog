@@ -13,6 +13,9 @@
     "privacyPolicy": "https://modal.com/legal/privacy-policy",
     "termsOfService": "https://modal.com/legal/terms"
   },
+  "headers": {
+    "Endpoint": "Modal deployment identifier"
+  },
   "providerCountry": "US",
   "category": "inference_compute",
   "inferenceRegions": [
