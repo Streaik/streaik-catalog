@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "9d253103db7001f803e1b4d73f41c3e5aafb8674f5ef054977c2371ac69a5db1"
+      "sha256": "df97db2d8e3d8724757ba4c2046962c528f99f4b176b45955726687f49533636"
     },
     {
       "file": "forms/aderra/image.json",
@@ -314,6 +314,10 @@
       "sha256": "393413d1a6427a44f9a59b6b6ea0a3887ec91a681b796476f1f8a0ef53661002"
     },
     {
+      "file": "forms/thaura/language.json",
+      "sha256": "8655374f02e7ba3e02a6d70857e88ef4160a7b9f0493b8e1433831c019c4b737"
+    },
+    {
       "file": "forms/together/language.json",
       "sha256": "0602278cf66f9489d7907e63ba9fb71f4e262fa8a13ab220f6852d5e0e263527"
     },
@@ -616,10 +620,6 @@
     {
       "file": "models/providers/textsynth.json",
       "sha256": "7b67ee4f9598d486b85fafef1e45268a37b9753e0a3c06aad37c452d37843721"
-    },
-    {
-      "file": "models/providers/thaura.json",
-      "sha256": "bb1ce9fcca11f2450624e46ca892fd94e4335d13f8fd4f1ae8a7e1e7b04967e9"
     },
     {
       "file": "models/providers/tierup.json",
@@ -932,6 +932,10 @@
     {
       "file": "pricing/providers/synexa.json",
       "sha256": "5994d2d54d0de564fc711114b23788f8ab3f8e99df06c6e6e634cb2cb959e37c"
+    },
+    {
+      "file": "pricing/providers/thaura.json",
+      "sha256": "eef3f17422e5352c6e4af6256792a25fddbeda926fa2dca75c9dfab4b90f0ae7"
     },
     {
       "file": "pricing/providers/tierup.json",
@@ -3823,7 +3827,7 @@
     },
     {
       "file": "providers/thaura.json",
-      "sha256": "ccd8556a495b0a14ba3bd8cc6f49c280af55835762cac136ca20aa53f65fb24e"
+      "sha256": "7bb4d0f2544754e76f189d9831b57dd44073bb9998a3b14cdad82b5282b9b79b"
     },
     {
       "file": "providers/theoldapi.json",

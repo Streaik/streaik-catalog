@@ -22,6 +22,10 @@
     { "context": { "provider": "cloudecodes", "type": "language", "model": "cloudecodes/agent", "route": "/v1/responses" }, "schema": "forms/cloudecodes/language.json" },
     { "context": { "provider": "mansa", "type": "language", "model": "mansa/mansa-ai", "route": "/api/chat" }, "schema": "forms/mansa/language.json" },
     { "context": { "provider": "mansa", "type": "language", "model": "mansa/mansa-ai", "route": "/v1/chat/completions" }, "schema": "forms/mansa/language.json" },
+    { "context": { "provider": "thaura", "type": "language", "model": "thaura/thaura", "route": "/api/chat" }, "schema": "forms/thaura/language.json" },
+    { "context": { "provider": "thaura", "type": "language", "model": "thaura/thaura", "route": "/v1/chat/completions" }, "schema": "forms/thaura/language.json" },
+    { "context": { "provider": "thaura", "type": "language", "model": "thaura/thaura", "route": "/v1/responses" }, "schema": "forms/thaura/language.json" },
+    { "context": { "provider": "thaura", "type": "language", "model": "thaura/thaura", "route": "/v1/messages" }, "schema": null },
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/flash/layla", "tags": ["voice"], "route": "/api/chat" }, "schema": "forms/menavoice/speech.json" },
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/pro/noura", "tags": ["voice"], "route": "/api/speech" }, "schema": "forms/menavoice/speech.json" },
     { "context": { "provider": "menavoice", "type": "speech", "model": "menavoice/v2", "route": "/v1/audio/speech" }, "schema": "forms/menavoice/speech.json" },
@@ -1614,6 +1618,10 @@
     "forms/beastlabai/language.json": {
       "valid": { "reasoning_effort": "yolo", "web_search_options": { "search_context_size": "medium" } },
       "invalid": { "web_search_options": { "search_context_size": "large" } }
+    },
+    "forms/thaura/language.json": {
+      "valid": { "web_search_options": {} },
+      "invalid": { "web_search_options": false }
     },
     "forms/quiverai/image/model/svg_generate.json": {
       "valid": { "reasoning_effort": "xhigh", "instructions": "Use a two-color palette" },

@@ -1,6 +1,6 @@
 {
   "name": "Thaura",
-  "description": "Thaura connects to your world and expands what you can do—individually or with your team. Experience ethical AI that respects privacy and human rights.",
+  "description": "Open-weight conversational AI and speech-to-text, hosted in Finland. API data is not used for training.",
   "icons": [
     {
       "src": "https://thaura.ai/apple-touch-icon.png"
@@ -14,8 +14,8 @@
     "termsOfService": "https://thaura.ai/terms-of-service"
   },
   "providerCountry": "DE",
-  "category": "gateway_router",
+  "category": "model_provider",
   "inferenceRegions": [
-    "World"
+    "Europe"
   ]
 }
