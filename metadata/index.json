@@ -843,7 +843,7 @@
     },
     {
       "file": "pricing/providers/mistral.json",
-      "sha256": "c6f75d25e61100207b4b67460e5a37a4208d7989f2e4ce28d50794b4a2dcb7d1"
+      "sha256": "526debf45a17e8399a64d09ca580da5fc0f00833ec9e6062f2a6823d847fbec5"
     },
     {
       "file": "pricing/providers/monica/image.json",

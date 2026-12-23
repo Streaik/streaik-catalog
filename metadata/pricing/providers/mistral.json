@@ -1,191 +1,181 @@
 {
+  "mistral/mistral-5-nano": {
+    "pricing": {
+      "input": "0.00000008925",
+      "input_cache_read": "0.000000010625",
+      "output": "0.000000255"
+    }
+  },
+  "mistral/mistral-5-0-nano": {
+    "pricing": {
+      "input": "0.00000008925",
+      "input_cache_read": "0.000000010625",
+      "output": "0.000000255"
+    }
+  },
+  "mistral/mistral-5-flash": {
+    "pricing": {
+      "input": "0.0000001785",
+      "input_cache_read": "0.00000002125",
+      "output": "0.00000051"
+    }
+  },
+  "mistral/mistral-5-0-flash": {
+    "pricing": {
+      "input": "0.0000001785",
+      "input_cache_read": "0.00000002125",
+      "output": "0.00000051"
+    }
+  },
+  "mistral/zai-glm-5-4": {
+    "pricing": {
+      "input": "0.00000119",
+      "input_cache_read": "0.000000153",
+      "output": "0.00000374"
+    }
+  },
+  "mistral/deepseek-v4-1-flash-1017": {
+    "pricing": {
+      "input": "0.000000255",
+      "input_cache_read": "0.00000000595",
+      "output": "0.00000102"
+    }
+  },
+  "mistral/voxtral-mini-tts-3-1": {
+    "pricing": {
+      "input": "0.00001105"
+    }
+  },
+  "mistral/voxtral-mini-transcribe-3-1": {
+    "pricing": {
+      "input": "0.002975"
+    }
+  },
+  "mistral/voxtral-small-transcribe-3-1": {
+    "pricing": {
+      "input": "0.0034"
+    }
+  },
+  "mistral/voxtral-mini-transcribe-realtime-3-1": {
+    "pricing": {
+      "input": "0.0068"
+    }
+  },
   "mistral/mistral-ocr-latest": {
     "pricing": {
-      "input": "0.004"
+      "input": "0.0034"
     }
   },
-  "mistral/mistral-large-2512": {
+  "mistral/mistral-large-4-0": {
     "pricing": {
-      "input": "0.0000005",
-      "output": "0.0000015"
-    }
-  },
-  "mistral/mistral-medium-3-5": {
-    "pricing": {
-      "input": "0.0000015",
-      "output": "0.0000075"
+      "input": "0.000000595",
+      "input_cache_read": "0.0000000595",
+      "output": "0.000001785"
     }
   },
   "mistral/mistral-large-4": {
     "pricing": {
-      "input": "0.00000136",
-      "input_cache_read": "0.00000014",
-      "output": "0.00000418"
+      "input": "0.000000595",
+      "input_cache_read": "0.0000000595",
+      "output": "0.000001785"
     }
   },
   "mistral/mistral-small-2603": {
     "pricing": {
-      "input": "0.00000015",
-      "input_cache_read": "0.000000015",
-      "output": "0.0000006"
+      "input": "0.0000001275",
+      "output": "0.00000051"
     }
   },
   "mistral/ministral-14b-2512": {
     "pricing": {
-      "input": "0.0000002",
-      "input_cache_read": "0.00000002",
-      "output": "0.0000002"
+      "input": "0.00000017",
+      "output": "0.00000017"
     }
   },
   "mistral/ministral-8b-2512": {
     "pricing": {
-      "input": "0.00000015",
-      "input_cache_read": "0.000000015",
-      "output": "0.00000015"
+      "input": "0.0000001275",
+      "output": "0.0000001275"
     }
   },
   "mistral/ministral-3b-2512": {
     "pricing": {
-      "input": "0.0000001",
-      "input_cache_read": "0.00000001",
-      "output": "0.0000001"
+      "input": "0.000000085",
+      "output": "0.000000085"
     }
   },
   "mistral/zai-glm-5-3": {
     "pricing": {
-      "input": "0.0000014",
-      "input_cache_read": "0.00000014",
-      "output": "0.0000044"
+      "input": "0.00000119",
+      "input_cache_read": "0.000000119",
+      "output": "0.00000374"
     }
   },
   "mistral/zai-glm-5-3-flash": {
     "pricing": {
-      "input": "0.00000015",
-      "input_cache_read": "0.00000003",
-      "output": "0.0000005"
+      "input": "0.0000001275",
+      "input_cache_read": "0.0000000255",
+      "output": "0.000000425"
     }
   },
   "mistral/mistral-ocr-4-1": {
     "pricing": {
-      "input": "0.004",
-      "input_cache_read": "0.0004"
+      "input": "0.0034"
     }
   },
   "mistral/mistral-ocr-2512": {
     "pricing": {
-      "input": "0.002",
-      "input_cache_read": "0.0002"
+      "input": "0.0017"
     }
   },
   "mistral/voxtral-mini-tts-3-0": {
     "pricing": {
-      "input": "0.000013",
-      "input_cache_read": "0.0000013"
+      "input": "0.00001105"
     }
   },
   "mistral/voxtral-mini-transcribe-3-0": {
     "pricing": {
-      "input": "0.0035",
-      "input_cache_read": "0.00035"
+      "input": "0.002975"
     }
   },
   "mistral/voxtral-small-transcribe-3-0": {
     "pricing": {
-      "input": "0.004",
-      "input_cache_read": "0.0004"
+      "input": "0.0034"
     }
   },
   "mistral/voxtral-mini-transcribe-realtime-3-0": {
     "pricing": {
-      "input": "0.008",
-      "input_cache_read": "0.0008"
+      "input": "0.0068"
     }
   },
   "mistral/mistral-ocr-4": {
     "pricing": {
-      "input": "0.0035"
+      "input": "0.0034"
     }
-  }, 
+  },
   "mistral/mistral-large-latest": {
     "pricing": {
-      "input": "0.00000044",
-      "output": "0.0000013"
+      "input": "0.000000595",
+      "input_cache_read": "0.0000000595",
+      "output": "0.000001785"
     }
-  }, 
+  },
   "mistral/mistral-small-latest": {
     "pricing": {
-      "input": "0.00000012",
-      "output": "0.0000005"
+      "input": "0.0000001275",
+      "output": "0.00000051"
     }
   },
   "mistral/mistral-medium-latest": {
     "pricing": {
-      "input": "0.00000125",
-      "output": "0.0000064"
+      "input": "0.00000127",
+      "output": "0.00000638"
     }
   },
   "mistral/mistral-medium-3": {
     "pricing": {
-      "input": "0.00000125",
-      "output": "0.0000064"
-    }
-  },
-  "mistral/mistral-medium-2508": {
-    "pricing": {
-      "input": "0.0000004",
-      "output": "0.000002"
-    }
-  },
-  "mistral/mistral-medium-2505": {
-    "pricing": {
-      "input": "0.0000004",
-      "output": "0.000002"
-    }
-  },
-  "mistral/magistral-medium-latest": {
-    "pricing": {
-      "input": "0.000002",
-      "output": "0.000005"
-    }
-  },
-  "mistral/magistral-medium-2509": {
-    "pricing": {
-      "input": "0.000002",
-      "output": "0.000005"
-    }
-  },
-  "mistral/magistral-small-latest": {
-    "pricing": {
-      "input": "0.0000005",
-      "output": "0.0000015"
-    }
-  },
-  "mistral/magistral-small-2509": {
-    "pricing": {
-      "input": "0.0000005",
-      "output": "0.0000015"
-    }
-  },
-  "mistral/codestral-latest": {
-    "pricing": {
-      "input": "0.0000003",
-      "output": "0.0000009"
-    }
-  },
-  "mistral/codestral-2508": {
-    "pricing": {
-      "input": "0.0000003",
-      "output": "0.0000009"
-    }
-  },
-  "mistral/voxtral-mini-tts-2603": {
-    "pricing": {
-      "input": "0.000016"
-    }
-  },
-  "mistral/voxtral-mini-tts-latest": {
-    "pricing": {
-      "input": "0.000016"
+      "input": "0.00000127",
+      "output": "0.00000638"
     }
   }
 }
