@@ -1,4 +1,24 @@
 {
+  "openai/gpt-live-1.1": {
+    "pricing": {
+      "input": "0.000833333333"
+    }
+  },
+  "openai/gpt-live-1.2": {
+    "pricing": {
+      "input": "0.000833333333"
+    }
+  },
+  "openai/gpt-live-transcribe": {
+    "pricing": {
+      "input": "0.000283333333"
+    }
+  },
+  "openai/gpt-realtime-translate": {
+    "pricing": {
+      "input": "0.000566666667"
+    }
+  },
   "openai/chat-latest": {
     "pricing": {
       "input": "0.000005",
