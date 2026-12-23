@@ -353,6 +353,16 @@
     "/api/speech/stream",
     "/v1/audio/speech"
   ],
+  "forms/openspeech/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/voicely/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
   "forms/speko/speech.json": [
     "/api/speech",
     "/api/speech/stream",

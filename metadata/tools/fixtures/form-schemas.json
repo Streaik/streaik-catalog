@@ -634,6 +634,30 @@
       "schema": "forms/tabbly/speech.json"
     },
     {
+      "context": { "provider": "openspeech", "type": "speech", "route": "/api/speech", "model": "openspeech/kokoro-82m/bf_emma", "tags": ["voice"] },
+      "schema": "forms/openspeech/speech.json"
+    },
+    {
+      "context": { "provider": "openspeech", "type": "speech", "route": "/api/speech/stream", "model": "openspeech/kokoro-82m", "tags": [] },
+      "schema": "forms/openspeech/speech.json"
+    },
+    {
+      "context": { "provider": "openspeech", "type": "speech", "route": "/v1/audio/speech", "model": "openspeech/kokoro-82m", "tags": [] },
+      "schema": "forms/openspeech/speech.json"
+    },
+    {
+      "context": { "provider": "voicely", "type": "speech", "route": "/api/speech/stream", "model": "voicely/voicely-tts-narration-v1/vly_f02", "tags": ["voice"] },
+      "schema": "forms/voicely/speech.json"
+    },
+    {
+      "context": { "provider": "voicely", "type": "speech", "route": "/api/speech", "model": "voicely/voicely-flash-v1", "tags": [] },
+      "schema": "forms/voicely/speech.json"
+    },
+    {
+      "context": { "provider": "voicely", "type": "speech", "route": "/v1/audio/speech", "model": "voicely/voicely-flash-v1", "tags": [] },
+      "schema": "forms/voicely/speech.json"
+    },
+    {
       "context": {
         "provider": "evomlabs",
         "type": "speech",
@@ -1855,6 +1879,14 @@
     "forms/tabbly/speech.json": {
       "valid": { "language": "hi", "normalize": false, "seed": 0, "temperature": 0.8, "top_k": 32, "repetition_penalty": 1.1 },
       "invalid": { "language": "xx", "seed": 0.2 }
+    },
+    "forms/openspeech/speech.json": {
+      "valid": { "catalogVersion": "2026-09-20.1" },
+      "invalid": { "catalogVersion": 0 }
+    },
+    "forms/voicely/speech.json": {
+      "valid": { "language_code": "vly-lang:swedish", "output_format": "pcm_16000", "webhook": false },
+      "invalid": { "output_format": "mp3_22050_32", "webhook": "false" }
     },
     "forms/evomlabs/speech.json": {
       "valid": {

@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "11bbd308f6b78451b957847a445e56bc3b0e253c5823cf38067f9ab47ba55e15"
+      "sha256": "872eaf139c32e47dc79b51d1d424780457f72b119ffacb228b0ecab08646ba9b"
     },
     {
       "file": "forms/aderra/image.json",
@@ -250,6 +250,10 @@
       "sha256": "117aa22da9995879ae3d5c34f38ad260921b0c295f57b251dee3c6eaf3a398f5"
     },
     {
+      "file": "forms/openspeech/speech.json",
+      "sha256": "9bad5f4d056710914a9afed10fb0cc6fc28b8218fd3fe16cb23bf390b424a8e3"
+    },
+    {
       "file": "forms/palabraai/speech/model/tts.json",
       "sha256": "0bf1d27150061827c632161da908754500bd286fa95084f46abfab504c2f6119"
     },
@@ -332,6 +336,10 @@
     {
       "file": "forms/together/language.json",
       "sha256": "0602278cf66f9489d7907e63ba9fb71f4e262fa8a13ab220f6852d5e0e263527"
+    },
+    {
+      "file": "forms/voicely/speech.json",
+      "sha256": "de459ced24dbcb6b60bea9dd8f70f44577f6714f4acf9f683510a27f1a055c69"
     },
     {
       "file": "forms/voicemaker/language.json",
