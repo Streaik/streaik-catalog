@@ -1,4 +1,8 @@
 {
+  "headers": {
+    "Slug": "Gateway slug",
+    "Hash": "Gateway hostname hash"
+  },
   "name": "Musher",
   "description": "Musher runs full-stack applications and agents as one system, including deployments and inference gateways.",
   "urls": {
