@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "c0c78ef87e4e2e0241578069158f28ce33541ff0888500d7dc42c7ec87cacb76"
+      "sha256": "9d253103db7001f803e1b4d73f41c3e5aafb8674f5ef054977c2371ac69a5db1"
     },
     {
       "file": "forms/aderra/image.json",
@@ -172,6 +172,14 @@
     {
       "file": "forms/mistral/transcription/tag/realtime.json",
       "sha256": "98a1841eb0e889757c4345674ea687f00c1d64706030c7209788f562d42f2259"
+    },
+    {
+      "file": "forms/morph/transcription/model/morph-transcribe-live.json",
+      "sha256": "0cfdb3395abae11ad4c779990d15e8a8e50b1ebc8552594a945ce1526f6fb1e7"
+    },
+    {
+      "file": "forms/morph/transcription/model/morph-transcribe.json",
+      "sha256": "dc9e8a1de8b24a1b74bc22a318ae22e8b9851e0f545a04f924d05aca0c5dccb8"
     },
     {
       "file": "forms/navana/speech.json",

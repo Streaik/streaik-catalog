@@ -1094,6 +1094,14 @@
       "schema": "forms/openai/transcription/model/gpt-live-transcribe.json"
     },
     {
+      "context": { "provider": "morph", "type": "transcription", "route": "websocket", "model": "morph/morph-transcribe-live", "tags": ["realtime"] },
+      "schema": "forms/morph/transcription/model/morph-transcribe-live.json"
+    },
+    {
+      "context": { "provider": "morph", "type": "transcription", "route": "websocket", "model": "morph/morph-transcribe", "tags": ["realtime"] },
+      "schema": "forms/morph/transcription/model/morph-transcribe.json"
+    },
+    {
       "context": {
         "provider": "openai",
         "type": "transcription",
@@ -2400,6 +2408,14 @@
           }
         }
       }
+    },
+    "forms/morph/transcription/model/morph-transcribe-live.json": {
+      "valid": { "audio": { "input": { "format": { "rate": 16000 }, "transcription": { "language": "nl-NL", "chunk_ms": 320 }, "turn_detection": null } } },
+      "invalid": { "audio": { "input": { "transcription": { "chunk_ms": 400 } } } }
+    },
+    "forms/morph/transcription/model/morph-transcribe.json": {
+      "valid": { "audio": { "input": { "transcription": { "language": null, "prompt": "Names", "keyterms": ["Morph"], "style": "clean" }, "turn_detection": { "type": "server_vad", "silence_duration_ms": 900 } } } },
+      "invalid": { "audio": { "input": { "transcription": { "keyterms": "Morph" } } } }
     },
     "forms/menavoice/speech.json": {
       "valid": { "dialectId": "egyptian", "segments": [{ "text": "مرحباً", "voiceId": "layla" }] },

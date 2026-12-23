@@ -205,6 +205,12 @@
   "forms/mistral/transcription/tag/realtime.json": [
     "websocket"
   ],
+  "forms/morph/transcription/model/morph-transcribe-live.json": [
+    "websocket"
+  ],
+  "forms/morph/transcription/model/morph-transcribe.json": [
+    "websocket"
+  ],
   "forms/navana/speech.json": [
     "/api/speech",
     "/api/speech/stream",

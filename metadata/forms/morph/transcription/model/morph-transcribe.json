@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Morph Dictation settings",
+  "type": "object",
+  "properties": {
+    "audio": { "type": "object", "properties": {
+      "input": { "type": "object", "properties": {
+        "format": { "type": "object", "properties": {
+          "rate": { "title": "Sample rate (Hz)", "enum": [16000, 24000] }
+        } },
+        "transcription": { "type": "object", "properties": {
+          "language": { "title": "Language", "type": ["string", "null"] },
+          "prompt": { "title": "Prompt", "type": "string" },
+          "keyterms": { "title": "Keyterms", "type": "array", "items": { "type": "string" } },
+          "style": { "title": "Style", "enum": ["verbatim", "clean"] }
+        } },
+        "turn_detection": { "title": "Turn detection", "type": ["object", "null"], "properties": {
+          "type": { "title": "Mode", "enum": ["server_vad"] },
+          "threshold": { "title": "Threshold", "type": "number", "minimum": 0, "maximum": 1 },
+          "prefix_padding_ms": { "title": "Prefix padding (ms)", "type": "integer", "minimum": 0, "maximum": 2000 },
+          "silence_duration_ms": { "title": "Silence duration (ms)", "type": "integer", "minimum": 100, "maximum": 10000 }
+        } }
+      } }
+    } }
+  }
+}
