@@ -1,6 +1,9 @@
 {
   "name": "Rush",
   "description": "Cloud platform for defining, running, and governing AI agent sessions, each in its own isolated computer with full run records.",
+  "headers": {
+    "Org": "Organization"
+  },
   "urls": {
     "homepage": "https://getrush.ai",
     "docs": "https://getrush.ai/docs",
