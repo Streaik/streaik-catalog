@@ -1,0 +1,24 @@
+{
+  "name": "Gloo",
+  "description": "Gloo AI is a gateway platform for OpenAI-compatible and Anthropic-compatible model access with direct, guarded, and grounded endpoints.",
+  "urls": {
+    "homepage": "https://gloo.com",
+    "docs": "https://docs.gloo.com",
+    "console": "https://studio.ai.gloo.com",
+    "pricing": "https://studio.ai.gloo.com/pricing",
+    "privacyPolicy": "https://gloo.com/legal/privacy-statement",
+    "termsOfService": "https://gloo.com/legal/ai-studio-supplemental-terms-of-service"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "apiBaseUrl": "https://platform.ai.gloo.com/ai/v2/direct",
+  "endpoints": {
+    "language": [
+      "/responses",
+      "/chat/completions"
+    ],
+    "embedding": [
+      "/embeddings"
+    ]
+  }
+}

@@ -2370,6 +2370,10 @@
       "sha256": "099881089e76428210615c6c003a939703c2bce7bd05fd1c244e66092c0c8b4e"
     },
     {
+      "file": "providers/gloo.json",
+      "sha256": "d2f77f55c2a8b4c519533f9fa05baccaf54ba52b0b3a68364c67c697a08e41ce"
+    },
+    {
       "file": "providers/gmicloud.json",
       "sha256": "4f31655d01cdc85799512f919195b72f4fba83b97d39e69ef789246e9a31dd55"
     },
@@ -2595,7 +2599,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f93d4cadaf66576b74b55368d8b3763a928eb45dac9f94fac2fb29a2054176dc"
+      "sha256": "e9cf2e02af916bbeb4ca113857ee3653973b244faed1f1319fdf186722fcde6d"
     },
     {
       "file": "providers/infer.json",
