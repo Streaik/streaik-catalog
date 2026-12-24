@@ -1,0 +1,14 @@
+{
+  "name": "DecisionNode",
+  "description": "Decision model and inference API for deterministic typed decisions from text, JSON, and images.",
+  "urls": {
+    "homepage": "https://decisionnode.com",
+    "docs": "https://decisionnode.com/docs",
+    "console": "https://decisionnode.com/console",
+    "pricing": "https://decisionnode.com/#pricing",
+    "termsOfService": "https://decisionnode.com/legal/terms",
+    "privacyPolicy": "https://decisionnode.com/legal/privacy"
+  },
+  "providerCountry": "US",
+  "category": "model_provider"
+}

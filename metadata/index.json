@@ -1874,6 +1874,10 @@
       "sha256": "463a5829dfef206a716ef3f7639ee6530a3186c4cbd27d579125c250930b38b5"
     },
     {
+      "file": "providers/decisionnode.json",
+      "sha256": "4120f545e099a60b188efa942eb452fc547d63457ad835b91b08bc3fd46c00d4"
+    },
+    {
       "file": "providers/decisionsapi.json",
       "sha256": "9a5e8b1e2edb4c223ec8c2940d10c2bc9f4d760747f1a8662de4a22006229410"
     },
@@ -2411,7 +2415,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "8d93fc5a68480c49b209eb7c01ca40ae1f29682806f4f0fbc3b2d72749e83496"
+      "sha256": "274af64a0fd63dea78ffe1db70608f051793b167de71735eb502acb77e7496db"
     },
     {
       "file": "providers/infer.json",

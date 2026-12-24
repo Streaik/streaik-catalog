@@ -2720,6 +2720,10 @@
     "file": "decisionmodels.json"
   },
   {
+    "id": "decisionnode",
+    "file": "decisionnode.json"
+  },
+  {
     "id": "decisionsapi",
     "file": "decisionsapi.json"
   },
