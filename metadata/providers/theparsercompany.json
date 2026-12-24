@@ -1,0 +1,10 @@
+{
+  "name": "TheParserCompany",
+  "description": "Document parsing API that extracts text and tables from PDFs and scans into structured JSON or Markdown with source traceability.",
+  "urls": {
+    "homepage": "https://parser.company/",
+    "docs": "https://parser.company/docs",
+    "pricing": "https://parser.company/pricing"
+  },
+  "category": "app_tools"
+}
