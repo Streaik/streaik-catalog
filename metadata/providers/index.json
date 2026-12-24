@@ -3268,6 +3268,10 @@
     "file": "pyai.json"
   },
   {
+    "id": "naralens",
+    "file": "naralens.json"
+  },
+  {
     "id": "flymyai",
     "file": "flymyai.json"
   }

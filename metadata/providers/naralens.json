@@ -1,0 +1,14 @@
+{
+  "name": "NaraLens",
+  "description": "Reframe landscape videos into 9:16 clips that follow the active speaker through an asynchronous API pipeline.",
+  "urls": {
+    "homepage": "https://naralens.com",
+    "docs": "https://naralens.com/docs",
+    "console": "https://naralens.com/dashboard/api-keys",
+    "pricing": "https://naralens.com/pricing",
+    "privacyPolicy": "https://naralens.com/privacy",
+    "termsOfService": "https://naralens.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}

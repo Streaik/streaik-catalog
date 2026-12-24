@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "caba01fbdad2dfcc7699fbfaa63eb18a162d80257e2ff3fef0ca28115925a232"
+      "sha256": "59ccc24d1042a201193543fd3deb91d611d0428b5dda75b7c263fedc19a6b553"
     },
     {
       "file": "forms/aderra/image.json",
@@ -212,6 +212,10 @@
     {
       "file": "forms/moses/transcription/route/websocket.json",
       "sha256": "7c4d5d50fbb62383e4e5859f97c7e8d5f4ca28d1f2f39f853b55024bfd810e34"
+    },
+    {
+      "file": "forms/naralens/video.json",
+      "sha256": "5670932ffa9bbfb23f73f7961e7cd96833b80ac586ecf5aad510b8ffbc160d10"
     },
     {
       "file": "forms/navana/speech.json",
@@ -588,6 +592,10 @@
     {
       "file": "models/providers/nabrah.json",
       "sha256": "f6b6b4c27c5c8a80ecb3caf96004e8351f01d24a5bdd314bef4aa6d8fba39ad8"
+    },
+    {
+      "file": "models/providers/naralens.json",
+      "sha256": "bb69839e2014a974f55db9bc2a54077c18ab8b62b491a65c2c9a07e078e9f905"
     },
     {
       "file": "models/providers/nataris.json",
@@ -2307,7 +2315,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a3fff32e3801445e84965a8bbf66ff3081ab215d74988f5f5e47e9c13fb2c8b7"
+      "sha256": "2d1d8360069c982d6f82aeb04cfc1c9c26dc0ef0aa1e69471bd8cc98e6beca2f"
     },
     {
       "file": "providers/infer.json",
@@ -2936,6 +2944,10 @@
     {
       "file": "providers/narakeet.json",
       "sha256": "d752833745543cb5c2776f8ec568751a34a6467abd4b8479626f0828ebd40235"
+    },
+    {
+      "file": "providers/naralens.json",
+      "sha256": "58f8141cc6d7df725500b25d00891222a4f937ae975f5297b0d5b3c20ed38839"
     },
     {
       "file": "providers/nataris.json",
