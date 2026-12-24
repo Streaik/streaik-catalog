@@ -1,0 +1,12 @@
+{
+  "giggy/giggyspeech": {
+    "pricing": {
+      "input": "0.00001"
+    }
+  },
+  "giggy/giggy-stt": {
+    "pricing": {
+      "input": "0.0000222222222222"
+    }
+  }
+}

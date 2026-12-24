@@ -1,0 +1,14 @@
+{
+  "name": "Giggy",
+  "description": "Voice AI platform for text-to-speech, speech-to-text, voice cloning, and voice design with REST and WebSocket APIs.",
+  "urls": {
+    "homepage": "https://giggy.ai",
+    "docs": "https://giggy.ai/docs/speech-api",
+    "console": "https://giggy.ai/app/speech-api",
+    "pricing": "https://giggy.ai/pricing",
+    "termsOfService": "https://giggy.ai/terms",
+    "privacyPolicy": "https://giggy.ai/privacy"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}

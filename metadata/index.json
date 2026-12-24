@@ -494,6 +494,10 @@
       "sha256": "78c50eac3aed548d8fd73104e471145d2f29a1ba7a9b62bb7e728871ee49a328"
     },
     {
+      "file": "models/providers/giggy.json",
+      "sha256": "c03983733fa044f62f47c015ddebcf8ce12d202b8eda4255b8d10da1c598a4f7"
+    },
+    {
       "file": "models/providers/helmcode.json",
       "sha256": "1a389159160b337a4e86e41bc307e15d428175442147dfb6aead50c12fe16b7c"
     },
@@ -820,6 +824,18 @@
     {
       "file": "pricing/providers/friendli.json",
       "sha256": "f0a18e7c3401c36f50dedda5dfa6e3bea614c41125e4de27979a1a8441a61787"
+    },
+    {
+      "file": "pricing/providers/giggy.json",
+      "sha256": "d4e7f62af6ee27cc4a86e584898a5394f2c66b915126b11c08d100feefae4c7c"
+    },
+    {
+      "file": "pricing/providers/giggy/batch.json",
+      "sha256": "5ec29825ae98ad80658383c0d8f4a4758420894b4d0f60f384cdd3d493903a3d"
+    },
+    {
+      "file": "pricing/providers/giggy/streaming.json",
+      "sha256": "ef9707069956c42b9dd8cc1805c088d3d721a05d817f6582583690d1b09ed5c4"
     },
     {
       "file": "pricing/providers/gladia.json",
@@ -2018,6 +2034,10 @@
       "sha256": "8ea433327125085a207922188238e984c27efab58ee64e85c7352616d0002ea2"
     },
     {
+      "file": "providers/giggy.json",
+      "sha256": "dd0aab9232d801d949aa5240b68a7dd20fc22ec5ebd6a9ce85394374138aaaed"
+    },
+    {
       "file": "providers/gladia.json",
       "sha256": "26c600326f0ccf6de9dda8204a03c533358ed7dfcdc6cba5e59238c365122340"
     },
@@ -2247,7 +2267,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2147265862f1106a942a7e2bf83354b6f50b942d10dfa279880da849115129db"
+      "sha256": "7e15a3544691fda259186a89ec85c4d1365e6e62283f805443383a60f28a2c32"
     },
     {
       "file": "providers/infer.json",

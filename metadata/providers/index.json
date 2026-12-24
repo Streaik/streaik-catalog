@@ -3234,5 +3234,9 @@
   {
     "id": "nimblesite",
     "file": "nimblesite.json"
+  },
+  {
+    "id": "giggy",
+    "file": "giggy.json"
   }
 ]
