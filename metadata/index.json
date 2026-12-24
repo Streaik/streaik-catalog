@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "bfad5d8ff92a38dc85268ffaabd7ad6f564bc6c25502dfa411d8b0b7563a6dbc"
+      "sha256": "3a2935482efffe576a07aa58d173d442c6ed118da04d391b9ace035a6a85ad3d"
     },
     {
       "file": "forms/aderra/image.json",
@@ -498,6 +498,10 @@
       "sha256": "46f7ebfcd7e48bf7532cad835af2be1d0a56ba7ebe38fc294fa4b8bef34dd963"
     },
     {
+      "file": "forms/wavetranscribe/transcription.json",
+      "sha256": "0d0980ede65493c9cec34313cfea1e26ff4b5ba602647a24630097ca21e113bf"
+    },
+    {
       "file": "forms/zebracat/language.json",
       "sha256": "911620ca4d7a87c6bc5fea7de3d9d4a85baafd422c6690f88a2ca3bfa74a403a"
     },
@@ -872,6 +876,10 @@
     {
       "file": "models/providers/vlmrun.json",
       "sha256": "d2c3f2f69e7c21a7261c7e53edfccb279d0abd0acc1113deae00151c600b2080"
+    },
+    {
+      "file": "models/providers/wavetranscribe.json",
+      "sha256": "4d02e2a73d32297e29ebb42f48a727e3ac2f39a38ab52ef045443ebdd4c73172"
     },
     {
       "file": "models/providers/webcrawlerapi.json",
@@ -2527,7 +2535,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "90e48daa41fdcdc63a0e61184cfa99fd821970bdf6bdf34afcf2fc45d3308ebc"
+      "sha256": "72a4c695638026e2269af57a0174a145b53546f3472b1bc3cece1410dc94bb1b"
     },
     {
       "file": "providers/infer.json",
@@ -4492,6 +4500,10 @@
     {
       "file": "providers/wavespeed.json",
       "sha256": "e66cd969d72ee31ce585081d21fb5bf1b32c53f5a1001310c098ca8e0d5de623"
+    },
+    {
+      "file": "providers/wavetranscribe.json",
+      "sha256": "575eea8e1eeac35c5c8d73f74a7b5e1ff77cad8c5e9caabe1809f90fa2ff897d"
     },
     {
       "file": "providers/wayscloud.json",

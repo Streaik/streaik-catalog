@@ -1,0 +1,14 @@
+{
+  "name": "WaveTranscribe",
+  "description": "Speaker-diarized speech-to-text API with synchronous and asynchronous transcription workflows.",
+  "urls": {
+    "homepage": "https://transcribe.wave.co",
+    "docs": "https://transcribe.wave.co/docs",
+    "pricing": "https://transcribe.wave.co/pricing",
+    "console": "https://transcribe.wave.co/dashboard",
+    "privacyPolicy": "https://transcribe.wave.co/privacy",
+    "termsOfService": "https://wave.co/terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}
