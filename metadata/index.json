@@ -2030,6 +2030,10 @@
       "sha256": "eeb3daed2ec1cd1fe4602af0dab48f3ad03df8a9c7d1bda57fea3013510596a6"
     },
     {
+      "file": "providers/fastinfra.json",
+      "sha256": "8085fd9d6c9b0384a8488dc830b099dd3d06467438bfd9396cf998e661ca1b3e"
+    },
+    {
       "file": "providers/fastrouter.json",
       "sha256": "fb447a21e8ddd836d49b07a6795935588472173f794f7e32c80c997126ae7d87"
     },
@@ -2371,7 +2375,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "6ca42a7c4da3c674732c2be1ec6bd4f13d8791912dc18b9402762d27adfa4f51"
+      "sha256": "f88a6228ac978c658f05dfce32eabb2fa8df5d647a6c7c5e8131d1c2f7fab990"
     },
     {
       "file": "providers/infer.json",

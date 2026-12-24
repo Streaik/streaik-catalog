@@ -1,0 +1,19 @@
+{
+  "name": "FastInfra",
+  "description": "OpenAI-compatible AI inference API with model routing, plus GPU cloud, CPU cloud, and dedicated bare-metal infrastructure.",
+  "urls": {
+    "homepage": "https://www.fastinfra.ai",
+    "docs": "https://www.fastinfra.ai/docs",
+    "console": "https://www.fastinfra.ai/apikeys",
+    "termsOfService": "https://www.fastinfra.ai/terms",
+    "privacyPolicy": "https://www.fastinfra.ai/privacy",
+    "pricing": "https://www.fastinfra.ai/pricing"
+  },
+  "providerCountry": "AE",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe",
+    "Asia",
+    "Americas"
+  ]
+}
