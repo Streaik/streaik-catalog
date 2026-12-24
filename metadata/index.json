@@ -2407,7 +2407,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "44ecdae76ad06ddbec54441d1e5bce524a3d53c0f3cb9b7fc3c26389bc4e069f"
+      "sha256": "ca51253569a7ec4564e6a2422ba6ead506cea6517fc85db3574ffeebca832629"
     },
     {
       "file": "providers/infer.json",
@@ -4376,6 +4376,10 @@
     {
       "file": "providers/xalen.json",
       "sha256": "1c744b68743dd730a7c4a38bcfe32deca9022f142509ea8b9343b50eed0681a1"
+    },
+    {
+      "file": "providers/xantly.json",
+      "sha256": "2ddc192d798e8d9a1ffb6e1e712c34ad9c8385f2e2056993a108555224b6f48d"
     },
     {
       "file": "providers/xiaomimimo.json",
