@@ -1,0 +1,29 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "raya/voice-agents",
+      "object": "model",
+      "owned_by": "Raya",
+      "name": "Raya Voice Agents",
+      "type": "speech",
+      "description": "Phone-call voice agents for support, sales, recruitment, scheduling, and collections workflows."
+    },
+    {
+      "id": "raya/bakbak-tts",
+      "object": "model",
+      "owned_by": "Raya",
+      "name": "Bakbak TTS",
+      "type": "speech",
+      "description": "Text-to-speech API for Indian languages with streaming and non-streaming generation."
+    },
+    {
+      "id": "raya/bakbak-stt",
+      "object": "model",
+      "owned_by": "Raya",
+      "name": "Bakbak STT",
+      "type": "transcription",
+      "description": "Speech-to-text transcription API over HTTPS multipart and WebSocket."
+    }
+  ]
+}

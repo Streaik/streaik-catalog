@@ -1,0 +1,12 @@
+{
+  "raya/voice-agents": {
+    "pricing": {
+      "input": "0.0166666667"
+    }
+  },
+  "raya/bakbak-tts": {
+    "pricing": {
+      "input": "0.00039"
+    }
+  }
+}

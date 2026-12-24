@@ -3254,5 +3254,9 @@
   {
     "id": "moses",
     "file": "moses.json"
+  },
+  {
+    "id": "raya",
+    "file": "raya.json"
   }
 ]
