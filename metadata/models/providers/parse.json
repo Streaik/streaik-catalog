@@ -1,0 +1,133 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "parse/invoice-parser-text",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Invoice Parser (Text)",
+      "type": "language",
+      "description": "Extract structured invoice JSON from text-based documents, including vendor details, totals, taxes, and line items."
+    },
+    {
+      "id": "parse/invoice-parser-ocr",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Invoice Parser (OCR)",
+      "type": "language",
+      "description": "Extract structured invoice JSON from scanned invoices using OCR."
+    },
+    {
+      "id": "parse/receipt-parser-text",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Receipt Parser (Text)",
+      "type": "language",
+      "description": "Parse text-based receipts into structured expense and line-item JSON."
+    },
+    {
+      "id": "parse/receipt-parser-ocr",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Receipt Parser (OCR)",
+      "type": "language",
+      "description": "Parse image or scanned receipts into structured expense and line-item JSON using OCR."
+    },
+    {
+      "id": "parse/purchase-order-parser-text",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Purchase Order Parser (Text)",
+      "type": "language",
+      "description": "Extract purchase order fields and line items from text-based files into normalized JSON output."
+    },
+    {
+      "id": "parse/purchase-order-parser-ocr",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Purchase Order Parser (OCR)",
+      "type": "language",
+      "description": "Extract purchase order fields and line items from scanned documents using OCR."
+    },
+    {
+      "id": "parse/statement-parser-text",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Statement Parser (Text)",
+      "type": "language",
+      "description": "Transform text-based account and financial statements into structured machine-readable JSON."
+    },
+    {
+      "id": "parse/statement-parser-ocr",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Statement Parser (OCR)",
+      "type": "language",
+      "description": "Transform scanned account and financial statements into structured machine-readable JSON using OCR."
+    },
+    {
+      "id": "parse/resume-parser-text",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Resume Parser (Text)",
+      "type": "language",
+      "description": "Extract candidate profile data, skills, history, and education from text-based resumes."
+    },
+    {
+      "id": "parse/resume-parser-ocr",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Resume Parser (OCR)",
+      "type": "language",
+      "description": "Extract candidate profile data, skills, history, and education from scanned resumes using OCR."
+    },
+    {
+      "id": "parse/rfp-response-builder",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "RFP Response Builder",
+      "type": "language",
+      "description": "Extract RFP requirements and generate structured draft responses."
+    },
+    {
+      "id": "parse/trade-classification-engine",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Trade Classification Engine",
+      "type": "decision",
+      "description": "Classify products into trade and customs codes with confidence scoring."
+    },
+    {
+      "id": "parse/document-trust-seal",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Document Trust Seal",
+      "type": "decision",
+      "description": "Evaluate document authenticity signals and return trust-seal verdict metadata."
+    },
+    {
+      "id": "parse/document-trust-seal-standard",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Document Trust Seal Standard",
+      "type": "decision",
+      "description": "Standard trust-seal analysis for document authenticity checks."
+    },
+    {
+      "id": "parse/document-trust-seal-premium",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Document Trust Seal Premium",
+      "type": "decision",
+      "description": "Premium trust-seal analysis for deeper document authenticity checks."
+    },
+    {
+      "id": "parse/document-trust-seal-verify",
+      "object": "model",
+      "owned_by": "Parse",
+      "name": "Document Trust Seal Verify",
+      "type": "decision",
+      "description": "Verification endpoint for checking existing trust seals."
+    }
+  ]
+}

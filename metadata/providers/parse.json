@@ -1,0 +1,13 @@
+{
+  "name": "Parse",
+  "description": "AI-powered document APIs that extract, structure, and return predictable JSON from invoices, receipts, purchase orders, statements, resumes, RFPs, trade documents, and trust-seal workflows.",
+  "urls": {
+    "homepage": "https://www.cparse.com",
+    "docs": "https://www.cparse.com/docs",
+    "console": "https://www.cparse.com/dashboard",
+    "pricing": "https://www.cparse.com/#pricing",
+    "termsOfService": "https://www.cparse.com/terms"
+  },
+  "providerCountry": "GB",
+  "category": "app_tools"
+}

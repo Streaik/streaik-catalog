@@ -3322,5 +3322,9 @@
   {
     "id": "fastinfra",
     "file": "fastinfra.json"
+  },
+  {
+    "id": "parse",
+    "file": "parse.json"
   }
 ]
