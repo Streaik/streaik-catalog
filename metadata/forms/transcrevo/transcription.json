@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "transcrevo file transcription settings",
+  "type": "object",
+  "properties": {
+    "speakers": {
+      "title": "Speaker separation",
+      "anyOf": [
+        { "type": "boolean" },
+        { "type": "integer", "minimum": 1 },
+        { "type": "string", "pattern": "^[1-9][0-9]*-[1-9][0-9]*$" }
+      ]
+    },
+    "reuseIfIdentical": { "title": "Reuse identical upload", "type": "boolean" },
+    "glossary": {
+      "title": "Per-request glossary",
+      "type": "object",
+      "maxProperties": 100,
+      "patternProperties": {
+        "^.*$": { "type": "string", "maxLength": 80 }
+      }
+    }
+  }
+}

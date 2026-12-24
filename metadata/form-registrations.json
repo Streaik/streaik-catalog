@@ -528,5 +528,9 @@
   ],
   "forms/vatistech/transcription/tag/realtime.json": [
     "websocket"
+  ],
+  "forms/transcrevo/transcription.json": [
+    "/api/transcriptions",
+    "/v1/audio/transcriptions"
   ]
 }

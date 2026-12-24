@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "transcrevo/trv-1",
+      "object": "model",
+      "owned_by": "transcrevo",
+      "name": "trv-1",
+      "type": "transcription",
+      "description": "Asynchronous speech-to-text model with optional speaker separation and word-level timestamps."
+    }
+  ]
+}
