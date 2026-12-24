@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WaveTranscribe file transcription settings",
+  "type": "object",
+  "properties": {
+    "diarize": { "title": "Speaker diarization", "type": "boolean" },
+    "include_words": { "title": "Include word timestamps", "type": "boolean" },
+    "allow_zh": { "title": "Allow Chinese fallback", "type": "boolean" },
+    "speaker_similarity": { "title": "Speaker merge similarity", "type": "number", "minimum": 0.2, "maximum": 0.95 },
+    "zero_retention": { "title": "Zero transcript retention", "type": "boolean" }
+  }
+}

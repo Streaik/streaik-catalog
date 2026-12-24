@@ -1948,6 +1948,26 @@
     },
     {
       "context": {
+        "provider": "wavetranscribe",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "wavetranscribe/wave-transcribe-1",
+        "tags": []
+      },
+      "schema": "forms/wavetranscribe/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "wavetranscribe",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "wavetranscribe/wave-transcribe-1",
+        "tags": []
+      },
+      "schema": "forms/wavetranscribe/transcription.json"
+    },
+    {
+      "context": {
         "provider": "varmir",
         "type": "transcription",
         "route": "websocket",
@@ -2727,6 +2747,17 @@
       },
       "invalid": {
         "response_format": "pdf"
+      }
+    },
+    "forms/wavetranscribe/transcription.json": {
+      "valid": {
+        "diarize": true,
+        "include_words": true,
+        "speaker_similarity": 0.65,
+        "zero_retention": true
+      },
+      "invalid": {
+        "speaker_similarity": 1.1
       }
     },
     "forms/assemblyai/transcription/model/universal-3-6-pro.json": {

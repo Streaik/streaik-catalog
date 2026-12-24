@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "wavetranscribe/wave-transcribe-1",
+      "object": "model",
+      "owned_by": "WaveTranscribe",
+      "name": "Wave Transcribe 1",
+      "type": "transcription",
+      "description": "Batch speech-to-text model with built-in speaker diarization, punctuated transcripts, and optional word-level timestamps."
+    }
+  ]
+}
