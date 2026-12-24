@@ -2411,7 +2411,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "178a5ca684b565d49454827c3d1a2677fc6efd021a1e909b93b3977686fc5472"
+      "sha256": "8d93fc5a68480c49b209eb7c01ca40ae1f29682806f4f0fbc3b2d72749e83496"
     },
     {
       "file": "providers/infer.json",
@@ -2644,6 +2644,10 @@
     {
       "file": "providers/lingvanex.json",
       "sha256": "8269f1dd51e41b94611c88bc6ebda56fb8b54a44eaa4f94d641d92a0f13dad3c"
+    },
+    {
+      "file": "providers/linkeai.json",
+      "sha256": "9b5dd30d4b563f4c103c37b587da2110e87c8db56b67b4f0e8a6877f3668357d"
     },
     {
       "file": "providers/linkup.json",

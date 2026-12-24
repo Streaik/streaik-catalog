@@ -1,0 +1,13 @@
+{
+  "name": "LinkeAI",
+  "description": "Unified AI gateway platform for chat, image, video, and audio generation with OpenAI-, Anthropic-, and Gemini-compatible APIs.",
+  "urls": {
+    "homepage": "https://cc888.ai",
+    "docs": "https://cc888.ai/doc/api",
+    "console": "https://cc888.ai/api/console",
+    "privacyPolicy": "https://cc888.ai/privacy",
+    "termsOfService": "https://cc888.ai/terms"
+  },
+  "providerCountry": "SG",
+  "category": "gateway_router"
+}
