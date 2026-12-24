@@ -3238,5 +3238,9 @@
   {
     "id": "giggy",
     "file": "giggy.json"
+  },
+  {
+    "id": "readaloudai",
+    "file": "readaloudai.json"
   }
 ]

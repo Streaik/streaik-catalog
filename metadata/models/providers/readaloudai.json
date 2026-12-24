@@ -1,0 +1,30 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "readaloudai/live",
+      "object": "model",
+      "owned_by": "ReadAloudAI",
+      "name": "ReadAloud Live",
+      "type": "speech",
+      "description": "Low-latency streaming text-to-speech engine for live calls and voice agents.",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "readaloudai/studio",
+      "object": "model",
+      "owned_by": "ReadAloudAI",
+      "name": "ReadAloud Studio",
+      "type": "speech",
+      "description": "Higher-naturalness text-to-speech engine for narrated read-aloud output."
+    },
+    {
+      "id": "readaloudai/speech-to-text",
+      "object": "model",
+      "owned_by": "ReadAloudAI",
+      "name": "ReadAloud Speech to Text",
+      "type": "transcription",
+      "description": "Batch speech-to-text transcription with optional word timestamps and diarization."
+    }
+  ]
+}
