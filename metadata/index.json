@@ -678,6 +678,10 @@
       "sha256": "6ad946194919c73ad87b8449c08976068f8f45e0e32e70f836d35cf2524306cd"
     },
     {
+      "file": "models/providers/suissespeech.json",
+      "sha256": "59eddfd5a14259dec6e77c4097ce6c3f572c4943398c034f990b34cb9929f506"
+    },
+    {
       "file": "models/providers/sunbirdai.json",
       "sha256": "2bcceced8608debd49162e06771fc45e9b08c846767e69505a79a99f3059c286"
     },
@@ -1036,6 +1040,10 @@
     {
       "file": "pricing/providers/stepfun.json",
       "sha256": "1317bfb6c2d1dc627beee39047a199bc5276885de617ab708371f1e9aa7e7d3b"
+    },
+    {
+      "file": "pricing/providers/suissespeech.json",
+      "sha256": "b7241ed4e403c7b02ada2259de7c26c35aac1676bb2a6e24b506bfa12950f087"
     },
     {
       "file": "pricing/providers/synexa.json",
@@ -2343,7 +2351,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "764d51cfe5505795b2be964eadcf1fd243e94ae5655acc03c10d947ccfe75c53"
+      "sha256": "c482afb1ffd96a1c43916ae1a5c4fcb7d5d51b324ee0e1929defa23fb244fd03"
     },
     {
       "file": "providers/infer.json",
@@ -3888,6 +3896,10 @@
     {
       "file": "providers/sufy.json",
       "sha256": "fe6bfbd1a249aa5e594e0124ef6ecdb4425119d5772777eb72a685bc0922a603"
+    },
+    {
+      "file": "providers/suissespeech.json",
+      "sha256": "e24b8dc7400945dd5b0c72f34515d39a6a867fcf1b6371ad13d65ae90a783d19"
     },
     {
       "file": "providers/summa.json",

@@ -1,0 +1,27 @@
+{
+  "suissespeech/text-to-speech-batch": {
+    "pricing": {
+      "input": "0.0012833333333333"
+    }
+  },
+  "suissespeech/text-to-speech-realtime": {
+    "pricing": {
+      "input": "0.0019"
+    }
+  },
+  "suissespeech/speech-to-text-batch": {
+    "pricing": {
+      "input": "0.0001333333333333"
+    }
+  },
+  "suissespeech/speech-to-text-realtime": {
+    "pricing": {
+      "input": "0.00025"
+    }
+  },
+  "suissespeech/voice-agent-realtime": {
+    "pricing": {
+      "input": "0.0055"
+    }
+  }
+}

@@ -3294,5 +3294,9 @@
   {
     "id": "inferway",
     "file": "inferway.json"
+  },
+  {
+    "id": "suissespeech",
+    "file": "suissespeech.json"
   }
 ]
