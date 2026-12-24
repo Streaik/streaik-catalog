@@ -1,0 +1,14 @@
+{
+  "name": "Speechall",
+  "description": "Unified speech-to-text API with model routing, OpenAI-compatible transcription endpoints, and centralized billing.",
+  "urls": {
+    "homepage": "https://speechall.com",
+    "docs": "https://speechall.com/docs",
+    "pricing": "https://speechall.com/docs/pricing-and-billing",
+    "console": "https://speechall.com/console",
+    "privacyPolicy": "https://speechall.com/privacy-policy",
+    "termsOfService": "https://speechall.com/terms"
+  },
+  "providerCountry": "DE",
+  "category": "gateway_router"
+}

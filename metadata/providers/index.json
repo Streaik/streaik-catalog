@@ -2720,6 +2720,10 @@
     "file": "decisionmodels.json"
   },
   {
+    "id": "decisionsapi",
+    "file": "decisionsapi.json"
+  },
+  {
     "id": "subq",
     "file": "subq.json"
   },
@@ -3298,5 +3302,25 @@
   {
     "id": "suissespeech",
     "file": "suissespeech.json"
+  },
+  {
+    "id": "tako",
+    "file": "tako.json"
+  },
+  {
+    "id": "hindsight",
+    "file": "hindsight.json"
+  },
+  {
+    "id": "xpander",
+    "file": "xpander.json"
+  },
+  {
+    "id": "speechall",
+    "file": "speechall.json"
+  },
+  {
+    "id": "fastinfra",
+    "file": "fastinfra.json"
   }
 ]

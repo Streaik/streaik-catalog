@@ -494,6 +494,10 @@
       "sha256": "be3f93ff31815009ff7b7abd9fc95a684152d81b87cc2e6623d318c79e06f980"
     },
     {
+      "file": "models/providers/decisionsapi.json",
+      "sha256": "0a1451cd3818a80a75c14ebd9a6fcb39969845a3743d5a79cc2dc9224fa972bd"
+    },
+    {
       "file": "models/providers/deepbricks.json",
       "sha256": "c7feb1837772b6b2131b29ca3bf8365fe8eab57e05378b54b5248718b9537c51"
     },
@@ -722,6 +726,10 @@
       "sha256": "92c46eb25b486c707599fd62cafb1f75ddca833b734e9b350d0a453bdde99271"
     },
     {
+      "file": "models/providers/tako.json",
+      "sha256": "bed93b2ec8717045c057dcae5ba80dd0825f22a894b6d16d8b33d110e6eabba3"
+    },
+    {
       "file": "models/providers/tapas.json",
       "sha256": "e8e7fcddd1318994234b1cd264c619331173a27c6c28857d4a5d096eb0e20711"
     },
@@ -868,6 +876,10 @@
     {
       "file": "pricing/providers/cohere.json",
       "sha256": "73eeae5afbe0e1910b41804ba29008e97b95783a247083399f165f9f8ec976e0"
+    },
+    {
+      "file": "pricing/providers/decisionsapi.json",
+      "sha256": "ab3f5e775f8d5e286b506dac3ca44bfe00fc2050231a9eab8659a037121d5c17"
     },
     {
       "file": "pricing/providers/deepbricks.json",
@@ -1850,6 +1862,10 @@
       "sha256": "463a5829dfef206a716ef3f7639ee6530a3186c4cbd27d579125c250930b38b5"
     },
     {
+      "file": "providers/decisionsapi.json",
+      "sha256": "9a5e8b1e2edb4c223ec8c2940d10c2bc9f4d760747f1a8662de4a22006229410"
+    },
+    {
       "file": "providers/dedaluslabs.json",
       "sha256": "c028e1aee0881eae9ab568d34e3018193cd75c932170cda5d091306770511787"
     },
@@ -2036,6 +2052,10 @@
     {
       "file": "providers/fal.json",
       "sha256": "eeb3daed2ec1cd1fe4602af0dab48f3ad03df8a9c7d1bda57fea3013510596a6"
+    },
+    {
+      "file": "providers/fastinfra.json",
+      "sha256": "8085fd9d6c9b0384a8488dc830b099dd3d06467438bfd9396cf998e661ca1b3e"
     },
     {
       "file": "providers/fastrouter.json",
@@ -2282,6 +2302,10 @@
       "sha256": "8ed3ff2a570e0fdfc31b9789dc0e829b25ce8e4ce28de76e9db99db4aa8dc1cf"
     },
     {
+      "file": "providers/hindsight.json",
+      "sha256": "7ece50696f1d09aac7a489af0f95543a129eacd5fff1bd7940b676c18d2fabd1"
+    },
+    {
       "file": "providers/hinow.json",
       "sha256": "df824489ab65f46ae1f0e28bae9dc715eccdabf5a44bc5dacbf2f81ca22b9574"
     },
@@ -2375,7 +2399,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c482afb1ffd96a1c43916ae1a5c4fcb7d5d51b324ee0e1929defa23fb244fd03"
+      "sha256": "f88a6228ac978c658f05dfce32eabb2fa8df5d647a6c7c5e8131d1c2f7fab990"
     },
     {
       "file": "providers/infer.json",
@@ -3858,6 +3882,10 @@
       "sha256": "0407c5faf5b3b02f0c0702ec09301b98be035e1286b03e9dc1f826ade6a82f9d"
     },
     {
+      "file": "providers/speechall.json",
+      "sha256": "8a8463a3a4b77029b4944d74037525652007ec6833b4b2dedb40553219b7468d"
+    },
+    {
       "file": "providers/speechify.json",
       "sha256": "5e1572bfaa308e2ff495d93d35f32ee59b2286f319be8cb887498417907e2b8c"
     },
@@ -3972,6 +4000,10 @@
     {
       "file": "providers/tabbly.json",
       "sha256": "b88fa94e1d8dde3de40e54ee8f74603b5801812732f6becf382971804b2ff5bf"
+    },
+    {
+      "file": "providers/tako.json",
+      "sha256": "bba9060428fbe26cac9fe2701f73aa6a15baac07a956674bfaf3bd72d5b09c14"
     },
     {
       "file": "providers/tapas.json",
@@ -4340,6 +4372,10 @@
     {
       "file": "providers/xinference.json",
       "sha256": "af4cd1ebeaa03f2f7b6a740a50646fbfd57b7a70a156837959930aa8cb927825"
+    },
+    {
+      "file": "providers/xpander.json",
+      "sha256": "d68c0b3f9cee953c1166a98499c1a54501cd70f685b91d7ea2985a5df4c2fc22"
     },
     {
       "file": "providers/xpectrum.json",
