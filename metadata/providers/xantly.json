@@ -1,0 +1,17 @@
+{
+  "name": "Xantly",
+  "description": "OpenAI-compatible AI gateway with intelligent routing, semantic caching, persistent memory, and automatic fallback across 10,000+ models.",
+  "urls": {
+    "homepage": "https://xantly.com",
+    "docs": "https://docs.xantly.com/docs",
+    "console": "https://app.xantly.com",
+    "pricing": "https://xantly.com/pricing",
+    "privacyPolicy": "https://xantly.com/privacy",
+    "termsOfService": "https://xantly.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}
