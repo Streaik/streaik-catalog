@@ -1,0 +1,14 @@
+{
+  "name": "Altare",
+  "description": "The agentic cloud for anyone, anywhere. Compute, storage, networking and AI in one account, free to start.",
+  "urls": {
+    "homepage": "https://altare.gg",
+    "docs": "https://docs.altare.gg",
+    "pricing": "https://altare.gg/pricing",
+    "privacyPolicy": "https://altare.gg/privacy",
+    "termsOfService": "https://altare.gg/terms",
+    "console": "https://console.altare.gg"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute"
+}

@@ -3334,5 +3334,9 @@
   {
     "id": "xantly",
     "file": "xantly.json"
+  },
+  {
+    "id": "altare",
+    "file": "altare.json"
   }
 ]
