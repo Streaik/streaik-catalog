@@ -1,0 +1,54 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "suissespeech/text-to-speech-batch",
+      "object": "model",
+      "owned_by": "SuisseSpeech",
+      "name": "SuisseSpeech Text-to-Speech Batch",
+      "type": "speech",
+      "description": "Batch text-to-speech synthesis for complete text requests and synthesis jobs."
+    },
+    {
+      "id": "suissespeech/text-to-speech-realtime",
+      "object": "model",
+      "owned_by": "SuisseSpeech",
+      "name": "SuisseSpeech Text-to-Speech Realtime",
+      "type": "speech",
+      "description": "Realtime streaming text-to-speech over WebSocket and HTTP stream.",
+      "tags": [
+        "realtime"
+      ]
+    },
+    {
+      "id": "suissespeech/speech-to-text-batch",
+      "object": "model",
+      "owned_by": "SuisseSpeech",
+      "name": "SuisseSpeech Speech-to-Text Batch",
+      "type": "transcription",
+      "description": "Batch speech-to-text transcription for file uploads and asynchronous jobs."
+    },
+    {
+      "id": "suissespeech/speech-to-text-realtime",
+      "object": "model",
+      "owned_by": "SuisseSpeech",
+      "name": "SuisseSpeech Speech-to-Text Realtime",
+      "type": "transcription",
+      "description": "Realtime speech-to-text transcription over WebSocket streams.",
+      "tags": [
+        "realtime"
+      ]
+    },
+    {
+      "id": "suissespeech/voice-agent-realtime",
+      "object": "model",
+      "owned_by": "SuisseSpeech",
+      "name": "SuisseSpeech Voice Agent Realtime",
+      "type": "audio",
+      "description": "Realtime speech-to-speech voice agents over a single WebSocket session.",
+      "tags": [
+        "realtime"
+      ]
+    }
+  ]
+}

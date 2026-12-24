@@ -1,0 +1,17 @@
+{
+  "name": "SuisseSpeech",
+  "description": "Swiss-focused speech-to-text, text-to-speech, and realtime voice agent APIs.",
+  "urls": {
+    "homepage": "https://suisse-speech.ch",
+    "docs": "https://suisse-speech.ch/docs/",
+    "pricing": "https://suisse-speech.ch/pricing/",
+    "console": "https://console.suisse-speech.ch",
+    "privacyPolicy": "https://suisse-speech.ch/privacy/",
+    "termsOfService": "https://suisse-speech.ch/terms/"
+  },
+  "providerCountry": "CH",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
