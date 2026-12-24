@@ -3406,5 +3406,9 @@
   {
     "id": "ocrrouter",
     "file": "ocrrouter.json"
+  },
+  {
+    "id": "theparsercompany",
+    "file": "theparsercompany.json"
   }
 ]

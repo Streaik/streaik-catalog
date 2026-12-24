@@ -2539,7 +2539,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e9b0d42c56e41e6528ef514dad31a8f0076635c87b21fe142ca5809a2c09c374"
+      "sha256": "04bd2cbb4a5f0f26b844a60da0d0bccdd04fad406b7c978f860af3b60e67f50b"
     },
     {
       "file": "providers/infer.json",
@@ -4260,6 +4260,10 @@
     {
       "file": "providers/theoldapi.json",
       "sha256": "adc77adcbf36467d11812a5defa4534527a7e1fae012f531951e11f40c314c1d"
+    },
+    {
+      "file": "providers/theparsercompany.json",
+      "sha256": "956bc65623235a46127fc9c4f8fa640b9aa2ac8989229eb02cadf3c980b058c4"
     },
     {
       "file": "providers/therouterai.json",
