@@ -1,0 +1,14 @@
+{
+  "name": "InferencePortAI",
+  "description": "Unified AI platform offering an OpenAI-compatible multi-model API, managed agents, deployments, storage, and abuse screening.",
+  "urls": {
+    "homepage": "https://inferenceport.ai",
+    "docs": "https://docs.inferenceport.ai/en/latest/api/p2g-api.html",
+    "console": "https://console.inferenceport.ai",
+    "pricing": "https://inferenceport.ai/pricing.html",
+    "privacyPolicy": "https://inferenceport.ai/security.html#privacy",
+    "termsOfService": "https://inferenceport.ai/security.html#terms"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}
