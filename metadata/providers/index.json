@@ -3306,5 +3306,9 @@
   {
     "id": "hindsight",
     "file": "hindsight.json"
+  },
+  {
+    "id": "xpander",
+    "file": "xpander.json"
   }
 ]

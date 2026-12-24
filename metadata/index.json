@@ -2359,7 +2359,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "69f35ed0996c73a00ad6d0a3b480c913f3ee687f3d621c9c479282e7104721ec"
+      "sha256": "9cc1b88b1c1d77e98d777eb4a69b08c828fcd2fc86f54052bc095520a04dc1e8"
     },
     {
       "file": "providers/infer.json",
@@ -4328,6 +4328,10 @@
     {
       "file": "providers/xinference.json",
       "sha256": "af4cd1ebeaa03f2f7b6a740a50646fbfd57b7a70a156837959930aa8cb927825"
+    },
+    {
+      "file": "providers/xpander.json",
+      "sha256": "d68c0b3f9cee953c1166a98499c1a54501cd70f685b91d7ea2985a5df4c2fc22"
     },
     {
       "file": "providers/xpectrum.json",
