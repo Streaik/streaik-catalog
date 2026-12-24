@@ -3302,5 +3302,9 @@
   {
     "id": "tako",
     "file": "tako.json"
+  },
+  {
+    "id": "hindsight",
+    "file": "hindsight.json"
   }
 ]
