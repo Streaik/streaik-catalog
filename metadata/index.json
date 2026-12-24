@@ -2303,7 +2303,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e793cff5f31a07bfe06b95560843eb1a8046f311281c846f6b3fe8f1c694c9fa"
+      "sha256": "1e81b4c0145afd6caf439f0698a7f24b6255b86887bce599cc9f889496bd542a"
     },
     {
       "file": "providers/infer.json",
@@ -2836,6 +2836,10 @@
     {
       "file": "providers/modelsync.json",
       "sha256": "604b503c5d6311da69dd35d3f9e2a07140c56fcbeb7a0317408c1cd0e2631932"
+    },
+    {
+      "file": "providers/modulate.json",
+      "sha256": "7f6ccffd8e891e1d8f9109ed62989db03e65f3fb67306592558d2f690f285721"
     },
     {
       "file": "providers/moleapi.json",

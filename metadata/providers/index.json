@@ -3258,5 +3258,9 @@
   {
     "id": "raya",
     "file": "raya.json"
+  },
+  {
+    "id": "modulate",
+    "file": "modulate.json"
   }
 ]

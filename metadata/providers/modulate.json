@@ -1,0 +1,14 @@
+{
+  "name": "Modulate",
+  "description": "Audio-native voice AI APIs for transcription, synthetic voice detection, redaction, and conversation analysis.",
+  "urls": {
+    "homepage": "https://www.modulate.ai",
+    "docs": "https://docs.modulate.ai",
+    "pricing": "https://platform.modulate.ai/pricing",
+    "console": "https://platform.modulate.ai",
+    "privacyPolicy": "https://www.modulate.ai/privacy-policy",
+    "termsOfService": "https://www.modulate.ai/velma-terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}
