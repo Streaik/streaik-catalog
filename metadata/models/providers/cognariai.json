@@ -1,0 +1,51 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "cognariai/text-to-speech",
+      "object": "model",
+      "owned_by": "CognariAI",
+      "name": "CognariAI Text-to-Speech",
+      "type": "speech",
+      "description": "Text-to-speech generation with African voices, dialect support, and optional slang-aware rendering."
+    },
+    {
+      "id": "cognariai/speech-to-text",
+      "object": "model",
+      "owned_by": "CognariAI",
+      "name": "CognariAI Speech-to-Text",
+      "type": "transcription",
+      "description": "Speech-to-text transcription tuned for African accents, dialects, and code-switching."
+    },
+    {
+      "id": "cognariai/voice-agent",
+      "object": "model",
+      "owned_by": "CognariAI",
+      "name": "CognariAI Voice Agent",
+      "type": "speech",
+      "description": "Conversational voice agent sessions for automated phone and support workflows.",
+      "tags": [
+        "realtime"
+      ]
+    },
+    {
+      "id": "cognariai/voice-cloning",
+      "object": "model",
+      "owned_by": "CognariAI",
+      "name": "CognariAI Voice Cloning",
+      "type": "speech",
+      "description": "Voice cloning from consented audio samples for personalized speech generation."
+    },
+    {
+      "id": "cognariai/slang-process",
+      "object": "model",
+      "owned_by": "CognariAI",
+      "name": "CognariAI Slang API",
+      "type": "language",
+      "description": "Dialect and slang detection, translation, and generation for African language variants.",
+      "tags": [
+        "translate"
+      ]
+    }
+  ]
+}

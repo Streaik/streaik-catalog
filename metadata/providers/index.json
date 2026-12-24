@@ -3140,6 +3140,10 @@
     "file": "openspeech.json"
   },
   {
+    "id": "cognariai",
+    "file": "cognariai.json"
+  },
+  {
     "id": "menavoice",
     "file": "menavoice.json"
   },

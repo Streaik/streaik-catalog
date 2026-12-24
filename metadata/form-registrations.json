@@ -389,6 +389,16 @@
     "/api/transcriptions/stream",
     "/v1/audio/transcriptions"
   ],
+  "forms/cognariai/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/cognariai/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
   "forms/together/language.json": [
     "/api/chat",
     "/v1/chat/completions"
