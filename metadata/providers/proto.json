@@ -1,0 +1,25 @@
+{
+  "name": "Proto",
+  "description": "Trusted AI workflow platform with external APIs for teamspace automation, text-to-speech, and speech recognition.",
+  "urls": {
+    "homepage": "https://proto.cx",
+    "docs": "https://docs.proto.cx/developers/external-api/",
+    "console": "https://v3.proto.cx/login/sign-in/",
+    "pricing": "https://proto.cx/pricing/",
+    "privacyPolicy": "https://proto.cx/legal/privacy-policy/",
+    "termsOfService": "https://proto.cx/legal/terms-of-use/"
+  },
+  "providerCountry": "CA",
+  "category": "app_tools",
+  "apiBaseUrl": "https://v3-api.proto.cx",
+  "endpoints": {
+    "speech": [
+      "/api/platform/v1/voice/{teamspaceId}/tts"
+    ],
+    "transcription": [
+      "/api/platform/v1/voice/{teamspaceId}/asr",
+      "/api/platform/v1/voice/{teamspaceId}/asr-async",
+      "/api/platform/v1/voice/{teamspaceId}/asr-async/{jobId}"
+    ]
+  }
+}
