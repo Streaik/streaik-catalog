@@ -466,6 +466,10 @@
       "sha256": "be3f93ff31815009ff7b7abd9fc95a684152d81b87cc2e6623d318c79e06f980"
     },
     {
+      "file": "models/providers/decisionsapi.json",
+      "sha256": "0a1451cd3818a80a75c14ebd9a6fcb39969845a3743d5a79cc2dc9224fa972bd"
+    },
+    {
       "file": "models/providers/deepbricks.json",
       "sha256": "c7feb1837772b6b2131b29ca3bf8365fe8eab57e05378b54b5248718b9537c51"
     },
@@ -848,6 +852,10 @@
     {
       "file": "pricing/providers/cohere.json",
       "sha256": "73eeae5afbe0e1910b41804ba29008e97b95783a247083399f165f9f8ec976e0"
+    },
+    {
+      "file": "pricing/providers/decisionsapi.json",
+      "sha256": "ab3f5e775f8d5e286b506dac3ca44bfe00fc2050231a9eab8659a037121d5c17"
     },
     {
       "file": "pricing/providers/deepbricks.json",
@@ -1830,6 +1838,10 @@
       "sha256": "463a5829dfef206a716ef3f7639ee6530a3186c4cbd27d579125c250930b38b5"
     },
     {
+      "file": "providers/decisionsapi.json",
+      "sha256": "9a5e8b1e2edb4c223ec8c2940d10c2bc9f4d760747f1a8662de4a22006229410"
+    },
+    {
       "file": "providers/dedaluslabs.json",
       "sha256": "c028e1aee0881eae9ab568d34e3018193cd75c932170cda5d091306770511787"
     },
@@ -2359,7 +2371,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c7c235b1cae01de91a1bb0ac7772c5199ca147b3d6cde1c80f4d46b32cc09114"
+      "sha256": "6ca42a7c4da3c674732c2be1ec6bd4f13d8791912dc18b9402762d27adfa4f51"
     },
     {
       "file": "providers/infer.json",
