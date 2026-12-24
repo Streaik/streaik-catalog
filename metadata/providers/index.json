@@ -3282,5 +3282,9 @@
   {
     "id": "broadrouter",
     "file": "broadrouter.json"
+  },
+  {
+    "id": "aircapsai",
+    "file": "aircapsai.json"
   }
 ]

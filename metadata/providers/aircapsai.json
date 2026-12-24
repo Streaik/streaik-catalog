@@ -1,0 +1,17 @@
+{
+  "name": "AirCapsAI",
+  "description": "Speech-to-text, speaker diarization, and speaker identification APIs for live and recorded audio.",
+  "urls": {
+    "homepage": "https://aircaps.ai",
+    "docs": "https://aircaps.ai/docs",
+    "console": "https://console.aircaps.ai",
+    "pricing": "https://aircaps.ai/pricing",
+    "privacyPolicy": "https://aircaps.ai/privacy",
+    "termsOfService": "https://aircaps.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}

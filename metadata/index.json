@@ -782,6 +782,10 @@
       "sha256": "846cfc722694ea12f3a641cdfae58ff8ba85c398e67a098616c6a751ee46aa6c"
     },
     {
+      "file": "pricing/providers/aircapsai.json",
+      "sha256": "aa02b1b6295985d1d6a5b2a6cabd0cb93f0dd5e9d015a60645fb4aab8e828d81"
+    },
+    {
       "file": "pricing/providers/akashml.json",
       "sha256": "9a917f81daae11730827bb8da284cee681fad1079d707947bc0482f756460d14"
     },
@@ -1212,6 +1216,10 @@
     {
       "file": "providers/aionlabs.json",
       "sha256": "3b939fbff71f0cd53aa77c0d6d7958364c910067c8db25f3340d4b3de32d2ce2"
+    },
+    {
+      "file": "providers/aircapsai.json",
+      "sha256": "e9772d4ca24f0a8c5d1619059859b5dfc51ad3a2f25639a61b5a979e417bde53"
     },
     {
       "file": "providers/airouter.json",
@@ -2331,7 +2339,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "cc38db932724934586bb3f3bed8866317c74cabcb0b53b5aea353d5fbb69f010"
+      "sha256": "d024bdc2fe8fbb3f0f900ff8af1bd640a4e35c4553e097af5af39ad40de8907c"
     },
     {
       "file": "providers/infer.json",
