@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VatisTech file transcription settings",
+  "type": "object",
+  "properties": {
+    "multichannel": { "title": "Multichannel input", "type": "boolean" },
+    "remove_fillers": { "title": "Remove filler words", "type": "boolean" },
+    "numbers": { "title": "Number formatting", "enum": ["digits", "words"] },
+    "vocabulary_id": { "title": "Vocabulary ID", "type": "string" },
+    "vocabulary_strength": { "title": "Vocabulary strength", "type": "number", "minimum": 0, "maximum": 2 },
+    "store": { "title": "Store transcript", "type": "boolean" },
+    "improve_model": { "title": "Improve model", "type": "boolean" }
+  }
+}

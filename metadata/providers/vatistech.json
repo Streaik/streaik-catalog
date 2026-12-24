@@ -1,0 +1,17 @@
+{
+  "name": "VatisTech",
+  "description": "Speech-to-text API for batch and real-time transcription, optimized for Romanian and multilingual batch audio.",
+  "urls": {
+    "homepage": "https://vatis.tech",
+    "docs": "https://platform.vatis.tech/docs",
+    "console": "https://platform.vatis.tech",
+    "termsOfService": "https://vatis.tech/terms",
+    "privacyPolicy": "https://vatis.tech/privacy",
+    "pricing": "https://vatis.tech/pricing"
+  },
+  "providerCountry": "RO",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
