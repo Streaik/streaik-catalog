@@ -1,0 +1,14 @@
+{
+  "name": "OCRRouter",
+  "description": "OCR API and online tools that route documents across multiple OCR models and return structured text outputs.",
+  "urls": {
+    "homepage": "https://ocrrouter.ai/",
+    "docs": "https://ocrrouter.ai/docs",
+    "console": "https://ocrrouter.ai/app",
+    "pricing": "https://ocrrouter.ai/pricing",
+    "privacyPolicy": "https://ocrrouter.ai/privacy",
+    "termsOfService": "https://ocrrouter.ai/terms"
+  },
+  "providerCountry": "CN",
+  "category": "app_tools"
+}

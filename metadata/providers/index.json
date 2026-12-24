@@ -3402,5 +3402,9 @@
   {
     "id": "superagentslabs",
     "file": "superagentslabs.json"
+  },
+  {
+    "id": "ocrrouter",
+    "file": "ocrrouter.json"
   }
 ]

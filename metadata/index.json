@@ -2539,7 +2539,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "b38685aa44655843b700402af3f8ca4956a87b3900d601d1953b9d06447f356a"
+      "sha256": "e9b0d42c56e41e6528ef514dad31a8f0076635c87b21fe142ca5809a2c09c374"
     },
     {
       "file": "providers/infer.json",
@@ -3320,6 +3320,10 @@
     {
       "file": "providers/occludra.json",
       "sha256": "cafceec1edc7c608c9e2e6e48cfb88e0bebd3984d5dc1d3f41fdfb17bf93616e"
+    },
+    {
+      "file": "providers/ocrrouter.json",
+      "sha256": "7cc017488d8743647c6249d4324a31f1e797522100c81fe1b964779b5ce48094"
     },
     {
       "file": "providers/ocrskill.json",
