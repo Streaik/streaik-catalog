@@ -1394,6 +1394,10 @@
       "sha256": "c8a1521eb0c5bba952142bc3b7c3b5ed38a924140b26bd53a9bfa1a8d634784f"
     },
     {
+      "file": "providers/audiopodai.json",
+      "sha256": "854047339d6299ffa75a630fe7a57c44f91c80a6d7a3ef8f7db3aa3bf04e6592"
+    },
+    {
       "file": "providers/audixa.json",
       "sha256": "edb352032ccda8bd808e3359dc793447831d680923573cb153c8ec39bb0c61ff"
     },
@@ -2327,7 +2331,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "6bc97cc3c44d98bbfb292441005d3d98236bb2e5adb7465229efbb0f3025030e"
+      "sha256": "cc38db932724934586bb3f3bed8866317c74cabcb0b53b5aea353d5fbb69f010"
     },
     {
       "file": "providers/infer.json",

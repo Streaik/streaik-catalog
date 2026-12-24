@@ -1,0 +1,14 @@
+{
+  "name": "AudioPodAI",
+  "description": "All-in-one audio API and studio for text-to-speech, transcription, speaker separation, stem splitting, music generation, and voice cloning.",
+  "urls": {
+    "homepage": "https://audiopod.ai",
+    "docs": "https://docs.audiopod.ai",
+    "console": "https://audiopod.ai/dashboard",
+    "pricing": "https://audiopod.ai/developers/pricing",
+    "privacyPolicy": "https://audiopod.ai/privacy",
+    "termsOfService": "https://audiopod.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}
