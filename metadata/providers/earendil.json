@@ -1,0 +1,13 @@
+{
+  "name": "Earendil",
+  "description": "Builds Pi, Radius, and Lefos to help people harness AI with open, user-shaped tools.",
+  "urls": {
+    "homepage": "https://earendil.com/",
+    "docs": "https://radius.earendil.com/docs",
+    "pricing": "https://radius.earendil.com/pricing",
+    "termsOfService": "https://radius.earendil.com/terms",
+    "privacyPolicy": "https://radius.earendil.com/privacy"
+  },
+  "providerCountry": "AT",
+  "category": "app_tools"
+}
