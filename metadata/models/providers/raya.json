@@ -2,14 +2,6 @@
   "object": "list",
   "data": [
     {
-      "id": "raya/voice-agents",
-      "object": "model",
-      "owned_by": "Raya",
-      "name": "Raya Voice Agents",
-      "type": "speech",
-      "description": "Phone-call voice agents for support, sales, recruitment, scheduling, and collections workflows."
-    },
-    {
       "id": "raya/bakbak-tts",
       "object": "model",
       "owned_by": "Raya",
@@ -23,7 +15,7 @@
       "owned_by": "Raya",
       "name": "Bakbak STT",
       "type": "transcription",
-      "description": "Speech-to-text transcription API over HTTPS multipart and WebSocket."
+      "description": "Batch transcription of WAV audio over HTTPS."
     }
   ]
 }

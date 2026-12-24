@@ -23,6 +23,9 @@
     { "context": { "provider": "audiopodai", "type": "transcription", "model": "audiopodai/premium", "route": "/api/transcriptions" }, "schema": "forms/audiopodai/transcription.json" },
     { "context": { "provider": "audiopodai", "type": "transcription", "model": "audiopodai/premium-diarized", "route": "/v1/audio/transcriptions" }, "schema": "forms/audiopodai/transcription.json" },
     { "context": { "provider": "audiopodai", "type": "speech", "model": "audiopodai/openai_tts", "route": "/api/speech" }, "schema": null },
+    { "context": { "provider": "audome", "type": "language", "model": "audome/agent", "route": "/api/chat" }, "schema": "forms/audome/language.json" },
+    { "context": { "provider": "audome", "type": "language", "model": "audome/agent", "route": "/v1/responses" }, "schema": "forms/audome/language.json" },
+    { "context": { "provider": "audome", "type": "language", "model": "audome/openai/gpt-4o-mini", "route": "/api/chat" }, "schema": null },
     { "context": { "provider": "broadrouter", "type": "transcription", "model": "broadrouter/broadnet/cohere-transcribe", "route": "/api/chat" }, "schema": "forms/broadrouter/transcription/model/broadnet/cohere-transcribe.json" },
     { "context": { "provider": "fastinfra", "type": "language", "model": "fastinfra/qwen/qwen3.6-27b", "route": "/api/chat" }, "schema": "forms/fastinfra/language.json" },
     { "context": { "provider": "fastinfra", "type": "language", "model": "fastinfra/qwen/qwen3.6-27b", "route": "/v1/chat/completions" }, "schema": "forms/fastinfra/language.json" },
@@ -2093,6 +2096,10 @@
     "forms/amp/language.json": {
       "valid": { "project": "team/repo", "reasoningEffort": "high", "speed": "fast", "visibility": "private", "orbSandbox": "isolated" },
       "invalid": { "reasoningEffort": "extreme", "speed": "slow", "visibility": "public" }
+    },
+    "forms/audome/language.json": {
+      "valid": { "confirm_above": 0 },
+      "invalid": { "confirm_above": -1 }
     },
     "forms/everruns/language.json": {
       "valid": { "title": "Review" },

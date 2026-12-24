@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "82db87b4b2bd1fdb4813e787e64afc1b8a4461bbd9f6ea24a5d38b0bf408a3e2"
+      "sha256": "4799255efa551f5da03016e9b18b463ed6f121a0be4a61bc6746492a048a5924"
     },
     {
       "file": "forms/aderra/image.json",
@@ -52,6 +52,10 @@
     {
       "file": "forms/audiopodai/transcription.json",
       "sha256": "9c83e1293880289f537912d98655998e602829ccc35dc98e27c8bbd80f768a78"
+    },
+    {
+      "file": "forms/audome/language.json",
+      "sha256": "6509eb4135ad2bbf28dc773e81a31d91d4e315e2d9215ba5ee75fba2ca54bb04"
     },
     {
       "file": "forms/beastlabai/language.json",
@@ -763,7 +767,7 @@
     },
     {
       "file": "models/providers/raya.json",
-      "sha256": "c2ebf9bffe30e035de7971bcb33ab7f5303f2dc02addd359557c1fb12630bd74"
+      "sha256": "61a31029f0f1060411b2a1fb299f499175744417ca932b2e59c2c4cff3054da7"
     },
     {
       "file": "models/providers/readaloudai.json",
@@ -1156,10 +1160,6 @@
     {
       "file": "pricing/providers/prevps.json",
       "sha256": "92dfd2600b9557b94e6fca9e8a0d17d360ff5d214cdf3b42760d10457d2ad1c8"
-    },
-    {
-      "file": "pricing/providers/raya.json",
-      "sha256": "1d1503ddce337cc022d0cc3faced3145fb9c855d773a88321a574f82eabd45fd"
     },
     {
       "file": "pricing/providers/readaloudai.json",
@@ -1583,7 +1583,7 @@
     },
     {
       "file": "providers/audome.json",
-      "sha256": "466d008c64683ac1b14caff8e1d71bda862d2fc976fbc6870b850e8613072328"
+      "sha256": "d1071507f918b896a188c9deceea6e8acf69b56361e2cbb1475e3940c89644e0"
     },
     {
       "file": "providers/augure.json",
@@ -3695,7 +3695,7 @@
     },
     {
       "file": "providers/raya.json",
-      "sha256": "0c761881d2f84f50b17ed6f24f9372c21eb75f0e64a7c6e26022242800033bc7"
+      "sha256": "d78cdace25ad8abb57976d94cd59cea57cf947763a3825fa39b80bdb2ac8a857"
     },
     {
       "file": "providers/readaloudai.json",

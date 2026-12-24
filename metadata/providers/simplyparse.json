@@ -13,15 +13,5 @@
   "category": "app_tools",
   "inferenceRegions": [
     "Asia"
-  ],
-  "apiBaseUrl": "https://api.simplyparse.com",
-  "endpoints": {
-    "language": [
-      "/dapi/v1/parser/{slug}/parse",
-      "/dapi/v1/parser/{slug}/parse/async",
-      "/dapi/v1/parser/{slug}/document/{document_id}",
-      "/dapi/v1/parser/{slug}/parsed-data/{entry_id}",
-      "/dapi/v1/parser/{parser_id}/export/"
-    ]
-  }
+  ]
 }

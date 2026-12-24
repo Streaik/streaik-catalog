@@ -1,6 +1,6 @@
 {
   "name": "Raya",
-  "description": "Voice AI platform for phone-based customer conversations across Indian languages, including outbound campaigns, call analytics, and integrations.",
+  "description": "Bakbak speech synthesis, streaming audio, and batch transcription for Indian languages.",
   "urls": {
     "homepage": "https://litwizlabs.com",
     "docs": "https://docs.litwizlabs.com",
