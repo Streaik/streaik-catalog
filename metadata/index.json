@@ -1314,6 +1314,10 @@
       "sha256": "31f210be65164bd180b58f812fa843f8fc12f48f4a3bc674b9a15409ba415407"
     },
     {
+      "file": "providers/altare.json",
+      "sha256": "378e41b415ce67cd60dea8a1beea8d2a0fbaac84d55c304ab14012ed115bc35f"
+    },
+    {
       "file": "providers/amanai.json",
       "sha256": "fe366c32058a437e02208d2a72f4ff26d679844bc73c029be55561b07d79c076"
     },
@@ -2407,7 +2411,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "71f40232dd9253940b2949db53c4509e26b3f948c484361e0cb24ad42e4a1995"
+      "sha256": "178a5ca684b565d49454827c3d1a2677fc6efd021a1e909b93b3977686fc5472"
     },
     {
       "file": "providers/infer.json",
