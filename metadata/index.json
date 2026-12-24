@@ -2487,7 +2487,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "05d2ce69fd0d023189f12dd21545e0c8fa658236001f8992a481fe4cd5c4f360"
+      "sha256": "90e48daa41fdcdc63a0e61184cfa99fd821970bdf6bdf34afcf2fc45d3308ebc"
     },
     {
       "file": "providers/infer.json",
@@ -3844,6 +3844,10 @@
     {
       "file": "providers/sealion.json",
       "sha256": "a34815702a2f48dab09c855c6168a0c3165191fdeed85d7ea14c55428ef7c7c2"
+    },
+    {
+      "file": "providers/seclai.json",
+      "sha256": "c23a84b237266f477a0f37e972964207cadf30ad0144cf035e4751fc5388f6aa"
     },
     {
       "file": "providers/secrypt.json",

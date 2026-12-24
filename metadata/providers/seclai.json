@@ -1,0 +1,14 @@
+{
+  "name": "Seclai",
+  "description": "Production infrastructure for AI applications with workflow orchestration, evaluation, governance, and multi-model portability.",
+  "urls": {
+    "homepage": "https://seclai.com",
+    "docs": "https://seclai.com/docs",
+    "console": "https://seclai.com/auth/login",
+    "pricing": "https://seclai.com/pricing",
+    "termsOfService": "https://seclai.com/terms",
+    "privacyPolicy": "https://seclai.com/privacy"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
