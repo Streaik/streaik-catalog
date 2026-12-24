@@ -1,0 +1,17 @@
+{
+  "name": "Murmel",
+  "description": "Dutch speech-to-text platform and API for transcription with diarization, webhooks, and in-country processing.",
+  "urls": {
+    "homepage": "https://murmel.nl",
+    "docs": "https://murmel.nl/functies/api",
+    "pricing": "https://murmel.nl/prijzen",
+    "privacyPolicy": "https://murmel.nl/privacy",
+    "termsOfService": "https://murmel.nl/voorwaarden",
+    "console": "https://app.murmel.nl/studio"
+  },
+  "providerCountry": "NL",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
