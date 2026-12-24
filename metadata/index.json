@@ -2134,6 +2134,10 @@
       "sha256": "d87258f264c6c014a73e6ee89514459a6bd8465c0a153fb63743f0561dba29ba"
     },
     {
+      "file": "providers/extella.json",
+      "sha256": "70a66a11e6a74f6cc356c8e295452e059d63c4d4e81bbf0ed435ad6324c59dcf"
+    },
+    {
       "file": "providers/fal.json",
       "sha256": "eeb3daed2ec1cd1fe4602af0dab48f3ad03df8a9c7d1bda57fea3013510596a6"
     },
@@ -2483,7 +2487,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c5822419cf065693fba01849ae9cf46d098b8380ca6b207dff24e82d4e614d7f"
+      "sha256": "05d2ce69fd0d023189f12dd21545e0c8fa658236001f8992a481fe4cd5c4f360"
     },
     {
       "file": "providers/infer.json",

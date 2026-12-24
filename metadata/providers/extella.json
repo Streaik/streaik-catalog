@@ -1,0 +1,12 @@
+{
+  "name": "Extella",
+  "description": "Platform for building and running AI agents and applications using reusable container-specific languages and handlers, including on-premises deployments.",
+  "urls": {
+    "homepage": "https://www.extella.ai",
+    "docs": "https://extella.dev/docs/",
+    "privacyPolicy": "https://www.extella.ai/privacy",
+    "termsOfService": "https://www.extella.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
