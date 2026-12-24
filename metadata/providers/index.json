@@ -3242,5 +3242,9 @@
   {
     "id": "readaloudai",
     "file": "readaloudai.json"
+  },
+  {
+    "id": "lokutor",
+    "file": "lokutor.json"
   }
 ]

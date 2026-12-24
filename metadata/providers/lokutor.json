@@ -1,0 +1,17 @@
+{
+  "name": "Lokutor",
+  "description": "Voice agents, text-to-speech, speech-to-text, and noise cancellation APIs built on Lokutor's own speech models.",
+  "urls": {
+    "homepage": "https://lokutor.com",
+    "docs": "https://docs.lokutor.com",
+    "console": "https://app.lokutor.com",
+    "pricing": "https://lokutor.com/pricing/",
+    "privacyPolicy": "https://app.lokutor.com/legal/privacy",
+    "termsOfService": "https://app.lokutor.com/legal/terms"
+  },
+  "providerCountry": "ES",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
