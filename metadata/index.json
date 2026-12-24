@@ -698,6 +698,10 @@
       "sha256": "92c46eb25b486c707599fd62cafb1f75ddca833b734e9b350d0a453bdde99271"
     },
     {
+      "file": "models/providers/tako.json",
+      "sha256": "bed93b2ec8717045c057dcae5ba80dd0825f22a894b6d16d8b33d110e6eabba3"
+    },
+    {
       "file": "models/providers/tapas.json",
       "sha256": "e8e7fcddd1318994234b1cd264c619331173a27c6c28857d4a5d096eb0e20711"
     },
@@ -2351,7 +2355,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c482afb1ffd96a1c43916ae1a5c4fcb7d5d51b324ee0e1929defa23fb244fd03"
+      "sha256": "12d6397396bf3a1a5224b8bf08e63153afae72267470a10aaa83365b583bd38c"
     },
     {
       "file": "providers/infer.json",
@@ -3948,6 +3952,10 @@
     {
       "file": "providers/tabbly.json",
       "sha256": "b88fa94e1d8dde3de40e54ee8f74603b5801812732f6becf382971804b2ff5bf"
+    },
+    {
+      "file": "providers/tako.json",
+      "sha256": "bba9060428fbe26cac9fe2701f73aa6a15baac07a956674bfaf3bd72d5b09c14"
     },
     {
       "file": "providers/tapas.json",

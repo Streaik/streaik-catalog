@@ -1,0 +1,14 @@
+{
+  "name": "Tako",
+  "description": "Web and premium data search for AI agents, returning cited answers, structured knowledge cards, and deep research results.",
+  "urls": {
+    "homepage": "https://tako.com",
+    "docs": "https://docs.tako.com",
+    "console": "https://tako.com/console",
+    "pricing": "https://tako.com/pricing/",
+    "privacyPolicy": "https://tako.com/privacy/",
+    "termsOfService": "https://tako.com/tos/"
+  },
+  "providerCountry": "US",
+  "category": "search_data"
+}
