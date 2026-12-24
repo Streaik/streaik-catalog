@@ -2262,6 +2262,10 @@
       "sha256": "8ed3ff2a570e0fdfc31b9789dc0e829b25ce8e4ce28de76e9db99db4aa8dc1cf"
     },
     {
+      "file": "providers/hindsight.json",
+      "sha256": "7ece50696f1d09aac7a489af0f95543a129eacd5fff1bd7940b676c18d2fabd1"
+    },
+    {
       "file": "providers/hinow.json",
       "sha256": "df824489ab65f46ae1f0e28bae9dc715eccdabf5a44bc5dacbf2f81ca22b9574"
     },
@@ -2355,7 +2359,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "12d6397396bf3a1a5224b8bf08e63153afae72267470a10aaa83365b583bd38c"
+      "sha256": "69f35ed0996c73a00ad6d0a3b480c913f3ee687f3d621c9c479282e7104721ec"
     },
     {
       "file": "providers/infer.json",

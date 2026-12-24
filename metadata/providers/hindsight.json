@@ -1,0 +1,14 @@
+{
+  "name": "Hindsight",
+  "description": "Agent memory platform with managed cloud, self-hosted OSS, and hosted inference models for embeddings, reranking, and decision APIs.",
+  "urls": {
+    "homepage": "https://hindsight.ai",
+    "docs": "https://docs.hindsight.ai",
+    "console": "https://ui.hindsight.vectorize.io",
+    "pricing": "https://hindsight.ai/pricing",
+    "privacyPolicy": "https://hindsight.ai/privacy",
+    "termsOfService": "https://hindsight.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
