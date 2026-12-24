@@ -1,0 +1,12 @@
+{
+  "name": "LynxTTS",
+  "description": "Khmer-first text-to-speech API and studio with multilingual voices across Khmer, Chinese, and English.",
+  "urls": {
+    "homepage": "https://lynxtts.com",
+    "docs": "https://lynxtts.com/developers",
+    "pricing": "https://lynxtts.com/pricing",
+    "privacyPolicy": "https://lynxtts.com/privacy",
+    "termsOfService": "https://lynxtts.com/terms"
+  },
+  "category": "media_voice"
+}

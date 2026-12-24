@@ -2419,7 +2419,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "30f71b0b812c67e16348514ece6d906e58c8509239da9fb2f6a029afa26296ed"
+      "sha256": "0206210cee23d30fe53a4363e0e8ba53e2c6d392ce8e5d787c8f5d3a95451665"
     },
     {
       "file": "providers/infer.json",
@@ -2788,6 +2788,10 @@
     {
       "file": "providers/lyceum.json",
       "sha256": "54b4135635cbcbcdb181b4d650b0b5935437a50febfa19e6471ae781b9213623"
+    },
+    {
+      "file": "providers/lynxtts.json",
+      "sha256": "4e95663d52495c66ce1de589964df19b9fea5021adb1759c62d78225a318d540"
     },
     {
       "file": "providers/m8tes.json",
