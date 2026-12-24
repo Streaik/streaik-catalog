@@ -2575,7 +2575,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "986d34c5779f4d147360341e0698a8a2141b1e22de876aae4a2160bd6860c199"
+      "sha256": "0711cdc12cd0e489def6445dafbcf80b4a4d26d54d24679b6448e010bbdf1808"
     },
     {
       "file": "providers/infer.json",
@@ -2596,6 +2596,10 @@
     {
       "file": "providers/inferencenet.json",
       "sha256": "2ca8bac60f4008327feaba88670f7f265fd8d9f881de0102f68e7a5410dc5e85"
+    },
+    {
+      "file": "providers/inferenceportai.json",
+      "sha256": "88ef792c6bfe78dd20ff1ed2fc0766ce8c8d6e17fc94457c96b2d1164986421d"
     },
     {
       "file": "providers/inferexai.json",
