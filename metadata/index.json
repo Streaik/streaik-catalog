@@ -2303,7 +2303,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "1e81b4c0145afd6caf439f0698a7f24b6255b86887bce599cc9f889496bd542a"
+      "sha256": "14976c2aacf0a654d59719f864252a08ab597e6d7baad1f9ea83d286810859d0"
     },
     {
       "file": "providers/infer.json",
@@ -3368,6 +3368,10 @@
     {
       "file": "providers/puter.json",
       "sha256": "0523e645897050cc9849d6aa486c338ab734ef078a2c02fd33f812a748a81b90"
+    },
+    {
+      "file": "providers/pyai.json",
+      "sha256": "ddc7e02eb335feb7064a2ffc9c57e68e4c631fdf95f948af19cae386dea86cef"
     },
     {
       "file": "providers/pyrois.json",
