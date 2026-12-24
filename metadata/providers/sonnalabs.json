@@ -1,0 +1,23 @@
+{
+  "name": "SonnaLabs",
+  "description": "All-in-one creative AI studio and API for speech, image, video, and music generation across multiple upstream model providers.",
+  "icons": [
+    {
+      "src": "https://sonnalabs.app/assets/images/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "urls": {
+    "homepage": "https://sonnalabs.app",
+    "docs": "https://docs.sonnalabs.app",
+    "console": "https://ai.sonnalabs.app/app/console",
+    "pricing": "https://sonnalabs.app/pricing",
+    "privacyPolicy": "https://sonnalabs.app/legal/privacy-policy",
+    "termsOfService": "https://sonnalabs.app/legal/terms-of-service"
+  },
+  "providerCountry": "ID",
+  "category": "gateway_router"
+}
