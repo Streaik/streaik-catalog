@@ -1,0 +1,17 @@
+{
+  "name": "Moses",
+  "description": "Voice APIs for realtime speech-to-text, text-to-speech, and AI speech detection.",
+  "urls": {
+    "homepage": "https://moses-ai.com",
+    "docs": "https://moses-ai.com/tts_stt/api.html",
+    "console": "https://moses-ai.com/console",
+    "pricing": "https://moses-ai.com/pricing/",
+    "privacyPolicy": "https://moses-ai.com/privacy_policy.html",
+    "termsOfService": "https://moses-ai.com/legal.html"
+  },
+  "providerCountry": "DE",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
