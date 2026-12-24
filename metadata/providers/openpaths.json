@@ -1,0 +1,13 @@
+{
+  "name": "OpenPaths",
+  "description": "OpenAI- and Anthropic-compatible model gateway with unified routing across language, image, video, audio, embedding, and 3D models.",
+  "urls": {
+    "homepage": "https://openpaths.io",
+    "docs": "https://openpaths.io/docs",
+    "pricing": "https://openpaths.io/pricing",
+    "termsOfService": "https://openpaths.io/terms",
+    "privacyPolicy": "https://openpaths.io/privacy"
+  },
+  "providerCountry": "NZ",
+  "category": "gateway_router"
+}

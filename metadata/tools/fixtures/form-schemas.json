@@ -1304,6 +1304,36 @@
     },
     {
       "context": {
+        "provider": "openpaths",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "openpaths/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openpaths/language.json"
+    },
+    {
+      "context": {
+        "provider": "openpaths",
+        "type": "language",
+        "route": "/v1/chat/completions",
+        "model": "openpaths/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openpaths/language.json"
+    },
+    {
+      "context": {
+        "provider": "openpaths",
+        "type": "language",
+        "route": "/v1/messages",
+        "model": "openpaths/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/openpaths/language.json"
+    },
+    {
+      "context": {
         "provider": "palabraai",
         "type": "speech",
         "route": "websocket",
@@ -2625,6 +2655,14 @@
       },
       "invalid": {
         "output_format": "bmp"
+      }
+    },
+    "forms/openpaths/language.json": {
+      "valid": {
+        "reasoning_effort": "auto"
+      },
+      "invalid": {
+        "reasoning_effort": "max"
       }
     },
     "forms/palabraai/speech/model/tts.json": {
