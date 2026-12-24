@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "f977e669cbd33a7ced499bac8bdb0df23df7d5b85ec9ba229df351d0c3fb2367"
+      "sha256": "dd1731c82055712e5239d6c6bcf20862315deec2b2d38565506b025f3f9d40f9"
     },
     {
       "file": "forms/aderra/image.json",
@@ -76,6 +76,14 @@
     {
       "file": "forms/cloudecodes/language.json",
       "sha256": "46ac1ffa3b2b9a4e53f420e2146fbf0218b5cff88a337667af110d211d31ce4e"
+    },
+    {
+      "file": "forms/cognariai/speech.json",
+      "sha256": "18f7174b8d1511f472950f4d8e74777921a1aa656e13bba45511a84c8d6e1f09"
+    },
+    {
+      "file": "forms/cognariai/transcription.json",
+      "sha256": "a50f7ec24a77f9110399f2028f650ebaece134564aa0f75c01f9cc0149b38241"
     },
     {
       "file": "forms/deepgram/speech.json",
@@ -490,6 +498,10 @@
       "sha256": "b30c56a29492e74a651dd9227b92b0899ebbb8897f845a22d80cf98d2e23b879"
     },
     {
+      "file": "models/providers/cognariai.json",
+      "sha256": "effffbab68f50b22e3d2958270b78f4abe2283451f3bab72afb38d4a16731139"
+    },
+    {
       "file": "models/providers/cortecs.json",
       "sha256": "be3f93ff31815009ff7b7abd9fc95a684152d81b87cc2e6623d318c79e06f980"
     },
@@ -876,6 +888,10 @@
     {
       "file": "pricing/providers/cerebras.json",
       "sha256": "f4bc63bb4ba9585c9e93119b5c3cc4db855933f177c9378c50e59cf453eef01b"
+    },
+    {
+      "file": "pricing/providers/cognariai.json",
+      "sha256": "2511062ed0ec6b903636ab690699dced9f4f5b4215784b87e1675070ae8440bb"
     },
     {
       "file": "pricing/providers/cohere.json",
@@ -1758,6 +1774,10 @@
       "sha256": "9b49a09c291b0b0cd5282528d4af2ed00d03f7c3375e30f969a809b9f6413963"
     },
     {
+      "file": "providers/cognariai.json",
+      "sha256": "e734df1b9a4db0922d37ca158ed14980a478630980a86c790446fa339c39ce7d"
+    },
+    {
       "file": "providers/cognitivessai.json",
       "sha256": "8cc4d0f4d54806f4fd321abdbd047c95021797eb76bf25c14c97db7cb631cdcf"
     },
@@ -2419,7 +2439,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0206210cee23d30fe53a4363e0e8ba53e2c6d392ce8e5d787c8f5d3a95451665"
+      "sha256": "2da3e3a1a2acde2c8737823f73196e179d19dba1b22cf8f2f2a291a1243c225e"
     },
     {
       "file": "providers/infer.json",

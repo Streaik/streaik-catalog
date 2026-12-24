@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CognariAI speech settings",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string" },
+    "format": { "title": "Format", "enum": ["mp3", "wav", "ogg"] },
+    "slang_mode": { "title": "Slang mode", "type": "boolean" },
+    "speed": { "title": "Speed", "type": "number", "minimum": 0.5, "maximum": 2 },
+    "emotion": { "title": "Emotion", "enum": ["neutral", "friendly", "excited", "calm"] }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "cognariai/speech-to-text": {
+    "pricing": {
+      "input": "0.004"
+    }
+  },
+  "cognariai/text-to-speech": {
+    "pricing": {
+      "input": "0.006"
+    }
+  },
+  "cognariai/voice-agent": {
+    "pricing": {
+      "input": "0.0003333333333333"
+    }
+  }
+}

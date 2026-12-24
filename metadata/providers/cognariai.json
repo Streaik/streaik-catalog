@@ -1,0 +1,13 @@
+{
+  "name": "CognariAI",
+  "description": "African voice AI APIs for speech-to-text, text-to-speech, voice agents, voice cloning, slang processing, and airtime payments.",
+  "urls": {
+    "homepage": "https://www.cognariai.com",
+    "docs": "https://www.cognariai.com/docs",
+    "console": "https://www.cognariai.com/api-dashboard",
+    "pricing": "https://www.cognariai.com/pricing",
+    "privacyPolicy": "https://www.cognariai.com/privacy",
+    "termsOfService": "https://www.cognariai.com/terms"
+  },
+  "category": "media_voice"
+}

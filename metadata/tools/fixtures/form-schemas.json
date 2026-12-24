@@ -1502,6 +1502,66 @@
     },
     {
       "context": {
+        "provider": "cognariai",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "cognariai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/cognariai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "cognariai",
+        "type": "speech",
+        "route": "/api/speech/stream",
+        "model": "cognariai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/cognariai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "cognariai",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "cognariai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/cognariai/speech.json"
+    },
+    {
+      "context": {
+        "provider": "cognariai",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "cognariai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/cognariai/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "cognariai",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "cognariai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/cognariai/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "cognariai",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "cognariai/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/cognariai/transcription.json"
+    },
+    {
+      "context": {
         "provider": "together",
         "type": "language",
         "route": "/api/chat",
@@ -2634,6 +2694,27 @@
         "sttOptions": {
           "diarization": "no"
         }
+      }
+    },
+    "forms/cognariai/speech.json": {
+      "valid": {
+        "format": "wav",
+        "slang_mode": true,
+        "speed": 1.25,
+        "emotion": "friendly"
+      },
+      "invalid": {
+        "speed": 2.5
+      }
+    },
+    "forms/cognariai/transcription.json": {
+      "valid": {
+        "language": "en-NG",
+        "diarize": true,
+        "timestamps": false
+      },
+      "invalid": {
+        "diarize": "true"
       }
     },
     "forms/voicemaker/transcription.json": {
