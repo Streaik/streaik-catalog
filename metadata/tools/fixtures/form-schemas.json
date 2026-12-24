@@ -3223,6 +3223,26 @@
         ]
       },
       "schema": "forms/vatistech/transcription/tag/realtime.json"
+    },
+    {
+      "context": {
+        "provider": "castreader",
+        "type": "speech",
+        "route": "/api/speech",
+        "model": "castreader/clone-v1",
+        "tags": []
+      },
+      "schema": "forms/castreader/speech.json"
+    },
+    {
+      "context": {
+        "provider": "castreader",
+        "type": "speech",
+        "route": "/v1/audio/speech",
+        "model": "castreader/clone-v1",
+        "tags": []
+      },
+      "schema": "forms/castreader/speech.json"
     }
   ],
   "validation": {
@@ -3248,6 +3268,14 @@
       },
       "invalid": {
         "output_format": "mp3_24000_160"
+      }
+    },
+    "forms/castreader/speech.json": {
+      "valid": {
+        "return_timestamps": true
+      },
+      "invalid": {
+        "return_timestamps": "true"
       }
     },
     "forms/giggy/transcription.json": {
