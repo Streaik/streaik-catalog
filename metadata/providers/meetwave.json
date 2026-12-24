@@ -1,0 +1,14 @@
+{
+  "name": "MeetWave",
+  "description": "Bot-free meeting notes and transcription platform, with meeting summaries, action items, and a speech-to-text API.",
+  "urls": {
+    "homepage": "https://meetwave.io",
+    "docs": "https://developers.meetwave.io/docs/authentication",
+    "console": "https://app.meetwave.io",
+    "pricing": "https://meetwave.io/pricing",
+    "privacyPolicy": "https://meetwave.io/privacy",
+    "termsOfService": "https://meetwave.io/terms"
+  },
+  "providerCountry": "GE",
+  "category": "app_tools"
+}

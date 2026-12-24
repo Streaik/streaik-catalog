@@ -2575,7 +2575,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a4eb3e5e0613809610bbb0a735511231d8096c36b5454acba7af7f6dcd1b3e76"
+      "sha256": "0441043b133ba1a37874d0f5753e158b1dac6b58714d4be3ccb13db877bae80d"
     },
     {
       "file": "providers/infer.json",
@@ -3012,6 +3012,10 @@
     {
       "file": "providers/mayaresearch.json",
       "sha256": "702ba97693de08267857e7aba4c5a1a9e67ce18079770da5d0119d4e1490e617"
+    },
+    {
+      "file": "providers/meetwave.json",
+      "sha256": "a42f13736cb8f1a68605ca17283c22a6ec0a81d3b76e5f2af5ce4c3c7b0a4834"
     },
     {
       "file": "providers/megallm.json",
