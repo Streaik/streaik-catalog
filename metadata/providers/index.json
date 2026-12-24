@@ -3290,5 +3290,9 @@
   {
     "id": "earendil",
     "file": "earendil.json"
+  },
+  {
+    "id": "inferway",
+    "file": "inferway.json"
   }
 ]
