@@ -1042,6 +1042,10 @@
       "sha256": "e845591693feb4bdeed13ed371f3ce6703430e8aa5ac4d90044447c5c21349bd"
     },
     {
+      "file": "pricing/providers/prevps.json",
+      "sha256": "92dfd2600b9557b94e6fca9e8a0d17d360ff5d214cdf3b42760d10457d2ad1c8"
+    },
+    {
       "file": "pricing/providers/raya.json",
       "sha256": "1d1503ddce337cc022d0cc3faced3145fb9c855d773a88321a574f82eabd45fd"
     },
@@ -2415,7 +2419,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "274af64a0fd63dea78ffe1db70608f051793b167de71735eb502acb77e7496db"
+      "sha256": "30f71b0b812c67e16348514ece6d906e58c8509239da9fb2f6a029afa26296ed"
     },
     {
       "file": "providers/infer.json",
@@ -3472,6 +3476,10 @@
     {
       "file": "providers/predictionguard.json",
       "sha256": "3a70aa7e08bb5045e178352a1df3dc1a0c6630d2a9ed7c2193137517af88e1c9"
+    },
+    {
+      "file": "providers/prevps.json",
+      "sha256": "5edc72f76d85aacba2743b4b047b2d37edb1b1ce228e44cb0ad6d9fe1e4df2b6"
     },
     {
       "file": "providers/primalabs.json",

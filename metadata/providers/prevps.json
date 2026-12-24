@@ -1,0 +1,19 @@
+{
+  "name": "PreVPS",
+  "description": "PreVPS provides prepaid AI Credits for open-weight models through an OpenAI-compatible API and Anthropic Messages compatibility.",
+  "urls": {
+    "homepage": "https://prevps.com",
+    "docs": "https://prevps.com/ai-inference/",
+    "console": "https://prevps.com/clients/clientarea.php",
+    "pricing": "https://prevps.com/ai-inference/#pv-ai-pricing-title",
+    "privacyPolicy": "https://prevps.com/privacy-policy/",
+    "termsOfService": "https://prevps.com/terms-conditions/"
+  },
+  "providerCountry": "GI",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Americas",
+    "Europe",
+    "Asia"
+  ]
+}
