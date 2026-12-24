@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "3a2935482efffe576a07aa58d173d442c6ed118da04d391b9ace035a6a85ad3d"
+      "sha256": "82db87b4b2bd1fdb4813e787e64afc1b8a4461bbd9f6ea24a5d38b0bf408a3e2"
     },
     {
       "file": "forms/aderra/image.json",
@@ -344,6 +344,10 @@
     {
       "file": "forms/openai/transcription/tag/realtime.json",
       "sha256": "8ff3d42129907eec8c46d3c9c48b22a8bda1612d7686935c018a75caeda523e6"
+    },
+    {
+      "file": "forms/openpaths/language.json",
+      "sha256": "fca55e23b0d32938495abbfa136549b6bdbb9f12e7a2b4bb7fe5d2fe6382200a"
     },
     {
       "file": "forms/openrouter/image.json",
@@ -2535,7 +2539,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "7fad901b3bce448a0ae66e8903dbd0a1d7c08bfb11ca3044c3261eb8a7557875"
+      "sha256": "b38685aa44655843b700402af3f8ca4956a87b3900d601d1953b9d06447f356a"
     },
     {
       "file": "providers/infer.json",
@@ -3416,6 +3420,10 @@
     {
       "file": "providers/openocr.json",
       "sha256": "09a15f141b9382dc9d77379f7fb2c6ddf72a9584af098ebf1007468430eb0ffa"
+    },
+    {
+      "file": "providers/openpaths.json",
+      "sha256": "2848cd9d3ac45b7b0fbfa0f6ed1f80d71360215d4222174b0f7981125e0b8138"
     },
     {
       "file": "providers/openrelay.json",

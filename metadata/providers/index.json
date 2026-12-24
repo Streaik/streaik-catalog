@@ -20,6 +20,10 @@
     "file": "openrouter.json"
   },
   {
+    "id": "openpaths",
+    "file": "openpaths.json"
+  },
+  {
     "id": "openrelay",
     "file": "openrelay.json"
   },
