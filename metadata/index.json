@@ -2575,7 +2575,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "bd29e3fe7121379de1520375170c2c4702da70b7e91bf473ce25ef667a69344a"
+      "sha256": "a4eb3e5e0613809610bbb0a735511231d8096c36b5454acba7af7f6dcd1b3e76"
     },
     {
       "file": "providers/infer.json",
@@ -3556,6 +3556,10 @@
     {
       "file": "providers/parse.json",
       "sha256": "2af8e168698219392d99fe174ffdb547b277adc832dfa9f54ff75e127c42f5a8"
+    },
+    {
+      "file": "providers/parserkit.json",
+      "sha256": "968961d3ca9ef2f9ca149f64bb5c0473a4752e4f972054819cd268e57d6396cb"
     },
     {
       "file": "providers/particle.json",

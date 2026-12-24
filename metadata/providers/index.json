@@ -3416,6 +3416,10 @@
     "file": "theparsercompany.json"
   },
   {
+    "id": "parserkit",
+    "file": "parserkit.json"
+  },
+  {
     "id": "simplyparse",
     "file": "simplyparse.json"
   },
