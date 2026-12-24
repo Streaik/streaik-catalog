@@ -890,6 +890,10 @@
       "sha256": "d2c3f2f69e7c21a7261c7e53edfccb279d0abd0acc1113deae00151c600b2080"
     },
     {
+      "file": "models/providers/voizum.json",
+      "sha256": "320e34048ee726b7b0dcaa4608a9f9d2d1ff23d0f65b397ea6e2dc4da7aa6c9f"
+    },
+    {
       "file": "models/providers/wavetranscribe.json",
       "sha256": "4d02e2a73d32297e29ebb42f48a727e3ac2f39a38ab52ef045443ebdd4c73172"
     },
@@ -2551,7 +2555,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c3c072093aa8060073767b845187e89c84327215817cd972ed47a5cc58ae0265"
+      "sha256": "5ecf2301370723c60742dd198e60f76520cbac4828775aa0e9f6c26b35000508"
     },
     {
       "file": "providers/infer.json",
@@ -4500,6 +4504,10 @@
     {
       "file": "providers/voicemaker.json",
       "sha256": "0895d1f3a0ac755456c90d3f7757c2a23a27124fcbb29bd79dbce032e94d92e3"
+    },
+    {
+      "file": "providers/voizum.json",
+      "sha256": "502bf6b5eb1c77836155c7014fce6f080df3ca7dea66adb5da421475324723e3"
     },
     {
       "file": "providers/volink.json",

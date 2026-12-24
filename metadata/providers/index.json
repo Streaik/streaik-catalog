@@ -3418,5 +3418,9 @@
   {
     "id": "cantogen",
     "file": "cantogen.json"
+  },
+  {
+    "id": "voizum",
+    "file": "voizum.json"
   }
 ]
