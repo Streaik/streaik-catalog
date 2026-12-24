@@ -3382,5 +3382,9 @@
   {
     "id": "extella",
     "file": "extella.json"
+  },
+  {
+    "id": "seclai",
+    "file": "seclai.json"
   }
 ]
