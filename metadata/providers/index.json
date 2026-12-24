@@ -2720,6 +2720,10 @@
     "file": "decisionmodels.json"
   },
   {
+    "id": "decisionsapi",
+    "file": "decisionsapi.json"
+  },
+  {
     "id": "subq",
     "file": "subq.json"
   },

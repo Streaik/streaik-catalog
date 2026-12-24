@@ -1,0 +1,12 @@
+{
+  "name": "DecisionsAPI",
+  "description": "Independent playground and API that unifies multiple decision models for structured classification, scoring, and routing.",
+  "urls": {
+    "homepage": "https://decisions-api.dev",
+    "docs": "https://decisions-api.dev/docs",
+    "pricing": "https://decisions-api.dev/pricing",
+    "termsOfService": "https://decisions-api.dev/terms-of-service",
+    "privacyPolicy": "https://decisions-api.dev/privacy-policy"
+  },
+  "category": "gateway_router"
+}
