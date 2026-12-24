@@ -2535,7 +2535,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "b3641cb392439fabdee2515aac0074f371e2b0ec6504ace35a876148c9f67791"
+      "sha256": "7fad901b3bce448a0ae66e8903dbd0a1d7c08bfb11ca3044c3261eb8a7557875"
     },
     {
       "file": "providers/infer.json",
@@ -4020,6 +4020,10 @@
     {
       "file": "providers/soniox.json",
       "sha256": "5ce6a65cda0c506cf63f8996c839871cd24d49fcf4220d5c8184451479cf509d"
+    },
+    {
+      "file": "providers/sonnalabs.json",
+      "sha256": "cc2d7e9851b1c1d05528b80aaf3c2e0d3a85ea8d111de7c51470f58a5ede96de"
     },
     {
       "file": "providers/sovereigneg.json",
