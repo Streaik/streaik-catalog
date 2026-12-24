@@ -3462,5 +3462,9 @@
   {
     "id": "systemone",
     "file": "systemone.json"
+  },
+  {
+    "id": "gloo",
+    "file": "gloo.json"
   }
 ]
