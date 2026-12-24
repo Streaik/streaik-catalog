@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NaraLens video settings",
+  "type": "object",
+  "properties": {
+    "start_time": { "title": "Start time (seconds)", "type": "number", "minimum": 0 },
+    "end_time": { "title": "End time (seconds)", "type": "number", "minimum": 0 },
+    "llm": { "title": "Enable hybrid LLM reframe", "type": "boolean" },
+    "diarization": { "title": "Enable speaker diarization", "type": "boolean" }
+  }
+}

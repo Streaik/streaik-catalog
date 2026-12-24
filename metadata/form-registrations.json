@@ -234,6 +234,9 @@
     "/api/transcriptions/stream",
     "/v1/audio/transcriptions"
   ],
+  "forms/naralens/video.json": [
+    "/api/videos"
+  ],
   "forms/openai/audio.json": [
     "realtime"
   ],
