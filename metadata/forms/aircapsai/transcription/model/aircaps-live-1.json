@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "language": { "type": "string", "title": "Language" },
+    "end_of_turn": { "type": "boolean", "title": "Turn detection" },
+    "end_of_turn_mode": { "title": "Turn mode", "enum": ["min_latency", "balanced", "max_accuracy"] },
+    "word_timestamps": { "type": "boolean", "title": "Word timings" },
+    "background_suppression": { "type": "boolean", "title": "Background suppression" }
+  }
+}

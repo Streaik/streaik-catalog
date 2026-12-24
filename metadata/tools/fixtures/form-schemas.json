@@ -1,5 +1,14 @@
 {
   "selection": [
+    { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/a5s-async-v1", "route": "/api/transcriptions" }, "schema": "forms/aircapsai/transcription/model/a5s-async-v1.json" },
+    { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/a5s-async-v1", "route": "/v1/audio/transcriptions" }, "schema": "forms/aircapsai/transcription/model/a5s-async-v1.json" },
+    { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/a5s-streaming-v1", "route": "websocket" }, "schema": "forms/aircapsai/transcription/model/a5s-streaming-v1.json" },
+    { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/aircaps-live-1", "route": "websocket" }, "schema": "forms/aircapsai/transcription/model/aircaps-live-1.json" },
+    { "context": { "provider": "suissespeech", "type": "audio", "model": "suissespeech/voice-agent-realtime", "route": "suissespeech" }, "schema": "forms/suissespeech/audio.json" },
+    { "context": { "provider": "suissespeech", "type": "speech", "model": "suissespeech/studio/anna", "route": "/api/speech" }, "schema": "forms/suissespeech/speech.json" },
+    { "context": { "provider": "suissespeech", "type": "speech", "model": "suissespeech/studio/anna", "route": "/v1/audio/speech" }, "schema": "forms/suissespeech/speech.json" },
+    { "context": { "provider": "suissespeech", "type": "transcription", "model": "suissespeech/speech-to-text-batch", "route": "/api/transcriptions" }, "schema": "forms/suissespeech/transcription.json" },
+    { "context": { "provider": "suissespeech", "type": "transcription", "model": "suissespeech/speech-to-text-batch", "route": "/v1/audio/transcriptions" }, "schema": "forms/suissespeech/transcription.json" },
     {
       "context": { "provider": "spero", "type": "transcription", "model": "spero/odesa-1-pro", "route": "/api/transcriptions" },
       "schema": "forms/spero/transcription.json"
@@ -1781,6 +1790,12 @@
     }
   ],
   "validation": {
+    "forms/aircapsai/transcription/model/a5s-async-v1.json": { "valid": { "language_code": "en-GB", "accurate_timestamping": true }, "invalid": { "language_code": "auto" } },
+    "forms/aircapsai/transcription/model/a5s-streaming-v1.json": { "valid": { "language": "de", "diarization": true }, "invalid": { "diarization": "true" } },
+    "forms/aircapsai/transcription/model/aircaps-live-1.json": { "valid": { "language": "auto", "end_of_turn": true, "end_of_turn_mode": "balanced" }, "invalid": { "end_of_turn_mode": "instant" } },
+    "forms/suissespeech/audio.json": { "valid": { "dialect": "bern", "turn_taking": { "mode": "manual" } }, "invalid": { "turn_taking": { "mode": "instant" } } },
+    "forms/suissespeech/speech.json": { "valid": { "dialect": "zurich" }, "invalid": { "dialect": true } },
+    "forms/suissespeech/transcription.json": { "valid": { "lang": "de-CH,de-DE", "swiss_german_detection": true }, "invalid": { "swiss_german_detection": "true" } },
     "forms/spero/transcription.json": {
       "valid": { "transcription_mode": "clean", "smart_format": true },
       "invalid": { "transcription_mode": "unknown", "smart_format": "true" }

@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "voice": { "type": "string", "title": "Voice" },
+    "language": { "type": "string", "title": "Language" },
+    "dialect": { "type": "string", "title": "Dialect" },
+    "greeting": { "type": "string", "title": "Greeting" },
+    "turn_taking": {
+      "type": "object",
+      "title": "Turn taking",
+      "properties": {
+        "mode": { "title": "Mode", "enum": ["auto", "manual"] },
+        "interruptions": { "title": "Interruptions", "type": "boolean" }
+      }
+    }
+  }
+}

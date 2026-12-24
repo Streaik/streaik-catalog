@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "bb0c8fb31dbd38bdd27699e5f85cee66cf6358e8e9d98d09e17bbd237e08ae7b"
+      "sha256": "f977e669cbd33a7ced499bac8bdb0df23df7d5b85ec9ba229df351d0c3fb2367"
     },
     {
       "file": "forms/aderra/image.json",
@@ -16,6 +16,18 @@
     {
       "file": "forms/aderra/video.json",
       "sha256": "f98edf55dbea0523e12d3930f9dc092b9cc0276bac89cf5fd044a12a84d37759"
+    },
+    {
+      "file": "forms/aircapsai/transcription/model/a5s-async-v1.json",
+      "sha256": "ff5ac26ae5abb94123d2714536e15aaa0ee93a2fbbba503f159132d421ea0b9f"
+    },
+    {
+      "file": "forms/aircapsai/transcription/model/a5s-streaming-v1.json",
+      "sha256": "533b2bb6b360943e43edcc0fd2ece3f754622672297be166bbb864ccbe4c919f"
+    },
+    {
+      "file": "forms/aircapsai/transcription/model/aircaps-live-1.json",
+      "sha256": "14680ef23ff0dee8be6f8d21b1823d95d27ce8f96a9807965a710ee2c82d49ec"
     },
     {
       "file": "forms/amp/language.json",
@@ -354,6 +366,18 @@
       "sha256": "ce15453a32638662a0a87beb5ca6d871dc343f56b08851d7f93711ed92701f4a"
     },
     {
+      "file": "forms/suissespeech/audio.json",
+      "sha256": "a2acaab32f25b549b6c1795ece551149150e10a9328ce8673049566ab88078dd"
+    },
+    {
+      "file": "forms/suissespeech/speech.json",
+      "sha256": "2dda1f5acb2acf88b5e078701325859ed38ee2f6a9f879cdeea4b5eb80f3d6ed"
+    },
+    {
+      "file": "forms/suissespeech/transcription.json",
+      "sha256": "e186c6bf74277f0065c1554794a49a4c0c31c754526154d34ab4742581e0944e"
+    },
+    {
       "file": "forms/t0/language.json",
       "sha256": "393413d1a6427a44f9a59b6b6ea0a3887ec91a681b796476f1f8a0ef53661002"
     },
@@ -416,6 +440,10 @@
     {
       "file": "models/providers/agen.json",
       "sha256": "1ccd3a747135ca56cd6356adf55928ef7186f7952baca366a370d0e85d15f10f"
+    },
+    {
+      "file": "models/providers/aircapsai.json",
+      "sha256": "24a62c30e59542f3db04dce80a43e34c60208216b604430f917ff0c9127c6a6e"
     },
     {
       "file": "models/providers/aivara.json",
@@ -676,10 +704,6 @@
     {
       "file": "models/providers/subq.json",
       "sha256": "6ad946194919c73ad87b8449c08976068f8f45e0e32e70f836d35cf2524306cd"
-    },
-    {
-      "file": "models/providers/suissespeech.json",
-      "sha256": "59eddfd5a14259dec6e77c4097ce6c3f572c4943398c034f990b34cb9929f506"
     },
     {
       "file": "models/providers/sunbirdai.json",
@@ -1043,7 +1067,7 @@
     },
     {
       "file": "pricing/providers/suissespeech.json",
-      "sha256": "b7241ed4e403c7b02ada2259de7c26c35aac1676bb2a6e24b506bfa12950f087"
+      "sha256": "b23371ad39df139fe98f43206e6b6c8c20f64faace67f2157112014fdc2c917f"
     },
     {
       "file": "pricing/providers/synexa.json",

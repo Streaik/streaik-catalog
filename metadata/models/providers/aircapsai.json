@@ -1,0 +1,29 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "aircapsai/aircaps-live-1",
+      "object": "model",
+      "owned_by": "AirCapsAI",
+      "name": "AirCaps AI Live-1",
+      "type": "transcription",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "aircapsai/a5s-streaming-v1",
+      "object": "model",
+      "owned_by": "AirCapsAI",
+      "name": "A5S Streaming v1",
+      "description": "Live captions with speaker labels (early access).",
+      "type": "transcription",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "aircapsai/a5s-async-v1",
+      "object": "model",
+      "owned_by": "AirCapsAI",
+      "name": "A5S Async v1",
+      "type": "transcription"
+    }
+  ]
+}
