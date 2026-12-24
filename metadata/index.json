@@ -2575,7 +2575,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0711cdc12cd0e489def6445dafbcf80b4a4d26d54d24679b6448e010bbdf1808"
+      "sha256": "bd29e3fe7121379de1520375170c2c4702da70b7e91bf473ce25ef667a69344a"
     },
     {
       "file": "providers/infer.json",
@@ -3924,6 +3924,10 @@
     {
       "file": "providers/sarvam.json",
       "sha256": "cf19e3655b528ba20f6ea1409c8e0ba6d3f97e7eb63814d4870adec6373b1888"
+    },
+    {
+      "file": "providers/sataves.json",
+      "sha256": "b2271736ef987ca1cf7fbbd1c8091d6835a9fe6a3bdfc4de7f814152e06f3a5d"
     },
     {
       "file": "providers/scaleway.json",
