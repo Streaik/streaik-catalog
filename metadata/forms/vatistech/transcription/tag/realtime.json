@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VatisTech real-time transcription settings",
+  "type": "object",
+  "properties": {
+    "commit": { "title": "Segment commit mode", "enum": ["vad", "manual", "turn"] },
+    "vad_silence_s": { "title": "VAD silence threshold (s)", "type": "number", "minimum": 0.2, "maximum": 3 },
+    "turn_sensitivity": { "title": "Turn sensitivity", "type": "number", "minimum": 0, "maximum": 1 },
+    "speaker_updates": { "title": "Delayed speaker updates", "type": "boolean" },
+    "entities": { "title": "Entity extraction", "type": "boolean" },
+    "multichannel": { "title": "Multichannel input", "type": "boolean" },
+    "numbers": { "title": "Number formatting", "enum": ["digits", "words"] },
+    "vocabulary_id": { "title": "Vocabulary ID", "type": "string" },
+    "vocabulary_strength": { "title": "Vocabulary strength", "type": "number", "minimum": 0, "maximum": 2 },
+    "store": { "title": "Store session metadata", "type": "boolean" },
+    "improve_model": { "title": "Improve model", "type": "boolean" }
+  }
+}

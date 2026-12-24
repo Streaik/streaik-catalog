@@ -3400,6 +3400,10 @@
     "file": "wavetranscribe.json"
   },
   {
+    "id": "vatistech",
+    "file": "vatistech.json"
+  },
+  {
     "id": "superagentslabs",
     "file": "superagentslabs.json"
   },

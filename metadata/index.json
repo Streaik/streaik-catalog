@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "82db87b4b2bd1fdb4813e787e64afc1b8a4461bbd9f6ea24a5d38b0bf408a3e2"
+      "sha256": "f2ce7447ba3a504804f77138ef023b02b7020ec3d34e0996160143acdf046b64"
     },
     {
       "file": "forms/aderra/image.json",
@@ -476,6 +476,14 @@
     {
       "file": "forms/varmir/transcription/tag/realtime.json",
       "sha256": "2e6974046d3fbcb902a655f7c06652339a84f8ce3252296d3aeb00ca68316344"
+    },
+    {
+      "file": "forms/vatistech/transcription.json",
+      "sha256": "02e17bb1d391cfedfefba805af97cd1f50ab753523501a9b69582c7362d9fcd9"
+    },
+    {
+      "file": "forms/vatistech/transcription/tag/realtime.json",
+      "sha256": "238fe51dcd977cbc144b569da27f900f21d443248ca766b61fdd8e21d6813f84"
     },
     {
       "file": "forms/voicely/speech.json",
@@ -1236,6 +1244,10 @@
     {
       "file": "pricing/providers/vakyamai.json",
       "sha256": "429258d0a7f461bcbbe9b387099b6c68af3a44561127b408a26db638a6325b65"
+    },
+    {
+      "file": "pricing/providers/vatistech.json",
+      "sha256": "f9e9b1c61904e823343ff9ed3b7ae136a58860f0e2ae552444c33524f6a28730"
     },
     {
       "file": "pricing/providers/verbatik.json",
@@ -2555,7 +2567,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5ecf2301370723c60742dd198e60f76520cbac4828775aa0e9f6c26b35000508"
+      "sha256": "62ff185b0625aed95072d31f56ae2429e7f667138aeeadddfa5db0629f9cd722"
     },
     {
       "file": "providers/infer.json",
@@ -4432,6 +4444,10 @@
     {
       "file": "providers/varmir.json",
       "sha256": "7a7e754d1dde6139a55d2362515dad40e8245036be0d31170b0e3c619af329b1"
+    },
+    {
+      "file": "providers/vatistech.json",
+      "sha256": "2042345e1aeb3217fb4bb6e7cc1b41f24a3bf7d4052ed884c89a05c67f8fa36b"
     },
     {
       "file": "providers/venice.json",

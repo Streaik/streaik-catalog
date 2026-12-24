@@ -515,5 +515,13 @@
   "forms/wavetranscribe/transcription.json": [
     "/api/transcriptions",
     "/v1/audio/transcriptions"
+  ],
+  "forms/vatistech/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/vatistech/transcription/tag/realtime.json": [
+    "websocket"
   ]
 }
