@@ -2535,7 +2535,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "72a4c695638026e2269af57a0174a145b53546f3472b1bc3cece1410dc94bb1b"
+      "sha256": "b3641cb392439fabdee2515aac0074f371e2b0ec6504ace35a876148c9f67791"
     },
     {
       "file": "providers/infer.json",
@@ -4136,6 +4136,10 @@
     {
       "file": "providers/sunoapi.json",
       "sha256": "985c2bdb9e91f32af5d747dfac36a8fc75d058af83bb407001b7178bee252ab1"
+    },
+    {
+      "file": "providers/superagentslabs.json",
+      "sha256": "bd9b61235a7d5ba9e2c79e3bfab5192ea698e5d50a81fe2ce613ad05ba470a62"
     },
     {
       "file": "providers/suprsonic.json",
