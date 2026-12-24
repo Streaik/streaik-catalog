@@ -1,0 +1,29 @@
+{
+  "name": "Fluxions",
+  "description": "Voice AI platform for transcription, reasoning, and expressive speech with hosted API and on-device products.",
+  "urls": {
+    "homepage": "https://fluxions.ai",
+    "docs": "https://fluxions.ai/docs",
+    "pricing": "https://fluxions.ai/pricing",
+    "console": "https://fluxions.ai/account",
+    "privacyPolicy": "https://fluxions.ai/terms",
+    "termsOfService": "https://fluxions.ai/terms"
+  },
+  "providerCountry": "GB",
+  "category": "media_voice",
+  "apiBaseUrl": "https://api.fluxions.ai",
+  "endpoints": {
+    "transcription": [
+      "/transcriptions",
+      "/transcriptions/{id}"
+    ],
+    "speech": [
+      "/vui/voices",
+      "/vui/v1/tts",
+      "/vui/v1/tts/ws",
+      "/vui/v1/voices",
+      "/vui/v1/voices/mine",
+      "/vui/v1/voices/delete"
+    ]
+  }
+}
