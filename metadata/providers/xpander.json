@@ -1,0 +1,17 @@
+{
+  "name": "xpander",
+  "description": "Vendor-neutral control plane for building, running, and governing AI agents across models, tools, and deployment environments.",
+  "urls": {
+    "homepage": "https://xpander.ai",
+    "docs": "https://docs.xpander.ai",
+    "console": "https://chat.xpander.ai",
+    "pricing": "https://xpander.ai/pricing",
+    "privacyPolicy": "https://xpander.ai/privacy-policy",
+    "termsOfService": "https://xpander.ai/terms-of-service"
+  },
+  "providerCountry": "IL",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "World"
+  ]
+}
