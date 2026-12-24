@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "dde9d50f4de789ee9d51515988e758a6316047f3eb38bca265631db9a9f5be16"
+      "sha256": "bfad5d8ff92a38dc85268ffaabd7ad6f564bc6c25502dfa411d8b0b7563a6dbc"
     },
     {
       "file": "forms/aderra/image.json",
@@ -174,6 +174,22 @@
       "sha256": "6e280faf4e2bdaae0e2e03c649c499c5ae7fe10e68551f393caf12c0a86677bc"
     },
     {
+      "file": "forms/giggy/speech.json",
+      "sha256": "108d219d385c9ec31f13243432a0d17478bff5799edf401c06b283a89de71f84"
+    },
+    {
+      "file": "forms/giggy/speech/tag/realtime.json",
+      "sha256": "9f458935a9d7bd167855edd7417959fbbebbe8c71cdfceef19683ed13f172e40"
+    },
+    {
+      "file": "forms/giggy/transcription.json",
+      "sha256": "5822dc813df619dd67c78776a83f0150ad7ec8190a2c82c5fa8a66714f9b90c3"
+    },
+    {
+      "file": "forms/giggy/transcription/tag/realtime.json",
+      "sha256": "17502934b49bd032f6a16f988a5a26bab4b442f0334bf8f3635329ebd2483593"
+    },
+    {
       "file": "forms/gladia/transcription.json",
       "sha256": "2862db2790f0211f3e7bcf74399d53204ea98821d03b93ff994a20cee769b482"
     },
@@ -236,6 +252,10 @@
     {
       "file": "forms/mistral/transcription/tag/realtime.json",
       "sha256": "98a1841eb0e889757c4345674ea687f00c1d64706030c7209788f562d42f2259"
+    },
+    {
+      "file": "forms/modulate/transcription.json",
+      "sha256": "c789e710c8aef7efac6ff9bdbe506c9ab5c4de5daedeabc087c26a8a46146d4e"
     },
     {
       "file": "forms/morph/transcription/model/morph-transcribe-live.json",
@@ -676,6 +696,10 @@
     {
       "file": "models/providers/modelslab.json",
       "sha256": "2bf1159597bd0db524fa392b61686962ddd7a66406eb5b17627afa27a5c66e38"
+    },
+    {
+      "file": "models/providers/modulate.json",
+      "sha256": "91b430894637250393eb7fa4d27d062717343812941ae8fb68686f99d4e278e7"
     },
     {
       "file": "models/providers/monica.json",

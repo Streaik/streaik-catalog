@@ -1,5 +1,18 @@
 {
   "selection": [
+    { "context": { "provider": "giggy", "type": "speech", "model": "giggy/giggyspeech", "route": "/api/speech" }, "schema": "forms/giggy/speech.json" },
+    { "context": { "provider": "giggy", "type": "speech", "model": "giggy/giggyspeech", "route": "/api/speech/stream" }, "schema": "forms/giggy/speech.json" },
+    { "context": { "provider": "giggy", "type": "speech", "model": "giggy/giggyspeech", "route": "/v1/audio/speech" }, "schema": "forms/giggy/speech.json" },
+    { "context": { "provider": "giggy", "type": "speech", "model": "giggy/giggyspeech", "route": "/api/chat" }, "schema": "forms/giggy/speech.json" },
+    { "context": { "provider": "giggy", "type": "speech", "model": "giggy/giggyspeech/11111111-2222-4333-8444-555555555555", "tags": ["realtime", "voice"], "route": "websocket" }, "schema": "forms/giggy/speech/tag/realtime.json" },
+    { "context": { "provider": "giggy", "type": "transcription", "model": "giggy/giggy-stt", "route": "/api/transcriptions" }, "schema": "forms/giggy/transcription.json" },
+    { "context": { "provider": "giggy", "type": "transcription", "model": "giggy/giggy-stt", "route": "/v1/audio/transcriptions" }, "schema": "forms/giggy/transcription.json" },
+    { "context": { "provider": "giggy", "type": "transcription", "model": "giggy/giggy-stt", "route": "/api/chat" }, "schema": "forms/giggy/transcription.json" },
+    { "context": { "provider": "giggy", "type": "transcription", "model": "giggy/giggy-stt", "tags": ["realtime"], "route": "websocket" }, "schema": "forms/giggy/transcription/tag/realtime.json" },
+    { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "/api/transcriptions" }, "schema": "forms/modulate/transcription.json" },
+    { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "/v1/audio/transcriptions" }, "schema": "forms/modulate/transcription.json" },
+    { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "/api/chat" }, "schema": "forms/modulate/transcription.json" },
+    { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "websocket" }, "schema": null },
     { "context": { "provider": "audiopodai", "type": "speech", "model": "audiopodai/audiosonic/voice-1", "route": "/api/chat" }, "schema": "forms/audiopodai/speech/model/audiosonic.json" },
     { "context": { "provider": "audiopodai", "type": "speech", "model": "audiopodai/audiosonic", "route": "/api/speech" }, "schema": "forms/audiopodai/speech/model/audiosonic.json" },
     { "context": { "provider": "audiopodai", "type": "speech", "model": "audiopodai/tts/voice-1", "route": "/v1/audio/speech" }, "schema": "forms/audiopodai/speech/model/audiosonic.json" },
@@ -1947,6 +1960,11 @@
     }
   ],
   "validation": {
+    "forms/giggy/speech.json": { "valid": { "mode": "batch", "seed": 0, "privacy": { "content_retention_12h": false } }, "invalid": { "mode": "offline", "seed": -1 } },
+    "forms/giggy/speech/tag/realtime.json": { "valid": { "output_format": "pcm_16000", "voice_settings": { "speed": 1.2 } }, "invalid": { "output_format": "mp3_24000_160" } },
+    "forms/giggy/transcription.json": { "valid": { "mode": "batch", "timestamps": true, "language": "en" }, "invalid": { "timestamps": "true" } },
+    "forms/giggy/transcription/tag/realtime.json": { "valid": { "language": "nl", "options": { "endpointing": "external" } }, "invalid": { "privacy": { "content_retention_12h": 12 } } },
+    "forms/modulate/transcription.json": { "valid": { "speaker_diarization": false, "language": "en-US", "config": { "custom_terms": ["Velma", { "term": "Modulate", "pronunciations": ["MOD-you-late"] }] } }, "invalid": { "config": "{}", "emotion_signal": 1 } },
     "forms/broadrouter/transcription/model/broadnet/cohere-transcribe.json": {
       "valid": { "language": "en" },
       "invalid": { "language": "English" }

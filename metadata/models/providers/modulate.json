@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "modulate/velma-2-stt-batch",
+      "object": "model",
+      "owned_by": "Modulate",
+      "name": "Velma 2 Batch",
+      "type": "transcription",
+      "description": "Multilingual batch transcription with optional per-utterance signals."
+    }
+  ]
+}

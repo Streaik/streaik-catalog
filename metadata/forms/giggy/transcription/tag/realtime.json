@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Giggy live transcription",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string" },
+    "options": { "title": "Recognition", "type": "object", "properties": {
+      "endpointing": { "title": "External endpointing", "enum": ["external"] }
+    } },
+    "privacy": { "title": "Privacy", "type": "object", "properties": {
+      "content_retention_12h": { "title": "12-hour retention", "type": "boolean" },
+      "compute_eea_adequate_only": { "title": "EEA/adequate only", "type": "boolean" }
+    } }
+  }
+}

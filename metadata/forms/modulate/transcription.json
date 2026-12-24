@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Modulate transcription",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string", "pattern": "^[A-Za-z]{2,3}([-_][A-Za-z0-9]+)*$" },
+    "speaker_diarization": { "title": "Diarization", "type": "boolean" },
+    "medical_domain": { "title": "Medical", "type": "boolean" },
+    "emotion_signal": { "title": "Emotion", "type": "boolean" },
+    "accent_signal": { "title": "Accent", "type": "boolean" },
+    "deepfake_signal": { "title": "Deepfake", "type": "boolean" },
+    "pii_phi_tagging": { "title": "PII/PHI", "type": "boolean" },
+    "config": { "title": "Config", "type": "object", "additionalProperties": true }
+  }
+}
