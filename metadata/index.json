@@ -894,6 +894,10 @@
       "sha256": "84e8bf69afa26a5645ef14ee3108fbe19bcdca6197454a9f4c9b8ceaba23c106"
     },
     {
+      "file": "pricing/providers/boboykavoice.json",
+      "sha256": "dc30ddbc588ba7030e5fa67bdb4f878d3ddfb00981e38b895c76ae0c91c8ea15"
+    },
+    {
       "file": "pricing/providers/broadrouter.json",
       "sha256": "3cbab782c12d78067003dccd8721206112379130d166d6bf3659cfcddaccf016"
     },
@@ -1600,6 +1604,10 @@
     {
       "file": "providers/blockrun.json",
       "sha256": "c283fcf5552af8bf3a6e9f6e5a496a17a960c6fe14a28a7746964d89e292c4f8"
+    },
+    {
+      "file": "providers/boboykavoice.json",
+      "sha256": "108cef02e4bf9ebebd67724646921db6be445032e5e0fd28ab105e5b70d77467"
     },
     {
       "file": "providers/botnoi.json",
@@ -2463,7 +2471,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ae0715a52228329a38eee63b25a80b913faa501b89415e69f549626f4006d160"
+      "sha256": "0db2506ba206573b55dde882410161d4747794b444d56e834227ceabb50efd38"
     },
     {
       "file": "providers/infer.json",

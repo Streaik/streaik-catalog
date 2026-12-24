@@ -3362,5 +3362,9 @@
   {
     "id": "modellix",
     "file": "modellix.json"
+  },
+  {
+    "id": "boboykavoice",
+    "file": "boboykavoice.json"
   }
 ]

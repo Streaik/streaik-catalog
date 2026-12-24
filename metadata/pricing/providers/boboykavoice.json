@@ -1,0 +1,12 @@
+{
+  "boboykavoice/tts": {
+    "pricing": {
+      "input": "0.000005"
+    }
+  },
+  "boboykavoice/stt": {
+    "pricing": {
+      "input": "0.00005"
+    }
+  }
+}
