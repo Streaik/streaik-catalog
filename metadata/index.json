@@ -794,6 +794,10 @@
       "sha256": "504e2b8ec892a26113961e565d677608a789960d4fb39dd49eaaf83700f8d248"
     },
     {
+      "file": "models/providers/simplyparse.json",
+      "sha256": "61e44c9809299e3bab28e1984dad8e39769b80ad9a506c30b45438d8acca34c7"
+    },
+    {
       "file": "models/providers/sproutsdata.json",
       "sha256": "4b15b5ca4b00e98bd8ac39e831126c4ba4303cb1703e5d8e246e02104c1c03e5"
     },
@@ -2539,7 +2543,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "04bd2cbb4a5f0f26b844a60da0d0bccdd04fad406b7c978f860af3b60e67f50b"
+      "sha256": "8a0dbad9dd18f42b3227fe0933e11e270b765683b4428590dece0bf8172ab6aa"
     },
     {
       "file": "providers/infer.json",
@@ -3980,6 +3984,10 @@
     {
       "file": "providers/simplismart.json",
       "sha256": "9eb33f057223c4503df4b15b1e58e7fdfe7874658612741937626f9878a02e16"
+    },
+    {
+      "file": "providers/simplyparse.json",
+      "sha256": "139ad711a5535c77c557130bf5a196f3fedc6d961948ae84022f60d380d28ad0"
     },
     {
       "file": "providers/simular.json",

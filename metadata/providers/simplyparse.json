@@ -1,0 +1,27 @@
+{
+  "name": "SimplyParse",
+  "description": "Document parsing API that extracts structured JSON with validation from invoices, receipts, resumes, GST tax invoices, delivery challans, and custom document schemas.",
+  "urls": {
+    "homepage": "https://www.simplyparse.com",
+    "docs": "https://docs.simplyparse.com/docs/guides",
+    "console": "https://app.simplyparse.com",
+    "pricing": "https://www.simplyparse.com/pricing",
+    "privacyPolicy": "https://www.simplyparse.com/privacy",
+    "termsOfService": "https://www.simplyparse.com/terms"
+  },
+  "providerCountry": "IN",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "Asia"
+  ],
+  "apiBaseUrl": "https://api.simplyparse.com",
+  "endpoints": {
+    "language": [
+      "/dapi/v1/parser/{slug}/parse",
+      "/dapi/v1/parser/{slug}/parse/async",
+      "/dapi/v1/parser/{slug}/document/{document_id}",
+      "/dapi/v1/parser/{slug}/parsed-data/{entry_id}",
+      "/dapi/v1/parser/{parser_id}/export/"
+    ]
+  }
+}
