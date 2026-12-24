@@ -2407,7 +2407,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ca51253569a7ec4564e6a2422ba6ead506cea6517fc85db3574ffeebca832629"
+      "sha256": "71f40232dd9253940b2949db53c4509e26b3f948c484361e0cb24ad42e4a1995"
     },
     {
       "file": "providers/infer.json",
@@ -3468,6 +3468,10 @@
     {
       "file": "providers/primeintellect.json",
       "sha256": "42c2d01142c5475096af5a35b56d1711c20c1020c5bc1a444cef1ef3e54b76c1"
+    },
+    {
+      "file": "providers/proto.json",
+      "sha256": "28ca265d6b1064485d50a03a4d20f2a0902705988b01be1447dc95a7586e24ab"
     },
     {
       "file": "providers/protoface.json",
