@@ -7,10 +7,7 @@
       "owned_by": "Moses",
       "name": "Moses Text-to-Speech",
       "type": "speech",
-      "tags": [
-        "realtime"
-      ],
-      "description": "Realtime and HTTP text-to-speech with voice cloning support."
+      "description": "HTTP text to speech with built-in and account voices."
     },
     {
       "id": "moses/stt",
@@ -18,10 +15,7 @@
       "owned_by": "Moses",
       "name": "Moses Speech-to-Text",
       "type": "transcription",
-      "tags": [
-        "realtime"
-      ],
-      "description": "Realtime and file transcription with optional AI speech detection and diarization."
+      "description": "File transcription with optional AI speech detection and diarization."
     }
   ]
 }

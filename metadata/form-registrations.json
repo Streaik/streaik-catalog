@@ -390,20 +390,25 @@
     "/v1/audio/speech"
   ],
   "forms/moses/speech.json": [
+    "/api/chat",
     "/api/speech",
     "/api/speech/stream",
     "/v1/audio/speech"
   ],
-  "forms/moses/speech/route/websocket.json": [
-    "websocket"
-  ],
   "forms/moses/transcription.json": [
+    "/api/chat",
     "/api/transcriptions",
     "/api/transcriptions/stream",
     "/v1/audio/transcriptions"
   ],
-  "forms/moses/transcription/route/websocket.json": [
-    "websocket"
+  "forms/readaloudai/speech/model/live.json": {
+    "routes": ["websocket"],
+    "modelPrefixes": ["readaloudai/live/"]
+  },
+  "forms/readaloudai/transcription.json": [
+    "/api/chat",
+    "/api/transcriptions",
+    "/v1/audio/transcriptions"
   ],
   "forms/voicemaker/language.json": [
     "/api/chat",

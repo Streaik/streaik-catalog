@@ -1644,6 +1644,10 @@
       "schema": "forms/moses/speech.json"
     },
     {
+      "context": { "provider": "moses", "type": "speech", "route": "/api/chat", "model": "moses/tts/alba" },
+      "schema": "forms/moses/speech.json"
+    },
+    {
       "context": {
         "provider": "moses",
         "type": "speech",
@@ -1673,7 +1677,7 @@
           "realtime"
         ]
       },
-      "schema": "forms/moses/speech/route/websocket.json"
+      "schema": null
     },
     {
       "context": {
@@ -1683,6 +1687,10 @@
         "model": "moses/stt",
         "tags": []
       },
+      "schema": "forms/moses/transcription.json"
+    },
+    {
+      "context": { "provider": "moses", "type": "transcription", "route": "/api/chat", "model": "moses/stt" },
       "schema": "forms/moses/transcription.json"
     },
     {
@@ -1715,7 +1723,31 @@
           "realtime"
         ]
       },
-      "schema": "forms/moses/transcription/route/websocket.json"
+      "schema": null
+    },
+    {
+      "context": { "provider": "readaloudai", "type": "speech", "route": "websocket", "model": "readaloudai/live/aria", "tags": ["voice", "realtime"] },
+      "schema": "forms/readaloudai/speech/model/live.json"
+    },
+    {
+      "context": { "provider": "readaloudai", "type": "speech", "route": "websocket", "model": "readaloudai/studio", "tags": ["realtime"] },
+      "schema": null
+    },
+    {
+      "context": { "provider": "readaloudai", "type": "speech", "route": "/api/speech", "model": "readaloudai/live" },
+      "schema": null
+    },
+    {
+      "context": { "provider": "readaloudai", "type": "transcription", "route": "/api/chat", "model": "readaloudai/speech-to-text" },
+      "schema": "forms/readaloudai/transcription.json"
+    },
+    {
+      "context": { "provider": "readaloudai", "type": "transcription", "route": "/api/transcriptions", "model": "readaloudai/speech-to-text" },
+      "schema": "forms/readaloudai/transcription.json"
+    },
+    {
+      "context": { "provider": "readaloudai", "type": "transcription", "route": "/v1/audio/transcriptions", "model": "readaloudai/speech-to-text" },
+      "schema": "forms/readaloudai/transcription.json"
     },
     {
       "context": {
@@ -2641,10 +2673,6 @@
       "valid": { "voice": "alba", "language": "en", "response_format": "mp3", "speed": 1.2, "acronyms": "keep" },
       "invalid": { "speed": 3 }
     },
-    "forms/moses/speech/route/websocket.json": {
-      "valid": { "voice": "alba", "language": "en", "first_chunk_chars": 30, "markup": true },
-      "invalid": { "first_chunk_chars": 301 }
-    },
     "forms/moses/transcription.json": {
       "valid": {
         "language": "de",
@@ -2656,9 +2684,13 @@
       },
       "invalid": { "response_format": "xml" }
     },
-    "forms/moses/transcription/route/websocket.json": {
-      "valid": { "language": "en", "sample_rate": 16000, "endpoint_ms": 300, "ai_detection": true, "diarization": true, "max_speakers": 4 },
-      "invalid": { "sample_rate": 11025 }
+    "forms/readaloudai/speech/model/live.json": {
+      "valid": { "format": "pcm_8000", "first_chunk_split": false },
+      "invalid": { "format": "mp3" }
+    },
+    "forms/readaloudai/transcription.json": {
+      "valid": { "diarize": true, "max_speakers": 2, "keyterm": ["Streaik"] },
+      "invalid": { "max_speakers": 9 }
     },
     "forms/speechmatics/transcription/model/melia-1.json": {
       "valid": {

@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReadAloud Live speech settings",
+  "type": "object",
+  "properties": {
+    "format": { "title": "PCM format", "enum": ["pcm_24000", "pcm_8000"] },
+    "first_chunk_split": { "title": "Split first chunk", "type": "boolean" }
+  }
+}

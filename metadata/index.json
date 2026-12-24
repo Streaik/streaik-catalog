@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "caba01fbdad2dfcc7699fbfaa63eb18a162d80257e2ff3fef0ca28115925a232"
+      "sha256": "ea070f4d6e926388e9dee27aadaa6993db774073568df04032127cc22533526e"
     },
     {
       "file": "forms/aderra/image.json",
@@ -202,16 +202,8 @@
       "sha256": "ca5d5c9bd097b0a1e5188e3d7182e4622b0b00ecd69c889c64d930befba52b8a"
     },
     {
-      "file": "forms/moses/speech/route/websocket.json",
-      "sha256": "09c1f393d32dc2f93788dfa433c960cbe86bf39761d5792a640a330926b6cab0"
-    },
-    {
       "file": "forms/moses/transcription.json",
       "sha256": "1c335ac18fea367b3a8801f98dfd2e8d2fcf7be986263c6be4b684aa85fdc670"
-    },
-    {
-      "file": "forms/moses/transcription/route/websocket.json",
-      "sha256": "7c4d5d50fbb62383e4e5859f97c7e8d5f4ca28d1f2f39f853b55024bfd810e34"
     },
     {
       "file": "forms/navana/speech.json",
@@ -304,6 +296,14 @@
     {
       "file": "forms/quiverai/image/model/svg_vectorize.json",
       "sha256": "91e4ba9e85277d9849fcad30db5d8a47d9593342471361078858aed346d2f219"
+    },
+    {
+      "file": "forms/readaloudai/speech/model/live.json",
+      "sha256": "5d302e4d57b61dc1aa1da990c2c75bcda7d481e208e261b7d33988ba5de8c007"
+    },
+    {
+      "file": "forms/readaloudai/transcription.json",
+      "sha256": "ce82488a95935e9f2aab74e2a72c361b153905009d6cf09b4b0f7dc8051d9eba"
     },
     {
       "file": "forms/sandai/video.json",
@@ -583,7 +583,7 @@
     },
     {
       "file": "models/providers/moses.json",
-      "sha256": "457b5d72a09a41449c44c6d20ced912216bb44ec862eb071cc757ca0123d048e"
+      "sha256": "a9c1f371168aa897eb628d29e32d1413a1a3b4b688694ca404cb28b1f518cb73"
     },
     {
       "file": "models/providers/nabrah.json",
@@ -623,7 +623,7 @@
     },
     {
       "file": "models/providers/readaloudai.json",
-      "sha256": "9a57795e245b2aa0747112caf59543d2c50f184744b17a195ed44fed62af76d1"
+      "sha256": "c41e18aa3fd48e53a28545ed4520027e21a3c1893f0e05fede00cda8bf59e423"
     },
     {
       "file": "models/providers/rebytemodels.json",

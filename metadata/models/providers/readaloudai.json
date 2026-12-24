@@ -16,7 +16,8 @@
       "owned_by": "ReadAloudAI",
       "name": "ReadAloud Studio",
       "type": "speech",
-      "description": "Higher-naturalness text-to-speech engine for narrated read-aloud output."
+      "description": "Higher-naturalness text-to-speech engine for narrated read-aloud output.",
+      "tags": ["realtime"]
     },
     {
       "id": "readaloudai/speech-to-text",
