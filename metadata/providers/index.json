@@ -3262,5 +3262,9 @@
   {
     "id": "modulate",
     "file": "modulate.json"
+  },
+  {
+    "id": "pyai",
+    "file": "pyai.json"
   }
 ]
