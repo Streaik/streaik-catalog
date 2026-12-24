@@ -1,0 +1,14 @@
+{
+  "name": "Varmir",
+  "description": "Multilingual speech-to-text with optional real-time translation for file and live audio transcription.",
+  "urls": {
+    "homepage": "https://varmir.com",
+    "docs": "https://varmir.com/docs",
+    "console": "https://varmir.com/account/api-keys",
+    "termsOfService": "https://varmir.com/legal/terms",
+    "privacyPolicy": "https://varmir.com/legal/privacy",
+    "pricing": "https://varmir.com/#pricing"
+  },
+  "providerCountry": "UA",
+  "category": "media_voice"
+}

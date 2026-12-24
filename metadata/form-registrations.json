@@ -476,5 +476,13 @@
   "forms/zerog/language.json": [
     "/api/chat",
     "/v1/chat/completions"
+  ],
+  "forms/varmir/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/varmir/transcription/tag/realtime.json": [
+    "websocket"
   ]
 }
