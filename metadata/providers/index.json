@@ -3414,5 +3414,9 @@
   {
     "id": "simplyparse",
     "file": "simplyparse.json"
+  },
+  {
+    "id": "cantogen",
+    "file": "cantogen.json"
   }
 ]

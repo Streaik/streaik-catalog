@@ -566,6 +566,10 @@
       "sha256": "eacf51fd1bfb6f516a0966d69f70fb09c85569902ae2289bbb4d4e8b318e6cec"
     },
     {
+      "file": "models/providers/cantogen.json",
+      "sha256": "d12be4b355f19500642651242ea92bca6c7bfa33e1cee091ed7f3f5277d82b7f"
+    },
+    {
       "file": "models/providers/clankie.json",
       "sha256": "c1e8beed5e82c71dd5adc4f690fd4a8a5403dc8559ebc269986ea6ea44c2e565"
     },
@@ -1762,6 +1766,10 @@
       "sha256": "0a9e67bb863b9870a0c18d09249f1573ca67a0e682e59d4a4736ad33e1d3f6d1"
     },
     {
+      "file": "providers/cantogen.json",
+      "sha256": "1d3399949afed302e716f5dc88cf701f75937fdd2784faa9231075dd2c2f5cac"
+    },
+    {
       "file": "providers/carouter.json",
       "sha256": "18846ed227150ab6e4641babb60daa63da5a1eac50bf3a4469554c99f5f3fb86"
     },
@@ -2543,7 +2551,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "8a0dbad9dd18f42b3227fe0933e11e270b765683b4428590dece0bf8172ab6aa"
+      "sha256": "c3c072093aa8060073767b845187e89c84327215817cd972ed47a5cc58ae0265"
     },
     {
       "file": "providers/infer.json",

@@ -1,0 +1,14 @@
+{
+  "name": "CantoGen",
+  "description": "Cantonese-first speech platform for text-to-speech and speech-to-text APIs, plus voice cloning and realtime dictation.",
+  "urls": {
+    "homepage": "https://canto-gen.com",
+    "docs": "https://canto-gen.com/v1/docs",
+    "pricing": "https://canto-gen.com/pricing",
+    "console": "https://canto-gen.com/creator",
+    "termsOfService": "https://canto-gen.com/terms",
+    "privacyPolicy": "https://canto-gen.com/privacy"
+  },
+  "providerCountry": "HK",
+  "category": "media_voice"
+}
