@@ -1,5 +1,19 @@
 {
   "selection": [
+    { "context": { "provider": "fastinfra", "type": "language", "model": "fastinfra/qwen/qwen3.6-27b", "route": "/api/chat" }, "schema": "forms/fastinfra/language.json" },
+    { "context": { "provider": "fastinfra", "type": "language", "model": "fastinfra/qwen/qwen3.6-27b", "route": "/v1/chat/completions" }, "schema": "forms/fastinfra/language.json" },
+    { "context": { "provider": "fastinfra", "type": "language", "model": "fastinfra/qwen/qwen3.6-27b", "route": "/v1/responses" }, "schema": "forms/fastinfra/language.json" },
+    { "context": { "provider": "fastinfra", "type": "language", "model": "fastinfra/qwen/qwen3.6-27b", "route": "/v1/messages" }, "schema": "forms/fastinfra/language.json" },
+    { "context": { "provider": "fastinfra", "type": "speech", "model": "fastinfra/resembleai/chatterbox-multilingual", "route": "/v1/audio/speech" }, "schema": "forms/fastinfra/speech/model/resembleai/chatterbox-multilingual.json" },
+    { "context": { "provider": "fastinfra", "type": "speech", "model": "fastinfra/resembleai/chatterbox-multilingual", "route": "/api/chat" }, "schema": "forms/fastinfra/speech/model/resembleai/chatterbox-multilingual.json" },
+    { "context": { "provider": "fastinfra", "type": "video", "model": "fastinfra/lightricks/ltx-2.5", "route": "/api/videos" }, "schema": "forms/fastinfra/video/model/lightricks/ltx-2.5.json" },
+    { "context": { "provider": "fastinfra", "type": "video", "model": "fastinfra/lightricks/ltx-2.5", "route": "/api/chat" }, "schema": "forms/fastinfra/video/model/lightricks/ltx-2.5.json" },
+    { "context": { "provider": "murmel", "type": "speech", "model": "murmel/speech/sanne", "route": "/api/speech" }, "schema": "forms/murmel/speech.json" },
+    { "context": { "provider": "murmel", "type": "speech", "model": "murmel/speech/sanne", "route": "/v1/audio/speech" }, "schema": "forms/murmel/speech.json" },
+    { "context": { "provider": "murmel", "type": "speech", "model": "murmel/speech/sanne", "route": "/api/chat" }, "schema": "forms/murmel/speech.json" },
+    { "context": { "provider": "murmel", "type": "transcription", "model": "murmel/transcribe", "route": "/api/transcriptions" }, "schema": "forms/murmel/transcription.json" },
+    { "context": { "provider": "murmel", "type": "transcription", "model": "murmel/transcribe", "route": "/v1/audio/transcriptions" }, "schema": "forms/murmel/transcription.json" },
+    { "context": { "provider": "murmel", "type": "transcription", "model": "murmel/transcribe", "route": "/api/chat" }, "schema": "forms/murmel/transcription.json" },
     { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/a5s-async-v1", "route": "/api/transcriptions" }, "schema": "forms/aircapsai/transcription/model/a5s-async-v1.json" },
     { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/a5s-async-v1", "route": "/v1/audio/transcriptions" }, "schema": "forms/aircapsai/transcription/model/a5s-async-v1.json" },
     { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/a5s-streaming-v1", "route": "websocket" }, "schema": "forms/aircapsai/transcription/model/a5s-streaming-v1.json" },
@@ -1850,6 +1864,11 @@
     }
   ],
   "validation": {
+    "forms/fastinfra/language.json": { "valid": { "enable_thinking": true }, "invalid": { "enable_thinking": "true" } },
+    "forms/fastinfra/speech/model/resembleai/chatterbox-multilingual.json": { "valid": { "language": "nl" }, "invalid": { "language": false } },
+    "forms/fastinfra/video/model/lightricks/ltx-2.5.json": { "valid": { "image_strength": 0.75 }, "invalid": { "image_strength": 1.1 } },
+    "forms/murmel/speech.json": { "valid": { "name": "Introduction" }, "invalid": { "name": true } },
+    "forms/murmel/transcription.json": { "valid": { "store": false, "identify_speakers": true, "hotwords": "Streaik" }, "invalid": { "store": "false" } },
     "forms/aircapsai/transcription/model/a5s-async-v1.json": { "valid": { "language_code": "en-GB", "accurate_timestamping": true }, "invalid": { "language_code": "auto" } },
     "forms/aircapsai/transcription/model/a5s-streaming-v1.json": { "valid": { "language": "de", "diarization": true }, "invalid": { "diarization": "true" } },
     "forms/aircapsai/transcription/model/aircaps-live-1.json": { "valid": { "language": "auto", "end_of_turn": true, "end_of_turn_mode": "balanced" }, "invalid": { "end_of_turn_mode": "instant" } },

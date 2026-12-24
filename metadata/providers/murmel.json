@@ -1,6 +1,6 @@
 {
   "name": "Murmel",
-  "description": "Dutch speech-to-text platform and API for transcription with diarization, webhooks, and in-country processing.",
+  "description": "Dutch speech API with file transcription, speaker diarization, and text-to-speech voices.",
   "urls": {
     "homepage": "https://murmel.nl",
     "docs": "https://murmel.nl/functies/api",

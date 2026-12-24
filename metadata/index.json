@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "dd1731c82055712e5239d6c6bcf20862315deec2b2d38565506b025f3f9d40f9"
+      "sha256": "f57c758d67af429a8efaa21d4b8246a28b518fc94acdb50a4c064521eb2cc18c"
     },
     {
       "file": "forms/aderra/image.json",
@@ -142,6 +142,18 @@
       "sha256": "5f1e490d3db6fc333d63aa5a811666b096490237001a56c977612af6a4757ed3"
     },
     {
+      "file": "forms/fastinfra/language.json",
+      "sha256": "72fc65959f7022661c9ea4dfd629b85a68be1a29fb59d0306d1b4aa6acdeda07"
+    },
+    {
+      "file": "forms/fastinfra/speech/model/resembleai/chatterbox-multilingual.json",
+      "sha256": "7369cfe71365c6aa2eb88b4464ff7075d91d2ab2399bafc94dc5ad490e3aba6e"
+    },
+    {
+      "file": "forms/fastinfra/video/model/lightricks/ltx-2.5.json",
+      "sha256": "6d3f7f5d1eca9ed1e5c22635454548f935e160a03cc7e70a30835086825868af"
+    },
+    {
       "file": "forms/fishaudio/transcription/model/transcribe-stream-2.json",
       "sha256": "6e280faf4e2bdaae0e2e03c649c499c5ae7fe10e68551f393caf12c0a86677bc"
     },
@@ -224,6 +236,14 @@
     {
       "file": "forms/moses/transcription.json",
       "sha256": "1c335ac18fea367b3a8801f98dfd2e8d2fcf7be986263c6be4b684aa85fdc670"
+    },
+    {
+      "file": "forms/murmel/speech.json",
+      "sha256": "d4d38ff478780cc61df56941609cd84b00a3734d44b3522934b0bc83fd65e775"
+    },
+    {
+      "file": "forms/murmel/transcription.json",
+      "sha256": "cac1954c1148e474aceaf76560931bb5463d6cd341f8b995dd6a5f0287ee8434"
     },
     {
       "file": "forms/naralens/video.json",
@@ -916,6 +936,10 @@
     {
       "file": "pricing/providers/euqai.json",
       "sha256": "be7c3f4f5d55dd5b49c93d832016ae27476fc6fbc02ff964ce9847eec5d988ca"
+    },
+    {
+      "file": "pricing/providers/fastinfra.json",
+      "sha256": "ee9473f9228f41f004710c5cb9d5a8b0a4a031e0117cab62fe35998e1ff938df"
     },
     {
       "file": "pricing/providers/fishaudio.json",
@@ -3039,7 +3063,7 @@
     },
     {
       "file": "providers/murmel.json",
-      "sha256": "199d23f0709c48f3b6899eaba1e6f96fae6a4aa487098e41a8f7a744cd6fd0e6"
+      "sha256": "7960ca660769ac69fb164987dc5849502e91bc1d1b338d5cf978155d0634f2b4"
     },
     {
       "file": "providers/musher.json",

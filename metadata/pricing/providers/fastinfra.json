@@ -1,0 +1,9 @@
+{
+  "fastinfra/hexgrad/kokoro-82m": { "pricing": { "input": "0.0000003" } },
+  "fastinfra/resembleai/chatterbox-multilingual": { "pricing": { "input": "0.0000005" } },
+  "fastinfra/openai/whisper-large-v3-turbo": { "pricing": { "input": "0.00005" } },
+  "fastinfra/nomic-embed-text": { "pricing": { "input": "0", "output": "0" } },
+  "fastinfra/mxbai-embed-large": { "pricing": { "input": "0", "output": "0" } },
+  "fastinfra/all-minilm": { "pricing": { "input": "0", "output": "0" } },
+  "fastinfra/lightricks/ltx-2.5": { "pricing": { "input": "0.0000001", "output": "0.0001" } }
+}
