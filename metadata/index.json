@@ -2479,7 +2479,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5176c4a710600c79a54cd63e7753c30e2aec48d2fd10ead3be52d9418106d1fb"
+      "sha256": "a952a2e19dda03978cc0afe376efae331a5f6b82546770025721decb57df1b48"
     },
     {
       "file": "providers/infer.json",
@@ -4072,6 +4072,10 @@
     {
       "file": "providers/sunoapi.json",
       "sha256": "985c2bdb9e91f32af5d747dfac36a8fc75d058af83bb407001b7178bee252ab1"
+    },
+    {
+      "file": "providers/suprsonic.json",
+      "sha256": "46a9977743c6a6fd3984989420bc555115484c31b1a605244535b8290c91e0e6"
     },
     {
       "file": "providers/surplusintelligence.json",
