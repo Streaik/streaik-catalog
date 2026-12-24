@@ -3370,5 +3370,9 @@
   {
     "id": "varmir",
     "file": "varmir.json"
+  },
+  {
+    "id": "suprsonic",
+    "file": "suprsonic.json"
   }
 ]
