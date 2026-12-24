@@ -2575,7 +2575,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d5b9f310f33fd860a43867138c78b69b9fb134d5f872308c6eff07ca6c9b9cfc"
+      "sha256": "986d34c5779f4d147360341e0698a8a2141b1e22de876aae4a2160bd6860c199"
     },
     {
       "file": "providers/infer.json",
@@ -2960,6 +2960,10 @@
     {
       "file": "providers/magisterium.json",
       "sha256": "cfbb884a8a2cc3f88921aa48fbfb7d826adc223be29f1d3459448eb3ed00e18e"
+    },
+    {
+      "file": "providers/makuai.json",
+      "sha256": "c746c142f2bf1228d9bdcd6b833e60f3854814a3238a7980884b5814cfb78259"
     },
     {
       "file": "providers/mammouth.json",

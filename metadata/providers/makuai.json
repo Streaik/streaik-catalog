@@ -1,0 +1,16 @@
+{
+  "name": "MakuAI",
+  "description": "Cloud agent platform from Inference Shell that runs agents, flows, and tool/model calls on a shared pay-per-use balance.",
+  "urls": {
+    "homepage": "https://maku.ai",
+    "docs": "https://maku.ai/docs",
+    "console": "https://app.inference.sh",
+    "pricing": "https://maku.ai/pricing"
+  },
+  "providerCountry": "US",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "Europe",
+    "Americas"
+  ]
+}
