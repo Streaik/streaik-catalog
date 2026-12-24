@@ -1,0 +1,27 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "giggy/giggyspeech",
+      "object": "model",
+      "owned_by": "Giggy",
+      "name": "Giggy Speech",
+      "type": "speech",
+      "description": "Text-to-speech model supporting Batch, Fast, and Streaming generation modes.",
+      "tags": [
+        "realtime"
+      ]
+    },
+    {
+      "id": "giggy/giggy-stt",
+      "object": "model",
+      "owned_by": "Giggy",
+      "name": "Giggy STT",
+      "type": "transcription",
+      "description": "Speech-to-text model for file transcription and live streaming transcription.",
+      "tags": [
+        "realtime"
+      ]
+    }
+  ]
+}
