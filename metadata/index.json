@@ -818,10 +818,6 @@
       "sha256": "504e2b8ec892a26113961e565d677608a789960d4fb39dd49eaaf83700f8d248"
     },
     {
-      "file": "models/providers/simplyparse.json",
-      "sha256": "61e44c9809299e3bab28e1984dad8e39769b80ad9a506c30b45438d8acca34c7"
-    },
-    {
       "file": "models/providers/sproutsdata.json",
       "sha256": "4b15b5ca4b00e98bd8ac39e831126c4ba4303cb1703e5d8e246e02104c1c03e5"
     },
