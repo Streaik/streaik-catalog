@@ -2275,7 +2275,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ab0a7f2eb12325ddbdc25798937d45a1fa6d9652dde1cd6c2681545c1f3e37f1"
+      "sha256": "a8b4b2ddc796c629b995aa9910f1150c6dcd6e71457d580c864c3daf11e252cd"
     },
     {
       "file": "providers/infer.json",
@@ -2852,6 +2852,10 @@
     {
       "file": "providers/murfai.json",
       "sha256": "a06b80566cdf0118e872a4f2ab361b801564cf2cec78796fc9db16a05be36037"
+    },
+    {
+      "file": "providers/murmel.json",
+      "sha256": "199d23f0709c48f3b6899eaba1e6f96fae6a4aa487098e41a8f7a744cd6fd0e6"
     },
     {
       "file": "providers/musher.json",
