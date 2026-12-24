@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "64b9b19474a0df4c91a5eccc15910dabde2d5ff6dbbd07c47687a8a94ffd0695"
+      "sha256": "6572040d6883653c9787366d7b63207b085a57982aff3699fea7e9be487512fb"
     },
     {
       "file": "forms/aderra/image.json",
@@ -474,6 +474,10 @@
       "sha256": "0602278cf66f9489d7907e63ba9fb71f4e262fa8a13ab220f6852d5e0e263527"
     },
     {
+      "file": "forms/transcrevo/transcription.json",
+      "sha256": "9b11d8656553a052dba2c89190cdcf1b2121da98d4f8c096a256a51f05c129e3"
+    },
+    {
       "file": "forms/twigg/language.json",
       "sha256": "edbbc7a128e09c65b2d2bfb833296adedc8d086c1da67a47606f0ff43d060bc6"
     },
@@ -866,6 +870,10 @@
       "sha256": "6d5baf18f20a123522481395db3dd6ee1fd4041c5bb12afd26695353317bbe71"
     },
     {
+      "file": "models/providers/transcrevo.json",
+      "sha256": "60d5058208984ca99b8e595e1a220742af1243053286ecc72cedb80aa4ce0c5f"
+    },
+    {
       "file": "models/providers/ttsreader.json",
       "sha256": "8b88e64b07f286050e711b1bcc6b376b0f81223a8175a1cff213ad09ee7d1489"
     },
@@ -1240,6 +1248,10 @@
     {
       "file": "pricing/providers/tierup.json",
       "sha256": "b1395a464af6e3fd794588043a1fb13ddd4a6900c045fa1e8b5829645f8f52e1"
+    },
+    {
+      "file": "pricing/providers/transcrevo.json",
+      "sha256": "9424827569ded0397995fbc96623ee58c4a5dd633374eb3329787d150e86b12e"
     },
     {
       "file": "pricing/providers/ultrasafe.json",
@@ -2583,7 +2595,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "3cbb1cbba4031fc8b701c7ed355cec26343365bd357b66e377ff4187b0b2c4eb"
+      "sha256": "e3bff158eb1985fff712f7e94965251df939452e5f9bc6744b78e1613208f1bd"
     },
     {
       "file": "providers/infer.json",
@@ -4392,6 +4404,10 @@
     {
       "file": "providers/tokenspend.json",
       "sha256": "6fb510894eb43f644c6535559ebf709d70c076e384374e63de8d2deef180eb83"
+    },
+    {
+      "file": "providers/transcrevo.json",
+      "sha256": "2f2afb58ca4449d7d8756945383e8f87ef1fc6cad5a1f2ee7e908df3327b61d7"
     },
     {
       "file": "providers/trelis.json",
