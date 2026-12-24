@@ -2463,7 +2463,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2da3e3a1a2acde2c8737823f73196e179d19dba1b22cf8f2f2a291a1243c225e"
+      "sha256": "ae0715a52228329a38eee63b25a80b913faa501b89415e69f549626f4006d160"
     },
     {
       "file": "providers/infer.json",
@@ -2988,6 +2988,10 @@
     {
       "file": "providers/modal.json",
       "sha256": "0da1491821535feac4c19bd38c451daa075f3df5f807d1b93a533d168cbdcec2"
+    },
+    {
+      "file": "providers/modellix.json",
+      "sha256": "6293eb44ffd4041bbbfda34e4ee093bb7ebdca708448d319fb601cb0538ea9c1"
     },
     {
       "file": "providers/modelmax.json",

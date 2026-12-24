@@ -3358,5 +3358,9 @@
   {
     "id": "lynxtts",
     "file": "lynxtts.json"
+  },
+  {
+    "id": "modellix",
+    "file": "modellix.json"
   }
 ]
