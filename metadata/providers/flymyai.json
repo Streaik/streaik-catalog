@@ -1,0 +1,14 @@
+{
+  "name": "FlyMyAI",
+  "description": "Vibe infrastructure for building and running AI agents with MCP tools, model routing, and frozen HTTPS APIs.",
+  "urls": {
+    "homepage": "https://flymy.ai",
+    "docs": "https://docs.flymy.ai",
+    "console": "https://app.flymy.ai",
+    "pricing": "https://flymy.ai/pricing",
+    "privacyPolicy": "https://app.flymy.ai/privacy",
+    "termsOfService": "https://app.flymy.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}

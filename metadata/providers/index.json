@@ -3254,5 +3254,25 @@
   {
     "id": "moses",
     "file": "moses.json"
+  },
+  {
+    "id": "raya",
+    "file": "raya.json"
+  },
+  {
+    "id": "modulate",
+    "file": "modulate.json"
+  },
+  {
+    "id": "pyai",
+    "file": "pyai.json"
+  },
+  {
+    "id": "naralens",
+    "file": "naralens.json"
+  },
+  {
+    "id": "flymyai",
+    "file": "flymyai.json"
   }
 ]

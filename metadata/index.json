@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "ea070f4d6e926388e9dee27aadaa6993db774073568df04032127cc22533526e"
+      "sha256": "bb0c8fb31dbd38bdd27699e5f85cee66cf6358e8e9d98d09e17bbd237e08ae7b"
     },
     {
       "file": "forms/aderra/image.json",
@@ -204,6 +204,10 @@
     {
       "file": "forms/moses/transcription.json",
       "sha256": "1c335ac18fea367b3a8801f98dfd2e8d2fcf7be986263c6be4b684aa85fdc670"
+    },
+    {
+      "file": "forms/naralens/video.json",
+      "sha256": "5670932ffa9bbfb23f73f7961e7cd96833b80ac586ecf5aad510b8ffbc160d10"
     },
     {
       "file": "forms/navana/speech.json",
@@ -590,6 +594,10 @@
       "sha256": "f6b6b4c27c5c8a80ecb3caf96004e8351f01d24a5bdd314bef4aa6d8fba39ad8"
     },
     {
+      "file": "models/providers/naralens.json",
+      "sha256": "bb69839e2014a974f55db9bc2a54077c18ab8b62b491a65c2c9a07e078e9f905"
+    },
+    {
       "file": "models/providers/nataris.json",
       "sha256": "f87a754e88efd3128c552b4417980e06c1c7c0654aa4dfb39c1e2558517f8d37"
     },
@@ -620,6 +628,10 @@
     {
       "file": "models/providers/prunaai.json",
       "sha256": "7bb5f3eb272c0139d977f30986a09a85b26c876fc72eabe7f7f5c89fda38feae"
+    },
+    {
+      "file": "models/providers/raya.json",
+      "sha256": "c2ebf9bffe30e035de7971bcb33ab7f5303f2dc02addd359557c1fb12630bd74"
     },
     {
       "file": "models/providers/readaloudai.json",
@@ -968,6 +980,10 @@
     {
       "file": "pricing/providers/perplexity.json",
       "sha256": "e845591693feb4bdeed13ed371f3ce6703430e8aa5ac4d90044447c5c21349bd"
+    },
+    {
+      "file": "pricing/providers/raya.json",
+      "sha256": "1d1503ddce337cc022d0cc3faced3145fb9c855d773a88321a574f82eabd45fd"
     },
     {
       "file": "pricing/providers/readaloudai.json",
@@ -1998,6 +2014,10 @@
       "sha256": "f9005da975e6c3abeea3c39e4d90a41a8efa40269fd1a88378c2ea630e2944f8"
     },
     {
+      "file": "providers/flymyai.json",
+      "sha256": "329bcaf1abb292adb42858a968663f4b1eebac446d9744e1e41a53f1e8d2608b"
+    },
+    {
       "file": "providers/fortytwo.json",
       "sha256": "b485cb6478f2a1acc4e6e1e2ce939f41b36cae10361d0d983d72bd999aca16f5"
     },
@@ -2295,7 +2315,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2ddbbb1fe3a28e9665843d2a2513a0b952328c301969ffe3073ddb40fd8d0745"
+      "sha256": "2d1d8360069c982d6f82aeb04cfc1c9c26dc0ef0aa1e69471bd8cc98e6beca2f"
     },
     {
       "file": "providers/infer.json",
@@ -2830,6 +2850,10 @@
       "sha256": "604b503c5d6311da69dd35d3f9e2a07140c56fcbeb7a0317408c1cd0e2631932"
     },
     {
+      "file": "providers/modulate.json",
+      "sha256": "7f6ccffd8e891e1d8f9109ed62989db03e65f3fb67306592558d2f690f285721"
+    },
+    {
       "file": "providers/moleapi.json",
       "sha256": "9fb195a390be301aec198fd782bc2823e9bff410ed228cc34d9099ca9b0eb6db"
     },
@@ -2920,6 +2944,10 @@
     {
       "file": "providers/narakeet.json",
       "sha256": "d752833745543cb5c2776f8ec568751a34a6467abd4b8479626f0828ebd40235"
+    },
+    {
+      "file": "providers/naralens.json",
+      "sha256": "58f8141cc6d7df725500b25d00891222a4f937ae975f5297b0d5b3c20ed38839"
     },
     {
       "file": "providers/nataris.json",
@@ -3358,6 +3386,10 @@
       "sha256": "0523e645897050cc9849d6aa486c338ab734ef078a2c02fd33f812a748a81b90"
     },
     {
+      "file": "providers/pyai.json",
+      "sha256": "ddc7e02eb335feb7064a2ffc9c57e68e4c631fdf95f948af19cae386dea86cef"
+    },
+    {
       "file": "providers/pyrois.json",
       "sha256": "cc985b0af9cd3ef8bd7ba3136d6ef13a9aa97f920671f60bf4930c56da15aa9a"
     },
@@ -3396,6 +3428,10 @@
     {
       "file": "providers/raxai.json",
       "sha256": "5c9da8ec92d4c0a8b5eeafb4d64344898397607f2fce50619e7a3efb0df008e2"
+    },
+    {
+      "file": "providers/raya.json",
+      "sha256": "0c761881d2f84f50b17ed6f24f9372c21eb75f0e64a7c6e26022242800033bc7"
     },
     {
       "file": "providers/readaloudai.json",

@@ -1,0 +1,17 @@
+{
+  "name": "PyAI",
+  "description": "Voice agents and speech APIs for telephony, synthesis, and transcription.",
+  "urls": {
+    "homepage": "https://pyai.com",
+    "docs": "https://docs.pyai.com",
+    "console": "https://console.pyai.com",
+    "pricing": "https://pyai.com/pricing",
+    "privacyPolicy": "https://pyai.com/legal/privacy",
+    "termsOfService": "https://pyai.com/legal/terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}

@@ -1289,6 +1289,16 @@
     },
     {
       "context": {
+        "provider": "naralens",
+        "type": "video",
+        "route": "/api/videos",
+        "model": "naralens/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/naralens/video.json"
+    },
+    {
+      "context": {
         "provider": "smallestai",
         "type": "speech",
         "route": "/api/speech",
@@ -2412,6 +2422,17 @@
       },
       "invalid": {
         "seed": 4294967296
+      }
+    },
+    "forms/naralens/video.json": {
+      "valid": {
+        "start_time": 2.5,
+        "end_time": 15,
+        "llm": true,
+        "diarization": false
+      },
+      "invalid": {
+        "start_time": -1
       }
     },
     "forms/soniox/transcription/tag/realtime.json": {
