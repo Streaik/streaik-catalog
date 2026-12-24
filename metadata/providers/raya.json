@@ -1,0 +1,17 @@
+{
+  "name": "Raya",
+  "description": "Voice AI platform for phone-based customer conversations across Indian languages, including outbound campaigns, call analytics, and integrations.",
+  "urls": {
+    "homepage": "https://litwizlabs.com",
+    "docs": "https://docs.litwizlabs.com",
+    "console": "https://bakbak.getraya.app",
+    "pricing": "https://litwizlabs.com/pricing",
+    "privacyPolicy": "https://litwizlabs.com/privacy-policy",
+    "termsOfService": "https://litwizlabs.com/terms-of-service"
+  },
+  "providerCountry": "IN",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}

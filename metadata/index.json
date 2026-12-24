@@ -622,6 +622,10 @@
       "sha256": "7bb5f3eb272c0139d977f30986a09a85b26c876fc72eabe7f7f5c89fda38feae"
     },
     {
+      "file": "models/providers/raya.json",
+      "sha256": "c2ebf9bffe30e035de7971bcb33ab7f5303f2dc02addd359557c1fb12630bd74"
+    },
+    {
       "file": "models/providers/readaloudai.json",
       "sha256": "9a57795e245b2aa0747112caf59543d2c50f184744b17a195ed44fed62af76d1"
     },
@@ -968,6 +972,10 @@
     {
       "file": "pricing/providers/perplexity.json",
       "sha256": "e845591693feb4bdeed13ed371f3ce6703430e8aa5ac4d90044447c5c21349bd"
+    },
+    {
+      "file": "pricing/providers/raya.json",
+      "sha256": "1d1503ddce337cc022d0cc3faced3145fb9c855d773a88321a574f82eabd45fd"
     },
     {
       "file": "pricing/providers/readaloudai.json",
@@ -2295,7 +2303,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2ddbbb1fe3a28e9665843d2a2513a0b952328c301969ffe3073ddb40fd8d0745"
+      "sha256": "e793cff5f31a07bfe06b95560843eb1a8046f311281c846f6b3fe8f1c694c9fa"
     },
     {
       "file": "providers/infer.json",
@@ -3396,6 +3404,10 @@
     {
       "file": "providers/raxai.json",
       "sha256": "5c9da8ec92d4c0a8b5eeafb4d64344898397607f2fce50619e7a3efb0df008e2"
+    },
+    {
+      "file": "providers/raya.json",
+      "sha256": "0c761881d2f84f50b17ed6f24f9372c21eb75f0e64a7c6e26022242800033bc7"
     },
     {
       "file": "providers/readaloudai.json",
