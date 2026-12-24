@@ -1,0 +1,14 @@
+{
+  "name": "Sataves",
+  "description": "Unified AI gateway with OpenAI- and Anthropic-compatible model endpoints plus AI studio and tool APIs.",
+  "urls": {
+    "homepage": "https://sataveslabs.com/en",
+    "docs": "https://sataveslabs.com/en/developers",
+    "pricing": "https://sataveslabs.com/en/pricing",
+    "termsOfService": "https://sataveslabs.com/en/legal",
+    "privacyPolicy": "https://sataveslabs.com/en/legal",
+    "console": "https://sataveslabs.com/account?tab=api"
+  },
+  "providerCountry": "IR",
+  "category": "gateway_router"
+}

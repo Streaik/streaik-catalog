@@ -3438,5 +3438,9 @@
   {
     "id": "inferenceportai",
     "file": "inferenceportai.json"
+  },
+  {
+    "id": "sataves",
+    "file": "sataves.json"
   }
 ]
