@@ -654,6 +654,10 @@
       "sha256": "a2e85cabb7934ad95df572a44c2e9d6d9b8a04fadde0efa1ffa1f9d25d142c79"
     },
     {
+      "file": "models/providers/parse.json",
+      "sha256": "94e277c051b033cbf25b1dd6445ef14510390b1420b1efd63da1a6c71a963e52"
+    },
+    {
       "file": "models/providers/pennyocr.json",
       "sha256": "bf839dfaf0547a02fdffaf837fc0ea50b6cf9b2f3a4936e04a48096b9c5532ef"
     },
@@ -1028,6 +1032,10 @@
     {
       "file": "pricing/providers/opencode.json",
       "sha256": "27c486f15055bdd9b40d4d724f5da923cfc1b2a27c3f6da17b8378c1778b8e18"
+    },
+    {
+      "file": "pricing/providers/parse.json",
+      "sha256": "374263c8c31b752626cff85d771709e7318b40b0fe55669e2450f43c50dbf98d"
     },
     {
       "file": "pricing/providers/perplexity.json",
@@ -2399,7 +2407,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f88a6228ac978c658f05dfce32eabb2fa8df5d647a6c7c5e8131d1c2f7fab990"
+      "sha256": "44ecdae76ad06ddbec54441d1e5bce524a3d53c0f3cb9b7fc3c26389bc4e069f"
     },
     {
       "file": "providers/infer.json",
@@ -3348,6 +3356,10 @@
     {
       "file": "providers/parel.json",
       "sha256": "c6485e601fa4030916ea5a5f6c4fa250d27358065a0f66d7fabc472e1fd58402"
+    },
+    {
+      "file": "providers/parse.json",
+      "sha256": "2af8e168698219392d99fe174ffdb547b277adc832dfa9f54ff75e127c42f5a8"
     },
     {
       "file": "providers/particle.json",

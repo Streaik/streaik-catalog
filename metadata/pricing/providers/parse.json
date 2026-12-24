@@ -1,0 +1,78 @@
+{
+  "parse/invoice-parser-text": {
+    "pricing": {
+      "input": "0.01"
+    }
+  },
+  "parse/invoice-parser-ocr": {
+    "pricing": {
+      "input": "0.03"
+    }
+  },
+  "parse/receipt-parser-text": {
+    "pricing": {
+      "input": "0.01"
+    }
+  },
+  "parse/receipt-parser-ocr": {
+    "pricing": {
+      "input": "0.03"
+    }
+  },
+  "parse/purchase-order-parser-text": {
+    "pricing": {
+      "input": "0.01"
+    }
+  },
+  "parse/purchase-order-parser-ocr": {
+    "pricing": {
+      "input": "0.03"
+    }
+  },
+  "parse/statement-parser-text": {
+    "pricing": {
+      "input": "0.01"
+    }
+  },
+  "parse/statement-parser-ocr": {
+    "pricing": {
+      "input": "0.03"
+    }
+  },
+  "parse/resume-parser-text": {
+    "pricing": {
+      "input": "0.01"
+    }
+  },
+  "parse/resume-parser-ocr": {
+    "pricing": {
+      "input": "0.03"
+    }
+  },
+  "parse/rfp-response-builder": {
+    "pricing": {
+      "input": "0.01",
+      "output": "0.005"
+    }
+  },
+  "parse/trade-classification-engine": {
+    "pricing": {
+      "input": "0.02"
+    }
+  },
+  "parse/document-trust-seal-standard": {
+    "pricing": {
+      "input": "0.10"
+    }
+  },
+  "parse/document-trust-seal-premium": {
+    "pricing": {
+      "input": "0.25"
+    }
+  },
+  "parse/document-trust-seal-verify": {
+    "pricing": {
+      "input": "0"
+    }
+  }
+}
