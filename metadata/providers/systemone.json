@@ -1,0 +1,13 @@
+{
+  "name": "SystemOne",
+  "description": "Hosted decision API and open-source TypeScript SDK for typed routing, ranking, and condition checks with choice, score, and yes/no probabilities.",
+  "urls": {
+    "homepage": "https://system-one.dev",
+    "docs": "https://docs.system-one.dev/en/docs",
+    "console": "https://system-one.dev/en/console",
+    "pricing": "https://system-one.dev/en/pricing",
+    "termsOfService": "https://system-one.dev/en/terms",
+    "privacyPolicy": "https://system-one.dev/en/privacy"
+  },
+  "category": "model_provider"
+}
