@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ClicheFactory extraction settings",
+  "type": "object",
+  "properties": {
+    "schema": { "type": "string", "title": "Extraction schema (JSON)" },
+    "mode": { "type": "string", "title": "Mode", "enum": ["fast", "robust"] },
+    "artifact_id": { "type": "string", "title": "Trained model ID" },
+    "allow_partial": { "type": "boolean", "title": "Allow partial results" }
+  }
+}

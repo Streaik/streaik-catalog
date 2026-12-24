@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ClicheFactory conversion settings",
+  "type": "object",
+  "properties": {
+    "conversion_mode": { "type": "string", "title": "Mode", "enum": ["default", "fast"] }
+  }
+}

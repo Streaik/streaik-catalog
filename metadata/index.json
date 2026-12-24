@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "f97d1a61f7a22842c2e580339c2c038df4b23e95437332ad249a83af9e343943"
+      "sha256": "e56b67cc290c1b25140b109683d7de2c7b496994c780f3cb9c33df50e56ba0cf"
     },
     {
       "file": "forms/aderra/image.json",
@@ -52,6 +52,14 @@
     {
       "file": "forms/cerebras/language.json",
       "sha256": "02ac2c9a359e29009dc8a508b2234f107fcb15a2cd96e269b8591e69f673e973"
+    },
+    {
+      "file": "forms/clichefactory/language/model/extract.json",
+      "sha256": "107f2cabdd96fa1d1f246beb7747ef58006a50366aa014f7f6d85c1cc46fdf94"
+    },
+    {
+      "file": "forms/clichefactory/language/model/to-markdown.json",
+      "sha256": "a76ed45db62b227f1dcc18fb3d95a769d1f7af147df9384661a3c213bc0a8e38"
     },
     {
       "file": "forms/cloudecodes/language.json",
@@ -340,6 +348,10 @@
     {
       "file": "forms/together/language.json",
       "sha256": "0602278cf66f9489d7907e63ba9fb71f4e262fa8a13ab220f6852d5e0e263527"
+    },
+    {
+      "file": "forms/twigg/language.json",
+      "sha256": "edbbc7a128e09c65b2d2bfb833296adedc8d086c1da67a47606f0ff43d060bc6"
     },
     {
       "file": "forms/voicely/speech.json",

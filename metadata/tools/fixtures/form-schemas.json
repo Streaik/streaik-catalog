@@ -20,6 +20,18 @@
     { "context": { "provider": "dowse", "type": "language", "model": "dowse/parse", "route": "/v1/chat/completions" }, "schema": "forms/dowse/language/model/parse.json" },
     { "context": { "provider": "dowse", "type": "language", "model": "dowse/parse", "route": "/v1/messages" }, "schema": "forms/dowse/language/model/parse.json" },
     { "context": { "provider": "dowse", "type": "language", "model": "dowse/parse", "route": "/v1/responses" }, "schema": "forms/dowse/language/model/parse.json" },
+    { "context": { "provider": "twigg", "type": "language", "model": "twigg/example", "route": "/api/chat" }, "schema": "forms/twigg/language.json" },
+    { "context": { "provider": "twigg", "type": "language", "model": "twigg/example", "route": "/v1/chat/completions" }, "schema": "forms/twigg/language.json" },
+    { "context": { "provider": "twigg", "type": "language", "model": "twigg/example", "route": "/v1/messages" }, "schema": "forms/twigg/language.json" },
+    { "context": { "provider": "twigg", "type": "language", "model": "twigg/example", "route": "/v1/responses" }, "schema": "forms/twigg/language.json" },
+    { "context": { "provider": "clichefactory", "type": "language", "model": "clichefactory/extract", "route": "/api/chat" }, "schema": "forms/clichefactory/language/model/extract.json" },
+    { "context": { "provider": "clichefactory", "type": "language", "model": "clichefactory/cfg-example", "route": "/v1/chat/completions" }, "schema": "forms/clichefactory/language/model/extract.json" },
+    { "context": { "provider": "clichefactory", "type": "language", "model": "clichefactory/extract", "route": "/v1/messages" }, "schema": "forms/clichefactory/language/model/extract.json" },
+    { "context": { "provider": "clichefactory", "type": "language", "model": "clichefactory/cfg-example", "route": "/v1/responses" }, "schema": "forms/clichefactory/language/model/extract.json" },
+    { "context": { "provider": "clichefactory", "type": "language", "model": "clichefactory/to-markdown", "route": "/api/chat" }, "schema": "forms/clichefactory/language/model/to-markdown.json" },
+    { "context": { "provider": "clichefactory", "type": "language", "model": "clichefactory/to-markdown", "route": "/v1/chat/completions" }, "schema": "forms/clichefactory/language/model/to-markdown.json" },
+    { "context": { "provider": "clichefactory", "type": "language", "model": "clichefactory/to-markdown", "route": "/v1/messages" }, "schema": "forms/clichefactory/language/model/to-markdown.json" },
+    { "context": { "provider": "clichefactory", "type": "language", "model": "clichefactory/to-markdown", "route": "/v1/responses" }, "schema": "forms/clichefactory/language/model/to-markdown.json" },
     { "context": { "provider": "dowse", "type": "language", "model": "dowse/visibility/google", "route": "/api/chat" }, "schema": "forms/dowse/language/model/visibility.json" },
     { "context": { "provider": "dowse", "type": "language", "model": "dowse/visibility/chatgpt", "route": "/v1/chat/completions" }, "schema": "forms/dowse/language/model/visibility.json" },
     { "context": { "provider": "dowse", "type": "language", "model": "dowse/visibility/ai_mode", "route": "/v1/messages" }, "schema": "forms/dowse/language/model/visibility.json" },
@@ -1658,6 +1670,18 @@
     "forms/dowse/language/model/extract.json": {
       "valid": { "extract_depth": "basic", "main_content": true },
       "invalid": { "extract_depth": "deep", "main_content": "yes" }
+    },
+    "forms/twigg/language.json": {
+      "valid": { "chat": { "namespace": "support/europe" }, "tool_execution": "automation", "wait_for_pending_tool_calls": 60 },
+      "invalid": { "wait_for_pending_tool_calls": 601 }
+    },
+    "forms/clichefactory/language/model/extract.json": {
+      "valid": { "schema": "{\"type\":\"object\"}", "mode": "robust", "allow_partial": true },
+      "invalid": { "mode": "quick" }
+    },
+    "forms/clichefactory/language/model/to-markdown.json": {
+      "valid": { "conversion_mode": "fast" },
+      "invalid": { "conversion_mode": "robust" }
     },
     "forms/dowse/language/model/parse.json": {
       "valid": { "format": "markdown", "max_chars": 8000 },
