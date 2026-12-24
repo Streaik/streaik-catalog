@@ -3444,6 +3444,10 @@
     "file": "inferenceportai.json"
   },
   {
+    "id": "meetwave",
+    "file": "meetwave.json"
+  },
+  {
     "id": "sataves",
     "file": "sataves.json"
   }
