@@ -3374,5 +3374,9 @@
   {
     "id": "suprsonic",
     "file": "suprsonic.json"
+  },
+  {
+    "id": "sttai",
+    "file": "sttai.json"
   }
 ]

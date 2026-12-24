@@ -1,0 +1,16 @@
+{
+  "name": "STTAI",
+  "description": "Speech-to-text platform with hosted Whisper models, speaker diarization, and realtime streaming API.",
+  "urls": {
+    "homepage": "https://stt.ai",
+    "docs": "https://stt.ai/api/",
+    "pricing": "https://stt.ai/pricing/",
+    "privacyPolicy": "https://stt.ai/privacy/",
+    "termsOfService": "https://stt.ai/terms/"
+  },
+  "providerCountry": "US",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}
