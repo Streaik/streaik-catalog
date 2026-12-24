@@ -1,0 +1,9 @@
+{
+  "name": "velqa",
+  "description": "Multi-model API for chat, embeddings, speech, and transcription.",
+  "urls": {
+    "homepage": "https://velqa.dev",
+    "docs": "https://velqa.dev/docs/en"
+  },
+  "category": "gateway_router"
+}

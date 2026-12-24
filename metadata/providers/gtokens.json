@@ -1,0 +1,9 @@
+{
+  "name": "gtokens",
+  "description": "Prepaid AI model gateway with OpenAI-compatible API access.",
+  "urls": {
+    "homepage": "https://gtokens.io",
+    "docs": "https://gtokens.io/docs/"
+  },
+  "category": "gateway_router"
+}

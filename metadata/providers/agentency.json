@@ -1,0 +1,9 @@
+{
+  "name": "agentency",
+  "description": "Hosted conversational agents with persistent conversation APIs.",
+  "urls": {
+    "homepage": "https://agentency.com",
+    "docs": "https://agentency.com/developers"
+  },
+  "category": "app_tools"
+}

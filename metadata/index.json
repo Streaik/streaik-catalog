@@ -1342,6 +1342,10 @@
       "sha256": "bfa129ace7b6d068063b279676a4d418d2f540562d40eec9c35e7c493451aa33"
     },
     {
+      "file": "providers/agentency.json",
+      "sha256": "d5ff56a0702b992d8983219590f8ef0300d26e173ee5cdcb6ad8aa074bbfc233"
+    },
+    {
       "file": "providers/agentics.json",
       "sha256": "b4aca2655d2696737b0fc554c479eb52e5d2e4aae431c3de6685242835d95e0c"
     },
@@ -2042,6 +2046,10 @@
       "sha256": "98a7a3b31f9522d0534a28a3dd9f447770049ce6758658cb601abc6147e4985d"
     },
     {
+      "file": "providers/decisionapi.json",
+      "sha256": "ee44cdfe428483f3bbae5860bfb95cd043d5572dab69b39083201fca44673b28"
+    },
+    {
       "file": "providers/decisionmodels.json",
       "sha256": "463a5829dfef206a716ef3f7639ee6530a3186c4cbd27d579125c250930b38b5"
     },
@@ -2206,6 +2214,10 @@
       "sha256": "45cac2811816bac55ebc960c7e4dde41700c3e9f0e299fb442646757ac790349"
     },
     {
+      "file": "providers/evalmatch.json",
+      "sha256": "9693cb97f42de3ba5493a5d50b4774e7699c93045d8d95bcbde281fa764ad789"
+    },
+    {
       "file": "providers/everlit.json",
       "sha256": "fa0686f4a22bc004508428407c4ad91173088883b243b35f87156170d475d08e"
     },
@@ -2362,6 +2374,10 @@
       "sha256": "dd0aab9232d801d949aa5240b68a7dd20fc22ec5ebd6a9ce85394374138aaaed"
     },
     {
+      "file": "providers/gizmoplatforms.json",
+      "sha256": "8220a78a062a5eaa07994f77db0168ede70e90ebc096e008f2b355c216957958"
+    },
+    {
       "file": "providers/gladia.json",
       "sha256": "26c600326f0ccf6de9dda8204a03c533358ed7dfcdc6cba5e59238c365122340"
     },
@@ -2424,6 +2440,10 @@
     {
       "file": "providers/grunden.json",
       "sha256": "7ba0000933c0081c9abd1831d7d69de2c784684d7625defd4abcc9815fd9f881"
+    },
+    {
+      "file": "providers/gtokens.json",
+      "sha256": "93607045076bad8e20cc7a2ba0886247f898ca9ae16a8e69d1eddcc70989c880"
     },
     {
       "file": "providers/gtranslate.json",
@@ -2599,7 +2619,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e9cf2e02af916bbeb4ca113857ee3653973b244faed1f1319fdf186722fcde6d"
+      "sha256": "d1e83bc1b43b85383e5648bd623225143c65be4617db9f7780556758560c6e22"
     },
     {
       "file": "providers/infer.json",
@@ -2612,6 +2632,10 @@
     {
       "file": "providers/inferel.json",
       "sha256": "880b3a68abdb99cb2a7e30b27f24214ee681da2b697472544449c8d7277048b8"
+    },
+    {
+      "file": "providers/inferenceapis.json",
+      "sha256": "25272a1f77481f55bfb4c4bd76e3594c6bb740e1c9af03efd2433cc216a0278d"
     },
     {
       "file": "providers/inferenceclub.json",
@@ -2976,6 +3000,10 @@
     {
       "file": "providers/lynxtts.json",
       "sha256": "4e95663d52495c66ce1de589964df19b9fea5021adb1759c62d78225a318d540"
+    },
+    {
+      "file": "providers/lyravox.json",
+      "sha256": "ea68b41645e5ef9ceccfb6bcfc6f5073b8731319df6e1c98a92bbf8ccfd9564b"
     },
     {
       "file": "providers/m8tes.json",
@@ -4508,6 +4536,10 @@
     {
       "file": "providers/vatistech.json",
       "sha256": "2042345e1aeb3217fb4bb6e7cc1b41f24a3bf7d4052ed884c89a05c67f8fa36b"
+    },
+    {
+      "file": "providers/velqa.json",
+      "sha256": "3bde055c3a76f7cf8ef65861aa2d6b29bd9697132442e0dad1443b31deb8f649"
     },
     {
       "file": "providers/venice.json",
