@@ -3390,5 +3390,9 @@
   {
     "id": "wavetranscribe",
     "file": "wavetranscribe.json"
+  },
+  {
+    "id": "superagentslabs",
+    "file": "superagentslabs.json"
   }
 ]
