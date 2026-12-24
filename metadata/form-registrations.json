@@ -402,6 +402,10 @@
     "/api/speech/stream",
     "/v1/audio/speech"
   ],
+  "forms/castreader/speech.json": [
+    "/api/speech",
+    "/v1/audio/speech"
+  ],
   "forms/voicely/speech.json": [
     "/api/speech",
     "/api/speech/stream",
@@ -516,5 +520,13 @@
   "forms/wavetranscribe/transcription.json": [
     "/api/transcriptions",
     "/v1/audio/transcriptions"
+  ],
+  "forms/vatistech/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/vatistech/transcription/tag/realtime.json": [
+    "websocket"
   ]
 }

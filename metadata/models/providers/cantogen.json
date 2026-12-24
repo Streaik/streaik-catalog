@@ -1,0 +1,21 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "cantogen/cantogen-tts",
+      "object": "model",
+      "owned_by": "CantoGen",
+      "name": "CantoGen TTS",
+      "type": "speech",
+      "description": "Cantonese-optimized text-to-speech model for preset voices, voice design, and voice cloning."
+    },
+    {
+      "id": "cantogen/cantogen-asr",
+      "object": "model",
+      "owned_by": "CantoGen",
+      "name": "CantoGen ASR",
+      "type": "transcription",
+      "description": "Cantonese-focused speech-to-text model for file transcription and realtime dictation."
+    }
+  ]
+}

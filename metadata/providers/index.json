@@ -3400,6 +3400,10 @@
     "file": "wavetranscribe.json"
   },
   {
+    "id": "vatistech",
+    "file": "vatistech.json"
+  },
+  {
     "id": "superagentslabs",
     "file": "superagentslabs.json"
   },
@@ -3412,7 +3416,43 @@
     "file": "theparsercompany.json"
   },
   {
+    "id": "parserkit",
+    "file": "parserkit.json"
+  },
+  {
     "id": "simplyparse",
     "file": "simplyparse.json"
+  },
+  {
+    "id": "cantogen",
+    "file": "cantogen.json"
+  },
+  {
+    "id": "voizum",
+    "file": "voizum.json"
+  },
+  {
+    "id": "fluxions",
+    "file": "fluxions.json"
+  },
+  {
+    "id": "makuai",
+    "file": "makuai.json"
+  },
+  {
+    "id": "inferenceportai",
+    "file": "inferenceportai.json"
+  },
+  {
+    "id": "meetwave",
+    "file": "meetwave.json"
+  },
+  {
+    "id": "sataves",
+    "file": "sataves.json"
+  },
+  {
+    "id": "castreader",
+    "file": "castreader.json"
   }
 ]

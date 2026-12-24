@@ -1,0 +1,17 @@
+{
+  "vatistech/vatis_ro_v9": {
+    "pricing": {
+      "input": "0.0000277778"
+    }
+  },
+  "vatistech/vatis_multi_v1": {
+    "pricing": {
+      "input": "0.0000277778"
+    }
+  },
+  "vatistech/vatis_ro_v9_realtime": {
+    "pricing": {
+      "input": "0.0000333333"
+    }
+  }
+}

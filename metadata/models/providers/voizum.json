@@ -1,0 +1,45 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "voizum/tts",
+      "object": "model",
+      "owned_by": "Voizum",
+      "name": "Voizum TTS",
+      "type": "speech",
+      "description": "Asynchronous multilingual text-to-speech with voice library and cloning support."
+    },
+    {
+      "id": "voizum/dialogue",
+      "object": "model",
+      "owned_by": "Voizum",
+      "name": "Voizum Dialogue",
+      "type": "speech",
+      "description": "Single-file multi-speaker generation for scripted dialogue using multiple voices."
+    },
+    {
+      "id": "voizum/subtitles",
+      "object": "model",
+      "owned_by": "Voizum",
+      "name": "Voizum Subtitles",
+      "type": "transcription",
+      "description": "Audio/video subtitle and transcription generation with SRT, VTT, TXT, and JSON outputs."
+    },
+    {
+      "id": "voizum/avatar-video",
+      "object": "model",
+      "owned_by": "Voizum",
+      "name": "Voizum Avatar Video",
+      "type": "video",
+      "description": "Avatar video generation API using avatar scenes, script, voice, and aspect ratio controls."
+    },
+    {
+      "id": "voizum/ai-video",
+      "object": "model",
+      "owned_by": "Voizum",
+      "name": "Voizum AI Video",
+      "type": "video",
+      "description": "Short AI video generation from prompts or images, including batch scene workflows."
+    }
+  ]
+}

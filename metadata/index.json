@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "4799255efa551f5da03016e9b18b463ed6f121a0be4a61bc6746492a048a5924"
+      "sha256": "64b9b19474a0df4c91a5eccc15910dabde2d5ff6dbbd07c47687a8a94ffd0695"
     },
     {
       "file": "forms/aderra/image.json",
@@ -80,6 +80,10 @@
     {
       "file": "forms/cartesia/transcription/model/transcription/realtime/manual/ink-whisper.json",
       "sha256": "ffbefd46958daa5e1bddeaf289c4483e6ab1c4ab2b821bd98a14bdc94699feaa"
+    },
+    {
+      "file": "forms/castreader/speech.json",
+      "sha256": "c404a2d6574eb4ee23549d9ec32ef891463b186fe10bf63a687938c5b5ad454b"
     },
     {
       "file": "forms/cerebras/language.json",
@@ -482,6 +486,14 @@
       "sha256": "2e6974046d3fbcb902a655f7c06652339a84f8ce3252296d3aeb00ca68316344"
     },
     {
+      "file": "forms/vatistech/transcription.json",
+      "sha256": "02e17bb1d391cfedfefba805af97cd1f50ab753523501a9b69582c7362d9fcd9"
+    },
+    {
+      "file": "forms/vatistech/transcription/tag/realtime.json",
+      "sha256": "238fe51dcd977cbc144b569da27f900f21d443248ca766b61fdd8e21d6813f84"
+    },
+    {
       "file": "forms/voicely/speech.json",
       "sha256": "de459ced24dbcb6b60bea9dd8f70f44577f6714f4acf9f683510a27f1a055c69"
     },
@@ -570,6 +582,10 @@
       "sha256": "eacf51fd1bfb6f516a0966d69f70fb09c85569902ae2289bbb4d4e8b318e6cec"
     },
     {
+      "file": "models/providers/cantogen.json",
+      "sha256": "d12be4b355f19500642651242ea92bca6c7bfa33e1cee091ed7f3f5277d82b7f"
+    },
+    {
       "file": "models/providers/clankie.json",
       "sha256": "c1e8beed5e82c71dd5adc4f690fd4a8a5403dc8559ebc269986ea6ea44c2e565"
     },
@@ -636,6 +652,10 @@
     {
       "file": "models/providers/fishaudio.json",
       "sha256": "c0441b372a725017c2455d6c527076508316c8f253946892325a24ecf9ce1e9e"
+    },
+    {
+      "file": "models/providers/fluxions.json",
+      "sha256": "a9cbb754f021e7b13192828cb5817018d255ef9513c1e198c473f3a7bcfd11cd"
     },
     {
       "file": "models/providers/friendli.json",
@@ -888,6 +908,10 @@
     {
       "file": "models/providers/vlmrun.json",
       "sha256": "d2c3f2f69e7c21a7261c7e53edfccb279d0abd0acc1113deae00151c600b2080"
+    },
+    {
+      "file": "models/providers/voizum.json",
+      "sha256": "320e34048ee726b7b0dcaa4608a9f9d2d1ff23d0f65b397ea6e2dc4da7aa6c9f"
     },
     {
       "file": "models/providers/wavetranscribe.json",
@@ -1228,6 +1252,10 @@
     {
       "file": "pricing/providers/vakyamai.json",
       "sha256": "429258d0a7f461bcbbe9b387099b6c68af3a44561127b408a26db638a6325b65"
+    },
+    {
+      "file": "pricing/providers/vatistech.json",
+      "sha256": "f9e9b1c61904e823343ff9ed3b7ae136a58860f0e2ae552444c33524f6a28730"
     },
     {
       "file": "pricing/providers/verbatik.json",
@@ -1762,6 +1790,10 @@
       "sha256": "0a9e67bb863b9870a0c18d09249f1573ca67a0e682e59d4a4736ad33e1d3f6d1"
     },
     {
+      "file": "providers/cantogen.json",
+      "sha256": "1d3399949afed302e716f5dc88cf701f75937fdd2784faa9231075dd2c2f5cac"
+    },
+    {
       "file": "providers/carouter.json",
       "sha256": "18846ed227150ab6e4641babb60daa63da5a1eac50bf3a4469554c99f5f3fb86"
     },
@@ -1772,6 +1804,10 @@
     {
       "file": "providers/casedev.json",
       "sha256": "3c1f9edac99ca49e29bf4aa0f3773979d931195fe70e69acc70a45c3bc9e64fc"
+    },
+    {
+      "file": "providers/castreader.json",
+      "sha256": "e6834c3d5b255afaa71bee607c6ca8a3a83aa8b7d16aa74e2b371694f6a838e4"
     },
     {
       "file": "providers/celeris.json",
@@ -2238,6 +2274,10 @@
       "sha256": "f9005da975e6c3abeea3c39e4d90a41a8efa40269fd1a88378c2ea630e2944f8"
     },
     {
+      "file": "providers/fluxions.json",
+      "sha256": "a71b6917ddb85f4d6156da7e66ea0b10aafc86fe66a0e652f3b19779c82b6273"
+    },
+    {
       "file": "providers/flymyai.json",
       "sha256": "329bcaf1abb292adb42858a968663f4b1eebac446d9744e1e41a53f1e8d2608b"
     },
@@ -2543,7 +2583,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "8a0dbad9dd18f42b3227fe0933e11e270b765683b4428590dece0bf8172ab6aa"
+      "sha256": "3cbb1cbba4031fc8b701c7ed355cec26343365bd357b66e377ff4187b0b2c4eb"
     },
     {
       "file": "providers/infer.json",
@@ -2564,6 +2604,10 @@
     {
       "file": "providers/inferencenet.json",
       "sha256": "2ca8bac60f4008327feaba88670f7f265fd8d9f881de0102f68e7a5410dc5e85"
+    },
+    {
+      "file": "providers/inferenceportai.json",
+      "sha256": "88ef792c6bfe78dd20ff1ed2fc0766ce8c8d6e17fc94457c96b2d1164986421d"
     },
     {
       "file": "providers/inferexai.json",
@@ -2930,6 +2974,10 @@
       "sha256": "cfbb884a8a2cc3f88921aa48fbfb7d826adc223be29f1d3459448eb3ed00e18e"
     },
     {
+      "file": "providers/makuai.json",
+      "sha256": "c746c142f2bf1228d9bdcd6b833e60f3854814a3238a7980884b5814cfb78259"
+    },
+    {
       "file": "providers/mammouth.json",
       "sha256": "bf0ad41bf8f1d98a411a16750b9e64eed6755620b342eab80b8086bb156b4e2e"
     },
@@ -2972,6 +3020,10 @@
     {
       "file": "providers/mayaresearch.json",
       "sha256": "702ba97693de08267857e7aba4c5a1a9e67ce18079770da5d0119d4e1490e617"
+    },
+    {
+      "file": "providers/meetwave.json",
+      "sha256": "a42f13736cb8f1a68605ca17283c22a6ec0a81d3b76e5f2af5ce4c3c7b0a4834"
     },
     {
       "file": "providers/megallm.json",
@@ -3518,6 +3570,10 @@
       "sha256": "2af8e168698219392d99fe174ffdb547b277adc832dfa9f54ff75e127c42f5a8"
     },
     {
+      "file": "providers/parserkit.json",
+      "sha256": "968961d3ca9ef2f9ca149f64bb5c0473a4752e4f972054819cd268e57d6396cb"
+    },
+    {
       "file": "providers/particle.json",
       "sha256": "d4887749cb3443bbe78fbb06d54ec9e3e5cfc8373e908fe64db3e17ebd24052d"
     },
@@ -3886,6 +3942,10 @@
       "sha256": "cf19e3655b528ba20f6ea1409c8e0ba6d3f97e7eb63814d4870adec6373b1888"
     },
     {
+      "file": "providers/sataves.json",
+      "sha256": "b2271736ef987ca1cf7fbbd1c8091d6835a9fe6a3bdfc4de7f814152e06f3a5d"
+    },
+    {
       "file": "providers/scaleway.json",
       "sha256": "9384a46c5ccec235bacd6ae9a766d5aeec3f1cb8fab9bbc42dd13482e02cefda"
     },
@@ -3987,7 +4047,7 @@
     },
     {
       "file": "providers/simplyparse.json",
-      "sha256": "139ad711a5535c77c557130bf5a196f3fedc6d961948ae84022f60d380d28ad0"
+      "sha256": "eb374a5f55b48235c9886f20dfec44cb28705deb92b3bea25ce13e81edc76020"
     },
     {
       "file": "providers/simular.json",
@@ -4422,6 +4482,10 @@
       "sha256": "7a7e754d1dde6139a55d2362515dad40e8245036be0d31170b0e3c619af329b1"
     },
     {
+      "file": "providers/vatistech.json",
+      "sha256": "2042345e1aeb3217fb4bb6e7cc1b41f24a3bf7d4052ed884c89a05c67f8fa36b"
+    },
+    {
       "file": "providers/venice.json",
       "sha256": "967b8bd9c0f9d840cc9de117ca4c188d921329cb5ddad4600bc4457b3eb26932"
     },
@@ -4492,6 +4556,10 @@
     {
       "file": "providers/voicemaker.json",
       "sha256": "0895d1f3a0ac755456c90d3f7757c2a23a27124fcbb29bd79dbce032e94d92e3"
+    },
+    {
+      "file": "providers/voizum.json",
+      "sha256": "502bf6b5eb1c77836155c7014fce6f080df3ca7dea66adb5da421475324723e3"
     },
     {
       "file": "providers/volink.json",

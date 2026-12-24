@@ -1,0 +1,25 @@
+{
+  "name": "parserkit",
+  "description": "Document parsing API for invoices, receipts, bank statements, and tables with math-checked extraction to JSON, Excel, CSV, QuickBooks, and Xero formats.",
+  "urls": {
+    "homepage": "https://parserkit.com/",
+    "docs": "https://parserkit.com/docs",
+    "console": "https://parserkit.com/app",
+    "pricing": "https://parserkit.com/pricing"
+  },
+  "category": "app_tools",
+  "inferenceRegions": [
+    "Europe"
+  ],
+  "apiBaseUrl": "https://api.parserkit.com",
+  "endpoints": {
+    "language": [
+      "/v1/parse",
+      "/v1/jobs",
+      "/v1/jobs/{id}",
+      "/v1/uploads",
+      "/v1/schemas",
+      "/v1/schemas/{id}"
+    ]
+  }
+}
