@@ -3318,5 +3318,9 @@
   {
     "id": "speechall",
     "file": "speechall.json"
+  },
+  {
+    "id": "fastinfra",
+    "file": "fastinfra.json"
   }
 ]
