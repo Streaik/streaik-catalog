@@ -1,0 +1,17 @@
+{
+  "name": "BroadRouter",
+  "description": "BroadNet's model access portal and API gateway for chat, transcription, translation, and decision models.",
+  "urls": {
+    "homepage": "https://broadrouter.com",
+    "docs": "https://broadrouter.com/developers/",
+    "console": "https://inference.broadnet.ai/account/",
+    "pricing": "https://broadrouter.com/pricing/",
+    "termsOfService": "https://broadrouter.com/terms/",
+    "privacyPolicy": "https://broadrouter.com/privacy/"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}

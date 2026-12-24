@@ -1,0 +1,79 @@
+{
+  "broadrouter/broadnet/deepseek-v4.1-flash": {
+    "pricing": {
+      "input": "0.000000075",
+      "input_cache_read": "0.0000000015",
+      "output": "0.0000003"
+    }
+  },
+  "broadrouter/broadnet/glm-5.3": {
+    "pricing": {
+      "input": "0.00000078",
+      "input_cache_read": "0.000000173",
+      "output": "0.00000346"
+    }
+  },
+  "broadrouter/broadnet/qwen3.8-27b": {
+    "pricing": {
+      "input": "0.000000175",
+      "input_cache_read": "0.0000000435",
+      "output": "0.00000217"
+    }
+  },
+  "broadrouter/broadnet/glm-5.3-flash": {
+    "pricing": {
+      "input": "0.000000088",
+      "input_cache_read": "0.0000000235",
+      "output": "0.000000354"
+    }
+  },
+  "broadrouter/broadnet/nemotron-3.5-lightning": {
+    "pricing": {
+      "input": "0.000000045",
+      "input_cache_read": "0.0000000091",
+      "output": "0.000000226"
+    }
+  },
+  "broadrouter/broadnet/qwen4-35b-a3b": {
+    "pricing": {
+      "input": "0.00000006",
+      "input_cache_read": "0.000000003",
+      "output": "0.00000036"
+    }
+  },
+  "broadrouter/broadnet/hy4-flash": {
+    "pricing": {
+      "input": "0.00000007",
+      "input_cache_read": "0.000000003",
+      "output": "0.000000281"
+    }
+  },
+  "broadrouter/broadnet/gemma-4-26b-a4b": {
+    "pricing": {
+      "input": "0.0000001",
+      "input_cache_read": "0.0000001",
+      "output": "0.00000022"
+    }
+  },
+  "broadrouter/broadnet/cohere-transcribe-arabic": {
+    "pricing": {
+      "input": "0.00007"
+    }
+  },
+  "broadrouter/broadnet/cohere-transcribe": {
+    "pricing": {
+      "input": "0.0000333333"
+    }
+  },
+  "broadrouter/broadnet/translate": {
+    "pricing": {
+      "input": "0.00001"
+    }
+  },
+  "broadrouter/broadnet/decider-1": {
+    "pricing": {
+      "input": "0.00000003",
+      "output": "0"
+    }
+  }
+}
