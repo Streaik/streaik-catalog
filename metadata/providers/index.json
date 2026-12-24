@@ -3266,5 +3266,9 @@
   {
     "id": "pyai",
     "file": "pyai.json"
+  },
+  {
+    "id": "flymyai",
+    "file": "flymyai.json"
   }
 ]
