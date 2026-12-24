@@ -646,6 +646,10 @@
       "sha256": "c0441b372a725017c2455d6c527076508316c8f253946892325a24ecf9ce1e9e"
     },
     {
+      "file": "models/providers/fluxions.json",
+      "sha256": "a9cbb754f021e7b13192828cb5817018d255ef9513c1e198c473f3a7bcfd11cd"
+    },
+    {
       "file": "models/providers/friendli.json",
       "sha256": "78c50eac3aed548d8fd73104e471145d2f29a1ba7a9b62bb7e728871ee49a328"
     },
@@ -2262,6 +2266,10 @@
       "sha256": "f9005da975e6c3abeea3c39e4d90a41a8efa40269fd1a88378c2ea630e2944f8"
     },
     {
+      "file": "providers/fluxions.json",
+      "sha256": "a71b6917ddb85f4d6156da7e66ea0b10aafc86fe66a0e652f3b19779c82b6273"
+    },
+    {
       "file": "providers/flymyai.json",
       "sha256": "329bcaf1abb292adb42858a968663f4b1eebac446d9744e1e41a53f1e8d2608b"
     },
@@ -2567,7 +2575,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "62ff185b0625aed95072d31f56ae2429e7f667138aeeadddfa5db0629f9cd722"
+      "sha256": "d5b9f310f33fd860a43867138c78b69b9fb134d5f872308c6eff07ca6c9b9cfc"
     },
     {
       "file": "providers/infer.json",
