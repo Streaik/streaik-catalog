@@ -3222,6 +3222,26 @@
     },
     {
       "context": {
+        "provider": "transcrevo",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "transcrevo/trv-1",
+        "tags": []
+      },
+      "schema": "forms/transcrevo/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "transcrevo",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "transcrevo/trv-1",
+        "tags": []
+      },
+      "schema": "forms/transcrevo/transcription.json"
+    },
+    {
+      "context": {
         "provider": "varmir",
         "type": "transcription",
         "route": "websocket",
@@ -4499,6 +4519,18 @@
       },
       "invalid": {
         "speaker_similarity": 1.1
+      }
+    },
+    "forms/transcrevo/transcription.json": {
+      "valid": {
+        "speakers": "2-5",
+        "reuseIfIdentical": true,
+        "glossary": {
+          "streeik": "Streaik"
+        }
+      },
+      "invalid": {
+        "speakers": 0
       }
     },
     "forms/assemblyai/transcription/model/universal-3-6-pro.json": {

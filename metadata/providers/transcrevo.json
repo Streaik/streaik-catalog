@@ -1,0 +1,14 @@
+{
+  "name": "transcrevo",
+  "description": "Brazilian speech-to-text API for asynchronous file transcription with automatic language detection and optional speaker diarization.",
+  "urls": {
+    "homepage": "https://transcrevo.com",
+    "docs": "https://transcrevo.com/en/docs",
+    "pricing": "https://transcrevo.com/en/docs/pricing",
+    "console": "https://transcrevo.com/en/dashboard",
+    "privacyPolicy": "https://transcrevo.com/privacy",
+    "termsOfService": "https://transcrevo.com/terms"
+  },
+  "providerCountry": "BR",
+  "category": "media_voice"
+}

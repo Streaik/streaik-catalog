@@ -3454,5 +3454,49 @@
   {
     "id": "castreader",
     "file": "castreader.json"
+  },
+  {
+    "id": "transcrevo",
+    "file": "transcrevo.json"
+  },
+  {
+    "id": "systemone",
+    "file": "systemone.json"
+  },
+  {
+    "id": "gloo",
+    "file": "gloo.json"
+  },
+  {
+    "id": "lyravox",
+    "file": "lyravox.json"
+  },
+  {
+    "id": "velqa",
+    "file": "velqa.json"
+  },
+  {
+    "id": "inferenceapis",
+    "file": "inferenceapis.json"
+  },
+  {
+    "id": "gtokens",
+    "file": "gtokens.json"
+  },
+  {
+    "id": "decisionapi",
+    "file": "decisionapi.json"
+  },
+  {
+    "id": "gizmoplatforms",
+    "file": "gizmoplatforms.json"
+  },
+  {
+    "id": "agentency",
+    "file": "agentency.json"
+  },
+  {
+    "id": "evalmatch",
+    "file": "evalmatch.json"
   }
 ]

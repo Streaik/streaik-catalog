@@ -1,0 +1,9 @@
+{
+  "name": "inferenceapis",
+  "description": "OpenAI-compatible APIs for chat, embeddings, speech, and transcription.",
+  "urls": {
+    "homepage": "https://inferenceapis.com",
+    "docs": "https://inferenceapis.com/docs"
+  },
+  "category": "gateway_router"
+}
