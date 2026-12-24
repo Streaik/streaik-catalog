@@ -1,0 +1,22 @@
+{
+  "aircapsai/aircaps-live-1": {
+    "pricing": {
+      "input": "0.0000555555555556"
+    }
+  },
+  "aircapsai/a5s-async-v1": {
+    "pricing": {
+      "input": "0.00005"
+    }
+  },
+  "aircapsai/aircaps-speaker-id-v1": {
+    "pricing": {
+      "input": "0.0000055555555556"
+    }
+  },
+  "aircapsai/aircaps-diarization-v1": {
+    "pricing": {
+      "input": "0.0000222222222222"
+    }
+  }
+}
