@@ -1,0 +1,104 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "broadrouter/broadnet/deepseek-v4.1-flash",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet DeepSeek V4.1 Flash",
+      "type": "language",
+      "description": "Reasoning chat model with text and image inputs."
+    },
+    {
+      "id": "broadrouter/broadnet/glm-5.3",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet GLM 5.3",
+      "type": "language",
+      "description": "Chat model documented with tools, structured output, and reasoning support."
+    },
+    {
+      "id": "broadrouter/broadnet/qwen3.8-27b",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet Qwen3.8 27B",
+      "type": "language",
+      "description": "Reasoning-capable chat model with text and image inputs."
+    },
+    {
+      "id": "broadrouter/broadnet/glm-5.3-flash",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet GLM-5.3-Flash",
+      "type": "language",
+      "description": "Lower-cost chat model with text and image inputs."
+    },
+    {
+      "id": "broadrouter/broadnet/nemotron-3.5-lightning",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet NVIDIA Nemotron 3.5 Lightning",
+      "type": "language",
+      "description": "Text-only chat model optimized for tool calling workloads."
+    },
+    {
+      "id": "broadrouter/broadnet/qwen4-35b-a3b",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet Qwen4-35B-A3B",
+      "type": "language",
+      "description": "Chat model with text and image input support."
+    },
+    {
+      "id": "broadrouter/broadnet/hy4-flash",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet Hunyuan HY4-Flash",
+      "type": "language",
+      "description": "Long-context chat model with text and image input support."
+    },
+    {
+      "id": "broadrouter/broadnet/gemma-4-26b-a4b",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet Gemma 4 VL 26B",
+      "type": "language",
+      "description": "Vision-capable chat model eligible for starting credit."
+    },
+    {
+      "id": "broadrouter/broadnet/cohere-transcribe-arabic",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet Transcribe Arabic",
+      "type": "transcription",
+      "description": "Arabic speech-to-text transcription for WAV and MP3 audio."
+    },
+    {
+      "id": "broadrouter/broadnet/cohere-transcribe",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet Transcribe",
+      "type": "transcription",
+      "description": "Multilingual speech-to-text transcription model."
+    },
+    {
+      "id": "broadrouter/broadnet/translate",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet Translate",
+      "type": "language",
+      "tags": [
+        "translate"
+      ],
+      "description": "Translation model priced per source character."
+    },
+    {
+      "id": "broadrouter/broadnet/decider-1",
+      "object": "model",
+      "owned_by": "BroadNet",
+      "name": "BroadNet Decider",
+      "type": "decision",
+      "description": "Decision model served from the /decisions endpoint."
+    }
+  ]
+}

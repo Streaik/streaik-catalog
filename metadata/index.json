@@ -446,6 +446,10 @@
       "sha256": "97b28abdf9c44e0d5b1ab856172c7dbe8e05fea02cb8eff840e494196197a038"
     },
     {
+      "file": "models/providers/broadrouter.json",
+      "sha256": "6de6870217a6ed0c70bbc8881f817c1c0f11d070e8535615e7c2b1813752cc7b"
+    },
+    {
       "file": "models/providers/bytez.json",
       "sha256": "eacf51fd1bfb6f516a0966d69f70fb09c85569902ae2289bbb4d4e8b318e6cec"
     },
@@ -812,6 +816,10 @@
     {
       "file": "pricing/providers/beastlabai.json",
       "sha256": "84e8bf69afa26a5645ef14ee3108fbe19bcdca6197454a9f4c9b8ceaba23c106"
+    },
+    {
+      "file": "pricing/providers/broadrouter.json",
+      "sha256": "3cbab782c12d78067003dccd8721206112379130d166d6bf3659cfcddaccf016"
     },
     {
       "file": "pricing/providers/byteplus.json",
@@ -1508,6 +1516,10 @@
     {
       "file": "providers/bria.json",
       "sha256": "3a7da3c6142d63a5133e3d0b978ec774bd54823915ede2af338c63da97502b17"
+    },
+    {
+      "file": "providers/broadrouter.json",
+      "sha256": "9efd5a31fad7b4c576620614f75aba61e1e3ddd72b38ee2fbebf948bd62be50a"
     },
     {
       "file": "providers/browseruse.json",
@@ -2315,7 +2327,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2d1d8360069c982d6f82aeb04cfc1c9c26dc0ef0aa1e69471bd8cc98e6beca2f"
+      "sha256": "6bc97cc3c44d98bbfb292441005d3d98236bb2e5adb7465229efbb0f3025030e"
     },
     {
       "file": "providers/infer.json",
