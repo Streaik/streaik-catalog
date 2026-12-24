@@ -1,0 +1,14 @@
+{
+  "name": "Modellix",
+  "description": "Unified API gateway for image, video, audio, and LLM models.",
+  "urls": {
+    "homepage": "https://www.modellix.ai",
+    "docs": "https://docs.modellix.ai",
+    "console": "https://www.modellix.ai/console",
+    "pricing": "https://www.modellix.ai/pricing",
+    "termsOfService": "https://www.modellix.ai/service-policy",
+    "privacyPolicy": "https://www.modellix.ai/privacy"
+  },
+  "providerCountry": "SG",
+  "category": "gateway_router"
+}
