@@ -1,0 +1,13 @@
+{
+  "name": "suprsonic",
+  "description": "Unified agent API that routes capability calls (search, scraping, enrichment, media, and execution tools) through one key with automatic provider failover.",
+  "urls": {
+    "homepage": "https://suprsonic.ai",
+    "docs": "https://suprsonic.ai/docs/api",
+    "pricing": "https://suprsonic.ai/plans",
+    "privacyPolicy": "https://suprsonic.ai/privacy",
+    "termsOfService": "https://suprsonic.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}

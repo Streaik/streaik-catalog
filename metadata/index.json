@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "75f832c96a23ccbce9ddcb6b61ec7aacc111c99b749f97006b6beece3fcf5428"
+      "sha256": "dde9d50f4de789ee9d51515988e758a6316047f3eb38bca265631db9a9f5be16"
     },
     {
       "file": "forms/aderra/image.json",
@@ -410,6 +410,10 @@
       "sha256": "ce15453a32638662a0a87beb5ca6d871dc343f56b08851d7f93711ed92701f4a"
     },
     {
+      "file": "forms/sttai/transcription.json",
+      "sha256": "c201b854393175eb1e83fece329662c293e74e23c13b02f3aec404cf7e835880"
+    },
+    {
       "file": "forms/suissespeech/audio.json",
       "sha256": "a2acaab32f25b549b6c1795ece551149150e10a9328ce8673049566ab88078dd"
     },
@@ -440,6 +444,14 @@
     {
       "file": "forms/twigg/language.json",
       "sha256": "edbbc7a128e09c65b2d2bfb833296adedc8d086c1da67a47606f0ff43d060bc6"
+    },
+    {
+      "file": "forms/varmir/transcription.json",
+      "sha256": "b5638f7bce41dd78cdf238ba3612211e7a0d4b40418d059e0107eadb9a3dc136"
+    },
+    {
+      "file": "forms/varmir/transcription/tag/realtime.json",
+      "sha256": "2e6974046d3fbcb902a655f7c06652339a84f8ce3252296d3aeb00ca68316344"
     },
     {
       "file": "forms/voicely/speech.json",
@@ -908,6 +920,10 @@
     {
       "file": "pricing/providers/beastlabai.json",
       "sha256": "84e8bf69afa26a5645ef14ee3108fbe19bcdca6197454a9f4c9b8ceaba23c106"
+    },
+    {
+      "file": "pricing/providers/boboykavoice.json",
+      "sha256": "dc30ddbc588ba7030e5fa67bdb4f878d3ddfb00981e38b895c76ae0c91c8ea15"
     },
     {
       "file": "pricing/providers/broadrouter.json",
@@ -1618,6 +1634,10 @@
       "sha256": "c283fcf5552af8bf3a6e9f6e5a496a17a960c6fe14a28a7746964d89e292c4f8"
     },
     {
+      "file": "providers/boboykavoice.json",
+      "sha256": "108cef02e4bf9ebebd67724646921db6be445032e5e0fd28ab105e5b70d77467"
+    },
+    {
       "file": "providers/botnoi.json",
       "sha256": "1da690058ca4d0408fb82a2009b33c7802a91f7ed6047fe9b33839e01606956f"
     },
@@ -2130,6 +2150,10 @@
       "sha256": "d87258f264c6c014a73e6ee89514459a6bd8465c0a153fb63743f0561dba29ba"
     },
     {
+      "file": "providers/extella.json",
+      "sha256": "70a66a11e6a74f6cc356c8e295452e059d63c4d4e81bbf0ed435ad6324c59dcf"
+    },
+    {
       "file": "providers/fal.json",
       "sha256": "eeb3daed2ec1cd1fe4602af0dab48f3ad03df8a9c7d1bda57fea3013510596a6"
     },
@@ -2479,7 +2503,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ae0715a52228329a38eee63b25a80b913faa501b89415e69f549626f4006d160"
+      "sha256": "90e48daa41fdcdc63a0e61184cfa99fd821970bdf6bdf34afcf2fc45d3308ebc"
     },
     {
       "file": "providers/infer.json",
@@ -3838,6 +3862,10 @@
       "sha256": "a34815702a2f48dab09c855c6168a0c3165191fdeed85d7ea14c55428ef7c7c2"
     },
     {
+      "file": "providers/seclai.json",
+      "sha256": "c23a84b237266f477a0f37e972964207cadf30ad0144cf035e4751fc5388f6aa"
+    },
+    {
       "file": "providers/secrypt.json",
       "sha256": "7590a329dc6154391bcb95119b3938999a447a5f90478837c470538954c81128"
     },
@@ -4042,6 +4070,10 @@
       "sha256": "2c0f319a3092d6b911d9764c398e9f8a2d97f25e6595ebdb6ad03094eeabc949"
     },
     {
+      "file": "providers/sttai.json",
+      "sha256": "58a2f102d29795aef892484ce2d8b31c9e31d8233d61e5ac90d678bca12b270f"
+    },
+    {
       "file": "providers/subq.json",
       "sha256": "51f0cdd9f5fb3950e131bb4f153714634837ef06e41fd25ac8158d8fbf02110f"
     },
@@ -4072,6 +4104,10 @@
     {
       "file": "providers/sunoapi.json",
       "sha256": "985c2bdb9e91f32af5d747dfac36a8fc75d058af83bb407001b7178bee252ab1"
+    },
+    {
+      "file": "providers/suprsonic.json",
+      "sha256": "46a9977743c6a6fd3984989420bc555115484c31b1a605244535b8290c91e0e6"
     },
     {
       "file": "providers/surplusintelligence.json",
@@ -4316,6 +4352,10 @@
     {
       "file": "providers/vapi.json",
       "sha256": "06c6cf85923d5daad63f8f7c42381fef54e97ac4b8239c020a84e1e76cf238ab"
+    },
+    {
+      "file": "providers/varmir.json",
+      "sha256": "7a7e754d1dde6139a55d2362515dad40e8245036be0d31170b0e3c619af329b1"
     },
     {
       "file": "providers/venice.json",

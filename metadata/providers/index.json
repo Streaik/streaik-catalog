@@ -3362,5 +3362,29 @@
   {
     "id": "modellix",
     "file": "modellix.json"
+  },
+  {
+    "id": "boboykavoice",
+    "file": "boboykavoice.json"
+  },
+  {
+    "id": "varmir",
+    "file": "varmir.json"
+  },
+  {
+    "id": "suprsonic",
+    "file": "suprsonic.json"
+  },
+  {
+    "id": "sttai",
+    "file": "sttai.json"
+  },
+  {
+    "id": "extella",
+    "file": "extella.json"
+  },
+  {
+    "id": "seclai",
+    "file": "seclai.json"
   }
 ]

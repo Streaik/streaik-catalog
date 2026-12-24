@@ -1,0 +1,16 @@
+{
+  "name": "BoboykaVoice",
+  "description": "Pay-as-you-go text-to-speech and speech-to-text API with 75 TTS voices across 11 languages.",
+  "icons": [
+    {
+      "src": "https://voice.boboyka.com/images/logo.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://voice.boboyka.com",
+    "docs": "https://voice.boboyka.com/account.html",
+    "pricing": "https://voice.boboyka.com/#pricing",
+    "console": "https://voice.boboyka.com/account.html"
+  },
+  "category": "media_voice"
+}
