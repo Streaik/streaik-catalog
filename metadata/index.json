@@ -2275,7 +2275,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "692669ab5dc4dcf7adbf961cae94de8e13d5878d119b772473cdb34110ce08ae"
+      "sha256": "ab0a7f2eb12325ddbdc25798937d45a1fa6d9652dde1cd6c2681545c1f3e37f1"
     },
     {
       "file": "providers/infer.json",
@@ -2576,6 +2576,10 @@
     {
       "file": "providers/logits.json",
       "sha256": "b71e707df8967ef3a88eb24788c64ddae8db96ff337da6d7fcd908ad9440eece"
+    },
+    {
+      "file": "providers/lokutor.json",
+      "sha256": "2c861fdc0d36557797f4e9dc2e242193bacd826f91d6f9671f6a85a24e5944bc"
     },
     {
       "file": "providers/longcat.json",
