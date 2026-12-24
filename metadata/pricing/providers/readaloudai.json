@@ -1,0 +1,17 @@
+{
+  "readaloudai/live": {
+    "pricing": {
+      "input": "0.000004"
+    }
+  },
+  "readaloudai/studio": {
+    "pricing": {
+      "input": "0.00001"
+    }
+  },
+  "readaloudai/speech-to-text": {
+    "pricing": {
+      "input": "0.0000305555555556"
+    }
+  }
+}

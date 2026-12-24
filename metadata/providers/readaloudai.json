@@ -1,0 +1,12 @@
+{
+  "name": "ReadAloudAI",
+  "description": "Realtime text-to-speech and batch speech-to-text APIs for voice agents and apps.",
+  "urls": {
+    "homepage": "https://readaloudai.org",
+    "docs": "https://readaloudai.org/developers",
+    "pricing": "https://readaloudai.org/#pay-for-what-you-stream",
+    "privacyPolicy": "https://readaloudai.org/privacy",
+    "termsOfService": "https://readaloudai.org/terms"
+  },
+  "category": "media_voice"
+}

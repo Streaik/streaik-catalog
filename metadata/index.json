@@ -602,6 +602,10 @@
       "sha256": "7bb5f3eb272c0139d977f30986a09a85b26c876fc72eabe7f7f5c89fda38feae"
     },
     {
+      "file": "models/providers/readaloudai.json",
+      "sha256": "9a57795e245b2aa0747112caf59543d2c50f184744b17a195ed44fed62af76d1"
+    },
+    {
       "file": "models/providers/rebytemodels.json",
       "sha256": "352c600969c879d6cf83e79bb4c553daf1ff9901b9596677b374e4efb01f0693"
     },
@@ -944,6 +948,10 @@
     {
       "file": "pricing/providers/perplexity.json",
       "sha256": "e845591693feb4bdeed13ed371f3ce6703430e8aa5ac4d90044447c5c21349bd"
+    },
+    {
+      "file": "pricing/providers/readaloudai.json",
+      "sha256": "485f22dbe04c3743a655c4a5885cbbbdd0fa1384a3fb77bccb8fc2d68853849a"
     },
     {
       "file": "pricing/providers/resembleai.json",
@@ -2267,7 +2275,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "7e15a3544691fda259186a89ec85c4d1365e6e62283f805443383a60f28a2c32"
+      "sha256": "692669ab5dc4dcf7adbf961cae94de8e13d5878d119b772473cdb34110ce08ae"
     },
     {
       "file": "providers/infer.json",
@@ -3356,6 +3364,10 @@
     {
       "file": "providers/raxai.json",
       "sha256": "5c9da8ec92d4c0a8b5eeafb4d64344898397607f2fce50619e7a3efb0df008e2"
+    },
+    {
+      "file": "providers/readaloudai.json",
+      "sha256": "78a5d3b6163f36c6a910368a823144eb9e5c6a9d4c67a15d5e7978fea484ed6a"
     },
     {
       "file": "providers/readspeaker.json",
