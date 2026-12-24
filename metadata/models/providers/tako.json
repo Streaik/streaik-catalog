@@ -1,0 +1,78 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "tako/search",
+      "object": "model",
+      "owned_by": "Tako",
+      "name": "Search",
+      "type": "language",
+      "description": "Real-time search over curated data and the web, returning knowledge cards and web results."
+    },
+    {
+      "id": "tako/answer",
+      "object": "model",
+      "owned_by": "Tako",
+      "name": "Answer",
+      "type": "language",
+      "description": "Single-call cited answers grounded in Tako data and web results."
+    },
+    {
+      "id": "tako/contents",
+      "object": "model",
+      "owned_by": "Tako",
+      "name": "Contents",
+      "type": "language",
+      "description": "Retrieves full page content and the structured rows behind Tako cards."
+    },
+    {
+      "id": "tako/agent-answer",
+      "object": "model",
+      "owned_by": "Tako",
+      "name": "Answer Agent",
+      "type": "language",
+      "description": "Asynchronous multi-step research agent that returns cited written answers.",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
+      "id": "tako/agent-retrieval",
+      "object": "model",
+      "owned_by": "Tako",
+      "name": "Retrieval Agent",
+      "type": "language",
+      "description": "Asynchronous research agent for structured retrieval with cards and citations.",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
+      "id": "tako/agent-company",
+      "object": "model",
+      "owned_by": "Tako",
+      "name": "Company Agent",
+      "type": "language",
+      "description": "Asynchronous agent for multi-step company and people list research.",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
+      "id": "tako/enrichment",
+      "object": "model",
+      "owned_by": "Tako",
+      "name": "Enrichment",
+      "type": "language",
+      "description": "Typed company and people search and enrichment with filter-based list building."
+    },
+    {
+      "id": "tako/data-graph",
+      "object": "model",
+      "owned_by": "Tako",
+      "name": "Data Graph",
+      "type": "language",
+      "description": "Graph search and traversal for coverage discovery and node-pinned retrieval."
+    }
+  ]
+}
