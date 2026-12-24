@@ -1861,6 +1861,48 @@
         "tags": []
       },
       "schema": "forms/zerog/language.json"
+    },
+    {
+      "context": {
+        "provider": "varmir",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "varmir/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/varmir/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "varmir",
+        "type": "transcription",
+        "route": "/api/transcriptions/stream",
+        "model": "varmir/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/varmir/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "varmir",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "varmir/form-fixture",
+        "tags": []
+      },
+      "schema": "forms/varmir/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "varmir",
+        "type": "transcription",
+        "route": "websocket",
+        "model": "varmir/form-fixture",
+        "tags": [
+          "realtime"
+        ]
+      },
+      "schema": "forms/varmir/transcription/tag/realtime.json"
     }
   ],
   "validation": {
@@ -2579,6 +2621,25 @@
       },
       "invalid": {
         "verify_tee": "true"
+      }
+    },
+    "forms/varmir/transcription.json": {
+      "valid": {
+        "language": "en",
+        "translate_to": "de",
+        "punctuate": true
+      },
+      "invalid": {
+        "language": "eng"
+      }
+    },
+    "forms/varmir/transcription/tag/realtime.json": {
+      "valid": {
+        "language": "es",
+        "translate_to": "en"
+      },
+      "invalid": {
+        "language": true
       }
     },
     "forms/assemblyai/transcription/model/universal-3-6-pro.json": {

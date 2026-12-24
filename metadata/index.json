@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "f57c758d67af429a8efaa21d4b8246a28b518fc94acdb50a4c064521eb2cc18c"
+      "sha256": "51a31c6fa76f7a48bb91c760c32046300cc8c2d609834fc4d79ff4a6b8cb1628"
     },
     {
       "file": "forms/aderra/image.json",
@@ -424,6 +424,14 @@
     {
       "file": "forms/twigg/language.json",
       "sha256": "edbbc7a128e09c65b2d2bfb833296adedc8d086c1da67a47606f0ff43d060bc6"
+    },
+    {
+      "file": "forms/varmir/transcription.json",
+      "sha256": "b5638f7bce41dd78cdf238ba3612211e7a0d4b40418d059e0107eadb9a3dc136"
+    },
+    {
+      "file": "forms/varmir/transcription/tag/realtime.json",
+      "sha256": "2e6974046d3fbcb902a655f7c06652339a84f8ce3252296d3aeb00ca68316344"
     },
     {
       "file": "forms/voicely/speech.json",
@@ -2471,7 +2479,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0db2506ba206573b55dde882410161d4747794b444d56e834227ceabb50efd38"
+      "sha256": "5176c4a710600c79a54cd63e7753c30e2aec48d2fd10ead3be52d9418106d1fb"
     },
     {
       "file": "providers/infer.json",
@@ -4308,6 +4316,10 @@
     {
       "file": "providers/vapi.json",
       "sha256": "06c6cf85923d5daad63f8f7c42381fef54e97ac4b8239c020a84e1e76cf238ab"
+    },
+    {
+      "file": "providers/varmir.json",
+      "sha256": "7a7e754d1dde6139a55d2362515dad40e8245036be0d31170b0e3c619af329b1"
     },
     {
       "file": "providers/venice.json",
