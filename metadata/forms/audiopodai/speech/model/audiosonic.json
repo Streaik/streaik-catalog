@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AudioPodAI speech settings",
+  "type": "object",
+  "properties": {
+    "generation_params": {
+      "title": "Delivery",
+      "type": "object",
+      "properties": {
+        "delivery_mode": { "title": "Mode", "enum": ["stable", "balanced", "creative"] },
+        "timestamp_type": { "title": "Timestamps", "enum": ["word", "character"] },
+        "text_normalization": { "title": "Normalize text", "type": "boolean" }
+      }
+    }
+  }
+}

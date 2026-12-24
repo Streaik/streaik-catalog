@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AudioPodAI transcription settings",
+  "type": "object",
+  "properties": {
+    "enable_speaker_diarization": { "title": "Speaker labels", "type": "boolean" },
+    "min_speakers": { "title": "Min. speakers", "type": "integer", "minimum": 1 },
+    "max_speakers": { "title": "Max. speakers", "type": "integer", "minimum": 1 },
+    "enable_word_timestamps": { "title": "Word timestamps", "type": "boolean" },
+    "enable_confidence_scores": { "title": "Confidence scores", "type": "boolean" }
+  }
+}

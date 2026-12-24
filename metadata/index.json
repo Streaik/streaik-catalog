@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "f57c758d67af429a8efaa21d4b8246a28b518fc94acdb50a4c064521eb2cc18c"
+      "sha256": "75f832c96a23ccbce9ddcb6b61ec7aacc111c99b749f97006b6beece3fcf5428"
     },
     {
       "file": "forms/aderra/image.json",
@@ -42,6 +42,18 @@
       "sha256": "aff0a83224a569841b6375287249d5c115fbc7f62e9b0edcef40092fe7baf6bc"
     },
     {
+      "file": "forms/audiopodai/speech/model/audiosonic.json",
+      "sha256": "0098643f7f2c48bed3d397d367879932d57e00052d72b1e2698e5d63cb7a09e3"
+    },
+    {
+      "file": "forms/audiopodai/speech/model/gemini_tts.json",
+      "sha256": "1e4e44b5d098e664e8c5bdc24c60050fbbfde3d78e3155956e99eabd08d73fa6"
+    },
+    {
+      "file": "forms/audiopodai/transcription.json",
+      "sha256": "9c83e1293880289f537912d98655998e602829ccc35dc98e27c8bbd80f768a78"
+    },
+    {
       "file": "forms/beastlabai/language.json",
       "sha256": "e2fd133f10956668876e67d49d1c3bc9cd657878a10fcd1944bdc74ddb78ca5e"
     },
@@ -56,6 +68,10 @@
     {
       "file": "forms/breadtts/transcription/tag/realtime.json",
       "sha256": "884c89f9fb9f62215f56b140cf3bcc83eba1fa7eb579cc65a3eb1622ab8e2cc7"
+    },
+    {
+      "file": "forms/broadrouter/transcription/model/broadnet/cohere-transcribe.json",
+      "sha256": "5450ba68e4793b79a14354460058c533ee7bdaa27bb020bf959448185ced7ab9"
     },
     {
       "file": "forms/cartesia/transcription/model/transcription/realtime/manual/ink-whisper.json",
