@@ -3250,5 +3250,9 @@
   {
     "id": "murmel",
     "file": "murmel.json"
+  },
+  {
+    "id": "moses",
+    "file": "moses.json"
   }
 ]

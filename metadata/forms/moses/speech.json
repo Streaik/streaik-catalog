@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Moses speech settings",
+  "type": "object",
+  "properties": {
+    "voice": { "title": "Voice", "type": "string" },
+    "language": { "title": "Language", "enum": ["en", "de", "fr", "it", "pt", "es", "nl"] },
+    "response_format": { "title": "Response format", "enum": ["wav", "pcm", "mp3", "opus", "flac"] },
+    "speed": { "title": "Speed", "type": "number", "minimum": 0.5, "maximum": 2 },
+    "normalize": { "title": "Normalize text", "type": "boolean" },
+    "markup": { "title": "Read markup tags", "type": "boolean" },
+    "trim": { "title": "Trim silences", "type": "boolean" },
+    "acronyms": { "title": "Acronyms", "enum": ["spell", "keep"] },
+    "pauses": {
+      "title": "Pause durations",
+      "type": "object",
+      "properties": {
+        "sentence_ms": { "title": "Sentence pause (ms)", "type": "integer", "minimum": 0, "maximum": 3000 },
+        "clause_ms": { "title": "Clause pause (ms)", "type": "integer", "minimum": 0, "maximum": 3000 },
+        "paragraph_ms": { "title": "Paragraph pause (ms)", "type": "integer", "minimum": 0, "maximum": 3000 }
+      }
+    },
+    "lexicon": { "title": "Pronunciation lexicon", "type": "object" }
+  }
+}

@@ -389,6 +389,22 @@
     "/api/speech",
     "/v1/audio/speech"
   ],
+  "forms/moses/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
+  ],
+  "forms/moses/speech/route/websocket.json": [
+    "websocket"
+  ],
+  "forms/moses/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
+  ],
+  "forms/moses/transcription/route/websocket.json": [
+    "websocket"
+  ],
   "forms/voicemaker/language.json": [
     "/api/chat",
     "/v1/chat/completions"

@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Moses transcription settings",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string" },
+    "response_format": { "title": "Response format", "enum": ["json", "text", "verbose_json", "srt", "vtt"] },
+    "timestamp_granularities": {
+      "title": "Timestamp granularity",
+      "type": "array",
+      "items": { "enum": ["segment", "word"] },
+      "uniqueItems": true,
+      "maxItems": 2
+    },
+    "ai_detection": { "title": "AI speech detection", "type": "boolean" },
+    "diarization": { "title": "Speaker diarization", "type": "boolean" },
+    "num_speakers": { "title": "Number of speakers", "type": "integer", "minimum": 1, "maximum": 20 }
+  }
+}
