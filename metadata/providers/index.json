@@ -3410,5 +3410,9 @@
   {
     "id": "theparsercompany",
     "file": "theparsercompany.json"
+  },
+  {
+    "id": "simplyparse",
+    "file": "simplyparse.json"
   }
 ]
