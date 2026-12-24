@@ -2343,7 +2343,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e782e0bc12ba2994423760cb22f8234b506895ef1b1afb3c47d4ca4cc413f172"
+      "sha256": "764d51cfe5505795b2be964eadcf1fd243e94ae5655acc03c10d947ccfe75c53"
     },
     {
       "file": "providers/infer.json",
@@ -2376,6 +2376,10 @@
     {
       "file": "providers/infermatic.json",
       "sha256": "d5e02dc0614e6360c08b92fd17e9e817aee23315088679420d8e9d556fc47718"
+    },
+    {
+      "file": "providers/inferway.json",
+      "sha256": "3d2d11cc30a337ca5ea0b8eaa4b38c54ff4a0421dcbeb45fa6f845302a7155b5"
     },
     {
       "file": "providers/infomaniak.json",

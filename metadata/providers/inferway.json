@@ -1,0 +1,13 @@
+{
+  "name": "Inferway",
+  "description": "OpenAI-compatible multimodal model gateway with chat, image, video, and decision APIs.",
+  "urls": {
+    "homepage": "https://inferway.ai",
+    "docs": "https://inferway.ai/docs",
+    "pricing": "https://inferway.ai/models",
+    "privacyPolicy": "https://inferway.ai/privacy",
+    "termsOfService": "https://inferway.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}
