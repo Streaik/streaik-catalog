@@ -3310,5 +3310,9 @@
   {
     "id": "xpander",
     "file": "xpander.json"
+  },
+  {
+    "id": "speechall",
+    "file": "speechall.json"
   }
 ]

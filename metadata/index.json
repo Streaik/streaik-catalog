@@ -2359,7 +2359,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9cc1b88b1c1d77e98d777eb4a69b08c828fcd2fc86f54052bc095520a04dc1e8"
+      "sha256": "c7c235b1cae01de91a1bb0ac7772c5199ca147b3d6cde1c80f4d46b32cc09114"
     },
     {
       "file": "providers/infer.json",
@@ -3840,6 +3840,10 @@
     {
       "file": "providers/speechactors.json",
       "sha256": "0407c5faf5b3b02f0c0702ec09301b98be035e1286b03e9dc1f826ade6a82f9d"
+    },
+    {
+      "file": "providers/speechall.json",
+      "sha256": "8a8463a3a4b77029b4944d74037525652007ec6833b4b2dedb40553219b7468d"
     },
     {
       "file": "providers/speechify.json",
