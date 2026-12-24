@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "f2ce7447ba3a504804f77138ef023b02b7020ec3d34e0996160143acdf046b64"
+      "sha256": "31dd8cd79534cbcf2012c82518596bbc9b5259521804f6e0d3c393814029fca4"
     },
     {
       "file": "forms/aderra/image.json",
@@ -76,6 +76,10 @@
     {
       "file": "forms/cartesia/transcription/model/transcription/realtime/manual/ink-whisper.json",
       "sha256": "ffbefd46958daa5e1bddeaf289c4483e6ab1c4ab2b821bd98a14bdc94699feaa"
+    },
+    {
+      "file": "forms/castreader/speech.json",
+      "sha256": "c404a2d6574eb4ee23549d9ec32ef891463b186fe10bf63a687938c5b5ad454b"
     },
     {
       "file": "forms/cerebras/language.json",
@@ -1802,6 +1806,10 @@
       "sha256": "3c1f9edac99ca49e29bf4aa0f3773979d931195fe70e69acc70a45c3bc9e64fc"
     },
     {
+      "file": "providers/castreader.json",
+      "sha256": "e6834c3d5b255afaa71bee607c6ca8a3a83aa8b7d16aa74e2b371694f6a838e4"
+    },
+    {
       "file": "providers/celeris.json",
       "sha256": "6711cff2203f27f4be5ed265ea0f40a1966dc498e23655b0fe08fdd9e503d803"
     },
@@ -2575,7 +2583,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0441043b133ba1a37874d0f5753e158b1dac6b58714d4be3ccb13db877bae80d"
+      "sha256": "3cbb1cbba4031fc8b701c7ed355cec26343365bd357b66e377ff4187b0b2c4eb"
     },
     {
       "file": "providers/infer.json",
