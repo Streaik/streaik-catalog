@@ -1,0 +1,9 @@
+{
+  "name": "gizmoplatforms",
+  "description": "Hosted AI agents and model APIs with asynchronous image generation.",
+  "urls": {
+    "homepage": "https://gizmoplatforms.com",
+    "docs": "https://gizmoplatforms.com/developers"
+  },
+  "category": "app_tools"
+}

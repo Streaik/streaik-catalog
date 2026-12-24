@@ -1,0 +1,10 @@
+{
+  "name": "decisionapi",
+  "description": "API for structured decision models, including classification and scoring.",
+  "urls": {
+    "homepage": "https://decisionapi.org",
+    "docs": "https://decisionapi.org/docs",
+    "pricing": "https://decisionapi.org/pricing"
+  },
+  "category": "gateway_router"
+}

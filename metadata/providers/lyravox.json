@@ -1,0 +1,9 @@
+{
+  "name": "lyravox",
+  "description": "Text-to-speech API with voice and prosody controls.",
+  "urls": {
+    "homepage": "https://lyravox.app",
+    "docs": "https://lyravox.app/developers"
+  },
+  "category": "media_voice"
+}

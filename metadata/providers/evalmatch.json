@@ -1,0 +1,10 @@
+{
+  "name": "evalmatch",
+  "description": "Hosted OCR and PDF parsing service with multiple engines.",
+  "urls": {
+    "homepage": "https://evalmatch.com",
+    "docs": "https://evalmatch.com/guides/free-pdf-mcp-server",
+    "pricing": "https://evalmatch.com/dashboard"
+  },
+  "category": "app_tools"
+}
