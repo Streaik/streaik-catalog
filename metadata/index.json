@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "51a31c6fa76f7a48bb91c760c32046300cc8c2d609834fc4d79ff4a6b8cb1628"
+      "sha256": "68c166398003706c477a717f09b9070190f86c7f546d6ee8ad2fb1133931ad05"
     },
     {
       "file": "forms/aderra/image.json",
@@ -392,6 +392,10 @@
     {
       "file": "forms/spero/transcription.json",
       "sha256": "ce15453a32638662a0a87beb5ca6d871dc343f56b08851d7f93711ed92701f4a"
+    },
+    {
+      "file": "forms/sttai/transcription.json",
+      "sha256": "c201b854393175eb1e83fece329662c293e74e23c13b02f3aec404cf7e835880"
     },
     {
       "file": "forms/suissespeech/audio.json",
@@ -2479,7 +2483,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a952a2e19dda03978cc0afe376efae331a5f6b82546770025721decb57df1b48"
+      "sha256": "c5822419cf065693fba01849ae9cf46d098b8380ca6b207dff24e82d4e614d7f"
     },
     {
       "file": "providers/infer.json",
@@ -4040,6 +4044,10 @@
     {
       "file": "providers/strikeai.json",
       "sha256": "2c0f319a3092d6b911d9764c398e9f8a2d97f25e6595ebdb6ad03094eeabc949"
+    },
+    {
+      "file": "providers/sttai.json",
+      "sha256": "58a2f102d29795aef892484ce2d8b31c9e31d8233d61e5ac90d678bca12b270f"
     },
     {
       "file": "providers/subq.json",

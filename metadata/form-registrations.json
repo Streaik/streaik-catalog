@@ -484,5 +484,10 @@
   ],
   "forms/varmir/transcription/tag/realtime.json": [
     "websocket"
+  ],
+  "forms/sttai/transcription.json": [
+    "/api/transcriptions",
+    "/api/transcriptions/stream",
+    "/v1/audio/transcriptions"
   ]
 }
