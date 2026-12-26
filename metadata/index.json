@@ -2326,6 +2326,10 @@
       "sha256": "d87258f264c6c014a73e6ee89514459a6bd8465c0a153fb63743f0561dba29ba"
     },
     {
+      "file": "providers/experientiallabs.json",
+      "sha256": "ac6d5661aa3643fa55fbcd0b2d47e3cf06add5460e1cdfcb58704c54a8c59834"
+    },
+    {
       "file": "providers/extella.json",
       "sha256": "70a66a11e6a74f6cc356c8e295452e059d63c4d4e81bbf0ed435ad6324c59dcf"
     },
@@ -2699,7 +2703,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "1565ba71cd8ccfbed459546cf14dc3f2d7d8a7df819127af52c952a42b25776c"
+      "sha256": "0c2834f9438ce49a859d1d9ba0fa2e24cd239f765de7bef7f9543b601a0ae0bc"
     },
     {
       "file": "providers/indierouter.json",

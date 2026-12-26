@@ -3578,5 +3578,9 @@
   {
     "id": "ondeinference",
     "file": "ondeinference.json"
+  },
+  {
+    "id": "experientiallabs",
+    "file": "experientiallabs.json"
   }
 ]
