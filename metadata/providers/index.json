@@ -3506,5 +3506,9 @@
   {
     "id": "neuroblock",
     "file": "neuroblock.json"
+  },
+  {
+    "id": "db60",
+    "file": "db60.json"
   }
 ]
