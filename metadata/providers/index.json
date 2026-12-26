@@ -3558,5 +3558,9 @@
   {
     "id": "legionedge",
     "file": "legionedge.json"
+  },
+  {
+    "id": "neevcloud",
+    "file": "neevcloud.json"
   }
 ]
