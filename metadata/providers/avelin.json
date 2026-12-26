@@ -1,0 +1,17 @@
+{
+  "name": "AVELIN",
+  "description": "Enterprise AI platform and model lab for training custom Decision AI models and governing multi-model inference in private infrastructure.",
+  "urls": {
+    "homepage": "https://avelin.ai",
+    "pricing": "https://avelin.ai/control-plane#pricing",
+    "termsOfService": "https://avelin.ai/legal/api-terms",
+    "privacyPolicy": "https://avelin.ai/legal/api-privacy"
+  },
+  "providerCountry": "AE",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Americas",
+    "Europe",
+    "Asia"
+  ]
+}

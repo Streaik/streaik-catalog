@@ -3530,5 +3530,9 @@
   {
     "id": "anymize",
     "file": "anymize.json"
+  },
+  {
+    "id": "avelin",
+    "file": "avelin.json"
   }
 ]
