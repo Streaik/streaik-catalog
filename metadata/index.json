@@ -2346,6 +2346,10 @@
       "sha256": "70a66a11e6a74f6cc356c8e295452e059d63c4d4e81bbf0ed435ad6324c59dcf"
     },
     {
+      "file": "providers/fabryka.json",
+      "sha256": "a3d0b9cd53141f8f433357f1638eddbdc258378e8c3ac801f54c53a55d8d78ae"
+    },
+    {
       "file": "providers/fal.json",
       "sha256": "eeb3daed2ec1cd1fe4602af0dab48f3ad03df8a9c7d1bda57fea3013510596a6"
     },
@@ -2715,7 +2719,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ae06b92d86dc97f6c3d6f430f66b0ab78746a443e44bcb2d857d19039571df5b"
+      "sha256": "4827b28a26719376e98ea6ce99c99e569d67236f1536dd38db1ea8eec22fd861"
     },
     {
       "file": "providers/indierouter.json",

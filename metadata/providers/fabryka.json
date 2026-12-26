@@ -1,0 +1,13 @@
+{
+  "name": "Fabryka",
+  "description": "Independent AI research lab in Warsaw with an OpenAI-compatible inference API for chat completions and typed decision models.",
+  "urls": {
+    "homepage": "https://fabryka.ai",
+    "docs": "https://fabryka.ai/platform",
+    "console": "https://fabryka.ai/platform/account",
+    "privacyPolicy": "https://fabryka.ai/privacy",
+    "termsOfService": "https://fabryka.ai/terms"
+  },
+  "providerCountry": "PL",
+  "category": "model_provider"
+}
