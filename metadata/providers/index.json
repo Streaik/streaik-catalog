@@ -3518,5 +3518,9 @@
   {
     "id": "auray",
     "file": "auray.json"
+  },
+  {
+    "id": "zeta",
+    "file": "zeta.json"
   }
 ]

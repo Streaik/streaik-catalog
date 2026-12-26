@@ -1,0 +1,14 @@
+{
+  "name": "ZETA",
+  "description": "OpenAI-compatible AI API for text, vision, embeddings, reranking, and transcription hosted on ZETA infrastructure in the Netherlands.",
+  "urls": {
+    "homepage": "https://ai.zeta.nl",
+    "docs": "https://ai.zeta.nl/en/docs/start",
+    "console": "https://app.zeta.nl/ai"
+  },
+  "providerCountry": "NL",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
