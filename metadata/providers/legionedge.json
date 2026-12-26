@@ -1,0 +1,14 @@
+{
+  "name": "LegionEdge",
+  "description": "LegionEdge provides OpenAI-compatible serverless inference, dedicated endpoints, and GPU infrastructure for building and operating AI workloads.",
+  "urls": {
+    "homepage": "https://www.legionedge.ai",
+    "docs": "https://docs.legionedge.ai",
+    "pricing": "https://www.legionedge.ai/products/inference",
+    "privacyPolicy": "https://www.legionedge.ai/privacy",
+    "termsOfService": "https://www.legionedge.ai/terms",
+    "console": "https://cloud.legionedge.ai"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute"
+}

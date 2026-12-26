@@ -3554,5 +3554,9 @@
   {
     "id": "ionext",
     "file": "ionext.json"
+  },
+  {
+    "id": "legionedge",
+    "file": "legionedge.json"
   }
 ]
