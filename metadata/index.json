@@ -2659,7 +2659,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "75b411f48c0efe5e07b7b113cc8d5d28596cf0edacfea2eeeeb742c587de3a07"
+      "sha256": "be84dd51433865182b6e5e3984531f7ed98e3039a96d1eabed0675aaa7029cab"
     },
     {
       "file": "providers/infer.json",
@@ -3972,6 +3972,10 @@
     {
       "file": "providers/runapi.json",
       "sha256": "a8fc2e946a14a472f386a41582659182d8463997fd652057aa3565c7e3bf7aee"
+    },
+    {
+      "file": "providers/runatlas.json",
+      "sha256": "6484f1b22b025a4cc84116ff46eb8c3a0de50a495cad1d6c59844c0aa99246fb"
     },
     {
       "file": "providers/runcrate.json",

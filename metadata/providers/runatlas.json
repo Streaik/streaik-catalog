@@ -1,0 +1,17 @@
+{
+  "name": "runAtlas",
+  "description": "OpenAI-compatible API for open-weight text models, operated by Atlas.",
+  "icons": [
+    {
+      "src": "https://runatlas.com/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://runatlas.com",
+    "docs": "https://docs.inference.runatlas.com",
+    "pricing": "https://docs.inference.runatlas.com/platform/pricing",
+    "privacyPolicy": "https://runatlas.com/privacy-policy/"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute"
+}

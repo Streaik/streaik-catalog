@@ -3510,5 +3510,9 @@
   {
     "id": "db60",
     "file": "db60.json"
+  },
+  {
+    "id": "runatlas",
+    "file": "runatlas.json"
   }
 ]
