@@ -3522,5 +3522,9 @@
   {
     "id": "zeta",
     "file": "zeta.json"
+  },
+  {
+    "id": "learnya",
+    "file": "learnya.json"
   }
 ]
