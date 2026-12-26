@@ -1,0 +1,13 @@
+{
+  "name": "Auray",
+  "description": "Model gateway for image, video, audio, 3D, and chat generation behind one API.",
+  "urls": {
+    "homepage": "https://auray.ai",
+    "docs": "https://auray.ai/docs",
+    "pricing": "https://auray.ai/pricing",
+    "termsOfService": "https://app.auray.ai/terms",
+    "privacyPolicy": "https://app.auray.ai/privacy",
+    "console": "https://app.auray.ai"
+  },
+  "category": "gateway_router"
+}

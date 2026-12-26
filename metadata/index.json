@@ -1670,6 +1670,10 @@
       "sha256": "266ae7ad78432e1c296343958d220609bf59211ce2671f3182ff5f4e69842f7f"
     },
     {
+      "file": "providers/auray.json",
+      "sha256": "b5d5be815ee9016a5722da3f1e12e265656eeabb12891147fcfaed654de70e7f"
+    },
+    {
       "file": "providers/auriko.json",
       "sha256": "a019bb6b6b132e2acb318cc9c2d5b65b0180b89667ed8cd7db1bbab32e9be84d"
     },
@@ -2659,7 +2663,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "be84dd51433865182b6e5e3984531f7ed98e3039a96d1eabed0675aaa7029cab"
+      "sha256": "c640e44d5df3b98001c8481df91cb3862d9aa0241b7c876cad92616345a323a0"
     },
     {
       "file": "providers/infer.json",
