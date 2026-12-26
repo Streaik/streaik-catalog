@@ -1,0 +1,14 @@
+{
+  "name": "Kataleptic",
+  "description": "OpenAI-compatible inference gateway for multi-provider language, image, video, realtime voice, speech, and decision models.",
+  "urls": {
+    "homepage": "https://kataleptic.com",
+    "docs": "https://kataleptic.com/docs/",
+    "console": "https://kataleptic.com/account/",
+    "pricing": "https://kataleptic.com/#pricing",
+    "privacyPolicy": "https://kataleptic.com/privacy/",
+    "termsOfService": "https://kataleptic.com/terms/"
+  },
+  "providerCountry": "CL",
+  "category": "gateway_router"
+}

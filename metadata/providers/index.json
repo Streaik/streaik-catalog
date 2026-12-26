@@ -3582,5 +3582,9 @@
   {
     "id": "experientiallabs",
     "file": "experientiallabs.json"
+  },
+  {
+    "id": "kataleptic",
+    "file": "kataleptic.json"
   }
 ]
