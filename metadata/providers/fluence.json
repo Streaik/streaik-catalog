@@ -1,0 +1,38 @@
+{
+  "name": "Fluence",
+  "description": "OpenAI-compatible model gateway with dynamic model discovery, routing profiles, and per-request pricing.",
+  "urls": {
+    "homepage": "https://inference.fluence.cloud",
+    "docs": "https://inference.fluence.cloud/docs",
+    "pricing": "https://inference.fluence.cloud/#prices",
+    "privacyPolicy": "https://console.fluence.ai/files/FLUENCE_PRIVACY_POLICY.pdf",
+    "termsOfService": "https://console.fluence.ai/files/FLUENCE_TERMS_OF_SERVICE.pdf",
+    "console": "https://inference.fluence.cloud/app"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "apiBaseUrl": "https://api.fluence.cloud",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "embedding": [
+      "/v1/embeddings"
+    ],
+    "image": [
+      "/v1/images/generations",
+      "/v1/images/edits"
+    ],
+    "speech": [
+      "/v1/audio/speech"
+    ],
+    "transcription": [
+      "/v1/audio/transcriptions"
+    ],
+    "video": [
+      "/v1/videos"
+    ]
+  }
+}

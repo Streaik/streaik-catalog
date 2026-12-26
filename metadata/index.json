@@ -2362,6 +2362,10 @@
       "sha256": "f9005da975e6c3abeea3c39e4d90a41a8efa40269fd1a88378c2ea630e2944f8"
     },
     {
+      "file": "providers/fluence.json",
+      "sha256": "f8bba3701cd6a56e43d580363e59c6a8c5e6e2e9f5ae55a2374f9039d5b511e4"
+    },
+    {
       "file": "providers/fluxions.json",
       "sha256": "a71b6917ddb85f4d6156da7e66ea0b10aafc86fe66a0e652f3b19779c82b6273"
     },
@@ -2683,7 +2687,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f5e5dbc693c9e356ab753e6e4713bc17d32f862dbcc1e9af6b270549a767835f"
+      "sha256": "77d67694b857fa258473ff27c2cb3bc11a1e95a8a1f71803f7c6b4c40390dddf"
     },
     {
       "file": "providers/infer.json",
