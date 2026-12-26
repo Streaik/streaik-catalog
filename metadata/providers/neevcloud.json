@@ -1,0 +1,17 @@
+{
+  "name": "NeevCloud",
+  "description": "India's AI Supercloud for GPU compute, model APIs, and agentic workloads with sovereign infrastructure controls.",
+  "urls": {
+    "homepage": "https://neevcloud.com",
+    "docs": "https://docs.ai.neevcloud.com",
+    "console": "https://console.ai.neevcloud.com",
+    "pricing": "https://neevcloud.com/pricing",
+    "termsOfService": "https://neevcloud.com/terms-and-conditions",
+    "privacyPolicy": "https://neevcloud.com/privacy-policy"
+  },
+  "providerCountry": "IN",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}

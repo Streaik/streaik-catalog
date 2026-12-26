@@ -3554,5 +3554,21 @@
   {
     "id": "ionext",
     "file": "ionext.json"
+  },
+  {
+    "id": "legionedge",
+    "file": "legionedge.json"
+  },
+  {
+    "id": "neevcloud",
+    "file": "neevcloud.json"
+  },
+  {
+    "id": "noduscompute",
+    "file": "noduscompute.json"
+  },
+  {
+    "id": "optidata",
+    "file": "optidata.json"
   }
 ]

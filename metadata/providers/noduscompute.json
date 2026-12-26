@@ -1,0 +1,14 @@
+{
+  "name": "NodusCompute",
+  "description": "AI infrastructure to run training jobs, agent sandboxes, and hosted inference workloads on cloud and BYO GPU capacity.",
+  "urls": {
+    "homepage": "https://www.nodus-compute.ai",
+    "docs": "https://www.nodus-compute.ai/docs/",
+    "console": "https://console.nodus-compute.ai",
+    "pricing": "https://www.nodus-compute.ai/docs/guides/inference/#on-demand-pricing",
+    "privacyPolicy": "https://www.nodus-compute.ai/privacy/",
+    "termsOfService": "https://www.nodus-compute.ai/terms/"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute"
+}

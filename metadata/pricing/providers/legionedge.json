@@ -1,0 +1,62 @@
+{
+  "legionedge/deepseek-v4-flash": {
+    "pricing": {
+      "input": "0.0000003",
+      "output": "0.0000012"
+    }
+  },
+  "legionedge/deepseek-v4-pro": {
+    "pricing": {
+      "input": "0.00000174",
+      "output": "0.00000348"
+    }
+  },
+  "legionedge/qwen3-0.6b": {
+    "pricing": {
+      "input": "0.0000001",
+      "output": "0.0000002"
+    }
+  },
+  "legionedge/qwen3-4b-instruct": {
+    "pricing": {
+      "input": "0.0000002",
+      "output": "0.0000006"
+    }
+  },
+  "legionedge/qwen3-6-27b": {
+    "pricing": {
+      "input": "0.0000003",
+      "output": "0.0000009"
+    }
+  },
+  "legionedge/qwen3-8-27b": {
+    "pricing": {
+      "input": "0.0000003",
+      "output": "0.0000009"
+    }
+  },
+  "legionedge/glm-5-2": {
+    "pricing": {
+      "input": "0.0000005",
+      "output": "0.000002"
+    }
+  },
+  "legionedge/glm-5-3": {
+    "pricing": {
+      "input": "0.0000005",
+      "output": "0.000002"
+    }
+  },
+  "legionedge/kimi-k3": {
+    "pricing": {
+      "input": "0.0000006",
+      "output": "0.0000025"
+    }
+  },
+  "legionedge/kimi-k3-turbo": {
+    "pricing": {
+      "input": "0.0000006",
+      "output": "0.0000025"
+    }
+  }
+}
