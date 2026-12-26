@@ -1,0 +1,17 @@
+{
+  "name": "Nurion",
+  "description": "EU-hosted API for open-model chat plus web search, social search, quick decisions, and company lookups for agents.",
+  "urls": {
+    "homepage": "https://nurion.com",
+    "docs": "https://nurion.com/api",
+    "console": "https://console.nurion.com",
+    "pricing": "https://nurion.com/api",
+    "privacyPolicy": "https://nurion.com/legal/privacy",
+    "termsOfService": "https://nurion.com/legal/terms"
+  },
+  "providerCountry": "DE",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
