@@ -3542,5 +3542,9 @@
   {
     "id": "fluence",
     "file": "fluence.json"
+  },
+  {
+    "id": "keiinference",
+    "file": "keiinference.json"
   }
 ]

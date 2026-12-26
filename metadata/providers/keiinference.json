@@ -1,0 +1,12 @@
+{
+  "name": "KeiInference",
+  "description": "OpenAI-compatible API gateway with a dynamic model catalog and time-based capacity plans.",
+  "urls": {
+    "homepage": "https://kei.ai.id/en",
+    "docs": "https://kei.ai.id/en/docs",
+    "console": "https://kei.ai.id/en/member",
+    "pricing": "https://kei.ai.id/en"
+  },
+  "providerCountry": "ID",
+  "category": "gateway_router"
+}
