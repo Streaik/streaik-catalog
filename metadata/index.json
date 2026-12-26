@@ -802,6 +802,10 @@
       "sha256": "94e277c051b033cbf25b1dd6445ef14510390b1420b1efd63da1a6c71a963e52"
     },
     {
+      "file": "models/providers/pdfluent.json",
+      "sha256": "b3e6fae749c01c1ea08f3d1902acb8e8b19d39228e81c4121c8724174ff4b52b"
+    },
+    {
       "file": "models/providers/pennyocr.json",
       "sha256": "bf839dfaf0547a02fdffaf837fc0ea50b6cf9b2f3a4936e04a48096b9c5532ef"
     },
