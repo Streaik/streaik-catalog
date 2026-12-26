@@ -224,6 +224,10 @@
     "file": "routera.json"
   },
   {
+    "id": "routerbrain",
+    "file": "routerbrain.json"
+  },
+  {
     "id": "allternit",
     "file": "allternit.json"
   },

@@ -2699,7 +2699,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d6e9a64dfa4b6cf4b51a0744aae6167009838cee19d44fcff4261993c6c783b1"
+      "sha256": "1565ba71cd8ccfbed459546cf14dc3f2d7d8a7df819127af52c952a42b25776c"
     },
     {
       "file": "providers/indierouter.json",
@@ -4020,6 +4020,10 @@
     {
       "file": "providers/routera.json",
       "sha256": "24d496c9aad83ab5ec2321f094120df6bf4a66ce7b30ad992986671235c1a38f"
+    },
+    {
+      "file": "providers/routerbrain.json",
+      "sha256": "004c9d34c02e9b3770e04ac258c8e30a21178c935a14fc982df4bf663b565bce"
     },
     {
       "file": "providers/routerlink.json",
