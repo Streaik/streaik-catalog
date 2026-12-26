@@ -1,0 +1,17 @@
+{
+  "name": "DubheAI",
+  "description": "Unified AI infrastructure with OpenAI- and Anthropic-compatible APIs for chat, coding, agent, vision, and reasoning workloads.",
+  "urls": {
+    "homepage": "https://dubhehub.com",
+    "docs": "https://dubhehub.com/docs",
+    "console": "https://dubhehub.com/dashboard",
+    "pricing": "https://dubhehub.com/pricing",
+    "termsOfService": "https://dubhehub.com/terms",
+    "privacyPolicy": "https://dubhehub.com/privacy"
+  },
+  "providerCountry": "HK",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "World"
+  ]
+}

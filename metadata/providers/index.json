@@ -3534,5 +3534,9 @@
   {
     "id": "avelin",
     "file": "avelin.json"
+  },
+  {
+    "id": "dubheai",
+    "file": "dubheai.json"
   }
 ]
