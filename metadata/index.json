@@ -2663,7 +2663,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "70228f2d02a62e1bf2eeaba76e6de1ffc7e44c2f49cacadd7263650670248bb1"
+      "sha256": "14c4b5ed75b7e37b8336d4797fcea13de770e69867aecd5c845d42d710e8bf08"
     },
     {
       "file": "providers/infer.json",
@@ -2864,6 +2864,10 @@
     {
       "file": "providers/lazu.json",
       "sha256": "f66933def3fc1949add0bbeb2cbca8a2de3755d7cb2066e38c38d21c251f4805"
+    },
+    {
+      "file": "providers/learnya.json",
+      "sha256": "317e4045c22bd9bf9cc3c3d008ff609f40a096f52cbb2d17b576a9dcad4dddc1"
     },
     {
       "file": "providers/lectoai.json",

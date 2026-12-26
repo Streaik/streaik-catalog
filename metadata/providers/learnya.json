@@ -1,0 +1,17 @@
+{
+  "name": "Learnya",
+  "description": "Swiss sovereign agent platform with an OpenAI-compatible API for chat, embeddings, images, and audio.",
+  "urls": {
+    "homepage": "https://www.learnya.ai",
+    "docs": "https://docs.learnya.ai",
+    "console": "https://app.learnya.ai",
+    "pricing": "https://www.learnya.ai/tarifs/",
+    "privacyPolicy": "https://app.learnya.ai/legal/privacy",
+    "termsOfService": "https://app.learnya.ai/legal/terms"
+  },
+  "providerCountry": "CH",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
