@@ -2699,7 +2699,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "1381bc72b2d2fdbb8cd671fe98faa4537617c409dd416a2743974a3bc4c9b542"
+      "sha256": "dbe8973ea11beec5513856ecefc19ed557beba87021f8f27342b04598da4cd6f"
     },
     {
       "file": "providers/indierouter.json",
@@ -3408,6 +3408,10 @@
     {
       "file": "providers/nebius.json",
       "sha256": "077bce5c46453d3949d7414119614cae746bc65fea08cb8d8f085ddaebd6ad90"
+    },
+    {
+      "file": "providers/neevcloud.json",
+      "sha256": "ed9e540c3f1769f0ba06e6ddbeeba36b0e31eb53dc959301985d54776c7d8749"
     },
     {
       "file": "providers/neosantara.json",
