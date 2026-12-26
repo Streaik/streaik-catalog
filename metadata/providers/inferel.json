@@ -6,6 +6,5 @@
     "console": "https://console.inferel.ai",
     "docs": "https://docs.inferel.ai"
   },
-  "category": "inference_compute",
-  "apiBaseUrl": "https://inference.inferel.ai/v1"
+  "category": "inference_compute"
 }

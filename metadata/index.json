@@ -647,7 +647,7 @@
     },
     {
       "file": "models/providers/exa.json",
-      "sha256": "92642aa544f9c0766e4d2684c8fad10b5d2552f2fa548f9831ba01db34a3eba7"
+      "sha256": "6557dee8b17b87cb51ea3f3f68c66b65df7c813ce4d6457284857997b1377a30"
     },
     {
       "file": "models/providers/fikra.json",
@@ -2627,11 +2627,11 @@
     },
     {
       "file": "providers/inferel.json",
-      "sha256": "880b3a68abdb99cb2a7e30b27f24214ee681da2b697472544449c8d7277048b8"
+      "sha256": "47dc6de06a0501f400c4ca062b82b959a9cae3d354c600dece336b4299736e11"
     },
     {
       "file": "providers/inferenceapis.json",
-      "sha256": "25272a1f77481f55bfb4c4bd76e3594c6bb740e1c9af03efd2433cc216a0278d"
+      "sha256": "093c6b4bae4f5b972f8b6657131d8975c768a9937890edb3eb4479681c3ab123"
     },
     {
       "file": "providers/inferenceclub.json",
@@ -2999,7 +2999,7 @@
     },
     {
       "file": "providers/lyravox.json",
-      "sha256": "ea68b41645e5ef9ceccfb6bcfc6f5073b8731319df6e1c98a92bbf8ccfd9564b"
+      "sha256": "86a2f3772b9bd92aec9859a4ac67967149f8c043cd67ed73dbee73ad19988d06"
     },
     {
       "file": "providers/m8tes.json",

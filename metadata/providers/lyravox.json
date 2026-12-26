@@ -1,9 +1,11 @@
 {
-  "name": "lyravox",
+  "name": "Lyravox",
   "description": "Text-to-speech API with voice and prosody controls.",
   "urls": {
     "homepage": "https://lyravox.app",
+    "pricing":"https://lyravox.app/pricing",
     "docs": "https://lyravox.app/developers"
   },
-  "category": "media_voice"
+  "category": "media_voice",
+  "providerCountry": "AZ"
 }

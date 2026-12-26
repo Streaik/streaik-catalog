@@ -3,6 +3,7 @@
   "data": [
     { "id": "exa/agent", "object": "model", "owned_by": "Exa", "name": "Agent", "type": "language", "tags": ["agent"] },
     { "id": "exa/answer", "object": "model", "owned_by": "Exa", "name": "Answer", "type": "language" },
+    { "id": "exa/contents", "object": "model", "owned_by": "Exa", "name": "Contents", "type": "language" },
     { "id": "exa/auto", "object": "model", "owned_by": "Exa", "name": "Auto", "type": "language", "tags": ["search"] },
     { "id": "exa/lite", "object": "model", "owned_by": "Exa", "name": "Exa Lite", "type": "language", "tags": ["search"] },
     { "id": "exa/neural", "object": "model", "owned_by": "Exa", "name": "Neural", "type": "language", "tags": ["search"] },
