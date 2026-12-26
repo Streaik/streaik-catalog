@@ -3502,5 +3502,9 @@
   {
     "id": "nurion",
     "file": "nurion.json"
+  },
+  {
+    "id": "neuroblock",
+    "file": "neuroblock.json"
   }
 ]
