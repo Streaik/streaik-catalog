@@ -1174,6 +1174,10 @@
       "sha256": "72b2c540eaddee685200ec6246d55a8cd3fe9c9c9e605141dee3780f1315a7fa"
     },
     {
+      "file": "pricing/providers/legionedge.json",
+      "sha256": "c1b4fe297a3ad4f78ffc8c937d8a4a6a65d8cfcd761b8ebcee456b6a49ee5c88"
+    },
+    {
       "file": "pricing/providers/llmbase.json",
       "sha256": "0f44ad8a091162086062875ac66246013a53bc7d77043509003779cba7702573"
     },
@@ -2695,7 +2699,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "40d688be0693b6d13a7aad0358d4c906209cef7591a58988ec7ae780a5ade906"
+      "sha256": "1381bc72b2d2fdbb8cd671fe98faa4537617c409dd416a2743974a3bc4c9b542"
     },
     {
       "file": "providers/indierouter.json",
@@ -2916,6 +2920,10 @@
     {
       "file": "providers/lectoai.json",
       "sha256": "04630624719170189e58836396b4469b9514f0763cf84e1e04e75467c45ed9f2"
+    },
+    {
+      "file": "providers/legionedge.json",
+      "sha256": "e41e5672b580c63ddec3e5a1640b69501f62e55a3b799ab49e1d664333193d29"
     },
     {
       "file": "providers/lelapaai.json",
