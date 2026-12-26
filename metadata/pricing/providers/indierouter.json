@@ -1,75 +1,75 @@
 {
-  "deepseek-v4.1-flash": {
+  "indierouter/deepseek-v4.1-flash": {
     "pricing": {
       "input": "0.000000081",
       "input_cache_read": "0.0000000032",
       "output": "0.00000056"
     }
   },
-  "deepseek-v4.1-flash-1m": {
+  "indierouter/deepseek-v4.1-flash-1m": {
     "pricing": {
       "input": "0.000000082",
       "input_cache_read": "0.0000000034",
       "output": "0.00000057"
     }
   },
-  "gemma-4-26b-a4b-it": {
+  "indierouter/gemma-4-26b-a4b-it": {
     "pricing": {
       "input": "0.000000084",
       "input_cache_read": "0.000000017",
       "output": "0.00000041"
     }
   },
-  "gemma-4-31b-it": {
+  "indierouter/gemma-4-31b-it": {
     "pricing": {
       "input": "0.00000017",
       "input_cache_read": "0.000000061",
       "output": "0.00000049"
     }
   },
-  "glm-5.3-flash": {
+  "indierouter/glm-5.3-flash": {
     "pricing": {
       "input": "0.000000092",
       "input_cache_read": "0.000000018",
       "output": "0.0000003"
     }
   },
-  "glm-5.3-flash-1m": {
+  "indierouter/glm-5.3-flash-1m": {
     "pricing": {
       "input": "0.00000017",
       "input_cache_read": "0.000000037",
       "output": "0.00000055"
     }
   },
-  "glm-5.4": {
+  "indierouter/glm-5.4": {
     "pricing": {
       "input": "0.0000014",
       "input_cache_read": "0.00000026",
       "output": "0.00000439"
     }
   },
-  "inkling-2-mini": {
+  "indierouter/inkling-2-mini": {
     "pricing": {
       "input": "0.00000009",
       "input_cache_read": "0.000000018",
       "output": "0.00000036"
     }
   },
-  "inkling-2-small": {
+  "indierouter/inkling-2-small": {
     "pricing": {
       "input": "0.00000036",
       "input_cache_read": "0.000000036",
       "output": "0.00000119"
     }
   },
-  "qwen3.8-27b-fp8": {
+  "indierouter/qwen3.8-27b-fp8": {
     "pricing": {
       "input": "0.00000037",
       "input_cache_read": "0.000000098",
       "output": "0.00000288"
     }
   },
-  "qwen4-35b-a3b": {
+  "indierouter/qwen4-35b-a3b": {
     "pricing": {
       "input": "0.000000065",
       "input_cache_read": "0.000000011",

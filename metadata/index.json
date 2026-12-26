@@ -1159,7 +1159,7 @@
     },
     {
       "file": "pricing/providers/indierouter.json",
-      "sha256": "ab565479de9ffc04eb56e9b8a5410dcbb8943e6cab541d793ebde84df250249d"
+      "sha256": "8b89b08e4b215c198cfd021e83d151797cebe13834a932717e07d81573296aa5"
     },
     {
       "file": "pricing/providers/inferencenet.json",
