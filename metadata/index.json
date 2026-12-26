@@ -2703,7 +2703,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0c2834f9438ce49a859d1d9ba0fa2e24cd239f765de7bef7f9543b601a0ae0bc"
+      "sha256": "412f0b8253e6b550ff814fdafe70ef4c86d5603a114775759be105cdf7a66848"
     },
     {
       "file": "providers/indierouter.json",
@@ -2840,6 +2840,10 @@
     {
       "file": "providers/kalpalabs.json",
       "sha256": "b0f86d9563f739cfda86cf12da19b718a756453926c57a79553a0c2026049d2a"
+    },
+    {
+      "file": "providers/kataleptic.json",
+      "sha256": "37607919c142fde12660206587400706f65e6d9cb55f288412800cb16608e9f6"
     },
     {
       "file": "providers/keiinference.json",
