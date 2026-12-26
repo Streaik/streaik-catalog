@@ -1,0 +1,15 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "perplexity/orchestrator/perplexity/auto", "object": "model", "owned_by": "perplexity", "name": "Perplexity Auto", "type": "language" },
+    { "id": "perplexity/search", "object": "model", "owned_by": "perplexity", "name": "Perplexity Search", "type": "language" },
+    { "id": "perplexity/context", "object": "model", "owned_by": "perplexity", "name": "Perplexity Context", "type": "language" },
+    { "id": "perplexity/pplx-embed-v2-context-0.6b", "object": "model", "owned_by": "perplexity", "name": "Perplexity Embed v2 0.6B", "type": "embedding" },
+    { "id": "perplexity/pplx-embed-v2-context-9b", "object": "model", "owned_by": "perplexity", "name": "Perplexity Embed v2 9B", "type": "embedding" },
+    { "id": "perplexity/pplx-decider-latest", "object": "model", "owned_by": "perplexity", "name": "Perplexity Decider Latest", "type": "decision" },
+    { "id": "perplexity/pplx-decider-flash-latest", "object": "model", "owned_by": "perplexity", "name": "Perplexity Decider Flash Latest", "type": "decision" },
+    { "id": "perplexity/pplx-decider-v1.3", "object": "model", "owned_by": "perplexity", "name": "Perplexity Decider v1.3", "type": "decision" },
+    { "id": "perplexity/pplx-decider-flash-v1.3", "object": "model", "owned_by": "perplexity", "name": "Perplexity Decider Flash v1.3", "type": "decision" },
+    { "id": "perplexity/guardian-1-decider", "object": "model", "owned_by": "perplexity", "name": "Perplexity Guardian 1 Decider", "type": "decision" }
+  ]
+}

@@ -814,6 +814,10 @@
       "sha256": "bf839dfaf0547a02fdffaf837fc0ea50b6cf9b2f3a4936e04a48096b9c5532ef"
     },
     {
+      "file": "models/providers/perplexity.json",
+      "sha256": "d08a89b32ec72bbbc9de3babb249d82b899ca1c308c1c10b0e88ab4424ce7006"
+    },
+    {
       "file": "models/providers/picsart.json",
       "sha256": "71272634f2e93690d11657fb5cbb842b5c40db1e1b454cf97a8cde05002c204b"
     },
