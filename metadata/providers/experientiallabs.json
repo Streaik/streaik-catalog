@@ -1,0 +1,17 @@
+{
+  "name": "ExperientialLabs",
+  "description": "Open-source AI gateway with OpenAI-, Anthropic-, and Gemini-compatible APIs, plus routing, failover, and spend controls.",
+  "urls": {
+    "homepage": "https://www.experientiallabs.ai",
+    "docs": "https://docs.experientiallabs.ai",
+    "console": "https://platform.experientiallabs.ai",
+    "pricing": "https://www.experientiallabs.ai/pricing",
+    "privacyPolicy": "https://www.experientiallabs.ai/privacy",
+    "termsOfService": "https://www.experientiallabs.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}
