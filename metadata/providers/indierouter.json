@@ -1,0 +1,17 @@
+{
+  "name": "IndieRouter",
+  "description": "OpenAI-compatible sovereign inference API for chat, coding, and agents hosted on Indian GPUs.",
+  "urls": {
+    "homepage": "https://indierouter.ai",
+    "docs": "https://indierouter.ai/docs/",
+    "pricing": "https://indierouter.ai/pricing/",
+    "console": "https://app.indierouter.ai",
+    "privacyPolicy": "https://indierouter.ai/privacy/",
+    "termsOfService": "https://indierouter.ai/terms/"
+  },
+  "providerCountry": "IN",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}

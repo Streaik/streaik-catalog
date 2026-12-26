@@ -3498,5 +3498,61 @@
   {
     "id": "evalmatch",
     "file": "evalmatch.json"
+  },
+  {
+    "id": "nurion",
+    "file": "nurion.json"
+  },
+  {
+    "id": "neuroblock",
+    "file": "neuroblock.json"
+  },
+  {
+    "id": "db60",
+    "file": "db60.json"
+  },
+  {
+    "id": "runatlas",
+    "file": "runatlas.json"
+  },
+  {
+    "id": "auray",
+    "file": "auray.json"
+  },
+  {
+    "id": "zeta",
+    "file": "zeta.json"
+  },
+  {
+    "id": "learnya",
+    "file": "learnya.json"
+  },
+  {
+    "id": "anymize",
+    "file": "anymize.json"
+  },
+  {
+    "id": "avelin",
+    "file": "avelin.json"
+  },
+  {
+    "id": "dubheai",
+    "file": "dubheai.json"
+  },
+  {
+    "id": "fluence",
+    "file": "fluence.json"
+  },
+  {
+    "id": "keiinference",
+    "file": "keiinference.json"
+  },
+  {
+    "id": "indierouter",
+    "file": "indierouter.json"
+  },
+  {
+    "id": "ionext",
+    "file": "ionext.json"
   }
 ]

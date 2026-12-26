@@ -1,0 +1,14 @@
+{
+  "name": "60db",
+  "description": "AI inference and voice APIs on one key, including open-source LLM inference, text-to-speech, and speech-to-text.",
+  "urls": {
+    "homepage": "https://60db.ai",
+    "docs": "https://docs.60db.ai",
+    "pricing": "https://60db.ai/pricing",
+    "console": "https://app.60db.ai",
+    "privacyPolicy": "https://60db.ai/privacy-policy",
+    "termsOfService": "https://60db.ai/terms-and-conditions"
+  },
+  "providerCountry": "IN",
+  "category": "model_provider"
+}
