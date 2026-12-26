@@ -3562,5 +3562,9 @@
   {
     "id": "neevcloud",
     "file": "neevcloud.json"
+  },
+  {
+    "id": "noduscompute",
+    "file": "noduscompute.json"
   }
 ]

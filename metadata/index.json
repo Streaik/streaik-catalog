@@ -2699,7 +2699,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "dbe8973ea11beec5513856ecefc19ed557beba87021f8f27342b04598da4cd6f"
+      "sha256": "af7c8f205d580a08756e678e0af6e3a7a1089690763eb46bd459342cabe2a655"
     },
     {
       "file": "providers/indierouter.json",
@@ -3476,6 +3476,10 @@
     {
       "file": "providers/nodion.json",
       "sha256": "4f0c8d44cdb4435a44c667606431adbb4939b7c6d4fc45f511dfb731564ad937"
+    },
+    {
+      "file": "providers/noduscompute.json",
+      "sha256": "41e0a43cf85ae5b6789037a9d6453bae91431f83727f5fc32086e32cd36ab68b"
     },
     {
       "file": "providers/noiz.json",
