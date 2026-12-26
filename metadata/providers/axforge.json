@@ -1,0 +1,22 @@
+{
+  "name": "AxForge",
+  "description": "European AI infrastructure for serverless models, dedicated GPU rental, and managed GPU deployments.",
+  "icons": [
+    {
+      "src": "https://axforge.ai/assets/axforge-cube-still.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://axforge.ai",
+    "docs": "https://dev.axforge.ai/docs/",
+    "pricing": "https://axforge.ai/pricing/",
+    "privacyPolicy": "https://axforge.ai/privacy.html",
+    "termsOfService": "https://axforge.ai/terms.html",
+    "console": "https://console.axforge.ai"
+  },
+  "providerCountry": "IE",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}

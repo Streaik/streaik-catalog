@@ -3594,5 +3594,17 @@
   {
     "id": "waibee",
     "file": "waibee.json"
+  },
+  {
+    "id": "axforge",
+    "file": "axforge.json"
+  },
+  {
+    "id": "fabryka",
+    "file": "fabryka.json"
+  },
+  {
+    "id": "faurinfer",
+    "file": "faurinfer.json"
   }
 ]

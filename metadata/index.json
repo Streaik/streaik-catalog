@@ -678,6 +678,10 @@
       "sha256": "6557dee8b17b87cb51ea3f3f68c66b65df7c813ce4d6457284857997b1377a30"
     },
     {
+      "file": "models/providers/faurinfer.json",
+      "sha256": "908af0d5d24601938bf2c1f7d18ca6910a3a2254158623e169b2bf132ed2d16f"
+    },
+    {
       "file": "models/providers/fikra.json",
       "sha256": "72d1fc2b1fef6cc38e463d794c695b9f46e48a7f50bb24143225dce3b11e74b9"
     },
@@ -1030,6 +1034,10 @@
       "sha256": "eeb85a04d63e8b3d91db98178dc2b8074e63e86a9b6aa331b1c0fd6cdd1dd50f"
     },
     {
+      "file": "pricing/providers/axforge.json",
+      "sha256": "a043b62f9043be36a2728363e2ff62836490e7e67176832677b3df4626fd2ed0"
+    },
+    {
       "file": "pricing/providers/azerion.json",
       "sha256": "811a3e292579594ede081cbb056579d72971b52db77a467f18dc9928a83e995e"
     },
@@ -1096,6 +1104,10 @@
     {
       "file": "pricing/providers/fastinfra.json",
       "sha256": "ee9473f9228f41f004710c5cb9d5a8b0a4a031e0117cab62fe35998e1ff938df"
+    },
+    {
+      "file": "pricing/providers/faurinfer.json",
+      "sha256": "299caffe1040b08f49a67f841f499fc958decc7050250ac3b1d7e10becb3d916"
     },
     {
       "file": "pricing/providers/fishaudio.json",
@@ -1712,6 +1724,10 @@
     {
       "file": "providers/avian.json",
       "sha256": "3c24f3ac372fbc5dbc80d2e777f4694d300e942fcbc44d14eb3f868bc7945de0"
+    },
+    {
+      "file": "providers/axforge.json",
+      "sha256": "098a5b8efdacc5530d908f85c41c4a23f4bda2cc5eb816872e69b6930524f561"
     },
     {
       "file": "providers/azerion.json",
@@ -2338,6 +2354,10 @@
       "sha256": "70a66a11e6a74f6cc356c8e295452e059d63c4d4e81bbf0ed435ad6324c59dcf"
     },
     {
+      "file": "providers/fabryka.json",
+      "sha256": "a3d0b9cd53141f8f433357f1638eddbdc258378e8c3ac801f54c53a55d8d78ae"
+    },
+    {
       "file": "providers/fal.json",
       "sha256": "eeb3daed2ec1cd1fe4602af0dab48f3ad03df8a9c7d1bda57fea3013510596a6"
     },
@@ -2348,6 +2368,10 @@
     {
       "file": "providers/fastrouter.json",
       "sha256": "fb447a21e8ddd836d49b07a6795935588472173f794f7e32c80c997126ae7d87"
+    },
+    {
+      "file": "providers/faurinfer.json",
+      "sha256": "3af2dede5c4b43af0a038b249b4e66be435aa6e1bccf37848330633948d87906"
     },
     {
       "file": "providers/featherless.json",
@@ -2707,7 +2731,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a1d4bb1c4b0b280e8f74624b14f13e3d4898828f1209f8b8a5007feb54419aff"
+      "sha256": "d71cee277b5bc1b8b7b1b52ebd96381832239ddac317ed9d84b900c6c8db8575"
     },
     {
       "file": "providers/indierouter.json",

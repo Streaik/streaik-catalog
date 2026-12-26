@@ -1,0 +1,26 @@
+{
+  "faurinfer/gpt-oss-120b": {
+    "pricing": {
+      "input": "0.0000001",
+      "output": "0.0000005"
+    }
+  },
+  "faurinfer/deepseek-v4-flash-0731": {
+    "pricing": {
+      "input": "0.00000012",
+      "output": "0.0000003"
+    }
+  },
+  "faurinfer/deepseek-v4.1-flash-1017": {
+    "pricing": {
+      "input": "0.00000015",
+      "output": "0.0000006"
+    }
+  },
+  "faurinfer/qwen3.8-27b": {
+    "pricing": {
+      "input": "0.00000015",
+      "output": "0.000002"
+    }
+  }
+}
