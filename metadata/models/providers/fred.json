@@ -1,0 +1,21 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "fred/deepseek-v4-flash",
+      "object": "model",
+      "owned_by": "Fred",
+      "name": "deepseek-v4-flash",
+      "type": "language",
+      "description": "Fred's fast coding model for everyday development tasks."
+    },
+    {
+      "id": "fred/deepseek-v4-pro",
+      "object": "model",
+      "owned_by": "Fred",
+      "name": "deepseek-v4-pro",
+      "type": "language",
+      "description": "Fred's reasoning model for complex coding and design tasks."
+    }
+  ]
+}

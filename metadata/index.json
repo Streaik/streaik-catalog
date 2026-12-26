@@ -686,6 +686,10 @@
       "sha256": "a9cbb754f021e7b13192828cb5817018d255ef9513c1e198c473f3a7bcfd11cd"
     },
     {
+      "file": "models/providers/fred.json",
+      "sha256": "eb781222d8908be6f523fb25c3f7951109336c55050ec8e615c166742b732cfc"
+    },
+    {
       "file": "models/providers/friendli.json",
       "sha256": "78c50eac3aed548d8fd73104e471145d2f29a1ba7a9b62bb7e728871ee49a328"
     },
