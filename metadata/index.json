@@ -2691,7 +2691,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e59c9392661da6659072dfd07004d5d2ec2dfc71dab8e8403ba49582053b38fb"
+      "sha256": "40d688be0693b6d13a7aad0358d4c906209cef7591a58988ec7ae780a5ade906"
     },
     {
       "file": "providers/indierouter.json",
@@ -2768,6 +2768,10 @@
     {
       "file": "providers/ionet.json",
       "sha256": "0b754d66e9a94f3ea46d6dd616594d9b94c9bd3baa9afdf77c1ebb9dafd89fdd"
+    },
+    {
+      "file": "providers/ionext.json",
+      "sha256": "2e2ece4f5aac8763d694912e4f85c84e020db1e187b0d035c6adb93a564e1d1e"
     },
     {
       "file": "providers/ionos.json",
