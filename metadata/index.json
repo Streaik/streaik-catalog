@@ -2651,7 +2651,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "7ba4f155a3d3bcbaa9b2af8eb4a8fb768f70107ffd6fc566333048f86fb38dcc"
+      "sha256": "74d8e170297976f0dd367d94c2b5790428f8bca3b50385a72721766799f028fc"
     },
     {
       "file": "providers/infer.json",
@@ -3360,6 +3360,10 @@
     {
       "file": "providers/neuralwatt.json",
       "sha256": "2a13c3e191736b3ee77d8ff704e63511fa4c21a3169d7c1bdab46af2e013731a"
+    },
+    {
+      "file": "providers/neuroblock.json",
+      "sha256": "dafc329133d42cd60a04457c72af11d66ea5bbb78d90a4f315e654944516b18f"
     },
     {
       "file": "providers/neuronai.json",

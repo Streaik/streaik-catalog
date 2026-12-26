@@ -1,0 +1,14 @@
+{
+  "name": "NeuroBlock",
+  "description": "Platform to build apps and private AI models from chat, with an OpenAI-compatible API for integrating models into external software.",
+  "urls": {
+    "homepage": "https://neuro-block.com",
+    "docs": "https://neuro-block.com/docs",
+    "console": "https://cloud.neuroblockos.com",
+    "pricing": "https://neuro-block.com/pricing",
+    "privacyPolicy": "https://neuro-block.com/privacyPolicy",
+    "termsOfService": "https://neuro-block.com/termsOfUse"
+  },
+  "providerCountry": "ES",
+  "category": "app_tools"
+}
