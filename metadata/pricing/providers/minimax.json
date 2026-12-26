@@ -1,4 +1,18 @@
 {
+  "minimax/MiniMax-M4": {
+    "pricing": {
+      "input": "0.0000008",
+      "input_cache_read": "0.00000005",
+      "output": "0.0000031"
+    }
+  },
+  "minimax/MiniMax-M4-Highspeed": {
+    "pricing": {
+      "input": "0.0000016",
+      "input_cache_read": "0.0000001",
+      "output": "0.0000062"
+    }
+  },
   "minimax/MiniMax-M3.1-Flash": {
     "pricing": {
       "input": "0.00000015",
