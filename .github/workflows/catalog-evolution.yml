@@ -1,0 +1,43 @@
+name: Catalog Evolution
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 */2 * * *'
+      timezone: 'Europe/Amsterdam'
+
+permissions:
+  contents: write
+  pull-requests: write
+  copilot-requests: write
+
+concurrency:
+  group: catalog-maintenance
+  cancel-in-progress: false
+
+jobs:
+  evolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+
+      - name: Install Copilot CLI
+        run: npm install -g @github/copilot
+
+      - name: Evolve catalog
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          copilot \
+            -p "$(cat .github/prompts/catalog-evolution.md)" \
+            --allow-all-tools \
+            --allow-all-urls

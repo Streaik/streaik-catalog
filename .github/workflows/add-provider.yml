@@ -21,6 +21,10 @@ permissions:
   pull-requests: write
   copilot-requests: write
 
+concurrency:
+  group: catalog-maintenance
+  cancel-in-progress: false
+
 jobs:
   add-provider:
     runs-on: ubuntu-latest
