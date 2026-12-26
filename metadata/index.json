@@ -755,7 +755,7 @@
     },
     {
       "file": "models/providers/minimax.json",
-      "sha256": "b09b6444d9e11ad55806c1f0e4021821b1d3e935249fe78a6fd391d991703acd"
+      "sha256": "416ed6a03226f33a18048d4bb12088d4902db1450f4dd7ae6f0866048fa9d077"
     },
     {
       "file": "models/providers/mixedbread.json",
@@ -1191,7 +1191,7 @@
     },
     {
       "file": "pricing/providers/minimax.json",
-      "sha256": "7f1866d0f8c50a4e45a98e5b13375cec62ec29ab14fe05461307c80f61929fe7"
+      "sha256": "11d7c1b60c2df1b121dd5c7436640f1f28a644864f2a2377067dc71dfcdc3a84"
     },
     {
       "file": "pricing/providers/mistral.json",
@@ -3227,7 +3227,7 @@
     },
     {
       "file": "providers/minimax.json",
-      "sha256": "f51b2d2705367ed0caf0f5349c70f1ffdcf897d6d997423a665e6ac3cc3bb215"
+      "sha256": "d57d0cb3a2fc524552c8a0d4a4a62e2ddede59ae660713fc322eae5f4efddb74"
     },
     {
       "file": "providers/mintrouter.json",
