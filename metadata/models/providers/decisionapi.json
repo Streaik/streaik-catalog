@@ -1,0 +1,15 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "decisionapi/typesafe/jev-1.13", "object": "model", "owned_by": "Decision API", "name": "Jev 1.13", "type": "decision" },
+    { "id": "decisionapi/liquid/d1", "object": "model", "owned_by": "Decision API", "name": "Liquid d1", "type": "decision" },
+    { "id": "decisionapi/upstage/solar-decide", "object": "model", "owned_by": "Decision API", "name": "Solar Decide", "type": "decision" },
+    { "id": "decisionapi/jaredpalmer/kev-4b", "object": "model", "owned_by": "Decision API", "name": "Kev 4B", "type": "decision", "context_window": 8192 },
+    { "id": "decisionapi/togethercomputer/tev1-4b-experimental", "object": "model", "owned_by": "Decision API", "name": "Tev1 4B Experimental", "type": "decision", "context_window": 32768, "description": "Supports up to 20 Choice options." },
+    { "id": "decisionapi/laya-english", "object": "model", "owned_by": "Decision API", "name": "Laya English", "type": "decision" },
+    { "id": "decisionapi/laya-multilingual", "object": "model", "owned_by": "Decision API", "name": "Laya Multilingual", "type": "decision" },
+    { "id": "decisionapi/laya-auto", "object": "model", "owned_by": "Decision API", "name": "Laya Auto", "type": "decision" },
+    { "id": "decisionapi/respan/span-01", "object": "model", "owned_by": "Decision API", "name": "Span-01", "type": "decision", "description": "Noul-only conversational behavior model." },
+    { "id": "decisionapi/respan/span-01-lite", "object": "model", "owned_by": "Decision API", "name": "Span-01 Lite", "type": "decision", "description": "Noul-only conversational behavior model." }
+  ]
+}

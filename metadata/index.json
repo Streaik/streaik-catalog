@@ -618,6 +618,10 @@
       "sha256": "be3f93ff31815009ff7b7abd9fc95a684152d81b87cc2e6623d318c79e06f980"
     },
     {
+      "file": "models/providers/decisionapi.json",
+      "sha256": "6d256b21185b4cb0684f00c44b459874c38756b86c9bc194048412ffcb5905fa"
+    },
+    {
       "file": "models/providers/decisionsapi.json",
       "sha256": "0a1451cd3818a80a75c14ebd9a6fcb39969845a3743d5a79cc2dc9224fa972bd"
     },
@@ -1351,7 +1355,7 @@
     },
     {
       "file": "providers/agentency.json",
-      "sha256": "d5ff56a0702b992d8983219590f8ef0300d26e173ee5cdcb6ad8aa074bbfc233"
+      "sha256": "a3a5318c8c405617a4e66db2e5b0d379ee794eca8b3fb1b0e96676874c455778"
     },
     {
       "file": "providers/agentics.json",
@@ -2055,7 +2059,7 @@
     },
     {
       "file": "providers/decisionapi.json",
-      "sha256": "f7980d5eb6735a9bfdffd9a06a3899a23c47b1d55a026026e5847f5616d2c81d"
+      "sha256": "f238b52a8ef6c9fa4bf172c3147ef7120549ffb0b30c99b018354dcc76f1ae42"
     },
     {
       "file": "providers/decisionmodels.json",
@@ -2223,7 +2227,7 @@
     },
     {
       "file": "providers/evalmatch.json",
-      "sha256": "466fb5103829430a7baabbc463c15ded45df159aaae3d25a81de6ad37788751f"
+      "sha256": "39f1d4f6cd6081579a11c982e0523c05f9fbb7146bc2253e918a7d0bc168fecf"
     },
     {
       "file": "providers/everlit.json",
