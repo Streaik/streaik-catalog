@@ -3570,5 +3570,9 @@
   {
     "id": "optidata",
     "file": "optidata.json"
+  },
+  {
+    "id": "ondeinference",
+    "file": "ondeinference.json"
   }
 ]

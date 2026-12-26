@@ -1,0 +1,19 @@
+{
+  "name": "OndeInference",
+  "description": "On-device AI inference runtime with Apple Silicon support and OpenAI-compatible cloud fallback.",
+  "icons": [
+    {
+      "src": "https://ondeinference.com/onde-logo.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://ondeinference.com",
+    "docs": "https://docs.ondeinference.com",
+    "pricing": "https://ondeinference.com/pricing",
+    "privacyPolicy": "https://ondeinference.com/privacy-policy",
+    "termsOfService": "https://ondeinference.com/terms-of-use",
+    "console": "https://console.ondeinference.com/apps"
+  },
+  "providerCountry": "SE",
+  "category": "inference_compute"
+}
