@@ -2455,7 +2455,7 @@
     },
     {
       "file": "providers/gtokens.json",
-      "sha256": "93607045076bad8e20cc7a2ba0886247f898ca9ae16a8e69d1eddcc70989c880"
+      "sha256": "06ab2d8d6c4ad732a8fd434d9f55df774b63c79485da610c4874c53e6000c725"
     },
     {
       "file": "providers/gtranslate.json",
@@ -4551,7 +4551,7 @@
     },
     {
       "file": "providers/velqa.json",
-      "sha256": "3bde055c3a76f7cf8ef65861aa2d6b29bd9697132442e0dad1443b31deb8f649"
+      "sha256": "2d855527522812fdf73c390c3b85caed4140d9921e581db991a71b45a71ef986"
     },
     {
       "file": "providers/venice.json",
