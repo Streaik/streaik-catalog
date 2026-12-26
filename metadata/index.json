@@ -1058,6 +1058,10 @@
       "sha256": "73eeae5afbe0e1910b41804ba29008e97b95783a247083399f165f9f8ec976e0"
     },
     {
+      "file": "pricing/providers/db60.json",
+      "sha256": "f2cce483c013bc5ccafc5857129e92da6334879dec680ba117581852d930118f"
+    },
+    {
       "file": "pricing/providers/decisionsapi.json",
       "sha256": "ab3f5e775f8d5e286b506dac3ca44bfe00fc2050231a9eab8659a037121d5c17"
     },
@@ -2070,6 +2074,10 @@
       "sha256": "fbff596a243aa75e3f6841d31a6ad633df6fac235e28d37b13449b6c18149047"
     },
     {
+      "file": "providers/db60.json",
+      "sha256": "29f937ab356660a475d1136f3474bc08d9a0b8c380af54b40250bd0fbb2aca48"
+    },
+    {
       "file": "providers/deapi.json",
       "sha256": "02cf63b461578e0ef5c95a724309423599f746ab6e0fdcce507a8630af2b928e"
     },
@@ -2651,7 +2659,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "74d8e170297976f0dd367d94c2b5790428f8bca3b50385a72721766799f028fc"
+      "sha256": "75b411f48c0efe5e07b7b113cc8d5d28596cf0edacfea2eeeeb742c587de3a07"
     },
     {
       "file": "providers/infer.json",
