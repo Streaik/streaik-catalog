@@ -3135,7 +3135,7 @@
     },
     {
       "file": "providers/lynxtts.json",
-      "sha256": "4e95663d52495c66ce1de589964df19b9fea5021adb1759c62d78225a318d540"
+      "sha256": "a94fa198bb6d716e20e76109acefd83d04d3dea10cde3719b2d82361a17c6e1d"
     },
     {
       "file": "providers/lyravox.json",
@@ -4951,7 +4951,7 @@
     },
     {
       "file": "providers/zeta.json",
-      "sha256": "81bfa7e4faab49ab7782e630baa239c81397180be29697be875062e0896f7653"
+      "sha256": "57df18bd8d0e4fea3aa55f4fe52034ab2d4ebbb37e0162aba87038c1b828bb21"
     },
     {
       "file": "providers/zoom.json",
