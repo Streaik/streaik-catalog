@@ -1,0 +1,14 @@
+{
+  "name": "Waibee",
+  "description": "Unified enterprise AI platform with a multi-model router compatible with OpenAI and Anthropic request formats.",
+  "urls": {
+    "homepage": "https://waibee.com",
+    "docs": "https://docs.waibee.com/router/",
+    "console": "https://chat.waibee.com",
+    "pricing": "https://waibee.com/pricing",
+    "privacyPolicy": "https://waibee.com/legal/privacy",
+    "termsOfService": "https://waibee.com/legal/terms"
+  },
+  "providerCountry": "EE",
+  "category": "gateway_router"
+}

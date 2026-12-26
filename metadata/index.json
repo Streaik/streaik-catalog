@@ -2707,7 +2707,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "767fc825bbab1bbc72ed9b873907d6054b40bb21c25bd985efbcbf3d1ff22e9c"
+      "sha256": "a1d4bb1c4b0b280e8f74624b14f13e3d4898828f1209f8b8a5007feb54419aff"
     },
     {
       "file": "providers/indierouter.json",
@@ -4784,6 +4784,10 @@
     {
       "file": "providers/wai.json",
       "sha256": "871567ecfcfc4af4a64fa6febc979235b48b9a015ac091385bdea2ff2c7025e5"
+    },
+    {
+      "file": "providers/waibee.json",
+      "sha256": "c35b15c3881c1c30784756798d3bc39f5f3d05e2dc8048073f4d7b20af1138e5"
     },
     {
       "file": "providers/waslo.json",
