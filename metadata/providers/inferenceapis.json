@@ -1,6 +1,6 @@
 {
-  "name": "InferenceAPIs",
-  "description": "OpenAI-compatible APIs for chat, embeddings, speech, and transcription.",
+  "name": "Inference APIs",
+  "description": "Stateless Chat Completions, Responses and Messages, plus embeddings, reranking, speech and transcription.",
   "urls": {
     "homepage": "https://inferenceapis.com",
     "pricing": "https://inferenceapis.com/pricing",

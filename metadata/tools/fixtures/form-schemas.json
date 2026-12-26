@@ -13,6 +13,14 @@
     { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "/v1/audio/transcriptions" }, "schema": "forms/modulate/transcription.json" },
     { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "/api/chat" }, "schema": "forms/modulate/transcription.json" },
     { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "websocket" }, "schema": null },
+    { "context": { "provider": "lyravox", "type": "speech", "route": "/api/chat" }, "schema": "forms/lyravox/speech.json" },
+    { "context": { "provider": "lyravox", "type": "speech", "route": "/v1/audio/speech" }, "schema": "forms/lyravox/speech.json" },
+    { "context": { "provider": "inferenceapis", "type": "speech", "route": "/api/chat" }, "schema": "forms/inferenceapis/speech.json" },
+    { "context": { "provider": "inferenceapis", "type": "speech", "route": "/v1/audio/speech" }, "schema": "forms/inferenceapis/speech.json" },
+    { "context": { "provider": "inferenceapis", "type": "transcription", "model": "inferenceapis/openai/whisper-large-v3", "route": "/api/transcriptions" }, "schema": "forms/inferenceapis/transcription/model/openai/whisper-large-v3.json" },
+    { "context": { "provider": "inferenceapis", "type": "transcription", "model": "inferenceapis/openai/whisper-large-v3", "route": "/v1/audio/transcriptions" }, "schema": "forms/inferenceapis/transcription/model/openai/whisper-large-v3.json" },
+    { "context": { "provider": "inferenceapis", "type": "transcription", "model": "inferenceapis/openai/whisper-large-v3", "route": "/api/chat" }, "schema": "forms/inferenceapis/transcription/model/openai/whisper-large-v3.json" },
+    { "context": { "provider": "inferenceapis", "type": "transcription", "model": "inferenceapis/openai/whisper-large-v3-turbo", "route": "/api/transcriptions" }, "schema": null },
     { "context": { "provider": "audiopodai", "type": "speech", "model": "audiopodai/audiosonic/voice-1", "route": "/api/chat" }, "schema": "forms/audiopodai/speech/model/audiosonic.json" },
     { "context": { "provider": "audiopodai", "type": "speech", "model": "audiopodai/audiosonic", "route": "/api/speech" }, "schema": "forms/audiopodai/speech/model/audiosonic.json" },
     { "context": { "provider": "audiopodai", "type": "speech", "model": "audiopodai/tts/voice-1", "route": "/v1/audio/speech" }, "schema": "forms/audiopodai/speech/model/audiosonic.json" },
@@ -3316,6 +3324,11 @@
     }
   ],
   "validation": {
+    "forms/lyravox/speech.json": { "valid": { "language": "tr" }, "invalid": { "language": false } },
+    "forms/inferenceapis/speech.json": { "valid": { "language": "ja" }, "invalid": { "language": 1 } },
+    "forms/inferenceapis/transcription/model/openai/whisper-large-v3.json": {
+      "valid": { "diarize": true, "min_speakers": 2 }, "invalid": { "diarize": true, "min_speakers": 0 }
+    },
     "forms/giggy/speech.json": {
       "valid": {
         "mode": "batch",

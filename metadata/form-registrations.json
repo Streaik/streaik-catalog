@@ -4,6 +4,9 @@
   "forms/giggy/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/giggy/transcription/tag/realtime.json": ["websocket"],
   "forms/modulate/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
+  "forms/lyravox/speech.json": ["/api/chat", "/v1/audio/speech"],
+  "forms/inferenceapis/speech.json": ["/api/chat", "/v1/audio/speech"],
+  "forms/inferenceapis/transcription/model/openai/whisper-large-v3.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/audiopodai/speech/model/audiosonic.json": {
     "routes": ["/api/chat", "/api/speech", "/v1/audio/speech"],
     "models": ["audiopodai/audiosonic", "audiopodai/tts"],

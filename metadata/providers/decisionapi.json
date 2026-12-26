@@ -1,5 +1,5 @@
 {
-  "name": "decisionapi",
+  "name": "DecisionAPI",
   "description": "API for structured decision models, including classification and scoring.",
   "urls": {
     "homepage": "https://decisionapi.org",

@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "6572040d6883653c9787366d7b63207b085a57982aff3699fea7e9be487512fb"
+      "sha256": "2ce62f10169fa0c2a5beedbce244e89f5f537f982a68ea596426fd75b66fc8e8"
     },
     {
       "file": "forms/aderra/image.json",
@@ -230,12 +230,24 @@
       "sha256": "9700137d86e5ea1b2e8f28e2580c058ef7f5057b41a5e893cbc171398511fcfd"
     },
     {
+      "file": "forms/inferenceapis/speech.json",
+      "sha256": "085c3e3231b4931a3361f1b8139391ec13e26661bf4be5a6280ef6765b4eb8db"
+    },
+    {
+      "file": "forms/inferenceapis/transcription/model/openai/whisper-large-v3.json",
+      "sha256": "81ce8e0252cc8d71743e064436f087d9a6632eee5dd17c257802ea413d8ec854"
+    },
+    {
       "file": "forms/khayaai/speech.json",
       "sha256": "654335b5c960f2569a9528f977ed5e673f6a7a040478dd4b376e95a713814730"
     },
     {
       "file": "forms/khayaai/transcription.json",
       "sha256": "16d728158bbbea09abb14f819e812fa5b6b899352cc57bca6b520177de64dfd0"
+    },
+    {
+      "file": "forms/lyravox/speech.json",
+      "sha256": "8afa780861c99e057681fa79ac59a8412530c66b110a0faba3ab0c17a7c9cb2d"
     },
     {
       "file": "forms/mansa/language.json",
@@ -2043,7 +2055,7 @@
     },
     {
       "file": "providers/decisionapi.json",
-      "sha256": "ee44cdfe428483f3bbae5860bfb95cd043d5572dab69b39083201fca44673b28"
+      "sha256": "f7980d5eb6735a9bfdffd9a06a3899a23c47b1d55a026026e5847f5616d2c81d"
     },
     {
       "file": "providers/decisionmodels.json",
@@ -2211,7 +2223,7 @@
     },
     {
       "file": "providers/evalmatch.json",
-      "sha256": "9693cb97f42de3ba5493a5d50b4774e7699c93045d8d95bcbde281fa764ad789"
+      "sha256": "466fb5103829430a7baabbc463c15ded45df159aaae3d25a81de6ad37788751f"
     },
     {
       "file": "providers/everlit.json",
@@ -2370,8 +2382,8 @@
       "sha256": "dd0aab9232d801d949aa5240b68a7dd20fc22ec5ebd6a9ce85394374138aaaed"
     },
     {
-      "file": "providers/gizmoplatforms.json",
-      "sha256": "8220a78a062a5eaa07994f77db0168ede70e90ebc096e008f2b355c216957958"
+      "file": "providers/gizmo.json",
+      "sha256": "9aa17dc50bfab436d6782ba0e54f085d32b0c658bba9c253690314ca3b103b8b"
     },
     {
       "file": "providers/gladia.json",
@@ -2615,7 +2627,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d1e83bc1b43b85383e5648bd623225143c65be4617db9f7780556758560c6e22"
+      "sha256": "669a24c2da5b2094675aec8c87dd9f9965485aadf0d374a3a10190294bcd2e4d"
     },
     {
       "file": "providers/infer.json",
@@ -2631,7 +2643,7 @@
     },
     {
       "file": "providers/inferenceapis.json",
-      "sha256": "093c6b4bae4f5b972f8b6657131d8975c768a9937890edb3eb4479681c3ab123"
+      "sha256": "dc7cea8a9c8cc6c564e41ae9fd9d3de16f9818eeddbe4a897185131ae273c217"
     },
     {
       "file": "providers/inferenceclub.json",

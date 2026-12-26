@@ -3488,8 +3488,8 @@
     "file": "decisionapi.json"
   },
   {
-    "id": "gizmoplatforms",
-    "file": "gizmoplatforms.json"
+    "id": "gizmo",
+    "file": "gizmo.json"
   },
   {
     "id": "agentency",
