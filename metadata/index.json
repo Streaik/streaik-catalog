@@ -846,6 +846,10 @@
       "sha256": "c21dae92178f19ab43366566712122afed05ece820768eabb097bcbd4cdace94"
     },
     {
+      "file": "models/providers/scrapellm.json",
+      "sha256": "11f9aba6a01469a1ef5df4956ca806e0d8b7ece36add90c53cf97cfe60a07805"
+    },
+    {
       "file": "models/providers/segmind.json",
       "sha256": "504e2b8ec892a26113961e565d677608a789960d4fb39dd49eaaf83700f8d248"
     },
