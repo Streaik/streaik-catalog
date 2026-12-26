@@ -3538,5 +3538,9 @@
   {
     "id": "dubheai",
     "file": "dubheai.json"
+  },
+  {
+    "id": "fluence",
+    "file": "fluence.json"
   }
 ]
