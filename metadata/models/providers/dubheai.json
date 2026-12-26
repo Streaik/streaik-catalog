@@ -1,0 +1,59 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "dubheai/dubhe-fast",
+      "object": "model",
+      "owned_by": "DubheAI",
+      "name": "Dubhe Fast",
+      "type": "language",
+      "context_window": 1000000,
+      "description": "Low-latency language model for chat workloads."
+    },
+    {
+      "id": "dubheai/dubhe-code",
+      "object": "model",
+      "owned_by": "DubheAI",
+      "name": "Dubhe Code",
+      "type": "language",
+      "context_window": 200000,
+      "description": "Software engineering model optimized for coding tasks."
+    },
+    {
+      "id": "dubheai/dubhe-agent",
+      "object": "model",
+      "owned_by": "DubheAI",
+      "name": "Dubhe Agent",
+      "type": "language",
+      "context_window": 205000,
+      "description": "Agent-oriented model for autonomous workflows."
+    },
+    {
+      "id": "dubheai/dubhe-plus",
+      "object": "model",
+      "owned_by": "DubheAI",
+      "name": "Dubhe Plus",
+      "type": "language",
+      "context_window": 1000000,
+      "description": "Higher-capability long-context language model."
+    },
+    {
+      "id": "dubheai/dubhe-omni",
+      "object": "model",
+      "owned_by": "DubheAI",
+      "name": "Dubhe Omni",
+      "type": "language",
+      "context_window": 1000000,
+      "description": "Multimodal language model for vision and unified workflows."
+    },
+    {
+      "id": "dubheai/dubhe-reasoning",
+      "object": "model",
+      "owned_by": "DubheAI",
+      "name": "Dubhe Reasoning",
+      "type": "language",
+      "context_window": 1000000,
+      "description": "Reasoning-focused model for deeper analysis tasks."
+    }
+  ]
+}
