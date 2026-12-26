@@ -1030,6 +1030,10 @@
       "sha256": "eeb85a04d63e8b3d91db98178dc2b8074e63e86a9b6aa331b1c0fd6cdd1dd50f"
     },
     {
+      "file": "pricing/providers/axforge.json",
+      "sha256": "a043b62f9043be36a2728363e2ff62836490e7e67176832677b3df4626fd2ed0"
+    },
+    {
       "file": "pricing/providers/azerion.json",
       "sha256": "811a3e292579594ede081cbb056579d72971b52db77a467f18dc9928a83e995e"
     },
@@ -1712,6 +1716,10 @@
     {
       "file": "providers/avian.json",
       "sha256": "3c24f3ac372fbc5dbc80d2e777f4694d300e942fcbc44d14eb3f868bc7945de0"
+    },
+    {
+      "file": "providers/axforge.json",
+      "sha256": "098a5b8efdacc5530d908f85c41c4a23f4bda2cc5eb816872e69b6930524f561"
     },
     {
       "file": "providers/azerion.json",
@@ -2707,7 +2715,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a1d4bb1c4b0b280e8f74624b14f13e3d4898828f1209f8b8a5007feb54419aff"
+      "sha256": "ae06b92d86dc97f6c3d6f430f66b0ab78746a443e44bcb2d857d19039571df5b"
     },
     {
       "file": "providers/indierouter.json",

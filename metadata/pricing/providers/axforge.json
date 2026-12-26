@@ -1,0 +1,133 @@
+{
+  "axforge/qwen3.8-27b": {
+    "pricing": {
+      "input": "0.00000022",
+      "input_cache_read": "0.00000006",
+      "output": "0.00000082"
+    }
+  },
+  "axforge/glm-5.3-flash": {
+    "pricing": {
+      "input": "0.00000014",
+      "input_cache_read": "0.000000026",
+      "output": "0.0000004"
+    }
+  },
+  "axforge/mimo-v2.6-flash": {
+    "pricing": {
+      "input": "0.000000077",
+      "input_cache_read": "0.000000021",
+      "output": "0.00000021"
+    }
+  },
+  "axforge/qwen3.8-flash-next": {
+    "pricing": {
+      "input": "0.00000016",
+      "input_cache_read": "0.00000003",
+      "output": "0.0000004"
+    }
+  },
+  "axforge/deepseek-v4.1-flash": {
+    "pricing": {
+      "input": "0.000000096",
+      "input_cache_read": "0.000000019",
+      "output": "0.00000035"
+    }
+  },
+  "axforge/qwen4-35b-a3b": {
+    "pricing": {
+      "input": "0.000000075",
+      "input_cache_read": "0.000000003",
+      "output": "0.00000041"
+    }
+  },
+  "axforge/inkling-2-mini": {
+    "pricing": {
+      "input": "0.00000006",
+      "input_cache_read": "0.000000013",
+      "output": "0.00000025"
+    }
+  },
+  "axforge/gemma-4-26b-a4b": {
+    "pricing": {
+      "input": "0.000000069",
+      "input_cache_read": "0.000000037",
+      "output": "0.00000023"
+    }
+  },
+  "axforge/nemotron-3.5-lightning": {
+    "pricing": {
+      "input": "0.000000024",
+      "input_cache_read": "0.000000008",
+      "output": "0.000000079"
+    }
+  },
+  "axforge/phi-4": {
+    "pricing": {
+      "input": "0.000000065",
+      "input_cache_read": "0.000000032",
+      "output": "0.00000013"
+    }
+  },
+  "axforge/xev-latest": {
+    "pricing": {
+      "input": "0.000000032",
+      "output": "0"
+    }
+  },
+  "axforge/qwen3-embedding-0.6b": {
+    "pricing": {
+      "input": "0.000000012"
+    }
+  },
+  "axforge/bge-reranker-v2-m3": {
+    "pricing": {
+      "input": "0.00000002"
+    }
+  },
+  "axforge/ernie-image-turbo": {
+    "pricing": {
+      "input": "0.05"
+    }
+  },
+  "axforge/flux2-klein-4b": {
+    "pricing": {
+      "input": "0.06"
+    }
+  },
+  "axforge/whisper-base": {
+    "pricing": {
+      "input": "0.005"
+    }
+  },
+  "axforge/piper-ljspeech": {
+    "pricing": {
+      "input": "0.00000295"
+    }
+  },
+  "axforge/phonon-31m-en": {
+    "pricing": {
+      "input": "0.00000369"
+    }
+  },
+  "axforge/kokoro-82m-v1.0": {
+    "pricing": {
+      "input": "0.00000461"
+    }
+  },
+  "axforge/ming-3.0-tts-0.5b": {
+    "pricing": {
+      "input": "0.00001556"
+    }
+  },
+  "axforge/ace-step-1.5-xl": {
+    "pricing": {
+      "input": "0.007"
+    }
+  },
+  "axforge/ocr-eu": {
+    "pricing": {
+      "input": "0.003"
+    }
+  }
+}
