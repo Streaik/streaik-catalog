@@ -2687,7 +2687,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "77d67694b857fa258473ff27c2cb3bc11a1e95a8a1f71803f7c6b4c40390dddf"
+      "sha256": "ccca370e45a6876d2e504c9c6eb76d8c65c458f7ae21ca26625f4600a70846ff"
     },
     {
       "file": "providers/infer.json",
@@ -2816,6 +2816,10 @@
     {
       "file": "providers/kalpalabs.json",
       "sha256": "b0f86d9563f739cfda86cf12da19b718a756453926c57a79553a0c2026049d2a"
+    },
+    {
+      "file": "providers/keiinference.json",
+      "sha256": "ae131d92e54bf38751521f74cf180d1226cc0f86bf8be3a63906f0195cedd5c7"
     },
     {
       "file": "providers/keln.json",
