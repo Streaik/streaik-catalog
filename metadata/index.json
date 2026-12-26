@@ -1554,6 +1554,10 @@
       "sha256": "1aa057f3172baa8bc420b98d4ec71da73e84e46487b1bfa46a9a2052a95dd3a3"
     },
     {
+      "file": "providers/anymize.json",
+      "sha256": "38565b1ad98eb1defd93d91893b7b29da2c9c2942fa5f7ac93fa32648bdced6a"
+    },
+    {
       "file": "providers/anyrouter.json",
       "sha256": "d50e8016e9a2de335a704bcfa6beacef29c88abe9f6231ffc54dde4df4318df4"
     },
@@ -2663,7 +2667,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "14c4b5ed75b7e37b8336d4797fcea13de770e69867aecd5c845d42d710e8bf08"
+      "sha256": "f282446b70681d84fc6cb9bb74250c690d49487f43a2c84640fd6f220e33f66a"
     },
     {
       "file": "providers/infer.json",

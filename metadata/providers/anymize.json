@@ -1,0 +1,17 @@
+{
+  "name": "anymize",
+  "description": "GDPR-compliant AI workplace and API with automatic anonymization before requests are sent to external models.",
+  "urls": {
+    "homepage": "https://anymize.ai/en",
+    "docs": "https://anymize.ai/api-docs",
+    "console": "https://app.anymize.ai",
+    "pricing": "https://anymize.ai/en/pricing",
+    "privacyPolicy": "https://anymize.ai/en/privacy",
+    "termsOfService": "https://anymize.ai/en/terms"
+  },
+  "providerCountry": "DE",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}

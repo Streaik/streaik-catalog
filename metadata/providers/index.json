@@ -3526,5 +3526,9 @@
   {
     "id": "learnya",
     "file": "learnya.json"
+  },
+  {
+    "id": "anymize",
+    "file": "anymize.json"
   }
 ]
