@@ -1,0 +1,20 @@
+{
+  "name": "RouterBrain",
+  "description": "OpenAI-compatible LLM gateway with intelligent routing, fallback, caching, and observability across multiple upstream providers.",
+  "icons": [
+    {
+      "src": "https://routerbrain.ai/www-assets/routerbrain-mark.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://routerbrain.ai",
+    "docs": "https://routerbrain.ai/en/docs",
+    "console": "https://routerbrain.ai/console",
+    "pricing": "https://routerbrain.ai/en#pricing"
+  },
+  "providerCountry": "CN",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "World"
+  ]
+}

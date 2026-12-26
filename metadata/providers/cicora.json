@@ -1,0 +1,14 @@
+{
+  "name": "cicora",
+  "description": "Unified AI model gateway with one balance, model routing, and OpenAI- and Anthropic-compatible APIs.",
+  "urls": {
+    "homepage": "https://cicora.ai",
+    "docs": "https://cicora.ai/en/docs",
+    "pricing": "https://cicora.ai/en/pricing",
+    "termsOfService": "https://cicora.ai/en/legal/terms",
+    "privacyPolicy": "https://cicora.ai/en/legal/privacy",
+    "console": "https://app.cicora.ai"
+  },
+  "providerCountry": "UZ",
+  "category": "gateway_router"
+}
