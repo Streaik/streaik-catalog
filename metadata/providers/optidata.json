@@ -1,0 +1,17 @@
+{
+  "name": "Optidata",
+  "description": "Full-stack AI cloud with CPU and GPU infrastructure, managed platform services, and transparent hourly pricing.",
+  "urls": {
+    "homepage": "https://www.optidata.com",
+    "docs": "https://docs.optidata.com",
+    "console": "https://cloud.optidata.com",
+    "pricing": "https://www.optidata.com/pricing",
+    "privacyPolicy": "https://www.optidata.com/privacy-notice",
+    "termsOfService": "https://www.optidata.com/terms-of-service"
+  },
+  "providerCountry": "BR",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}
