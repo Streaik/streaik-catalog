@@ -678,10 +678,6 @@
       "sha256": "6557dee8b17b87cb51ea3f3f68c66b65df7c813ce4d6457284857997b1377a30"
     },
     {
-      "file": "models/providers/faurinfer.json",
-      "sha256": "908af0d5d24601938bf2c1f7d18ca6910a3a2254158623e169b2bf132ed2d16f"
-    },
-    {
       "file": "models/providers/fikra.json",
       "sha256": "72d1fc2b1fef6cc38e463d794c695b9f46e48a7f50bb24143225dce3b11e74b9"
     },
@@ -1107,7 +1103,7 @@
     },
     {
       "file": "pricing/providers/faurinfer.json",
-      "sha256": "299caffe1040b08f49a67f841f499fc958decc7050250ac3b1d7e10becb3d916"
+      "sha256": "be1292d3899dfc1a8cc63b0b864f5c198e5177060ac3dfc7fe66dc2fb9c8f422"
     },
     {
       "file": "pricing/providers/fishaudio.json",
