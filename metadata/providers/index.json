@@ -3514,5 +3514,9 @@
   {
     "id": "runatlas",
     "file": "runatlas.json"
+  },
+  {
+    "id": "auray",
+    "file": "auray.json"
   }
 ]
