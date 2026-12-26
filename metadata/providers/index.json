@@ -3546,5 +3546,9 @@
   {
     "id": "keiinference",
     "file": "keiinference.json"
+  },
+  {
+    "id": "indierouter",
+    "file": "indierouter.json"
   }
 ]

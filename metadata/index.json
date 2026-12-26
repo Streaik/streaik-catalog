@@ -1154,6 +1154,10 @@
       "sha256": "39e2c62adce4d77cb8dbf74a61373b734af8ba90a389d05467e92bb3f8e9ae27"
     },
     {
+      "file": "pricing/providers/indierouter.json",
+      "sha256": "ab565479de9ffc04eb56e9b8a5410dcbb8943e6cab541d793ebde84df250249d"
+    },
+    {
       "file": "pricing/providers/inferencenet.json",
       "sha256": "2fc4c1e03265454350ff33c068903b30d225abeca25db4f06421cdbd24220f3a"
     },
@@ -2687,7 +2691,11 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ccca370e45a6876d2e504c9c6eb76d8c65c458f7ae21ca26625f4600a70846ff"
+      "sha256": "e59c9392661da6659072dfd07004d5d2ec2dfc71dab8e8403ba49582053b38fb"
+    },
+    {
+      "file": "providers/indierouter.json",
+      "sha256": "0d96a14bf110cd6326259ea06205db0f393e229f0e1d20a20b819eea1fe392eb"
     },
     {
       "file": "providers/infer.json",
