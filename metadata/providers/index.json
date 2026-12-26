@@ -3602,5 +3602,9 @@
   {
     "id": "fabryka",
     "file": "fabryka.json"
+  },
+  {
+    "id": "faurinfer",
+    "file": "faurinfer.json"
   }
 ]

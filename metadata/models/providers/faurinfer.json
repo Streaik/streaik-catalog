@@ -1,0 +1,33 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "faurinfer/gpt-oss-120b",
+      "object": "model",
+      "owned_by": "OpenAI",
+      "name": "gpt-oss-120b",
+      "type": "language"
+    },
+    {
+      "id": "faurinfer/deepseek-v4-flash-0731",
+      "object": "model",
+      "owned_by": "DeepSeek",
+      "name": "deepseek-v4-flash-0731",
+      "type": "language"
+    },
+    {
+      "id": "faurinfer/deepseek-v4.1-flash-1017",
+      "object": "model",
+      "owned_by": "DeepSeek",
+      "name": "deepseek-v4.1-flash-1017",
+      "type": "language"
+    },
+    {
+      "id": "faurinfer/qwen3.8-27b",
+      "object": "model",
+      "owned_by": "Qwen",
+      "name": "qwen3.8-27b",
+      "type": "language"
+    }
+  ]
+}

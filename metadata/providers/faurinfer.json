@@ -1,0 +1,16 @@
+{
+  "name": "FaurInfer",
+  "description": "Open-model inference through one OpenAI-compatible API, hosted in the EU and EEA with zero data retention.",
+  "urls": {
+    "homepage": "https://infer.faur.ai/",
+    "docs": "https://infer.faur.ai/models",
+    "console": "https://infer.faur.ai/login",
+    "pricing": "https://infer.faur.ai/pricing",
+    "privacyPolicy": "https://www.faur.ai/privacy"
+  },
+  "providerCountry": "RO",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
