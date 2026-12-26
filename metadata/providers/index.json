@@ -3566,5 +3566,9 @@
   {
     "id": "noduscompute",
     "file": "noduscompute.json"
+  },
+  {
+    "id": "optidata",
+    "file": "optidata.json"
   }
 ]
