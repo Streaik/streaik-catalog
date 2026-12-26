@@ -3586,5 +3586,9 @@
   {
     "id": "kataleptic",
     "file": "kataleptic.json"
+  },
+  {
+    "id": "cicora",
+    "file": "cicora.json"
   }
 ]

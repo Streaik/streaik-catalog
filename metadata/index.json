@@ -1930,6 +1930,10 @@
       "sha256": "3844d6cf1f70523a21fe5f86372fbc855058b14a5d8e7416fc058e18d9423d2a"
     },
     {
+      "file": "providers/cicora.json",
+      "sha256": "ffac0ce47aee022429849714a82acf140988f096660247fcc9baca69669adecb"
+    },
+    {
       "file": "providers/circuitnotion.json",
       "sha256": "e4ee4be6e4515130a46e768f85bd8d6e80185ea9d1721aea8af528c9b24df15b"
     },
@@ -2703,7 +2707,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "412f0b8253e6b550ff814fdafe70ef4c86d5603a114775759be105cdf7a66848"
+      "sha256": "767fc825bbab1bbc72ed9b873907d6054b40bb21c25bd985efbcbf3d1ff22e9c"
     },
     {
       "file": "providers/indierouter.json",
