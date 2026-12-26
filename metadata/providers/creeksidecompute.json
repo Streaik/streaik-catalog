@@ -8,13 +8,5 @@
     "privacyPolicy": "https://creeksidecompute.ai/privacy"
   },
   "providerCountry": "CA",
-  "category": "inference_compute",
-  "apiBaseUrl": "https://api.creeksidecompute.ai/v1",
-  "endpoints": {
-    "language": [
-      "/v1/chat/completions",
-      "/v1/responses",
-      "/v1/messages"
-    ]
-  }
+  "category": "inference_compute"
 }
