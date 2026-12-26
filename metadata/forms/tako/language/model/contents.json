@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tako Contents settings",
+  "type": "object",
+  "properties": {
+    "quote_only": { "type": "boolean", "title": "Quote only" },
+    "variable_cost": { "type": "boolean", "title": "Allow paid card exports" },
+    "max_cost_usd": { "type": "number", "title": "Cost cap (USD)", "minimum": 0, "maximum": 1000000 },
+    "max_rows": { "type": "integer", "title": "Row limit", "minimum": 1 }
+  }
+}

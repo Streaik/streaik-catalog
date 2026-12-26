@@ -526,6 +526,48 @@
     },
     {
       "context": {
+        "provider": "tako",
+        "type": "language",
+        "model": "tako/answer",
+        "route": "/api/chat"
+      },
+      "schema": "forms/tako/language.json"
+    },
+    {
+      "context": {
+        "provider": "tako",
+        "type": "language",
+        "model": "tako/contents",
+        "route": "/api/chat"
+      },
+      "schema": "forms/tako/language/model/contents.json"
+    },
+    {
+      "context": { "provider": "tako", "type": "language", "model": "tako/search", "route": "/v1/chat/completions" },
+      "schema": "forms/tako/language.json"
+    },
+    {
+      "context": { "provider": "tako", "type": "language", "model": "tako/search", "route": "/v1/messages" },
+      "schema": "forms/tako/language.json"
+    },
+    {
+      "context": { "provider": "tako", "type": "language", "model": "tako/answer", "route": "/v1/responses" },
+      "schema": "forms/tako/language.json"
+    },
+    {
+      "context": { "provider": "tako", "type": "language", "model": "tako/contents", "route": "/v1/chat/completions" },
+      "schema": "forms/tako/language/model/contents.json"
+    },
+    {
+      "context": { "provider": "tako", "type": "language", "model": "tako/contents", "route": "/v1/messages" },
+      "schema": "forms/tako/language/model/contents.json"
+    },
+    {
+      "context": { "provider": "tako", "type": "language", "model": "tako/contents", "route": "/v1/responses" },
+      "schema": "forms/tako/language/model/contents.json"
+    },
+    {
+      "context": {
         "provider": "dowse",
         "type": "language",
         "model": "dowse/extract",
@@ -3579,6 +3621,14 @@
           "quality": "high"
         }
       }
+    },
+    "forms/tako/language.json": {
+      "valid": { "effort": "deep", "variable_cost": false },
+      "invalid": { "effort": "medium" }
+    },
+    "forms/tako/language/model/contents.json": {
+      "valid": { "quote_only": true, "variable_cost": false, "max_cost_usd": 0.5, "max_rows": 20 },
+      "invalid": { "max_cost_usd": -1 }
     },
     "forms/dowse/language/model/extract.json": {
       "valid": {

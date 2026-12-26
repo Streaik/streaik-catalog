@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "2ce62f10169fa0c2a5beedbce244e89f5f537f982a68ea596426fd75b66fc8e8"
+      "sha256": "6409363c3064c65eb96fc2fad3a49117c6e7121174ad58babc89c0179702dcdb"
     },
     {
       "file": "forms/aderra/image.json",
@@ -478,6 +478,14 @@
       "sha256": "4712c948748c5bd0ff3c65ab96715b4c0c6f1d1cabaade420b81c04fd6c60614"
     },
     {
+      "file": "forms/tako/language.json",
+      "sha256": "a613ef28a194feeb6133353ef3fb2ba6e236469ad47aa2667ecd4715916c901a"
+    },
+    {
+      "file": "forms/tako/language/model/contents.json",
+      "sha256": "e1ac6de53b56a96ee71211837aa8804d1ecf2bb804a039aa06bc94233981ec70"
+    },
+    {
       "file": "forms/thaura/language.json",
       "sha256": "8655374f02e7ba3e02a6d70857e88ef4160a7b9f0493b8e1433831c019c4b737"
     },
@@ -623,7 +631,7 @@
     },
     {
       "file": "models/providers/decisionsapi.json",
-      "sha256": "0a1451cd3818a80a75c14ebd9a6fcb39969845a3743d5a79cc2dc9224fa972bd"
+      "sha256": "d49388e44980a0aae75b66531a5e53a912e943dec4d1d7ecbe43e2012b051bf4"
     },
     {
       "file": "models/providers/deepbricks.json",

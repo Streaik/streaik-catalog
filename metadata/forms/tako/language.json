@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tako settings",
+  "type": "object",
+  "properties": {
+    "effort": { "type": "string", "title": "Effort", "enum": ["instant", "fast", "deep"] },
+    "variable_cost": { "type": "boolean", "title": "Variable-cost data" }
+  }
+}
