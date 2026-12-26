@@ -2651,7 +2651,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "669a24c2da5b2094675aec8c87dd9f9965485aadf0d374a3a10190294bcd2e4d"
+      "sha256": "7ba4f155a3d3bcbaa9b2af8eb4a8fb768f70107ffd6fc566333048f86fb38dcc"
     },
     {
       "file": "providers/infer.json",
@@ -3444,6 +3444,10 @@
     {
       "file": "providers/nscale.json",
       "sha256": "28a9fa8a3c249e6d9110771084187c876d833cfdab3512bdfeadf0ca4b139e80"
+    },
+    {
+      "file": "providers/nurion.json",
+      "sha256": "ebfb6df58217be0542a140d0e8fde2d2de55ea98ec58c5a7c0405696adfbf5fb"
     },
     {
       "file": "providers/nvidia.json",
