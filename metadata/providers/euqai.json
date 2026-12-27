@@ -8,8 +8,8 @@
   ],
   "urls": {
     "homepage": "https://euqai.eu",
-    "docs": "https://euqai.eu/home/developers.html",
-    "pricing": "https://euqai.eu/home/developers.html",
+    "docs": "https://euqai.eu/home/developers",
+    "pricing": "https://euqai.eu/models",
     "privacyPolicy": "https://euqai.eu/static/privacy",
     "termsOfService": "https://euqai.eu/static/terms"
   },
