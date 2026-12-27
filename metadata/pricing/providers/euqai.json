@@ -1,20 +1,44 @@
 {
-    "euqai/euqai-fusion-v1": {
-        "pricing": {
-            "input": "0.00000080",
-            "output": "0.00000400"
-        }
-    },
-    "euqai/euqai-fusion-code-v1": {
+    "euqai/euqai-fusion-v2": {
         "pricing": {
             "input": "0.00000100",
-            "output": "0.00000380"
+            "output": "0.00000450"
         }
     },
-    "euqai/qwen3-235b": {
+    "euqai/euqai-agent-v1": {
         "pricing": {
-            "input": "0.00000100",
-            "output": "0.00000300"
+            "input": "0.00000020",
+            "output": "0.00000060"
+        }
+    },
+    "euqai/glm-5.3": {
+        "pricing": {
+            "input": "0.00000220",
+            "output": "0.00000650"
+        }
+    },
+    "euqai/qwen3.8-27b": {
+        "pricing": {
+            "input": "0.00000070",
+            "output": "0.00000350"
+        }
+    },
+    "euqai/gpt-oss-120b": {
+        "pricing": {
+            "input": "0.00000025",
+            "output": "0.00000075"
+        }
+    },
+    "euqai/mistral-small-4-119b": {
+        "pricing": {
+            "input": "0.00000025",
+            "output": "0.00000085"
+        }
+    },
+    "euqai/qwen3.5-397b": {
+        "pricing": {
+            "input": "0.00000090",
+            "output": "0.00000475"
         }
     },
     "euqai/mistral-small-24b": {
@@ -23,10 +47,10 @@
             "output": "0.00000050"
         }
     },
-    "euqai/qwen3-30b": {
+    "euqai/flux2-klein": {
         "pricing": {
-            "input": "0.00000080",
-            "output": "0.00000240"
+            "input": "0",
+            "output": "0.0400"
         }
     }
 }

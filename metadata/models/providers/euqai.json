@@ -2,31 +2,66 @@
     "object": "list",
     "data": [
         {
-            "id": "euqai/euqai-fusion-v1",
+            "id": "euqai/euqai-fusion-v2",
             "object": "model",
             "owned_by": "Euqai",
-            "name": "Euqai Fusion v1",
+            "name": "Euqai Fusion v2",
             "type": "language"
         },
         {
-            "id": "euqai/qwen3-235b",
+            "id": "euqai/euqai-agent-v1",
             "object": "model",
             "owned_by": "Euqai",
-            "name": "Qwen 3 235B",
+            "name": "Euqai Agent Engine",
+            "type": "language"
+        },
+        {
+            "id": "euqai/glm-5.3",
+            "object": "model",
+            "owned_by": "Euqai",
+            "name": "GLM 5.3",
+            "type": "language"
+        },
+        {
+            "id": "euqai/qwen3.8-27b",
+            "object": "model",
+            "owned_by": "Euqai",
+            "name": "Qwen 3.8 27B",
+            "type": "language"
+        },
+        {
+            "id": "euqai/gpt-oss-120b",
+            "object": "model",
+            "owned_by": "Euqai",
+            "name": "GPT-OSS 120B",
+            "type": "language"
+        },
+        {
+            "id": "euqai/mistral-small-4-119b",
+            "object": "model",
+            "owned_by": "Euqai",
+            "name": "Mistral Small 4 119B",
+            "type": "language"
+        },
+        {
+            "id": "euqai/qwen3.5-397b",
+            "object": "model",
+            "owned_by": "Euqai",
+            "name": "Qwen 3.5 397B A17B",
             "type": "language"
         },
         {
             "id": "euqai/mistral-small-24b",
             "object": "model",
             "owned_by": "Euqai",
-            "name": "Mistral Small 24b",
+            "name": "Mistral Small 24B",
             "type": "language"
         },
         {
-            "id": "euqai/flux-schnell",
+            "id": "euqai/flux2-klein",
             "object": "model",
             "owned_by": "Euqai",
-            "name": "FLUX.1 Schnell",
+            "name": "FLUX.2 Klein 4B",
             "type": "image"
         }
     ]
