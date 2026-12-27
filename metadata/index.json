@@ -1174,6 +1174,10 @@
       "sha256": "9553a69d557c940ad82c5cf5e27847c84effe6560519b2b21dc3803725beee43"
     },
     {
+      "file": "pricing/providers/ionos.json",
+      "sha256": "aac50a3c1ea072e1850fb3800e980ffa61c537b7d2e304fa6eb752b66608287f"
+    },
+    {
       "file": "pricing/providers/jina.json",
       "sha256": "72b2c540eaddee685200ec6246d55a8cd3fe9c9c9e605141dee3780f1315a7fa"
     },
@@ -2811,7 +2815,7 @@
     },
     {
       "file": "providers/ionos.json",
-      "sha256": "c4fd195f930fd4beeb4b3f49f438fc3fb01a639e978509c24f72aa2e92647382"
+      "sha256": "f7b1a793c16d50919a54ac9e5e5f114f549573f3081ec85d4390a573a06a345b"
     },
     {
       "file": "providers/ionrouter.json",

@@ -1,0 +1,65 @@
+{
+  "ionos/BAAI/bge-m3": {
+    "pricing": {
+      "input": "0.00000002"
+    }
+  },
+  "ionos/Qwen/Qwen3-Coder-Next": {
+    "pricing": {
+      "input": "0.00000017",
+      "output": "0.00000089"
+    }
+  },
+  "ionos/Qwen/Qwen3-VL-Embedding-8B": {
+    "pricing": {
+      "input": "0.00000011"
+    }
+  },
+  "ionos/Qwen/Qwen3-VL-Reranker-8B": {
+    "pricing": {
+      "input": "0.000000045"
+    }
+  },
+  "ionos/Qwen/Qwen3.5-397B-A17B": {
+    "pricing": {
+      "input": "0.00000067",
+      "output": "0.000004"
+    }
+  },
+  "ionos/Qwen/Qwen3.5-9B": {
+    "pricing": {
+      "input": "0.00000011",
+      "output": "0.00000017"
+    }
+  },
+  "ionos/Qwen/Qwen3.8-27B": {
+    "pricing": {
+      "input": "0.00000045",
+      "output": "0.0000027"
+    }
+  },
+  "ionos/lightonai/LightOnOCR-2-1B": {
+    "pricing": {
+      "input": "0.00000017",
+      "output": "0.00000033"
+    }
+  },
+  "ionos/meta-llama/Llama-3.3-70B-Instruct": {
+    "pricing": {
+      "input": "0.00000071",
+      "output": "0.00000071"
+    }
+  },
+  "ionos/mistralai/Mistral-Small-24B-Instruct": {
+    "pricing": {
+      "input": "0.00000011",
+      "output": "0.00000033"
+    }
+  },
+  "ionos/openai/gpt-oss-120b": {
+    "pricing": {
+      "input": "0.00000017",
+      "output": "0.00000071"
+    }
+  }
+}
