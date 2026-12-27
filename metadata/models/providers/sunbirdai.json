@@ -2,10 +2,10 @@
   "object": "list",
   "data": [
     {
-      "id": "sunbirdai/sunflower-14b",
+      "id": "sunbirdai/sunflower-9b",
       "object": "model",
       "owned_by": "SunbirdAI",
-      "name": "Sunflower 14B",
+      "name": "Sunflower 9B",
       "type": "language"
     },
     {
@@ -21,23 +21,15 @@
       "owned_by": "SunbirdAI",
       "name": "Orpheus 3B TTS",
       "type": "speech",
-      "description": "SunbirdAI multilingual, multi-speaker text-to-speech model. Provide a catalog voice tag and language."
+      "description": "SunbirdAI multilingual text-to-speech model. Provide a speaker name with language, then choose URL, stream, or both response modes."
     },
     {
-      "id": "sunbirdai/spark-tts",
+      "id": "sunbirdai/faster-whisper-51-african-languages",
       "object": "model",
       "owned_by": "SunbirdAI",
-      "name": "Spark TTS",
-      "type": "speech",
-      "description": "SunbirdAI text-to-speech model with fixed Ugandan voices and URL or streaming response modes."
-    },
-    {
-      "id": "sunbirdai/whisper-large-v3",
-      "object": "model",
-      "owned_by": "SunbirdAI",
-      "name": "Whisper Large v3",
+      "name": "Faster Whisper 51 African Languages",
       "type": "transcription",
-      "description": "SunbirdAI multilingual speech-to-text model. Use provider options to select Modal or RunPod and pass backend-specific fields."
+      "description": "SunbirdAI multilingual speech-to-text model for 51 African languages, exposed through the unified audio transcription endpoint."
     }
   ]
 }
