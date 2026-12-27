@@ -647,7 +647,7 @@
     },
     {
       "file": "models/providers/epho.json",
-      "sha256": "778cc64130192014eb1530b9c607d596bfe0798725c23f7d812e9db055156e30"
+      "sha256": "9ac44b0de6a1f2c8330683300e9ce169dec1b16599c52edf7dc20eb272755162"
     },
     {
       "file": "models/providers/eugpt.json",
@@ -1240,10 +1240,6 @@
     {
       "file": "pricing/providers/openai/standard.long_context.json",
       "sha256": "c58945ecd631322dbd24fb00364de50243b380094b170e2398a0fca7d94c4231"
-    },
-    {
-      "file": "pricing/providers/opencode.json",
-      "sha256": "27c486f15055bdd9b40d4d724f5da923cfc1b2a27c3f6da17b8378c1778b8e18"
     },
     {
       "file": "pricing/providers/parse.json",
@@ -2731,7 +2727,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2dc3b52045386ea493eb2a433568db5536dd0d28fef85a42f3df5388d6cfcd19"
+      "sha256": "9dea2aa5dbe8262868a9b57608c1cdc80eed55dc643bd9e5f3aee37dee96c8e9"
     },
     {
       "file": "providers/indierouter.json",
@@ -3658,12 +3654,12 @@
       "sha256": "16926a88e01c8bc99e2c80d4b5b930ac2e66982d73e08def6243b4365a73d685"
     },
     {
-      "file": "providers/opencodego.json",
-      "sha256": "5473dfe60cd821945135f722d170a4786dbe80ba715661891d2323cb2dc48682"
+      "file": "providers/opencodeconsole.json",
+      "sha256": "2522cfa0d11133eecd045d8f353d6452d2c1e29e909c5d2a69df0d77ca55d16f"
     },
     {
-      "file": "providers/opencodezen.json",
-      "sha256": "b36dee3592f1fadb6b36eb926252114ec097b5201a3328b87f28a3941eee442e"
+      "file": "providers/opencodego.json",
+      "sha256": "628940e662918a723e51a7d18810fe76720f5f089a34763d1d9d76f0cbd9089b"
     },
     {
       "file": "providers/openference.json",

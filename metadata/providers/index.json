@@ -2404,8 +2404,8 @@
     "file": "wai.json"
   },
   {
-    "id": "opencodezen",
-    "file": "opencodezen.json"
+    "id": "opencodeconsole",
+    "file": "opencodeconsole.json"
   },
   {
     "id": "chaingpt",
