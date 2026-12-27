@@ -1,6 +1,6 @@
 {
   "name": "Speechall",
-  "description": "Unified speech-to-text API with model routing, OpenAI-compatible transcription endpoints, and centralized billing.",
+  "description": "Unified speech-to-text API with OpenAI-compatible file transcription and realtime transcription previews on supported models.",
   "urls": {
     "homepage": "https://speechall.com",
     "docs": "https://speechall.com/docs",

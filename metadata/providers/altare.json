@@ -1,13 +1,13 @@
 {
   "name": "Altare",
-  "description": "The agentic cloud for anyone, anywhere. Compute, storage, networking and AI in one account, free to start.",
+  "description": "AI inference platform with OpenAI-compatible chat, Responses, embeddings, image generation, transcription and speech, plus reranking.",
   "urls": {
     "homepage": "https://altare.gg",
     "docs": "https://docs.altare.gg",
     "pricing": "https://altare.gg/pricing",
     "privacyPolicy": "https://altare.gg/privacy",
     "termsOfService": "https://altare.gg/terms",
-    "console": "https://console.altare.gg"
+    "console": "https://platform.tryaltare.ai"
   },
   "providerCountry": "US",
   "category": "inference_compute"

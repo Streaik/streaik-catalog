@@ -1535,7 +1535,7 @@
     },
     {
       "file": "providers/altare.json",
-      "sha256": "378e41b415ce67cd60dea8a1beea8d2a0fbaac84d55c304ab14012ed115bc35f"
+      "sha256": "c93846f133e8dcde7a09678cf5b4973d9ee785377c3c830331fe86a4b61b240f"
     },
     {
       "file": "providers/amanai.json",
@@ -4335,7 +4335,7 @@
     },
     {
       "file": "providers/speechall.json",
-      "sha256": "8a8463a3a4b77029b4944d74037525652007ec6833b4b2dedb40553219b7468d"
+      "sha256": "b0f420d2de5c31ce2e98b7c48cefd0208b6fdd4127b0b23f804e0fbbdda2e67e"
     },
     {
       "file": "providers/speechify.json",
