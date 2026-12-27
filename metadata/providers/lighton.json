@@ -1,9 +1,10 @@
 {
   "name": "LightOn",
-  "description": "Enterprise generative AI models and APIs.",
+  "description": "Enterprise AI search platform for grounding applications in private document repositories.",
   "urls": {
     "homepage": "https://www.lighton.ai",
-    "docs": "https://www.lighton.ai/developers"
+    "docs": "https://developers.lighton.ai"
   },
-  "category": "model_provider"
+  "providerCountry": "FR",
+  "category": "search_data"
 }
