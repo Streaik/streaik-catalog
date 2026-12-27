@@ -26,7 +26,7 @@
   },
   "fishaudio/transcribe-2-pro": {
     "pricing": {
-      "input": "0.0000444444444444"
+      "input": "0.0000166666666667"
     }
   },
   "fishaudio/transcribe-1-pro": {
@@ -36,7 +36,7 @@
   },
   "fishaudio/transcribe-stream-2": {
     "pricing": {
-      "input": "0.0000722222222222"
+      "input": "0.0000333333333333"
     }
   },
   "fishaudio/transcribe-stream-1": {
