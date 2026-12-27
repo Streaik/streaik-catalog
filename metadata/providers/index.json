@@ -3488,10 +3488,6 @@
     "file": "gtokens.json"
   },
   {
-    "id": "decisionapi",
-    "file": "decisionapi.json"
-  },
-  {
     "id": "gizmo",
     "file": "gizmo.json"
   },

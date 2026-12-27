@@ -45,8 +45,8 @@
     {"id": "decisionsapi/openai/gpt-6-luna-decisions", "object": "model", "owned_by": "DecisionsAPI", "name": "GPT-6 Luna Decisions", "type": "decision", "context_window": 1050000, "description": "Predicate, Choice and Score with text, JSON or images."},
     {"id": "decisionsapi/cloudflare/clef-flash", "object": "model", "owned_by": "DecisionsAPI", "name": "Clef Flash", "type": "decision", "description": "Predicate, Choice and Score with text, JSON or images. 2,000-byte text-state limit."},
     {"id": "decisionsapi/cloudflare/clef", "object": "model", "owned_by": "DecisionsAPI", "name": "Clef", "type": "decision", "description": "Predicate, Choice and Score with text, JSON or images. 2,000-byte text-state limit."},
-    {"id": "decisionsapi/respan/span-01", "object": "model", "owned_by": "DecisionsAPI", "name": "Span-01", "type": "decision", "description": "Predicate only; accepts text or a text conversation."},
-    {"id": "decisionsapi/respan/span-01-lite", "object": "model", "owned_by": "DecisionsAPI", "name": "Span-01 Lite", "type": "decision", "description": "Predicate only; accepts text or a text conversation."},
-    {"id": "decisionsapi/respan/span-01-lite:free", "object": "model", "owned_by": "DecisionsAPI", "name": "Span-01 Lite (Free)", "type": "decision", "description": "Predicate only; accepts text or a text conversation."}
+    {"id": "decisionsapi/respan/span-01", "object": "model", "owned_by": "DecisionsAPI", "name": "Span-01", "type": "decision", "description": "Behavior evaluation with Predicate questions only; accepts text or a text conversation."},
+    {"id": "decisionsapi/respan/span-01-lite", "object": "model", "owned_by": "DecisionsAPI", "name": "Span-01 Lite", "type": "decision", "description": "Lightweight behavior evaluation with Predicate questions only; accepts text or a text conversation."},
+    {"id": "decisionsapi/respan/span-01-lite:free", "object": "model", "owned_by": "DecisionsAPI", "name": "Span-01 Lite (Free)", "type": "decision", "description": "Lightweight behavior evaluation with Predicate questions only; accepts text or a text conversation."}
   ]
 }
