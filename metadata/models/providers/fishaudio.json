@@ -79,6 +79,14 @@
       "tags": ["realtime"]
     },
     {
+      "id": "fishaudio/live-3",
+      "object": "model",
+      "owned_by": "FishAudio",
+      "name": "Fish Audio Live 3",
+      "type": "audio",
+      "tags": ["realtime"]
+    },
+    {
       "id": "fishaudio/realtime-1-mini",
       "object": "model",
       "owned_by": "FishAudio",
