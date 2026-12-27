@@ -3618,5 +3618,9 @@
   {
     "id": "adityalab",
     "file": "adityalab.json"
+  },
+  {
+    "id": "nileai",
+    "file": "nileai.json"
   }
 ]

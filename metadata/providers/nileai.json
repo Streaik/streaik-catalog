@@ -1,0 +1,14 @@
+{
+  "name": "NileAI",
+  "description": "African AI infrastructure for GPU cloud and low-latency OpenAI-compatible inference, with regional language models and sovereign data hosting.",
+  "urls": {
+    "homepage": "https://www.nilegpu.com",
+    "docs": "https://www.nilegpu.com/docs",
+    "pricing": "https://www.nilegpu.com/pricing"
+  },
+  "providerCountry": "ET",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Africa"
+  ]
+}
