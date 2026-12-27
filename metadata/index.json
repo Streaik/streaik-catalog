@@ -2727,7 +2727,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a390abd9c0338f2d609c7ffe88b4485c01253b2edff982603b9eb220eff13f13"
+      "sha256": "2dc3b52045386ea493eb2a433568db5536dd0d28fef85a42f3df5388d6cfcd19"
     },
     {
       "file": "providers/indierouter.json",
@@ -4160,10 +4160,6 @@
     {
       "file": "providers/sarvam.json",
       "sha256": "cf19e3655b528ba20f6ea1409c8e0ba6d3f97e7eb63814d4870adec6373b1888"
-    },
-    {
-      "file": "providers/sataves.json",
-      "sha256": "b2271736ef987ca1cf7fbbd1c8091d6835a9fe6a3bdfc4de7f814152e06f3a5d"
     },
     {
       "file": "providers/scaleway.json",
