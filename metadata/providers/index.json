@@ -3606,5 +3606,9 @@
   {
     "id": "faurinfer",
     "file": "faurinfer.json"
+  },
+  {
+    "id": "runaii",
+    "file": "runaii.json"
   }
 ]

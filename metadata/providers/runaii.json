@@ -1,0 +1,18 @@
+{
+  "name": "RunAii",
+  "description": "One API for open models with OpenAI- and Anthropic-compatible endpoints billed per token.",
+  "urls": {
+    "homepage": "https://runaii.cloud",
+    "docs": "https://runaii.cloud/docs",
+    "pricing": "https://runaii.cloud/pricing",
+    "privacyPolicy": "https://runaii.cloud/privacy",
+    "termsOfService": "https://runaii.cloud/terms",
+    "console": "https://runaii.cloud/console"
+  },
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Americas",
+    "Europe",
+    "Asia"
+  ]
+}
