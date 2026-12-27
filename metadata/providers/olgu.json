@@ -1,0 +1,14 @@
+{
+  "name": "olgu",
+  "description": "Turkish-first language model platform with an OpenAI-compatible Chat Completions API for the Olgu 8B model.",
+  "urls": {
+    "homepage": "https://olgu.ai",
+    "docs": "https://olgu.ai/en/docs",
+    "console": "https://olgu.ai/panel",
+    "pricing": "https://olgu.ai/gelistiriciler",
+    "privacyPolicy": "https://olgu.ai/gizlilik-politikasi",
+    "termsOfService": "https://olgu.ai/en/terms"
+  },
+  "providerCountry": "TR",
+  "category": "model_provider"
+}
