@@ -911,7 +911,7 @@
     },
     {
       "file": "models/providers/transcrevo.json",
-      "sha256": "60d5058208984ca99b8e595e1a220742af1243053286ecc72cedb80aa4ce0c5f"
+      "sha256": "db802a661cd22fed969d70599dfb0303cdcd12688a376e3206456c5a16292a7a"
     },
     {
       "file": "models/providers/ttsreader.json",
@@ -4615,7 +4615,7 @@
     },
     {
       "file": "providers/transcrevo.json",
-      "sha256": "2f2afb58ca4449d7d8756945383e8f87ef1fc6cad5a1f2ee7e908df3327b61d7"
+      "sha256": "3390641089bf1cea10ec5b9c7b6861d79a2b719f333e272e00f5c07dffef8272"
     },
     {
       "file": "providers/trelis.json",
