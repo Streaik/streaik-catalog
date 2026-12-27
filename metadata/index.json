@@ -1470,6 +1470,10 @@
       "sha256": "6d1ee6a8dd95f2c992627ef8d3085afa8c9924ae05e6b3950cc9370b01114491"
     },
     {
+      "file": "providers/aihay.json",
+      "sha256": "ad0fe4454e98d772060d62abecbca9a8ee7ffc9efd4bf8a603f3940c4b095555"
+    },
+    {
       "file": "providers/aihorde.json",
       "sha256": "00f668968ccaf414c08231b72bdcca530d29b35ecfa624e6e5ac00cf4e5e234a"
     },
@@ -2727,7 +2731,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d86e189060f9272afd5267f32a5e671daa0a27f0c43b74d17e31662b5b6bff95"
+      "sha256": "a390abd9c0338f2d609c7ffe88b4485c01253b2edff982603b9eb220eff13f13"
     },
     {
       "file": "providers/indierouter.json",

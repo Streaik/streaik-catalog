@@ -1,0 +1,16 @@
+{
+  "name": "AIHay",
+  "description": "Vietnamese AI platform providing HayVL models, cited Q&A, web search, document processing, voice APIs, and an OpenAI-compatible LLM gateway.",
+  "icons": [
+    {
+      "src": "https://platform.ai-hay.vn/stc/favicon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://platform.ai-hay.vn",
+    "docs": "https://docs.ai-hay.vn",
+    "pricing": "https://platform.ai-hay.vn"
+  },
+  "providerCountry": "VN",
+  "category": "model_provider"
+}
