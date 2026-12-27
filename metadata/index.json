@@ -990,6 +990,10 @@
       "sha256": "21686e052c71ce1a2dce3f35ba1dde58f304617069eed4dc8aac2b27fd9699d9"
     },
     {
+      "file": "pricing/providers/adityalab.json",
+      "sha256": "261d050c5f7597ec6904bb480833a4628cc89255bd070706a7f1ab39e7812623"
+    },
+    {
       "file": "pricing/providers/ai21.json",
       "sha256": "846cfc722694ea12f3a641cdfae58ff8ba85c398e67a098616c6a751ee46aa6c"
     },
@@ -1366,6 +1370,10 @@
       "sha256": "18b7b0a42edc504fdda3a581be71ac360bc3569bcc35886e9b5e86c6d0795802"
     },
     {
+      "file": "providers/adityalab.json",
+      "sha256": "ab15e385dcc0d95f246e44ce1fb912b6354da0bdc574353bc424a3a93a7d9b64"
+    },
+    {
       "file": "providers/aether.json",
       "sha256": "88c656de3e3b5c59df75e40be43fc5781919f29b6dc76563bfc33521c0a48926"
     },
@@ -1460,6 +1468,10 @@
     {
       "file": "providers/aigateway.json",
       "sha256": "6d1ee6a8dd95f2c992627ef8d3085afa8c9924ae05e6b3950cc9370b01114491"
+    },
+    {
+      "file": "providers/aihay.json",
+      "sha256": "ad0fe4454e98d772060d62abecbca9a8ee7ffc9efd4bf8a603f3940c4b095555"
     },
     {
       "file": "providers/aihorde.json",
@@ -2719,7 +2731,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "fb10dedd58692f366d63371b842f36ade9b97cd457e83fcb2c18cf073fa4494d"
+      "sha256": "a390abd9c0338f2d609c7ffe88b4485c01253b2edff982603b9eb220eff13f13"
     },
     {
       "file": "providers/indierouter.json",
@@ -3478,6 +3490,10 @@
       "sha256": "b6888bc147449879db1ae58c4929be35815f35c3d43f7cea5895c7bd9a86d320"
     },
     {
+      "file": "providers/nileai.json",
+      "sha256": "86cd8ed997a8d240fe1337bcf06d9fd97ea62dd15ec6552d9ae43026b56b7139"
+    },
+    {
       "file": "providers/nimblesite.json",
       "sha256": "358ff09a79f6abe00bdc3c3191345fae6cf8187ad2c74b7a1badc9fc9331ee56"
     },
@@ -3584,6 +3600,10 @@
     {
       "file": "providers/ohmygpt.json",
       "sha256": "4ab589b55a11583826ae8289a82890f3b588a547ead4b20616da277f0ba50e35"
+    },
+    {
+      "file": "providers/olgu.json",
+      "sha256": "a4db7750174462dd0167212892e486ec0ac37f88885ad66251d3f808523ab983"
     },
     {
       "file": "providers/ollama.json",

@@ -3610,5 +3610,21 @@
   {
     "id": "systemonemodels",
     "file": "systemonemodels.json"
+  },
+  {
+    "id": "olgu",
+    "file": "olgu.json"
+  },
+  {
+    "id": "adityalab",
+    "file": "adityalab.json"
+  },
+  {
+    "id": "nileai",
+    "file": "nileai.json"
+  },
+  {
+    "id": "aihay",
+    "file": "aihay.json"
   }
 ]
