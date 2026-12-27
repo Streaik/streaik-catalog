@@ -1,9 +1,16 @@
 {
-  "google/gemini-4-argon": {
+  "google/gemini-4-carbon": {
     "pricing": {
       "input": "0.000002",
       "input_cache_read": "0.0000001",
       "output": "0.00001"
+    }
+  },
+  "google/gemini-4-neon": {
+    "pricing": {
+      "input": "0.0000015",
+      "input_cache_read": "0.000000075",
+      "output": "0.0000075"
     }
   }
 }

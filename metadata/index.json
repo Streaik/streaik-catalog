@@ -1139,23 +1139,23 @@
     },
     {
       "file": "pricing/providers/google.json",
-      "sha256": "43375f954f71999452b35ed8919c3d61aaa026e82bae365bc6921de707e60d7f"
+      "sha256": "0a0f5c00dc95ae63e8c79ad223c29f8d87b16d15bbe643c85e7ad5d45f6ad049"
     },
     {
       "file": "pricing/providers/google/batch.json",
-      "sha256": "b447e505f72b095158b2f13eeaf06ab75848bfb0a737d6c47bd202823c60084c"
+      "sha256": "5f22bb460f312d62ca4781ac048bf2ad26476776fc3adeabe290f686915f9cfd"
     },
     {
       "file": "pricing/providers/google/contributor.json",
-      "sha256": "07454f5ea26f57a5ac61970773d09f09045e99c9dee034af54fb9e8076b5d291"
+      "sha256": "6f4bccf0dad2fe4c41175d0e692b1ca689832afbfcb482df2939ac6074739f70"
     },
     {
       "file": "pricing/providers/google/flex.json",
-      "sha256": "90081641c5097608fef61fabc9b15c9441a59774af82b1a1b02c8c4093adfeb6"
+      "sha256": "2cd2dad698d5a29004b103e3b053ee014fc7077ec43d4be0d2459709c79ebe5c"
     },
     {
       "file": "pricing/providers/google/priority.json",
-      "sha256": "3c850eec7cbd40a34219ed87525d1428a32a3b3613b9d3b7b3a3069a28adc030"
+      "sha256": "d41194d0f761fad2cb3ec90cbdc360d913402df49030bfe256b25db68108090d"
     },
     {
       "file": "pricing/providers/greenpt.json",

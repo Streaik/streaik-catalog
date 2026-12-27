@@ -98,13 +98,6 @@
       "output": "0.000012"
     }
   },
-  "google/antigravity-preview-05-2026": {
-    "pricing": {
-      "input": "0.0000015",
-      "input_cache_read": "0.00000015",
-      "output": "0.000009"
-    }
-  },
   "google/antigravity-preview-09-2026": {
     "pricing": {
       "input": "0.0000015",
@@ -121,26 +114,26 @@
   },
   "google/gemini-3.8-flash": {
     "pricing": {
-      "input": "0.00000075",
-      "input_cache_read": "0.000000075",
-      "output": "0.00000375"
+      "input": "0.0000015",
+      "input_cache_read": "0.00000015",
+      "output": "0.0000075"
     }
   },
   "google/gemini-3.6-flash": {
     "pricing": {
-      "input": "0.00000075",
-      "input_cache_read": "0.000000075",
-      "output": "0.00000375"
+      "input": "0.0000015",
+      "input_cache_read": "0.00000015",
+      "output": "0.0000075"
+    }
+  },
+  "google/gemini-robotics-er-2-preview": {
+    "pricing": {
+      "input": "0.000002",
+      "input_cache_read": "0.0000002",
+      "output": "0.00001"
     }
   },
   "google/gemini-4-carbon": {
-    "pricing": {
-      "input": "0.000004",
-      "input_cache_read": "0.0000002",
-      "output": "0.00002"
-    }
-  },
-  "google/gemini-4-argon": {
     "pricing": {
       "input": "0.000004",
       "input_cache_read": "0.0000002",
@@ -170,6 +163,12 @@
     "pricing": {
       "input": "0.0000025",
       "output": "0.000015"
+    }
+  },
+  "google/gemini-3.5-transcribe-live": {
+    "pricing": {
+      "input": "0.0000035",
+      "output": "0.000021"
     }
   },
   "google/gemini-3.1-flash-lite": {
