@@ -990,10 +990,6 @@
       "sha256": "21686e052c71ce1a2dce3f35ba1dde58f304617069eed4dc8aac2b27fd9699d9"
     },
     {
-      "file": "pricing/providers/adityalab.json",
-      "sha256": "261d050c5f7597ec6904bb480833a4628cc89255bd070706a7f1ab39e7812623"
-    },
-    {
       "file": "pricing/providers/ai21.json",
       "sha256": "846cfc722694ea12f3a641cdfae58ff8ba85c398e67a098616c6a751ee46aa6c"
     },
