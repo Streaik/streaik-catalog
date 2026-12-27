@@ -695,7 +695,7 @@
     },
     {
       "file": "models/providers/friendli.json",
-      "sha256": "78c50eac3aed548d8fd73104e471145d2f29a1ba7a9b62bb7e728871ee49a328"
+      "sha256": "b3ef1413126abd71a9bfc57231dc809e194bef441de475b2fbe7d38cb0b66fc8"
     },
     {
       "file": "models/providers/giggy.json",
@@ -1119,7 +1119,7 @@
     },
     {
       "file": "pricing/providers/friendli.json",
-      "sha256": "f0a18e7c3401c36f50dedda5dfa6e3bea614c41125e4de27979a1a8441a61787"
+      "sha256": "578e8f52e680133c57bc95a8099372b9b6335b59cd493b09b4829b3b7b0e5f2b"
     },
     {
       "file": "pricing/providers/giggy.json",
@@ -2447,7 +2447,7 @@
     },
     {
       "file": "providers/friendli.json",
-      "sha256": "3e0ff7c9e3ef8a2546013f16d3f89f96eecc66b73b7647cf31b55eea1c3f878e"
+      "sha256": "f259823f8ae68f71802875baa8a63b07555e1a66ec9c087d26c82abb35623c0b"
     },
     {
       "file": "providers/frontiereai.json",
