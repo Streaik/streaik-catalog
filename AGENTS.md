@@ -29,6 +29,7 @@ Pricing:
 - Only use the four existing properties when they accurately represent pricing. Complex or custom pricing belongs in the backend provider code.
 - Only add catalog pricing when the provider does not return actual costs in its inference usage responses.
 - Store pricing in [providerId].json and optionally tier-specific pricing in [providerId]/[tier].json. Do not introduce custom filenames or directory structures.
+- Never add temporary, promotional, introductory or time-limited pricing to the catalog; only use standard, non-promotional rates.
 
 Models:
 - Only add static models when dynamic model discovery is not supported by the provider.
