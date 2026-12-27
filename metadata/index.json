@@ -990,6 +990,10 @@
       "sha256": "21686e052c71ce1a2dce3f35ba1dde58f304617069eed4dc8aac2b27fd9699d9"
     },
     {
+      "file": "pricing/providers/adityalab.json",
+      "sha256": "261d050c5f7597ec6904bb480833a4628cc89255bd070706a7f1ab39e7812623"
+    },
+    {
       "file": "pricing/providers/ai21.json",
       "sha256": "846cfc722694ea12f3a641cdfae58ff8ba85c398e67a098616c6a751ee46aa6c"
     },
@@ -1364,6 +1368,10 @@
     {
       "file": "providers/aderra.json",
       "sha256": "18b7b0a42edc504fdda3a581be71ac360bc3569bcc35886e9b5e86c6d0795802"
+    },
+    {
+      "file": "providers/adityalab.json",
+      "sha256": "ab15e385dcc0d95f246e44ce1fb912b6354da0bdc574353bc424a3a93a7d9b64"
     },
     {
       "file": "providers/aether.json",
@@ -2719,7 +2727,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ab83504712e9bb91a7cb1d2fdf321597cabbdc95b040bf8367575df832e187b0"
+      "sha256": "3f0d56983658294e583bc5845e4a687543b00af13a3851eb276704d4299b4b75"
     },
     {
       "file": "providers/indierouter.json",
