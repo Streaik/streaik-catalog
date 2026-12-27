@@ -1,7 +1,7 @@
 {
   "name": "Fireworks AI",
   "description": "Hosted inference for open models, including chat, embeddings, reranking, and decisions.",
-  "category": "model_provider",
+  "category": "inference_compute",
   "providerCountry": "US",
   "inferenceRegions": ["World"],
   "urls": {
