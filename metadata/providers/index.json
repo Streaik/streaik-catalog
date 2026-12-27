@@ -3622,5 +3622,9 @@
   {
     "id": "nileai",
     "file": "nileai.json"
+  },
+  {
+    "id": "aihay",
+    "file": "aihay.json"
   }
 ]
