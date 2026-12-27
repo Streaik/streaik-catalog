@@ -1,6 +1,6 @@
 {
-  "name": "SystemOneModels",
-  "description": "Registry and inference platform for System One decision models with typed choice, score, and noul responses.",
+  "name": "System One Models",
+  "description": "Model registry and hosted System One Engine for typed choice, score, and noul decisions.",
   "urls": {
     "homepage": "https://systemonemodels.ai",
     "docs": "https://systemonemodels.ai/docs/inference",
