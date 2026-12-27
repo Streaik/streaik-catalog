@@ -659,7 +659,7 @@
     },
     {
       "file": "models/providers/euqai.json",
-      "sha256": "8fe7638a50a9b7551a624fe3c9fbf18b00fe186d3f591fede8571e2827bd7963"
+      "sha256": "f7ee14f4e12f914647034c92e94101a9793dc2f47397ef6bd8de5bc1faf212a2"
     },
     {
       "file": "models/providers/everypixellabs.json",
@@ -1095,7 +1095,7 @@
     },
     {
       "file": "pricing/providers/euqai.json",
-      "sha256": "be7c3f4f5d55dd5b49c93d832016ae27476fc6fbc02ff964ce9847eec5d988ca"
+      "sha256": "912273704193b7e04feecc0cfa5172bb84d4097f4774478e7ceaf0b1aa06361f"
     },
     {
       "file": "pricing/providers/fastinfra.json",
@@ -2299,7 +2299,7 @@
     },
     {
       "file": "providers/euqai.json",
-      "sha256": "2863113bd7e328728ac258e263d4deb70f78544e512a8eea22415af95d933b0e"
+      "sha256": "cac335ffe91818de20c6d42871b4b86e489d1c107601614616d48bb8e2465a85"
     },
     {
       "file": "providers/eurouter.json",
