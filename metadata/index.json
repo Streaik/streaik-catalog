@@ -2727,7 +2727,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d71cee277b5bc1b8b7b1b52ebd96381832239ddac317ed9d84b900c6c8db8575"
+      "sha256": "af756514c9d6745b86e8929d024a3b4951bb317eeeb751b423e0dab2227d0098"
     },
     {
       "file": "providers/indierouter.json",
@@ -4080,6 +4080,10 @@
     {
       "file": "providers/roxy.json",
       "sha256": "b2b5a3e2b2a0cd44f94026bb3c2e633a6184615e0a9230b8969f808c72c5e1d8"
+    },
+    {
+      "file": "providers/runaii.json",
+      "sha256": "ef8abd412e6c452ac608145a1a8704edabc15517b0da6835e8b2a084ffd81925"
     },
     {
       "file": "providers/runapi.json",
