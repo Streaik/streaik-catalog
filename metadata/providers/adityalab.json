@@ -1,0 +1,18 @@
+{
+  "name": "AdityaLab",
+  "description": "Indian-language AI platform with an OpenAI-compatible chat completions API and prepaid INR billing.",
+  "urls": {
+    "homepage": "https://adityalab.in",
+    "docs": "https://docs.adityalab.in/api-reference",
+    "console": "https://platform.adityalab.in",
+    "pricing": "https://docs.adityalab.in/pricing",
+    "privacyPolicy": "https://adityalab.in/privacy",
+    "termsOfService": "https://adityalab.in/terms"
+  },
+  "providerCountry": "IN",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Americas",
+    "Europe"
+  ]
+}
