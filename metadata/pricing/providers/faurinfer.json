@@ -13,11 +13,10 @@
       "output": "0.0000006"
     }
   },
-  "faurinfer/google/gemma-4-31b-it": {
+  "faurinfer/openai/gpt-oss-120b": {
     "pricing": {
-      "input": "0.00000013",
-      "input_cache_read": "0.00000004",
-      "output": "0.00000035"
+      "input": "0.0000001",
+      "output": "0.0000005"
     }
   },
   "faurinfer/qwen/qwen3.8-27b": {
