@@ -1,0 +1,14 @@
+{
+  "name": "SystemOneModels",
+  "description": "Registry and inference platform for System One decision models with typed choice, score, and noul responses.",
+  "urls": {
+    "homepage": "https://systemonemodels.ai",
+    "docs": "https://systemonemodels.ai/docs/inference",
+    "console": "https://app.systemonemodels.ai/settings/api",
+    "pricing": "https://systemonemodels.ai/pricing",
+    "termsOfService": "https://systemonemodels.ai/terms",
+    "privacyPolicy": "https://systemonemodels.ai/privacy"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}

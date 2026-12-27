@@ -2727,7 +2727,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "af756514c9d6745b86e8929d024a3b4951bb317eeeb751b423e0dab2227d0098"
+      "sha256": "d3ebe7e79a390a8eabe03ac630fbd24ebf0285a2d8e48dd3b7f461429409c4b6"
     },
     {
       "file": "providers/indierouter.json",
@@ -4468,6 +4468,10 @@
     {
       "file": "providers/systemone.json",
       "sha256": "0bf27b200e413846603732756a6e62ec66e45a067a80f1b4e593d467fc8e7b37"
+    },
+    {
+      "file": "providers/systemonemodels.json",
+      "sha256": "0bbda31eaa2698c8cf5c3bd8237db3fceb6ee27bef9288acf0b0626ca418311a"
     },
     {
       "file": "providers/t0.json",
