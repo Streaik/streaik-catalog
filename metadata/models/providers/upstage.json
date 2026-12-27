@@ -82,6 +82,24 @@
             "max_tokens": 131072
         },
         {
+            "id": "upstage/syn-pro",
+            "object": "model",
+            "owned_by": "Upstage",
+            "name": "Syn Pro",
+            "type": "language",
+            "description": "Advanced Japanese-focused 31B language model co-developed by Upstage and Karakuri.",
+            "context_window": 65536
+        },
+        {
+            "id": "upstage/syn-pro-251021",
+            "object": "model",
+            "owned_by": "Upstage",
+            "name": "Syn Pro 251021",
+            "type": "language",
+            "description": "Advanced Japanese-focused 31B language model co-developed by Upstage and Karakuri.",
+            "context_window": 65536
+        },
+        {
             "id": "upstage/solar-decide",
             "object": "model",
             "owned_by": "Upstage",
