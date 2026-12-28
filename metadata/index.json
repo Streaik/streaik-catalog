@@ -882,6 +882,10 @@
       "sha256": "37bdfc6b78c98ad9f34d1ad87e45b44163647d423cdbbb87df9027a5c9d88bbf"
     },
     {
+      "file": "models/providers/streamlake.json",
+      "sha256": "6901a071dbdf7a6e0706cae8d594e13816992c6dbd82724da090fe223c724144"
+    },
+    {
       "file": "models/providers/subq.json",
       "sha256": "6ad946194919c73ad87b8449c08976068f8f45e0e32e70f836d35cf2524306cd"
     },
