@@ -11,6 +11,10 @@
   },
   "providerCountry": "US",
   "category": "app_tools",
+  "apiBaseUrl": "https://api.harnessrouter.ai",
+  "endpoints": {
+    "language": ["/{harness}/v1/responses"]
+  },
   "inferenceRegions": [
     "World"
   ]

@@ -2579,7 +2579,7 @@
     },
     {
       "file": "providers/harnessrouter.json",
-      "sha256": "f84199733b8f3853e18a748e8bd63435562e072645341b14a87053e09fadef69"
+      "sha256": "c89d0abf7880c085e4479d8fbc9ff88b3d24dd02552e7d299a0c2cf48267db2e"
     },
     {
       "file": "providers/hasabai.json",
@@ -3043,7 +3043,7 @@
     },
     {
       "file": "providers/llmstats.json",
-      "sha256": "14853506fba2982207588b6bd47d47bd75cbfd6f9003d66d633befd8e56995f0"
+      "sha256": "3f2a1dbb61f617a7fee7567fd88f171add2a8a151c170c8bfa0bee0d18cba5f7"
     },
     {
       "file": "providers/llmtr.json",
@@ -3739,7 +3739,7 @@
     },
     {
       "file": "providers/osiris.json",
-      "sha256": "9c3d9b0f2a9bfa94f070d6f719e42842e1996828e6318d2b01c043282b498a54"
+      "sha256": "9a54a4fe1fac6f10ca636a2033f24679243e1155f1c1a6b15a78024f9445cdfb"
     },
     {
       "file": "providers/ourtoken.json",
