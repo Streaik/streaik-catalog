@@ -1,5 +1,11 @@
 {
   "selection": [
+    { "context": { "provider": "abliteration", "type": "language", "model": "abliteration/arlen-1", "route": "/api/chat" }, "schema": "forms/abliteration/language.json" },
+    { "context": { "provider": "abliteration", "type": "language", "model": "abliteration/arlen-1", "route": "/v1/responses" }, "schema": "forms/abliteration/language.json" },
+    { "context": { "provider": "abliteration", "type": "language", "model": "abliteration/arlen-1", "route": "/v1/messages" }, "schema": "forms/abliteration/language/route/v1/messages.json" },
+    { "context": { "provider": "jassieai", "type": "speech", "model": "jassieai/jassie-beat", "route": "/api/speech" }, "schema": "forms/jassieai/speech/model/jassie-beat.json" },
+    { "context": { "provider": "jassieai", "type": "speech", "model": "jassieai/jassie-beat", "route": "/v1/audio/speech" }, "schema": "forms/jassieai/speech/model/jassie-beat.json" },
+    { "context": { "provider": "jassieai", "type": "speech", "model": "jassieai/jassie-beat", "route": "/api/chat" }, "schema": "forms/jassieai/speech/model/jassie-beat.json" },
     { "context": { "provider": "giggy", "type": "speech", "model": "giggy/giggyspeech", "route": "/api/speech" }, "schema": "forms/giggy/speech.json" },
     { "context": { "provider": "giggy", "type": "speech", "model": "giggy/giggyspeech", "route": "/api/speech/stream" }, "schema": "forms/giggy/speech.json" },
     { "context": { "provider": "giggy", "type": "speech", "model": "giggy/giggyspeech", "route": "/v1/audio/speech" }, "schema": "forms/giggy/speech.json" },
@@ -3366,6 +3372,18 @@
     }
   ],
   "validation": {
+    "forms/abliteration/language.json": {
+      "valid": { "tools": [{ "type": "web_search" }] },
+      "invalid": { "tools": ["web_search"] }
+    },
+    "forms/abliteration/language/route/v1/messages.json": {
+      "valid": { "tools": [{ "type": "web_fetch_2025_03_05", "name": "web_fetch" }] },
+      "invalid": { "tools": [{ "type": "web_fetch_2025_03_05" }] }
+    },
+    "forms/jassieai/speech/model/jassie-beat.json": {
+      "valid": { "tags": "lo-fi, piano", "duration": 60 },
+      "invalid": { "tags": ["piano"], "duration": 241 }
+    },
     "forms/lyravox/speech.json": { "valid": { "language": "tr" }, "invalid": { "language": false } },
     "forms/inferenceapis/speech.json": { "valid": { "language": "ja" }, "invalid": { "language": 1 } },
     "forms/inferenceapis/transcription/model/openai/whisper-large-v3.json": {
