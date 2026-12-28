@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Jassie Beat",
+  "type": "object",
+  "properties": {
+    "tags": { "title": "Tags", "type": "string", "minLength": 1 },
+    "duration": { "title": "Duration (s)", "type": "number", "minimum": 1, "maximum": 240, "default": 60 }
+  }
+}

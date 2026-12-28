@@ -3,7 +3,15 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "6409363c3064c65eb96fc2fad3a49117c6e7121174ad58babc89c0179702dcdb"
+      "sha256": "ce688d459309ca5b849611bdf52f156879c7004576ea82547041491e5d1f1aff"
+    },
+    {
+      "file": "forms/abliteration/language.json",
+      "sha256": "c74a8728eaa85f048e9d98c9cf0104279fa4db7141116d2ecf4977c858b439c8"
+    },
+    {
+      "file": "forms/abliteration/language/route/v1/messages.json",
+      "sha256": "1e1a4cc1b8ca16c284dda2f18008a0c61156e81ebbe93a9ebed89b6b0c8c3510"
     },
     {
       "file": "forms/aderra/image.json",
@@ -236,6 +244,10 @@
     {
       "file": "forms/inferenceapis/transcription/model/openai/whisper-large-v3.json",
       "sha256": "81ce8e0252cc8d71743e064436f087d9a6632eee5dd17c257802ea413d8ec854"
+    },
+    {
+      "file": "forms/jassieai/speech/model/jassie-beat.json",
+      "sha256": "235e19e080131a97a0fa7f70f24c9b206778d316f36943e6be16c03df52ec8f1"
     },
     {
       "file": "forms/khayaai/speech.json",
@@ -707,7 +719,7 @@
     },
     {
       "file": "models/providers/jassieai.json",
-      "sha256": "e53e4019d4934db476c5d8aecaf795a85a709faf3ec28b241d3cfea859e2c3a5"
+      "sha256": "632d07114920d92d1caf79b99e2f360b79f9362d1f7c6e8e9588b965eb7eb8b5"
     },
     {
       "file": "models/providers/json2video.json",

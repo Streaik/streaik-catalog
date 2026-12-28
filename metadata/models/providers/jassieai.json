@@ -62,7 +62,7 @@
       "object": "model",
       "owned_by": "JassieAI",
       "name": "Jassie Beat",
-      "type": "audio",
+      "type": "speech",
       "description": "Music generation model for songs and instrumentals."
     }
   ]

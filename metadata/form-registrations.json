@@ -1,4 +1,7 @@
 {
+  "forms/abliteration/language.json": ["/api/chat", "/v1/responses"],
+  "forms/abliteration/language/route/v1/messages.json": ["/v1/messages"],
+  "forms/jassieai/speech/model/jassie-beat.json": ["/api/speech", "/v1/audio/speech", "/api/chat"],
   "forms/giggy/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech", "/api/chat"],
   "forms/giggy/speech/tag/realtime.json": ["websocket"],
   "forms/giggy/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
