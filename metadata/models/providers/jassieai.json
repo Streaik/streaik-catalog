@@ -2,21 +2,12 @@
   "object": "list",
   "data": [
     {
-      "id": "jassieai/jassie-pulse",
-      "object": "model",
-      "owned_by": "JassieAI",
-      "name": "Jassie Pulse",
-      "type": "language",
-      "description": "Lightning-fast text intelligence that never forgets. Hold million-token conversations, get perfectly structured JSON on demand, and ship multilingual experiences — all at the lowest cost per token in the lineup.",
-      "context_window": 1000000
-    },
-    {
       "id": "jassieai/jassie-bolt",
       "object": "model",
       "owned_by": "JassieAI",
       "name": "Jassie Bolt",
       "type": "language",
-      "description": "See, read, and reason — all at once. Processes text, images, and video together, delivering breakthrough accuracy on complex reasoning, vision, and agentic tasks."
+      "description": "Fast text generation model for chat, writing, web search, and reasoning tasks."
     },
     {
       "id": "jassieai/jassie-code",
@@ -24,15 +15,55 @@
       "owned_by": "JassieAI",
       "name": "Jassie Code",
       "type": "language",
-      "description": "Advanced coding model that writes, refactors, and debugs across multiple languages with deep codebase understanding."
+      "description": "Code-focused model for writing, explaining, and fixing code."
     },
     {
-      "id": "jassieai/jassie-web",
+      "id": "jassieai/jassie-pixel-lite",
       "object": "model",
       "owned_by": "JassieAI",
-      "name": "Jassie Web",
-      "type": "language",
-      "description": "Provides real-time web access with citation-backed structured responses, designed for agents, RAG pipelines, and live data retrieval."
+      "name": "Jassie Pixel Lite",
+      "type": "image",
+      "description": "Low-cost image generation model supporting up to 2048px output."
+    },
+    {
+      "id": "jassieai/jassie-pixel",
+      "object": "model",
+      "owned_by": "JassieAI",
+      "name": "Jassie Pixel",
+      "type": "image",
+      "description": "Photorealistic 2K image generation and image editing model."
+    },
+    {
+      "id": "jassieai/jassie-pixel-x",
+      "object": "model",
+      "owned_by": "JassieAI",
+      "name": "Jassie Pixel X",
+      "type": "image",
+      "description": "High-fidelity 2K image generation model for detailed outputs and text rendering."
+    },
+    {
+      "id": "jassieai/jassie-premiere",
+      "object": "model",
+      "owned_by": "JassieAI",
+      "name": "Jassie Premiere",
+      "type": "video",
+      "description": "Video generation model with audio support up to 720p."
+    },
+    {
+      "id": "jassieai/jassie-cinema",
+      "object": "model",
+      "owned_by": "JassieAI",
+      "name": "Jassie Cinema",
+      "type": "video",
+      "description": "Cinematic video generation model with audio at 1080p."
+    },
+    {
+      "id": "jassieai/jassie-beat",
+      "object": "model",
+      "owned_by": "JassieAI",
+      "name": "Jassie Beat",
+      "type": "audio",
+      "description": "Music generation model for songs and instrumentals."
     }
   ]
 }

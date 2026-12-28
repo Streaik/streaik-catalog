@@ -707,7 +707,7 @@
     },
     {
       "file": "models/providers/jassieai.json",
-      "sha256": "4cc4f061905e01848c2b3d4bfa599c4b189afbca6dc74f13431f238d5d5756f8"
+      "sha256": "e53e4019d4934db476c5d8aecaf795a85a709faf3ec28b241d3cfea859e2c3a5"
     },
     {
       "file": "models/providers/json2video.json",
@@ -2827,7 +2827,7 @@
     },
     {
       "file": "providers/jassieai.json",
-      "sha256": "e232deb3eef1372c38e8c9abaca45628b4ea83233edfab9d005822807143d33f"
+      "sha256": "d2d541f3cc492159ec6af5bf4215e8c871eb6d328ac376bd186983ccd65e9c6c"
     },
     {
       "file": "providers/jenova.json",
