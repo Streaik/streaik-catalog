@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "ce688d459309ca5b849611bdf52f156879c7004576ea82547041491e5d1f1aff"
+      "sha256": "cadc6194efbc1505793aabfa1e599ff4fd93321298cd4f7abc0a440d51b51fee"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -116,6 +116,10 @@
     {
       "file": "forms/cognariai/transcription.json",
       "sha256": "a50f7ec24a77f9110399f2028f650ebaece134564aa0f75c01f9cc0149b38241"
+    },
+    {
+      "file": "forms/cohere/transcription.json",
+      "sha256": "4976010e37f515c97cbd3c3af015116c48dbd11703ea2148fde95c1491c6dccf"
     },
     {
       "file": "forms/deepgram/speech.json",
@@ -1004,6 +1008,10 @@
     {
       "file": "pricing/providers/abacusai.json",
       "sha256": "21686e052c71ce1a2dce3f35ba1dde58f304617069eed4dc8aac2b27fd9699d9"
+    },
+    {
+      "file": "pricing/providers/abliteration.json",
+      "sha256": "a74305a97d07f2cb48d1a164d4963587f42c870e2e64abd14c973db3c82a3a72"
     },
     {
       "file": "pricing/providers/ai21.json",

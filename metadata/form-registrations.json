@@ -437,6 +437,10 @@
     "/api/speech/stream",
     "/v1/audio/speech"
   ],
+  "forms/cohere/transcription.json": [
+    "/api/transcriptions",
+    "/v1/audio/transcriptions"
+  ],
   "forms/cognariai/transcription.json": [
     "/api/transcriptions",
     "/api/transcriptions/stream",

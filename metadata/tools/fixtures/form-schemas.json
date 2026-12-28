@@ -2261,6 +2261,26 @@
     },
     {
       "context": {
+        "provider": "cohere",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "cohere/cohere-transcribe-2.0",
+        "tags": []
+      },
+      "schema": "forms/cohere/transcription.json"
+    },
+    {
+      "context": {
+        "provider": "cohere",
+        "type": "transcription",
+        "route": "/v1/audio/transcriptions",
+        "model": "cohere/cohere-transcribe-2.0-nano",
+        "tags": []
+      },
+      "schema": "forms/cohere/transcription.json"
+    },
+    {
+      "context": {
         "provider": "openai",
         "type": "image",
         "route": "/api/images",
@@ -4690,6 +4710,18 @@
       },
       "invalid": {
         "num_step": 0
+      }
+    },
+    "forms/cohere/transcription.json": {
+      "valid": {
+        "language": "auto",
+        "temperature": 0,
+        "response_format": "verbose_json",
+        "timestamp_granularities": ["word"],
+        "transcript_mode": "clean"
+      },
+      "invalid": {
+        "timestamp_granularities": ["segment"]
       }
     },
     "forms/navana/transcription.json": {
