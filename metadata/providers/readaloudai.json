@@ -1,6 +1,6 @@
 {
   "name": "ReadAloudAI",
-  "description": "Realtime text-to-speech and batch speech-to-text APIs for voice agents and apps.",
+  "description": "Realtime text-to-speech, instant voice cloning, and batch speech-to-text APIs for voice agents and apps.",
   "urls": {
     "homepage": "https://readaloudai.org",
     "docs": "https://readaloudai.org/developers",
