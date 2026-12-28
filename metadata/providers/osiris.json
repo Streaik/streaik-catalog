@@ -14,11 +14,7 @@
     "termsOfService": "https://osiris-code.com/terms"
   },
   "providerCountry": "ID",
-  "category": "gateway_router",
-  "apiBaseUrl": "https://ai.osiris-code.com/v1",
-  "endpoints": {
-    "language": ["/chat/completions", "/responses", "/messages"]
-  },
+  "category": "gateway_router", 
   "inferenceRegions": [
     "World"
   ]

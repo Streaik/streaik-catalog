@@ -9,10 +9,6 @@
   },
   "providerCountry": "US",
   "category": "gateway_router",
-  "apiBaseUrl": "https://gateway.llm-stats.com/v1",
-  "endpoints": {
-    "language": ["/chat/completions"]
-  },
   "inferenceRegions": [
     "World"
   ]
