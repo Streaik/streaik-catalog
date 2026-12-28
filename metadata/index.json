@@ -679,7 +679,7 @@
     },
     {
       "file": "models/providers/fishaudio.json",
-      "sha256": "7b4a4121c2fb2be1ff17fd23070d7efd4a76c57b73095cee05ac43eeaa6d6cd6"
+      "sha256": "9bddfd1b78949a69f35c6a28e42ba5d7448bf8bd28cd39f6f590b5b23aaf95cb"
     },
     {
       "file": "models/providers/fluxions.json",
@@ -1103,7 +1103,7 @@
     },
     {
       "file": "pricing/providers/fishaudio.json",
-      "sha256": "8ecbe2adb0421638ddf7232deb16215d23fc88ff9fdd7ebdcbc555eb3f9a2fbe"
+      "sha256": "680a7540f620ec54bd87cc4dd27cc52f3a75d9077aced95ad544e8990079afef"
     },
     {
       "file": "pricing/providers/foundry.json",

@@ -48,13 +48,6 @@
       "tags": ["realtime"]
     },
     {
-      "id": "fishaudio/s2.1-pro-free",
-      "object": "model",
-      "owned_by": "FishAudio",
-      "name": "Fish Audio S2.1-Pro Free",
-      "type": "speech"
-    },
-    {
       "id": "fishaudio/s2-pro",
       "object": "model",
       "owned_by": "FishAudio",
