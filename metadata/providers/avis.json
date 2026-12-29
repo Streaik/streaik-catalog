@@ -1,0 +1,19 @@
+{
+  "name": "AVIS",
+  "description": "AI gateway with one API key and prepaid credits for language, image, video and audio models from leading AI providers, with OpenAI, Anthropic and Gemini compatible routes.",
+  "icons": [
+    {
+      "src": "https://www.avis.net/logo-new.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.avis.net",
+    "docs": "https://docs.avis.net",
+    "pricing": "https://docs.avis.net/guide/get-started/api-pricing",
+    "termsOfService": "https://docs.avis.net/guide/terms-and-conditions/api-service-terms-and-conditions",
+    "privacyPolicy": "https://docs.avis.net/guide/terms-and-conditions/personal-data-protection-policy"
+  },
+  "providerCountry": "VN",
+  "category": "gateway_router"
+}

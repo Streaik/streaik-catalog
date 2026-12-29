@@ -2580,6 +2580,10 @@
     "file": "avian.json"
   },
   {
+    "id": "avis",
+    "file": "avis.json"
+  },
+  {
     "id": "cloudrift",
     "file": "cloudrift.json"
   },
