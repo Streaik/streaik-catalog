@@ -2743,7 +2743,7 @@
     },
     {
       "file": "providers/hackrouter.json",
-      "sha256": "c2573a033db56500176a096370cf5d3c376007ea0b17160f8eb90f9217e6faf8"
+      "sha256": "e8710b6475f8911b3e375eb7500b821a34c615617b1df94d02e03b94eb66ec27"
     },
     {
       "file": "providers/haimaker.json",
@@ -2831,7 +2831,7 @@
     },
     {
       "file": "providers/hopscotchlabs.json",
-      "sha256": "8dd1476158b26012fc07f036c3052aaeeb14524de72d062c1d62b4c38990ddef"
+      "sha256": "566f89fc15d47491202ad2c40ef8efff7a6903df411d88950f0607d0001c6153"
     },
     {
       "file": "providers/horayai.json",
@@ -4135,7 +4135,7 @@
     },
     {
       "file": "providers/powerspring.json",
-      "sha256": "b5a1abafbb15fef06bd2d923b748aa3cbcbde2d33292062846afce7cc702d40b"
+      "sha256": "5e3395a70c8213d6f6d88fcc29998c53a47605eca48c8a1043dfbd424ea64960"
     },
     {
       "file": "providers/preapi.json",

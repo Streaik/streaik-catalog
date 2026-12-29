@@ -1,6 +1,6 @@
 {
   "name": "hackrouter",
-  "description": "OpenAI- and Anthropic-compatible LLM API for DeepSeek, Kimi, GLM and Qwen models, including uncensored variants, with one key and one prepaid balance billed per token.",
+  "description": "Prepaid model router for OpenAI Chat Completions, Responses and Anthropic Messages with streaming, client tools and per-request token charges.",
   "icons": [
     {
       "src": "https://hackrouter.ai/apple-touch-icon.png"

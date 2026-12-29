@@ -1,6 +1,6 @@
 {
-  "name": "HopscotchLabs",
-  "description": "OpenAI-compatible LLM router giving access to models from many providers with one API key and one prepaid balance.",
+  "name": "Hopscotch Labs",
+  "description": "Model router with OpenAI and Anthropic APIs, routing profiles, Decisions, image generation and editing, speech, transcription, translation and video jobs.",
   "urls": {
     "homepage": "https://hopscotchlabs.ai",
     "docs": "https://docs.hopscotchlabs.ai",

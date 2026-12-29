@@ -1,6 +1,6 @@
 {
   "name": "Powerspring",
-  "description": "EU-hosted open AI models through one OpenAI-compatible API. Prompts are not stored.",
+  "description": "EU-hosted open models with Chat Completions, Responses and Anthropic Messages, live server price ranges and per-request billing in euros. Prompts are not stored.",
   "icons": [
     {
       "src": "https://powerspring.eu/favicon.svg",
