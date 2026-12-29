@@ -2267,7 +2267,7 @@
     },
     {
       "file": "providers/dust.json",
-      "sha256": "d797c233da69986ee1a04476d91e9cd929ee7bf5130c5439475d5850af326266"
+      "sha256": "5360f9e22c13425754d694739b6ac1934e6f00e62f5078a479d824aec149ccb1"
     },
     {
       "file": "providers/eachlabs.json",
@@ -2431,7 +2431,7 @@
     },
     {
       "file": "providers/fireworks.json",
-      "sha256": "7f5736bcaa4e21e752d9d638d05ebeeecec0ea46bfdf0be9c5930e74f0569828"
+      "sha256": "1c45a963034aae73543844561082f1b0a069adc070385d0cf086ef3c20ca99b4"
     },
     {
       "file": "providers/fishaudio.json",
