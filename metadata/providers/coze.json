@@ -7,5 +7,6 @@
     "termsOfService": "https://www.coze.com/open/docs/guides/terms_of_service",
     "privacyPolicy": "https://www.coze.com/legal/privacy"
   },
+  "providerCountry": "SG",
   "category": "inference_compute"
 }
