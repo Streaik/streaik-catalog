@@ -1154,6 +1154,10 @@
       "sha256": "912273704193b7e04feecc0cfa5172bb84d4097f4774478e7ceaf0b1aa06361f"
     },
     {
+      "file": "pricing/providers/ezolabs.json",
+      "sha256": "5d61e11d3d01b7b2df7728a4daf82d55fc87bc1adf43590f8f56493117ea5c0e"
+    },
+    {
       "file": "pricing/providers/fastinfra.json",
       "sha256": "ee9473f9228f41f004710c5cb9d5a8b0a4a031e0117cab62fe35998e1ff938df"
     },
@@ -2442,6 +2446,10 @@
       "sha256": "70a66a11e6a74f6cc356c8e295452e059d63c4d4e81bbf0ed435ad6324c59dcf"
     },
     {
+      "file": "providers/ezolabs.json",
+      "sha256": "8136dd3fa7dc6fd1723d0d9a55f21f8c58e79f378882538d36a4ce7eafa06f96"
+    },
+    {
       "file": "providers/fabryka.json",
       "sha256": "a3d0b9cd53141f8f433357f1638eddbdc258378e8c3ac801f54c53a55d8d78ae"
     },
@@ -2831,7 +2839,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "19a5cb0c053718e4a3b4f95e6b315fc875f0f33ebfc3b829b9c120f97fae2d2c"
+      "sha256": "d5322f40cf3d98450db094eb761ab8ea6f3d71b1548922ceb6fb5957c63f57d4"
     },
     {
       "file": "providers/indierouter.json",
