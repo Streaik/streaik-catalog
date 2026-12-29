@@ -2458,6 +2458,10 @@
       "sha256": "664dbbbbc3a6e1245787a5eab8f95387727767fbfc99656935926a07694e9df5"
     },
     {
+      "file": "providers/finiflowlabs.json",
+      "sha256": "c6de55858bdff12911adfcd634ce14d702e570f8c37dbb6f49e4155b85be7dab"
+    },
+    {
       "file": "providers/finora.json",
       "sha256": "472262a7c118e63d422fc1b6a581f27a2c553eda8ae19f9c69335a732601498b"
     },
@@ -2815,7 +2819,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "19bb055d44afc5aff10caf569149522881f66426c68cef9d7de033f56e70e149"
+      "sha256": "5e3939a76cd3d659029e6e7ab980f3e9e1833f2c7a6a6d888d5a0619e23a61d4"
     },
     {
       "file": "providers/indierouter.json",
