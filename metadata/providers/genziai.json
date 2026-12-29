@@ -1,0 +1,17 @@
+{
+  "name": "GenZiAI",
+  "description": "Indonesian unified AI gateway with a single OpenAI-compatible API key for text, image, video, audio and embedding models from many vendors, with pay-as-you-go prepaid balance.",
+  "icons": [
+    {
+      "src": "https://ai.genzicorp.com/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://ai.genzicorp.com/",
+    "docs": "https://ai.genzicorp.com/docs"
+  },
+  "providerCountry": "ID",
+  "category": "gateway_router"
+}
