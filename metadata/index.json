@@ -2694,6 +2694,10 @@
       "sha256": "b21dcc13be69f0750662a62e5988265a65390e989674ccf6bae9ddc151d1c6f1"
     },
     {
+      "file": "providers/halx.json",
+      "sha256": "9e1b7cf5b5516fd884b4cb6656da86ddbc47be1ad0cf6e7babce8f931650aae0"
+    },
+    {
       "file": "providers/hamsa.json",
       "sha256": "db7afd3a37f1415421fa5eb6d9785d32abe93bcf2a421a18d135173a97d13260"
     },
@@ -2851,7 +2855,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ab07c5e9ca8114782ddbb0d589dbbb6e931e07098a5da245f9d84743518c723f"
+      "sha256": "e69453b11f4bbf09cf32ea178569c77af16a01a0a69b54296f755e9b91109377"
     },
     {
       "file": "providers/indierouter.json",

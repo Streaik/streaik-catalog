@@ -1,0 +1,9 @@
+{
+  "name": "HALX",
+  "description": "THX-01 decision API that reads text or JSON and answers typed questions with calibrated probabilities in a single forward pass, without text generation.",
+  "urls": {
+    "homepage": "https://api.hal-x.ai"
+  },
+  "providerCountry": "AZ",
+  "category": "model_provider"
+}
