@@ -5222,6 +5222,10 @@
       "sha256": "0895d1f3a0ac755456c90d3f7757c2a23a27124fcbb29bd79dbce032e94d92e3"
     },
     {
+      "file": "providers/voicesaz.json",
+      "sha256": "750beb0c37c58dcc287db789d9868a607423b253a7ef2918bba76a2f1042e0af"
+    },
+    {
       "file": "providers/voizum.json",
       "sha256": "502bf6b5eb1c77836155c7014fce6f080df3ca7dea66adb5da421475324723e3"
     },
