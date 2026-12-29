@@ -794,6 +794,10 @@
       "sha256": "cec60625b9d3ace8ad7ca1df23e25398869fd4c7cf2c88c1637582c8c41f84a1"
     },
     {
+      "file": "models/providers/lexiafrik.json",
+      "sha256": "908f36e0038257a625da1b1e561112272da533133c9a9cc70b7f19779419c11c"
+    },
+    {
       "file": "models/providers/lumaai.json",
       "sha256": "e936acb25a6bd0450002d0006845b5a16bea7ffa36624ac43bdc4e6b087e3922"
     },
@@ -1312,6 +1316,10 @@
     {
       "file": "pricing/providers/legionedge.json",
       "sha256": "c1b4fe297a3ad4f78ffc8c937d8a4a6a65d8cfcd761b8ebcee456b6a49ee5c88"
+    },
+    {
+      "file": "pricing/providers/lexiafrik.json",
+      "sha256": "af39ce87900067e5260fc6d467ceba33b4772fa38f0aafb516d8d7839a3cb507"
     },
     {
       "file": "pricing/providers/llmbase.json",
@@ -2991,7 +2999,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2aa6596e8bf4d4753cc2ad0c923afa4df447922dd41df72cdffc6403905abbf6"
+      "sha256": "b9df34a35bb35870902253ca18e8b8fd6b70a28fe30b6ab50afd91f26c847927"
     },
     {
       "file": "providers/indierouter.json",
@@ -3256,6 +3264,10 @@
     {
       "file": "providers/levantolabs.json",
       "sha256": "0df37f314d225c8c115d3a6484e2ad8724a0b98169e788b9f1a12cb4fb8f0d53"
+    },
+    {
+      "file": "providers/lexiafrik.json",
+      "sha256": "ee59d94fc413a61cbb07308146975b80b69a6fb33f78f0751753e2151d3a7de8"
     },
     {
       "file": "providers/lexico.json",

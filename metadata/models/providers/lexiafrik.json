@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "lexiafrik/transcribe",
+      "object": "model",
+      "owned_by": "LexiAfrik",
+      "name": "LexiAfrik Transcribe",
+      "type": "transcription",
+      "description": "Speech-to-text for more than 30 African languages, plus French, English and Arabic."
+    }
+  ]
+}
