@@ -1842,6 +1842,10 @@
       "sha256": "a019bb6b6b132e2acb318cc9c2d5b65b0180b89667ed8cd7db1bbab32e9be84d"
     },
     {
+      "file": "providers/aurora.json",
+      "sha256": "3c5d6497d0a400a0719ab8114b450aba7d4d6887bf2f8940009046e5f2d1e4b3"
+    },
+    {
       "file": "providers/authoric.json",
       "sha256": "4f2bd7d665425a2a7ee34195241c6e0f2b204af47dd16f6168f78da1f152c521"
     },
@@ -2911,7 +2915,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "318c61fc432b961be1cce3a0213910394bf343f88f2bef63a5d3bda61e9d4e32"
+      "sha256": "e4f6747af981fa7757768143db1546b8665bc462d59ebd67c09ebe5b00d558dc"
     },
     {
       "file": "providers/indierouter.json",

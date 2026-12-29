@@ -3846,5 +3846,9 @@
   {
     "id": "kyzon",
     "file": "kyzon.json"
+  },
+  {
+    "id": "aurora",
+    "file": "aurora.json"
   }
 ]
