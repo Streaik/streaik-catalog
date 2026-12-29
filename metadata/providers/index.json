@@ -3638,5 +3638,9 @@
   {
     "id": "shisaai",
     "file": "shisaai.json"
+  },
+  {
+    "id": "luxia",
+    "file": "luxia.json"
   }
 ]
