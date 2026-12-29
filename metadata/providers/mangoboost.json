@@ -7,5 +7,6 @@
     "termsOfService": "https://www.mangoboost.io/legal/terms",
     "privacyPolicy": "https://www.mangoboost.io/legal/privacy"
   },
+  "providerCountry": "KR",
   "category": "inference_compute"
 }
