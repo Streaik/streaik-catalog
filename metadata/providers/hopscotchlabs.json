@@ -1,0 +1,13 @@
+{
+  "name": "HopscotchLabs",
+  "description": "OpenAI-compatible LLM router giving access to models from many providers with one API key and one prepaid balance.",
+  "urls": {
+    "homepage": "https://hopscotchlabs.ai",
+    "docs": "https://docs.hopscotchlabs.ai",
+    "pricing": "https://hopscotchlabs.ai/pricing",
+    "privacyPolicy": "https://hopscotchlabs.ai/privacy",
+    "termsOfService": "https://hopscotchlabs.ai/terms"
+  },
+  "providerCountry": "CA",
+  "category": "gateway_router"
+}
