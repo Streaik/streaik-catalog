@@ -3898,5 +3898,9 @@
   {
     "id": "voicelab",
     "file": "voicelab.json"
+  },
+  {
+    "id": "aishaai",
+    "file": "aishaai.json"
   }
 ]
