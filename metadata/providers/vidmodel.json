@@ -1,0 +1,17 @@
+{
+  "name": "VidModel",
+  "description": "VidModel is a credit-based API platform for video, character and image generation models from VidGen, VidVox, Seedance, Kling and Wan.",
+  "icons": [
+    {
+      "src": "https://www.vidmodel.ai/icon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.vidmodel.ai",
+    "docs": "https://www.vidmodel.ai/docs",
+    "termsOfService": "https://www.vidmodel.ai/legal/terms",
+    "privacyPolicy": "https://www.vidmodel.ai/legal/privacy",
+    "pricing": "https://www.vidmodel.ai/pricing"
+  },
+  "category": "gateway_router"
+}

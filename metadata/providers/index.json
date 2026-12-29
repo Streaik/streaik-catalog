@@ -3360,6 +3360,10 @@
     "file": "vidmanai.json"
   },
   {
+    "id": "vidmodel",
+    "file": "vidmodel.json"
+  },
+  {
     "id": "incord",
     "file": "incord.json"
   },
