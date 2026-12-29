@@ -1,0 +1,6 @@
+{
+  "name": "VOXO",
+  "description": "Text-to-speech, speech recognition, and voice cloning for agents and products.",
+  "urls": { "homepage": "https://voxo.now", "docs": "https://voxo.now/docs", "pricing": "https://voxo.now/pricing", "termsOfService": "https://voxo.now/terms", "privacyPolicy": "https://voxo.now/privacy" },
+  "category": "media_voice"
+}

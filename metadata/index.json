@@ -1082,6 +1082,10 @@
       "sha256": "320e34048ee726b7b0dcaa4608a9f9d2d1ff23d0f65b397ea6e2dc4da7aa6c9f"
     },
     {
+      "file": "models/providers/voxo.json",
+      "sha256": "b25380ea9d66bbdba87ee705f3a0740d210af7333b5c862140a1fa000416840c"
+    },
+    {
       "file": "models/providers/wavetranscribe.json",
       "sha256": "4d02e2a73d32297e29ebb42f48a727e3ac2f39a38ab52ef045443ebdd4c73172"
     },
@@ -3059,7 +3063,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "30230194753430bbb8aa1e9938312a0ab16b5b67317916b9e50b96fb09225c98"
+      "sha256": "14d4e71cbe0aa569c5aabb0aa6771b61baf740b99a5437d0422ca3611fbd55b3"
     },
     {
       "file": "providers/indierouter.json",
@@ -5356,6 +5360,10 @@
     {
       "file": "providers/voracompute.json",
       "sha256": "bd6b2cc62a35472c2cdbcd8804bcbceaafe87b348c6f618682350581743ae130"
+    },
+    {
+      "file": "providers/voxo.json",
+      "sha256": "c66f8d8869ff0911e8901a506b92175bf215e134ab8a096cf9ffdc1ae43912f0"
     },
     {
       "file": "providers/voyageai.json",
