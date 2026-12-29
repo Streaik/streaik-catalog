@@ -1,0 +1,14 @@
+{
+  "name": "SoMark",
+  "description": "Document intelligence infrastructure for AI agents: parses PDFs, Office files and images into structured Markdown and JSON.",
+  "urls": {
+    "homepage": "https://somark.ai",
+    "docs": "https://docs.somark.ai/en/documentation",
+    "console": "https://somark.ai/studio",
+    "pricing": "https://somark.ai/pricing",
+    "termsOfService": "https://somark.ai/terms",
+    "privacyPolicy": "https://somark.ai/privacy"
+  },
+  "providerCountry": "CN",
+  "category": "app_tools"
+}
