@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "alemplus/alemllm", "object": "model", "owned_by": "AlemPlus", "name": "AlemLLM", "type": "language" },
+    { "id": "alemplus/kazllm", "object": "model", "owned_by": "AlemPlus", "name": "KazLLM", "type": "language" },
+    { "id": "alemplus/qwen3-6", "object": "model", "owned_by": "AlemPlus", "name": "Qwen 3.6", "type": "language" },
+    { "id": "alemplus/gemma4", "object": "model", "owned_by": "AlemPlus", "name": "Gemma 4", "type": "language" },
+    { "id": "alemplus/gpt-oss", "object": "model", "owned_by": "AlemPlus", "name": "GPT OSS", "type": "language" },
+    { "id": "alemplus/deepseek-ocr", "object": "model", "owned_by": "AlemPlus", "name": "DeepSeek OCR", "type": "language" },
+    { "id": "alemplus/text-1024", "object": "model", "owned_by": "AlemPlus", "name": "Embedder", "type": "embedding" },
+    { "id": "alemplus/reranker", "object": "model", "owned_by": "AlemPlus", "name": "Reranker", "type": "reranking" }
+  ]
+}

@@ -590,6 +590,10 @@
       "sha256": "6a36eee3d3e26064e8a234d67571e0ecb7ca4e523a34377f59962d48f6dc4546"
     },
     {
+      "file": "models/providers/alemplus.json",
+      "sha256": "ce9c47043baf1e6c533e7fa7fc473d6c41dc4dcd5c6217aa92dfa87edeffee14"
+    },
+    {
       "file": "models/providers/anyrouter.json",
       "sha256": "2f8ee235bea73736faf97f7c5609bebe5b3988471ed2455bfc4dd02d822cf224"
     },
