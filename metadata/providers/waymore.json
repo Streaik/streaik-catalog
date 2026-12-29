@@ -1,0 +1,22 @@
+{
+  "name": "WayMore",
+  "description": "Enterprise-grade AI workspaces and API with OpenAI- and Anthropic-compatible endpoints, multimodal PDF and video input, live web search and deep research, hosted on SOC 3 European cloud infrastructure.",
+  "icons": [
+    {
+      "src": "https://chat.waymore.ai/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://chat.waymore.ai",
+    "docs": "https://chat.waymore.ai/docs",
+    "pricing": "https://chat.waymore.ai/pricing",
+    "privacyPolicy": "https://chat.waymore.ai/privacy",
+    "termsOfService": "https://chat.waymore.ai/terms",
+    "console": "https://chat.waymore.ai"
+  },
+  "providerCountry": "CH",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
