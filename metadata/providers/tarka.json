@@ -1,0 +1,12 @@
+{
+  "name": "Tarka",
+  "description": "A cloud for AI agents with OpenAI-compatible model inference, speech, documents, sandboxes, hosted agents and storage.",
+  "urls": {
+    "homepage": "https://tarkahq.com",
+    "docs": "https://tarkahq.com/docs",
+    "pricing": "https://tarkahq.com/pricing"
+  },
+  "providerCountry": "NP",
+  "inferenceRegions": ["Asia", "Europe"],
+  "category": "inference_compute"
+}
