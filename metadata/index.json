@@ -2915,7 +2915,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e4f6747af981fa7757768143db1546b8665bc462d59ebd67c09ebe5b00d558dc"
+      "sha256": "8a2576ca20501bd2dce668ef56506bd88417ed335c9d1c0be734bab8be88b940"
     },
     {
       "file": "providers/indierouter.json",
@@ -3580,6 +3580,10 @@
     {
       "file": "providers/morpheus.json",
       "sha256": "d9e48b93d5e31b9c174a4859011aefe17048641ecc3f523de60ba4d4cce84648"
+    },
+    {
+      "file": "providers/morse.json",
+      "sha256": "c782a2c590c462c002cc0a0a765ad44b99857f1d9f8b638c452ec56e6ba9d96c"
     },
     {
       "file": "providers/moses.json",

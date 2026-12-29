@@ -1,0 +1,20 @@
+{
+  "name": "Morse",
+  "description": "Private, unrestricted and open-source inference through one OpenAI-compatible API. Access 80+ open-weight models, including uncensored builds, with zero data retention providers, confidential computing and pay-as-you-go pricing.",
+  "icons": [
+    {
+      "src": "https://trymorse.ai/brand/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://trymorse.ai",
+    "console": "https://console.trymorse.ai",
+    "pricing": "https://trymorse.ai/inference/models",
+    "docs": "https://trymorse.ai/inference/docs",
+    "privacyPolicy": "https://trymorse.ai/privacy-policy",
+    "termsOfService": "https://trymorse.ai/api-terms"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}
