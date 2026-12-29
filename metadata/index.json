@@ -2207,7 +2207,7 @@
     },
     {
       "file": "providers/deepgram.json",
-      "sha256": "70610ba1d016407c82f09cc601c4ae8131ec3a37a7b2972ec5968cf43db0afd4"
+      "sha256": "88496544eae2e196dc3b921df74abe3436c7a925233986eca0ee1ec3adc3f60a"
     },
     {
       "file": "providers/deepinfra.json",
@@ -2431,7 +2431,7 @@
     },
     {
       "file": "providers/fireworks.json",
-      "sha256": "8e25a839496722c57a6e52075182188162ce7670d9afdedc0515d1f02c556414"
+      "sha256": "7f5736bcaa4e21e752d9d638d05ebeeecec0ea46bfdf0be9c5930e74f0569828"
     },
     {
       "file": "providers/fishaudio.json",

@@ -1,7 +1,7 @@
 {
   "name": "Deepgram",
   "description": "Speech synthesis, speech recognition, and realtime audio APIs.",
-  "urls": { "homepage": "https://deepgram.com", "docs": "https://developers.deepgram.com", "pricing": "https://deepgram.com/pricing" },
+  "urls": { "homepage": "https://deepgram.com", "docs": "https://developers.deepgram.com", "pricing": "https://deepgram.com/pricing", "termsOfService": "https://deepgram.com/terms", "privacyPolicy": "https://deepgram.com/privacy" },
   "providerCountry": "US",
   "category": "media_voice",
   "inferenceRegions": ["World"],
