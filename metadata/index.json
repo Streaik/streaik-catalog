@@ -2666,6 +2666,10 @@
       "sha256": "e141029563ac7f6ed75e98023b7acececc318ab7f91772af78f7a5e3c187068e"
     },
     {
+      "file": "providers/geluai.json",
+      "sha256": "4f2c0948a24b97de7098824af634f0bbd861f9111cacb0fa95d3acc12f8b9562"
+    },
+    {
       "file": "providers/generalcompute.json",
       "sha256": "b35232579556de61774e40107c653870351093293dd7aa35b3f7d72545611d67"
     },
@@ -2943,7 +2947,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c093898c70d98f3296cb0b37eeb8f63793e670002e608455d133127ee879463d"
+      "sha256": "92bff51ed211b3f51c8c48fc7ed1f30a3d3728c416a863308ccff3f1c75ec28a"
     },
     {
       "file": "providers/indierouter.json",
