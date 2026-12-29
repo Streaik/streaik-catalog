@@ -2522,6 +2522,10 @@
       "sha256": "a9cab3d4dbd167322e2cf49e35846d5755019e855bb89b5be05d3f435b4c3abb"
     },
     {
+      "file": "providers/gebai.json",
+      "sha256": "c3dd6fc3c4131b06832134fb4a4d0d6509c222e6b694e2ffa12cb91e2337adaf"
+    },
+    {
       "file": "providers/geekai.json",
       "sha256": "e141029563ac7f6ed75e98023b7acececc318ab7f91772af78f7a5e3c187068e"
     },
@@ -2787,7 +2791,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "047879ff83686193e11b3440549645be4c51c55521a8e490821c7266296946f5"
+      "sha256": "82330d46acc0a0bb6f50f4f72525c2848aeb282cefb219dc66ed3e458d7022f6"
     },
     {
       "file": "providers/indierouter.json",

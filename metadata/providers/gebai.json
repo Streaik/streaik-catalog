@@ -1,0 +1,18 @@
+{
+  "name": "GebAI",
+  "description": "Canadian AI assistant powered by Geb, its own model trained for Arabic, English and French, with an OpenAI-compatible chat completions API.",
+  "icons": [
+    {
+      "src": "https://gebai.ca/icon.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://gebai.ca",
+    "docs": "https://gebai.ca/developers",
+    "pricing": "https://gebai.ca/pricing",
+    "termsOfService": "https://gebai.ca/terms",
+    "privacyPolicy": "https://gebai.ca/privacy"
+  },
+  "providerCountry": "CA",
+  "category": "model_provider"
+}
