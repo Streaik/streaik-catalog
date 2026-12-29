@@ -1,6 +1,6 @@
 {
   "name": "GPUtw",
-  "description": "Taiwan GPU cloud with dedicated NVIDIA GPU instances billed by the second, plus a Sovereign Models API with OpenAI-compatible chat, speech and video models running on its own Taiwan hardware.",
+  "description": "Taiwan GPU cloud with a Sovereign Models API for multimodal chat, Taiwanese Mandarin transcription and speech synthesis, and video generation on its own Taiwan hardware.",
   "icons": [
     {
       "src": "https://gputw.ai/icon.svg"

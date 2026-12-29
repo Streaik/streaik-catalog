@@ -1,0 +1,36 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "gputw/gemma-4-26b-a4b",
+      "object": "model",
+      "owned_by": "Google",
+      "name": "Gemma 4 26B A4B",
+      "type": "language",
+      "context_window": 262144
+    },
+    {
+      "id": "gputw/medgemma-1.5-4b",
+      "object": "model",
+      "owned_by": "Google",
+      "name": "MedGemma 1.5 4B",
+      "description": "For research and development, not clinical diagnosis.",
+      "type": "language",
+      "context_window": 131072
+    },
+    {
+      "id": "gputw/breeze-asr-25",
+      "object": "model",
+      "owned_by": "MediaTek Research",
+      "name": "Breeze ASR 25",
+      "type": "transcription"
+    },
+    {
+      "id": "gputw/breezyvoice",
+      "object": "model",
+      "owned_by": "MediaTek Research",
+      "name": "BreezyVoice",
+      "type": "speech"
+    }
+  ]
+}

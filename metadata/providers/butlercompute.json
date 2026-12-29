@@ -1,5 +1,5 @@
 {
-  "name": "ButlerCompute",
+  "name": "Butler Compute",
   "description": "Independent American AI lab training open-weight models, including Cicero, and serving them on its own inference stack with zero data retention.",
   "icons": [
     {

@@ -634,6 +634,10 @@
       "sha256": "6de6870217a6ed0c70bbc8881f817c1c0f11d070e8535615e7c2b1813752cc7b"
     },
     {
+      "file": "models/providers/butlercompute.json",
+      "sha256": "632f2cff722791d9c1a1a12cc9e51efae300340b59ca3779cc0ee151897bc768"
+    },
+    {
       "file": "models/providers/bytez.json",
       "sha256": "eacf51fd1bfb6f516a0966d69f70fb09c85569902ae2289bbb4d4e8b318e6cec"
     },
@@ -744,6 +748,10 @@
     {
       "file": "models/providers/giggy.json",
       "sha256": "c03983733fa044f62f47c015ddebcf8ce12d202b8eda4255b8d10da1c598a4f7"
+    },
+    {
+      "file": "models/providers/gputw.json",
+      "sha256": "f575d2fbd3f4dba6908dad97c9052b169c0a0f53344832af8b03d36c4079eed4"
     },
     {
       "file": "models/providers/helmcode.json",
@@ -2023,7 +2031,7 @@
     },
     {
       "file": "providers/butlercompute.json",
-      "sha256": "bf0804e4a99388623862d3f59af6907dab4d24511abf9c051283fe45bebd5e11"
+      "sha256": "0f16d6e48aa6baefb9a8cb0544e1dce3351a858a6d1f3f63376561217f6db5f1"
     },
     {
       "file": "providers/byteit.json",
@@ -2687,7 +2695,7 @@
     },
     {
       "file": "providers/geluai.json",
-      "sha256": "4f2c0948a24b97de7098824af634f0bbd861f9111cacb0fa95d3acc12f8b9562"
+      "sha256": "d2159dc42a0aa17d2d52b3313d7e07abdff9607b951d4e80589d33941f1b3256"
     },
     {
       "file": "providers/generalcompute.json",
@@ -2755,7 +2763,7 @@
     },
     {
       "file": "providers/gputw.json",
-      "sha256": "21ae057e2cd8a69dfdd84ac7fa37546ebb8562a0f6481bb38b50cbde6ff58596"
+      "sha256": "3d12ff0b3ad052bec0a475f161d26274d73d9b5e8d458be398f83bfc75b0cd5a"
     },
     {
       "file": "providers/gradium.json",
