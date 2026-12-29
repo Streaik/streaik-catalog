@@ -4,7 +4,9 @@
   "urls": {
     "homepage": "https://tigercity.ai/",
     "docs": "https://tigercity.ai/apiref",
-    "console": "https://tigercity.ai/playground"
+    "console": "https://tigercity.ai/playground",
+    "termsOfService": "https://tigercity.ai/docs/terms",
+    "privacyPolicy": "https://tigercity.ai/docs/privacy"
   },
   "providerCountry": "NO",
   "category": "gateway_router",

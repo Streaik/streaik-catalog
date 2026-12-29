@@ -4,6 +4,7 @@
   "urls": {
     "homepage": "https://tilde.ai",
     "docs": "https://help.tilde.ai/tilde-mt/for-developers/tilde-mt-api/",
+    "termsOfService": "https://tilde.ai/terms-of-service/",
     "privacyPolicy": "https://tilde.ai/privacy-policy/",
     "console": "https://translate.tilde.ai"
   },
