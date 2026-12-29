@@ -1,0 +1,22 @@
+{
+  "name": "Noirdoc",
+  "description": "European AI gateway with a single OpenAI- and Anthropic-compatible API for GPT, Claude, Gemini and open-source models, with GDPR-focused routing, per-key budgets and a ready-made data processing agreement.",
+  "icons": [
+    {
+      "src": "https://www.noirdoc.de/favicon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.noirdoc.de",
+    "docs": "https://www.noirdoc.de/en/docs",
+    "pricing": "https://www.noirdoc.de/en/pricing",
+    "privacyPolicy": "https://www.noirdoc.de/en/privacy",
+    "termsOfService": "https://www.noirdoc.de/en/terms",
+    "console": "https://portal.noirdoc.de"
+  },
+  "providerCountry": "DE",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}

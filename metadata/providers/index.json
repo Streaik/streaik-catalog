@@ -3596,6 +3596,10 @@
     "file": "noduscompute.json"
   },
   {
+    "id": "noirdoc",
+    "file": "noirdoc.json"
+  },
+  {
     "id": "optidata",
     "file": "optidata.json"
   },
