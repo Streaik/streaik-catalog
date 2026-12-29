@@ -1,0 +1,13 @@
+{
+  "name": "Tsubasa",
+  "description": "OpenAI-compatible Chat Completions API for coding agents with prepaid credit, Fast and Pro models, and request content kept out of usage history.",
+  "urls": {
+    "homepage": "https://tsubasa.sh",
+    "docs": "https://tsubasa.sh/api",
+    "pricing": "https://tsubasa.sh/pricing",
+    "privacyPolicy": "https://tsubasa.sh/privacy",
+    "termsOfService": "https://tsubasa.sh/terms"
+  },
+  "providerCountry": "CA",
+  "category": "model_provider"
+}

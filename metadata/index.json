@@ -1526,6 +1526,10 @@
       "sha256": "aa687aba3510cd4a745008c263a0d839fc52d76ecad87be4a32cf92c7ded03e4"
     },
     {
+      "file": "pricing/providers/tsubasa.json",
+      "sha256": "fa87f61cc7fee4b04d78232e2540a77fa66cedfb16f0590648c9acceef4342e2"
+    },
+    {
       "file": "pricing/providers/ultrasafe.json",
       "sha256": "7d9b96f878e3252b00f4ef525e5584c58bda368cf431047234bcae5e26a9b75a"
     },
@@ -3099,7 +3103,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "71dbd5590cd24f561c3fefb2441672abd4c69b86a661994a0f27973080f46f4f"
+      "sha256": "9f5de6641f5700f7e7294d504d683e9b438af941e9e18e50552a0bf25a49ab97"
     },
     {
       "file": "providers/indierouter.json",
@@ -5212,6 +5216,10 @@
     {
       "file": "providers/trustroute.json",
       "sha256": "2466527c45ced45c09f2ddeb8e0bd3a9894b237452852b70f8ec1cb691ecc2dd"
+    },
+    {
+      "file": "providers/tsubasa.json",
+      "sha256": "54653774e4b3469bc4b0ae303ee91135ee1b180d326571139a6adc1b065a667c"
     },
     {
       "file": "providers/ttsreader.json",
