@@ -4010,5 +4010,9 @@
   {
     "id": "deepscript",
     "file": "deepscript.json"
+  },
+  {
+    "id": "bigiverse",
+    "file": "bigiverse.json"
   }
 ]

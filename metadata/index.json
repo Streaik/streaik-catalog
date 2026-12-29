@@ -2038,6 +2038,10 @@
       "sha256": "24d42abbad2f016022aa09d0782a5c1dd83c6eeb48d5de0211c2f9a94b558b6f"
     },
     {
+      "file": "providers/bigiverse.json",
+      "sha256": "a38477893006e5e8ef5556a7dc0e93250ce3c0a1051c1c2c60213d8c9a105586"
+    },
+    {
       "file": "providers/bineric.json",
       "sha256": "2e809f4d49c682f448fa40ebe677aba4ce574fd8881665d5b7c0bac5e39c32b3"
     },
@@ -3083,7 +3087,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "80ad3cf99f0aa4e25dc9084bb099cd605b0264b7b49ce65fd345bd618810069f"
+      "sha256": "49ddc95cffecf836744cdca9d84df5326dcc457b63bd94bb30f43990f94744a4"
     },
     {
       "file": "providers/indierouter.json",

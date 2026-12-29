@@ -1,0 +1,19 @@
+{
+  "name": "Bigiverse",
+  "description": "OpenAI-compatible AI API platform built in Nigeria, offering chat, responses, embeddings and vision models with per-token pricing.",
+  "icons": [
+    {
+      "src": "https://bigiverse.com/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://bigiverse.com",
+    "docs": "https://docs.bigiverse.com",
+    "pricing": "https://bigiverse.com/pricing",
+    "privacyPolicy": "https://bigiverse.com/privacy",
+    "termsOfService": "https://bigiverse.com/terms"
+  },
+  "providerCountry": "NG",
+  "category": "gateway_router"
+}
