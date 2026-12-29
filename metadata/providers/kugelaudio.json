@@ -10,6 +10,7 @@
     "homepage": "https://kugelaudio.com",
     "docs": "https://docs.kugelaudio.com/api-reference/tts/generate"
   },
+  "providerCountry": "DE",
   "category": "media_voice",
   "inferenceRegions": [
     "World"

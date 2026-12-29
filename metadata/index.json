@@ -2959,7 +2959,7 @@
     },
     {
       "file": "providers/kugelaudio.json",
-      "sha256": "4d5a8858ce45ce9a6f3d52399001439b06fb410aebe7e9878ffff28fdfa182d8"
+      "sha256": "82dd23ecb3c6ddf0f66c12548275f558ff197b0026db9c6d57f8f1ba238dc047"
     },
     {
       "file": "providers/langbaseagent.json",
@@ -3567,7 +3567,7 @@
     },
     {
       "file": "providers/nomic.json",
-      "sha256": "90978991973045e6c0114d253b23ab9193506eda35cc5c0eb688cfaf13440463"
+      "sha256": "3e2afca109d372bf3e0d6a6b2cc3b0d68a7c00cec4a885474c63b6a7342a5a3b"
     },
     {
       "file": "providers/nonkycai.json",
@@ -4771,7 +4771,7 @@
     },
     {
       "file": "providers/vercel.json",
-      "sha256": "ca0f9d8b58f457276e75eeaaa6e507a7b0f40e9cc19675bfb6764b90ae106749"
+      "sha256": "be6fc74b5b2d3b01df5ce3da71ee97050e628ffbc64d595445659bf72e9da558"
     },
     {
       "file": "providers/verda.json",
