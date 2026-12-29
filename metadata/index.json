@@ -3063,7 +3063,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "14d4e71cbe0aa569c5aabb0aa6771b61baf740b99a5437d0422ca3611fbd55b3"
+      "sha256": "5392edca67b043a99726aee581cb6798141dde6a4a279f88b95a6ae7ac752be1"
     },
     {
       "file": "providers/indierouter.json",
@@ -5332,6 +5332,10 @@
     {
       "file": "providers/voiceai.json",
       "sha256": "96928c6a32ef74375128b0445000d9910f162a18f89bf06001187eb48e0f9ff6"
+    },
+    {
+      "file": "providers/voicefinder.json",
+      "sha256": "02d4bf5e7e54196af84bc67851cf3fbbc46777c0dc2203b73ebefa70c3b30599"
     },
     {
       "file": "providers/voicelab.json",

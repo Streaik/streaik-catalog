@@ -1488,6 +1488,10 @@
     "file": "voiceai.json"
   },
   {
+    "id": "voicefinder",
+    "file": "voicefinder.json"
+  },
+  {
     "id": "freedomgpt",
     "file": "freedomgpt.json"
   },

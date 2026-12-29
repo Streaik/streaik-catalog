@@ -1,0 +1,20 @@
+{
+  "name": "Voicefinder",
+  "description": "Expressive text-to-speech with the Voyager 1 model, 800+ voices in 68 languages, voice cloning and emotion direction.",
+  "icons": [
+    {
+      "src": "https://voicefinder.io/rebrand/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://voicefinder.io",
+    "docs": "https://voicefinder.io/app/developers/docs",
+    "pricing": "https://voicefinder.io/en/pricing",
+    "privacyPolicy": "https://voicefinder.io/legal/privacy",
+    "termsOfService": "https://voicefinder.io/legal/terms"
+  },
+  "providerCountry": "ES",
+  "category": "media_voice"
+}
