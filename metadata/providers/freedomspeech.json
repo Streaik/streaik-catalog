@@ -1,0 +1,14 @@
+{
+  "name": "FreedomSpeech",
+  "description": "Speech recognition, speech synthesis, voice cloning and voice design for Kazakh, Russian and English, including mixed Kazakh-Russian speech and noisy calls.",
+  "urls": {
+    "homepage": "https://freedomspeech.kz",
+    "docs": "https://freedomspeech.kz/docs/",
+    "console": "https://console.freedomspeech.kz/",
+    "pricing": "https://freedomspeech.kz/#pricing",
+    "privacyPolicy": "https://freedomspeech.kz/legal/kk/privacy",
+    "termsOfService": "https://freedomspeech.kz/legal/kk/terms"
+  },
+  "providerCountry": "KZ",
+  "category": "media_voice"
+}

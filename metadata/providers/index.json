@@ -3890,5 +3890,9 @@
   {
     "id": "soynade",
     "file": "soynade.json"
+  },
+  {
+    "id": "freedomspeech",
+    "file": "freedomspeech.json"
   }
 ]
