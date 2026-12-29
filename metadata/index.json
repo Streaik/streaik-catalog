@@ -2819,7 +2819,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5e3939a76cd3d659029e6e7ab980f3e9e1833f2c7a6a6d888d5a0619e23a61d4"
+      "sha256": "c13fab5b3df7b0ef4b80e14cfc7e811e51323152c2b384285b412658730f2c9e"
     },
     {
       "file": "providers/indierouter.json",
@@ -3520,6 +3520,10 @@
     {
       "file": "providers/naive.json",
       "sha256": "a51016338c1553ac42fab243ec72355fb791aba82bf1b67c5d4c0e139f027ebe"
+    },
+    {
+      "file": "providers/namu.json",
+      "sha256": "118583af1c8b0dc8cdf77430ba1fe05d088e31b31f79fbb366e5771e099ca445"
     },
     {
       "file": "providers/nanogpt.json",
