@@ -2891,7 +2891,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "944d225c237bd1281421baf0e1d74110191743423677464c1e05fdd8da0bb635"
+      "sha256": "5da6b9c8ac3dc46f15dd878193ea959d49aec86b9a7b8c5db1a6488ec792ba54"
     },
     {
       "file": "providers/indierouter.json",
@@ -4504,6 +4504,10 @@
     {
       "file": "providers/siamgpt.json",
       "sha256": "34ea62b0415e9626f27a032095f1b24ce0ea0cba435b87c578ef2d2039a0e4be"
+    },
+    {
+      "file": "providers/siema-ai.json",
+      "sha256": "0f773ee192fb949e890ac11ab5a560d85170467282708df71340662f96d58834"
     },
     {
       "file": "providers/siliconflow.json",
