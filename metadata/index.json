@@ -2363,7 +2363,7 @@
     },
     {
       "file": "providers/eldrim.json",
-      "sha256": "b9850adf666fd3ad1c3b25f9c136f73b98b5743b984d598e05ffdd9d3fc3281d"
+      "sha256": "e4cd3e0d47bc7793b107e2b5362e9743484f280029959fe37fb92b4fe2b09ecc"
     },
     {
       "file": "providers/electronhub.json",
@@ -3455,7 +3455,7 @@
     },
     {
       "file": "providers/modelrush.json",
-      "sha256": "cacf1335986c6f36967432f5136070aa768b82f3018dd8093dde1166cbd0aa0c"
+      "sha256": "2c4e437452f01db16633a011627fb9215991840c76b8929eae275f50f26e3bda"
     },
     {
       "file": "providers/modelscope.json",
@@ -4855,7 +4855,7 @@
     },
     {
       "file": "providers/trustroute.json",
-      "sha256": "bf233f9ccbd00924eebed49afbba6c1834e7fea9b732f6b983d2a0174971a58d"
+      "sha256": "2466527c45ced45c09f2ddeb8e0bd3a9894b237452852b70f8ec1cb691ecc2dd"
     },
     {
       "file": "providers/ttsreader.json",

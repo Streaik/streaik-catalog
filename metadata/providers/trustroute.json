@@ -1,6 +1,6 @@
 {
   "name": "TrustRoute",
-  "description": "Swiss-hosted OpenAI-compatible gateway with data-classification routing, per-workload sovereignty policies and an audit trail for every call.",
+  "description": "Swiss gateway for chat, embeddings, reranking, images and transcription. Data classification can tighten routing policy. Responses identify the serving provider, sovereignty tier and processing scope.",
   "icons": [
     {
       "src": "https://trustroute.ch/favicon.ico"
@@ -15,5 +15,8 @@
     "pricing": "https://trustroute.ch/pricing"
   },
   "providerCountry": "CH",
-  "category": "gateway_router"
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Europe"
+  ]
 }

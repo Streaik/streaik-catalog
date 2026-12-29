@@ -1,6 +1,6 @@
 {
   "name": "Eldrim",
-  "description": "OpenAI-compatible gateway for running open models on approved European infrastructure, with account-level residency policies and recorded execution routes.",
+  "description": "Run open models on approved European infrastructure. Account and residency policies determine which models support chat, Responses, Messages, embeddings and System One decisions.",
   "icons": [
     {
       "src": "https://eldrim.ai/favicon.svg",
