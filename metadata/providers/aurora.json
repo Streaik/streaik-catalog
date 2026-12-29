@@ -1,0 +1,16 @@
+{
+  "name": "Aurora",
+  "description": "Sovereign European cloud with OpenAI-compatible inference for open-weight models, S3-compatible storage and compute.",
+  "urls": {
+    "homepage": "https://aurorainfra.ai",
+    "docs": "https://docs.aur.lu/docs/introduction",
+    "console": "https://portal.aur.lu",
+    "privacyPolicy": "https://docs.aur.lu/docs/legal/privacy-policy",
+    "pricing": "https://aurorainfra.ai/pricing"
+  },
+  "providerCountry": "PL",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
