@@ -2787,7 +2787,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9dd4f7328c2cda206b6a7b109b6e00415e4fea262c75682149a4d9710010fb4c"
+      "sha256": "4ab6bb5b0d30db11f90a547850f6b1da4858d86ebbb5d86e1673da6374b2cf44"
     },
     {
       "file": "providers/indierouter.json",
@@ -3668,6 +3668,10 @@
     {
       "file": "providers/ohmygpt.json",
       "sha256": "4ab589b55a11583826ae8289a82890f3b588a547ead4b20616da277f0ba50e35"
+    },
+    {
+      "file": "providers/olaverselab.json",
+      "sha256": "21a22aa01100096c1044a27989a50a7a4363040a45862611798c1bee7ccf3a8e"
     },
     {
       "file": "providers/olgu.json",

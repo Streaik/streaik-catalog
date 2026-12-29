@@ -2212,6 +2212,10 @@
     "file": "ohmygpt.json"
   },
   {
+    "id": "olaverselab",
+    "file": "olaverselab.json"
+  },
+  {
     "id": "thalam",
     "file": "thalam.json"
   },
