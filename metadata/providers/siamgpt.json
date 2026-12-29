@@ -1,0 +1,16 @@
+{
+  "name": "SiamGPT",
+  "description": "SiamGPT Token Factory, a managed inference platform in Thailand offering frontier, open-source and the Thai-native SiamLLM models through one API with OpenAI, Anthropic and Gemini compatible request styles.",
+  "icons": [
+    {
+      "src": "https://siamgpt.com/assets/img/apple-touch-icon.png"
+    }
+  ],
+  "category": "gateway_router",
+  "providerCountry": "TH",
+  "inferenceRegions": ["Asia"],
+  "urls": {
+    "homepage": "https://siamgpt.com",
+    "privacyPolicy": "https://siamgpt.com/privacy-policy.html"
+  }
+}

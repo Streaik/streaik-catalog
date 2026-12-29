@@ -2775,7 +2775,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c01f6aa0a81d1dd366b4d6f6e6c9e7affa390dd435498b8f7f2cdefc29f2626f"
+      "sha256": "01a7f665dd850fb14965a123fe2968a33fcceb0e167ca3f2a9d85fe7ef00a5bd"
     },
     {
       "file": "providers/indierouter.json",
@@ -4312,6 +4312,10 @@
     {
       "file": "providers/shuttleai.json",
       "sha256": "c9523c312431425324e1968263a77798a5f7ffe5b810b5b40e51ad7fd1353d0b"
+    },
+    {
+      "file": "providers/siamgpt.json",
+      "sha256": "34ea62b0415e9626f27a032095f1b24ce0ea0cba435b87c578ef2d2039a0e4be"
     },
     {
       "file": "providers/siliconflow.json",

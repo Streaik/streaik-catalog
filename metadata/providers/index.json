@@ -1440,6 +1440,10 @@
     "file": "shuttleai.json"
   },
   {
+    "id": "siamgpt",
+    "file": "siamgpt.json"
+  },
+  {
     "id": "logicosllmhub",
     "file": "logicosllmhub.json"
   },
