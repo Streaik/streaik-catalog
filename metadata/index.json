@@ -2907,7 +2907,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d8238b1ef1ff31e94a5f4391353614bf5bcfd18e19a27351b12295d7e536233d"
+      "sha256": "d2ba1599759665cf881f5c001e8f898fa91adf96f0c89f4e5a6ccbea31050eeb"
     },
     {
       "file": "providers/indierouter.json",
@@ -3784,6 +3784,10 @@
     {
       "file": "providers/novita.json",
       "sha256": "2247aa92a1b2c92af94e7ce921e2dc73ef35b1e1cda6ca3b9b00ecf91152cf48"
+    },
+    {
+      "file": "providers/nrouter.json",
+      "sha256": "cd702849fe503eecf9ac767530c0f0140e553664c1b51648c2cce8a85c9c0118"
     },
     {
       "file": "providers/nrpnautilus.json",
