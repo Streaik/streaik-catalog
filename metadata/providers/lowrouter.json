@@ -1,0 +1,15 @@
+{
+  "name": "LowRouter",
+  "description": "Sovereign European AI gateway routing open and closed models across many providers by price, carbon and jurisdiction, with one key and one euro invoice.",
+  "urls": {
+    "homepage": "https://www.lowrouter.ai",
+    "docs": "https://www.lowrouter.ai/docs",
+    "pricing": "https://www.lowrouter.ai/pricing"
+  },
+  "providerCountry": "FR",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Europe",
+    "Americas"
+  ]
+}

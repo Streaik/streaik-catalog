@@ -1,0 +1,9 @@
+{
+  "via/openai/gpt-oss-120b": {
+    "pricing": {
+      "input": "0.00000015",
+      "output": "0.0000006",
+      "input_cache_read": "0.00000007"
+    }
+  }
+}

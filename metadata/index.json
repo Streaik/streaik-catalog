@@ -1446,6 +1446,10 @@
       "sha256": "7cc00e50d9cb41f2f4f143c617587fc3c05eb9342f51c03f145081fb70f40c1d"
     },
     {
+      "file": "pricing/providers/via.json",
+      "sha256": "4f230a3b53a68c82ed6f35713df2e03bba8b25c61edcfddee007a8bfa5e9aedf"
+    },
+    {
       "file": "pricing/providers/xinference.json",
       "sha256": "99ce4aae3e5a7cc95fe186d79e97768f3656971a3ae50f86daf54d037401d40e"
     },
@@ -2738,6 +2742,10 @@
       "sha256": "fd3a31518cafd3941e63cf132667e2958f0b18235e0d445245e7547a7fd73e13"
     },
     {
+      "file": "providers/hackrouter.json",
+      "sha256": "c2573a033db56500176a096370cf5d3c376007ea0b17160f8eb90f9217e6faf8"
+    },
+    {
       "file": "providers/haimaker.json",
       "sha256": "b21dcc13be69f0750662a62e5988265a65390e989674ccf6bae9ddc151d1c6f1"
     },
@@ -2822,6 +2830,10 @@
       "sha256": "458bc3fee24674a6e0637f3a7468558f330ab011f95cfdafa14bf68121ab9be4"
     },
     {
+      "file": "providers/hopscotchlabs.json",
+      "sha256": "8dd1476158b26012fc07f036c3052aaeeb14524de72d062c1d62b4c38990ddef"
+    },
+    {
       "file": "providers/horayai.json",
       "sha256": "1670560c014f272bbdd0a316bed8472afc3d31a35d872ce437363037cc75fd1b"
     },
@@ -2903,7 +2915,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f3ccd2bbfa93229a2416cc8bd01a9d59693a05323d063715f754f17236117f19"
+      "sha256": "fe491a6637980cea1a24623b401c20d77d7472a51332f34613c0716ea1d95d08"
     },
     {
       "file": "providers/indierouter.json",
@@ -2936,6 +2948,10 @@
     {
       "file": "providers/inferenceportai.json",
       "sha256": "88ef792c6bfe78dd20ff1ed2fc0766ce8c8d6e17fc94457c96b2d1164986421d"
+    },
+    {
+      "file": "providers/inferenceshell.json",
+      "sha256": "19ab1f70bc3eceeffd8085cbf226d81b2677c91d5dc77a81aae8d403276d123d"
     },
     {
       "file": "providers/inferexai.json",
@@ -3110,6 +3126,10 @@
       "sha256": "82dd23ecb3c6ddf0f66c12548275f558ff197b0026db9c6d57f8f1ba238dc047"
     },
     {
+      "file": "providers/kyzon.json",
+      "sha256": "facd07b5335e162b8c623004e710c69b863f783958e11d87eb8c861faafb2e43"
+    },
+    {
       "file": "providers/lahja.json",
       "sha256": "7510e9c1e631258ead1cf87352cd0318fbc7a4f3723a00068852b705604e42c7"
     },
@@ -3272,6 +3292,10 @@
     {
       "file": "providers/lovelyrouter.json",
       "sha256": "f738e2528085334b0eb74913e9b53ffee506a148496b7c6d15c7fdebce3e52c6"
+    },
+    {
+      "file": "providers/lowrouter.json",
+      "sha256": "e5797a22b74cb9b97a6dbff4cd821eb763f165fd1b5f03447ba723811a1b65ae"
     },
     {
       "file": "providers/loynd.json",
@@ -3774,6 +3798,10 @@
       "sha256": "2247aa92a1b2c92af94e7ce921e2dc73ef35b1e1cda6ca3b9b00ecf91152cf48"
     },
     {
+      "file": "providers/nrouter.json",
+      "sha256": "cd702849fe503eecf9ac767530c0f0140e553664c1b51648c2cce8a85c9c0118"
+    },
+    {
       "file": "providers/nrpnautilus.json",
       "sha256": "7adbdb9daca675726f54433f400cdbada3d8aac03534aa245ea9d6d848f1a3fb"
     },
@@ -4104,6 +4132,10 @@
     {
       "file": "providers/portkey.json",
       "sha256": "565459c0478d84a0b45bbcc7f9e852081d6be54fe7330351747bb934834d73e7"
+    },
+    {
+      "file": "providers/powerspring.json",
+      "sha256": "b5a1abafbb15fef06bd2d923b748aa3cbcbde2d33292062846afce7cc702d40b"
     },
     {
       "file": "providers/preapi.json",
@@ -5036,6 +5068,10 @@
     {
       "file": "providers/verda.json",
       "sha256": "5407b448ad0346c900cb76510ea438f03b026514e4bbc98b74becd375c4a655c"
+    },
+    {
+      "file": "providers/via.json",
+      "sha256": "5552c32e8095051e4bf3c310e7dca389c22a805dbc037d9bb8aad6afe2561ec3"
     },
     {
       "file": "providers/viablelab.json",

@@ -1,0 +1,14 @@
+{
+  "name": "VIA",
+  "description": "OpenAI-compatible GPT-OSS 120B inference API with prepaid credit, plus PDF and web page text extraction and product comparison services.",
+  "urls": {
+    "homepage": "https://useviaapi.com",
+    "docs": "https://useviaapi.com/docs",
+    "console": "https://useviaapi.com/_api/inf/console",
+    "termsOfService": "https://useviaapi.com/terms",
+    "privacyPolicy": "https://useviaapi.com/privacy",
+    "pricing": "https://useviaapi.com/models"
+  },
+  "providerCountry": "PT",
+  "category": "inference_compute"
+}

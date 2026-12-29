@@ -2712,6 +2712,10 @@
     "file": "novita.json"
   },
   {
+    "id": "nrouter",
+    "file": "nrouter.json"
+  },
+  {
     "id": "speechify",
     "file": "speechify.json"
   },
@@ -2940,6 +2944,10 @@
     "file": "gwdg.json"
   },
   {
+    "id": "hackrouter",
+    "file": "hackrouter.json"
+  },
+  {
     "id": "twelvelabs",
     "file": "twelvelabs.json"
   },
@@ -3098,6 +3106,10 @@
   {
     "id": "hoppouai",
     "file": "hoppouai.json"
+  },
+  {
+    "id": "hopscotchlabs",
+    "file": "hopscotchlabs.json"
   },
   {
     "id": "everlit",
@@ -3532,6 +3544,10 @@
     "file": "inferenceportai.json"
   },
   {
+    "id": "inferenceshell",
+    "file": "inferenceshell.json"
+  },
+  {
     "id": "meetwave",
     "file": "meetwave.json"
   },
@@ -3818,5 +3834,21 @@
   {
     "id": "gputw",
     "file": "gputw.json"
+  },
+  {
+    "id": "lowrouter",
+    "file": "lowrouter.json"
+  },
+  {
+    "id": "powerspring",
+    "file": "powerspring.json"
+  },
+  {
+    "id": "via",
+    "file": "via.json"
+  },
+  {
+    "id": "kyzon",
+    "file": "kyzon.json"
   }
 ]

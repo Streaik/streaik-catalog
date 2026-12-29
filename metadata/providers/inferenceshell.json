@@ -1,0 +1,18 @@
+{
+  "name": "inferenceshell",
+  "description": "One API for everything. Run any AI model, compose agents with durable execution, and stack knowledge with skills.",
+  "icons": [
+    {
+      "src": "https://inference.sh/favicon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://inference.sh",
+    "docs": "https://inference.sh/docs",
+    "pricing": "https://inference.sh/pricing",
+    "privacyPolicy": "https://inference.sh/privacy",
+    "termsOfService": "https://inference.sh/terms"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}
