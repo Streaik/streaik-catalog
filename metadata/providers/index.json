@@ -3630,5 +3630,9 @@
   {
     "id": "bairlab",
     "file": "bairlab.json"
+  },
+  {
+    "id": "shisaai",
+    "file": "shisaai.json"
   }
 ]
