@@ -9,7 +9,9 @@
   "urls": {
     "homepage": "https://opengateway.ai",
     "pricing": "https://opengateway.ai/models",
-    "docs": "https://opengateway.ai/api-docs"
+    "docs": "https://opengateway.ai/api-docs",
+    "termsOfService": "https://opengateway.ai/legal/terms-of-service",
+    "privacyPolicy": "https://opengateway.ai/legal/privacy-policy"
   },
   "category": "gateway_router",
   "inferenceRegions": [

@@ -4,7 +4,9 @@
   "urls": {
     "homepage": "https://particle.ai",
     "docs": "https://docs.particle.ai",
-    "console": "https://platform.particle.ai"
+    "console": "https://platform.particle.ai",
+    "termsOfService": "https://particle.ai/legal/terms",
+    "privacyPolicy": "https://particle.ai/legal/privacy"
   },
   "category": "model_provider",
   "apiBaseUrl": "https://api.particle.ai",

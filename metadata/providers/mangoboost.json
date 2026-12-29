@@ -3,7 +3,9 @@
   "description": "AI inference services and APIs.",
   "urls": {
     "homepage": "https://mangoboost.io",
-    "docs": "https://inference.mangoboost.io/docs/"
+    "docs": "https://inference.mangoboost.io/docs/",
+    "termsOfService": "https://www.mangoboost.io/legal/terms",
+    "privacyPolicy": "https://www.mangoboost.io/legal/privacy"
   },
   "category": "inference_compute"
 }

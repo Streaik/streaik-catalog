@@ -10,7 +10,8 @@
     "homepage": "https://aihubmix.com",
     "docs": "https://docs.aihubmix.com",
     "pricing": "https://aihubmix.com/models",
-    "termsOfService": "https://docs.aihubmix.com/cn/terms-of-use"
+    "termsOfService": "https://docs.aihubmix.com/cn/terms-of-use",
+    "privacyPolicy": "https://aihubmix.com/legal/privacy"
   },
   "providerCountry": "US",
   "category": "gateway_router",
