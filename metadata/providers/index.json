@@ -3536,6 +3536,10 @@
     "file": "inferenceportai.json"
   },
   {
+    "id": "inferenceshell",
+    "file": "inferenceshell.json"
+  },
+  {
     "id": "meetwave",
     "file": "meetwave.json"
   },

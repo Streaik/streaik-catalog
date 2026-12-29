@@ -2895,7 +2895,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ab5b26e0e0f82d79017f7a5d99f20db53954baca9f7d70e17df50dddbde15e28"
+      "sha256": "0ce38b1edda39cf0a83ca1b86354ddecd16e99e5a480fc042679582c731a1ce8"
     },
     {
       "file": "providers/indierouter.json",
@@ -2928,6 +2928,10 @@
     {
       "file": "providers/inferenceportai.json",
       "sha256": "88ef792c6bfe78dd20ff1ed2fc0766ce8c8d6e17fc94457c96b2d1164986421d"
+    },
+    {
+      "file": "providers/inferenceshell.json",
+      "sha256": "19ab1f70bc3eceeffd8085cbf226d81b2677c91d5dc77a81aae8d403276d123d"
     },
     {
       "file": "providers/inferexai.json",
