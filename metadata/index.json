@@ -4987,7 +4987,7 @@
     },
     {
       "file": "providers/sundaypyjamas.json",
-      "sha256": "886fee8871ccca2f37429282ebf043b06b75dc3fb7a6d6ddd98755580d7ac945"
+      "sha256": "2b7e9225a1cc9c94aa7f32b03781cd969917e27a3b5dba815c1912cabc149d60"
     },
     {
       "file": "providers/sunoapi.json",
@@ -5055,7 +5055,7 @@
     },
     {
       "file": "providers/tarka.json",
-      "sha256": "25a9b89e4185331a411ab72eee0b5e9075fadba24f82a33ae11e17d5eb57833b"
+      "sha256": "ba0186143ef6131a711c2fa4784e2f1560923237ef03281dab8af6333b99d815"
     },
     {
       "file": "providers/tavily.json",
@@ -5143,7 +5143,7 @@
     },
     {
       "file": "providers/tigercity.json",
-      "sha256": "b34eda30edac00cde6c9649d9c888dd890727f3f71fd7ad9fb1fe7502f9c209a"
+      "sha256": "4617fda5efb66e29172af178955b910b66b1335f31cf715444183a1da0b4e433"
     },
     {
       "file": "providers/tikhubai.json",
@@ -5307,7 +5307,7 @@
     },
     {
       "file": "providers/velqa.json",
-      "sha256": "2d855527522812fdf73c390c3b85caed4140d9921e581db991a71b45a71ef986"
+      "sha256": "9d89dcfed01f94de5d1d873ff5c232cb162f98b11c918960873433ec7067ad75"
     },
     {
       "file": "providers/venice.json",
@@ -5507,7 +5507,7 @@
     },
     {
       "file": "providers/xalen.json",
-      "sha256": "1c744b68743dd730a7c4a38bcfe32deca9022f142509ea8b9343b50eed0681a1"
+      "sha256": "a263bd8d6f5cf9ec068990be0a2fee4dfbdf92362d4042975efa1ec0ae652fcb"
     },
     {
       "file": "providers/xantly.json",

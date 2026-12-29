@@ -3,7 +3,9 @@
   "description": "OpenAI-compatible AI gateway with frontier models and Vedika astrology models.",
   "urls": {
     "homepage": "https://xalen.io/",
-    "docs": "https://xalen.io/docs"
+    "docs": "https://xalen.io/docs",
+    "termsOfService": "https://xalen.io/terms.html",
+    "privacyPolicy": "https://xalen.io/privacy.html"
   },
   "category": "gateway_router",
   "apiBaseUrl": "https://api.xalen.io",

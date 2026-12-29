@@ -4,7 +4,9 @@
   "urls": {
     "homepage": "https://tarkahq.com",
     "docs": "https://tarkahq.com/docs",
-    "pricing": "https://tarkahq.com/pricing"
+    "pricing": "https://tarkahq.com/pricing",
+    "termsOfService": "https://tarkahq.com/terms/",
+    "privacyPolicy": "https://tarkahq.com/privacy/"
   },
   "providerCountry": "NP",
   "inferenceRegions": ["Asia", "Europe"],
