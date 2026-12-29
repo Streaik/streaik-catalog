@@ -1,0 +1,10 @@
+{
+  "trueopen/huihui-ai/huihui-qwen3.8-27b-abliterated": {
+    "pricing": {
+      "input": "0.00000025",
+      "output": "0.000002",
+      "input_cache_read": "0.000000125",
+      "input_cache_write": "0.00000025"
+    }
+  }
+}
