@@ -3862,5 +3862,9 @@
   {
     "id": "aurora",
     "file": "aurora.json"
+  },
+  {
+    "id": "oyu",
+    "file": "oyu.json"
   }
 ]

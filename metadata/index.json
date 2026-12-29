@@ -2927,7 +2927,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "30e16a8f6599cd78e22f805800ba42fc70d073bc4d9ad44a516fa49639501de8"
+      "sha256": "24f62bac8df8e38ef3b0ffa1a3c34a3a2119cadbdba6b64ad31e4cbe098aec73"
     },
     {
       "file": "providers/indierouter.json",
@@ -4024,6 +4024,10 @@
     {
       "file": "providers/ovhcloud.json",
       "sha256": "fb6f9a6499b611c69fc55206f93f3a306c586a89d3dd2c40a2c1c002b20f5384"
+    },
+    {
+      "file": "providers/oyu.json",
+      "sha256": "1da751fe96547f0765acbdd5fba48414c2f720b4c732f0de02d23fed7f69182c"
     },
     {
       "file": "providers/palabraai.json",
