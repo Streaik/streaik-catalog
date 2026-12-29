@@ -1,0 +1,14 @@
+{
+  "tsubasa/tsubasa-fast": {
+    "pricing": {
+      "input": "0.0000002",
+      "output": "0.000001"
+    }
+  },
+  "tsubasa/tsubasa-pro": {
+    "pricing": {
+      "input": "0.0000005",
+      "output": "0.000004"
+    }
+  }
+}
