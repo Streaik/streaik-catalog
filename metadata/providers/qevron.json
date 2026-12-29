@@ -1,0 +1,18 @@
+{
+  "name": "Qevron",
+  "description": "Arpanet-native AI gateway with an OpenAI-compatible API, first-party chat, speech, vision and embedding models, and routing to 40+ external providers.",
+  "icons": [
+    {
+      "src": "https://qevron.ai/logo.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://qevron.ai",
+    "docs": "https://docs.qevron.ai",
+    "privacyPolicy": "https://qevron.ai/privacy",
+    "termsOfService": "https://qevron.ai/terms",
+    "console": "https://app.qevron.ai"
+  },
+  "providerCountry": "TR",
+  "category": "gateway_router"
+}
