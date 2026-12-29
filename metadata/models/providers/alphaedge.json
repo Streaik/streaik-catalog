@@ -1,0 +1,49 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "alphaedge/alphadigit-max",
+      "object": "model",
+      "owned_by": "AlphaEdge",
+      "name": "AlphaDigit Max",
+      "description": "Multilingual OCR for printed and scanned documents with robust handling of complex layouts.",
+      "type": "language",
+      "context_window": 32000
+    },
+    {
+      "id": "alphaedge/alphadigit-medium",
+      "object": "model",
+      "owned_by": "AlphaEdge",
+      "name": "AlphaDigit Medium",
+      "description": "Versatile multilingual OCR for printed and scanned documents balancing accuracy, speed and cost.",
+      "type": "language",
+      "context_window": 32000
+    },
+    {
+      "id": "alphaedge/alphadigit-fast",
+      "object": "model",
+      "owned_by": "AlphaEdge",
+      "name": "AlphaDigit Fast",
+      "description": "Ultra-fast, cost-efficient multilingual OCR built for high-volume document processing.",
+      "type": "language",
+      "context_window": 32000
+    },
+    {
+      "id": "alphaedge/alphadigit-handwritten",
+      "object": "model",
+      "owned_by": "AlphaEdge",
+      "name": "AlphaDigit Handwritten",
+      "description": "Handwriting recognition for French and English words or sentences from detected text regions.",
+      "type": "language",
+      "context_window": 32000
+    },
+    {
+      "id": "alphaedge/alphaaudio-v1",
+      "object": "model",
+      "owned_by": "AlphaEdge",
+      "name": "AlphaAudio v1",
+      "description": "High-accuracy speech-to-text optimized for French.",
+      "type": "transcription"
+    }
+  ]
+}

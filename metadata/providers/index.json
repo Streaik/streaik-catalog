@@ -2420,6 +2420,10 @@
     "file": "alltoken.json"
   },
   {
+    "id": "alphaedge",
+    "file": "alphaedge.json"
+  },
+  {
     "id": "clod",
     "file": "clod.json"
   },
@@ -3232,6 +3236,10 @@
     "file": "naive.json"
   },
   {
+    "id": "namu",
+    "file": "namu.json"
+  },
+  {
     "id": "veralens",
     "file": "veralens.json"
   },
@@ -3406,6 +3414,10 @@
   {
     "id": "boboykavoice",
     "file": "boboykavoice.json"
+  },
+  {
+    "id": "bodhanai",
+    "file": "bodhanai.json"
   },
   {
     "id": "varmir",
@@ -3698,5 +3710,33 @@
   {
     "id": "qevron",
     "file": "qevron.json"
+  },
+  {
+    "id": "waymore",
+    "file": "waymore.json"
+  },
+  {
+    "id": "msingiai",
+    "file": "msingiai.json"
+  },
+  {
+    "id": "finiflowlabs",
+    "file": "finiflowlabs.json"
+  },
+  {
+    "id": "s2speech",
+    "file": "s2speech.json"
+  },
+  {
+    "id": "pindo",
+    "file": "pindo.json"
+  },
+  {
+    "id": "nuextract",
+    "file": "nuextract.json"
+  },
+  {
+    "id": "shuntianchuang",
+    "file": "shuntianchuang.json"
   }
 ]

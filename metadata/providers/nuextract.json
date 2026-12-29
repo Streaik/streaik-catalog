@@ -1,0 +1,12 @@
+{
+  "name": "NuExtract",
+  "description": "NuMind's document extraction platform for converting documents into structured JSON and Markdown, with localization and confidence scoring, via a managed API or private deployment.",
+  "urls": {
+    "homepage": "https://about.nuextract.ai",
+    "docs": "https://nuextract.ai/docs",
+    "console": "https://nuextract.ai",
+    "pricing": "https://about.nuextract.ai/pricing"
+  },
+  "providerCountry": "FR",
+  "category": "app_tools"
+}

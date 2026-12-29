@@ -1,0 +1,9 @@
+{
+  "name": "FiniFlowLabs",
+  "description": "African language voice AI research lab and API platform with SAUTI Swahili text-to-speech, speech recognition, voice cloning and voice agent APIs.",
+  "urls": {
+    "homepage": "https://www.finiflowlabs.com",
+    "docs": "https://www.finiflowlabs.com/docs"
+  },
+  "category": "media_voice"
+}

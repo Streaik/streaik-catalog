@@ -1,0 +1,16 @@
+{
+  "name": "AlphaEdge",
+  "description": "French sovereign AI lab offering efficient, brain-inspired foundation models for document OCR and speech-to-text.",
+  "urls": {
+    "homepage": "https://alphaedge-ai.com",
+    "docs": "https://api-docs.alphaedge-ai.com",
+    "pricing": "https://api-docs.alphaedge-ai.com/docs/quickstart/models-pricing/",
+    "privacyPolicy": "https://alphaedge-ai.com/privacy-policy/",
+    "termsOfService": "https://alphaedge-ai.com/terms-of-sale/"
+  },
+  "providerCountry": "FR",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
