@@ -1,0 +1,10 @@
+{
+  "name": "sm",
+  "description": "Arabic voice AI with dialect-aware text-to-speech and speech recognition for digital twins and voice agents.",
+  "urls": {
+    "homepage": "https://withsm.ai",
+    "docs": "https://docs.withsm.ai"
+  },
+  "providerCountry": "SA",
+  "category": "media_voice"
+}

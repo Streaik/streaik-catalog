@@ -906,6 +906,10 @@
       "sha256": "504e2b8ec892a26113961e565d677608a789960d4fb39dd49eaaf83700f8d248"
     },
     {
+      "file": "models/providers/sm.json",
+      "sha256": "7e1d32ca2dffb68a3668ed49e26747634d45c21f015a1e2925b438dbcccf64ee"
+    },
+    {
       "file": "models/providers/sproutsdata.json",
       "sha256": "4b15b5ca4b00e98bd8ac39e831126c4ba4303cb1703e5d8e246e02104c1c03e5"
     },
@@ -2883,7 +2887,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "019a5d83bff2bc033b7a4e5dcc31f3d141ed42a6710d9656a8648e1c7908faea"
+      "sha256": "6764be2ff81917f718a7d3eab4b4b05a2f06c8c2df24c041835dc1bbb278a46c"
     },
     {
       "file": "providers/indierouter.json",
@@ -4536,6 +4540,10 @@
     {
       "file": "providers/sluis.json",
       "sha256": "ae2199587a4ea81d19e9dc40f07a76c22f896dd1b463a557fb10ab9b6dc9bc0f"
+    },
+    {
+      "file": "providers/sm.json",
+      "sha256": "1c4c329d70c4e8b1e3bd8f147bf81842bcb6376e70c8b0d5e25b595c78fb9cb1"
     },
     {
       "file": "providers/smallestai.json",
