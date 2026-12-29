@@ -2907,7 +2907,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d2ba1599759665cf881f5c001e8f898fa91adf96f0c89f4e5a6ccbea31050eeb"
+      "sha256": "8a0e696cc41e38dd821869dea1a6859aa0b8c8f0144b82165b40d49480ca9b6b"
     },
     {
       "file": "providers/indierouter.json",
@@ -3116,6 +3116,10 @@
     {
       "file": "providers/kugelaudio.json",
       "sha256": "82dd23ecb3c6ddf0f66c12548275f558ff197b0026db9c6d57f8f1ba238dc047"
+    },
+    {
+      "file": "providers/kyzon.json",
+      "sha256": "facd07b5335e162b8c623004e710c69b863f783958e11d87eb8c861faafb2e43"
     },
     {
       "file": "providers/lahja.json",
