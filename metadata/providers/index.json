@@ -3994,5 +3994,9 @@
   {
     "id": "albastar",
     "file": "albastar.json"
+  },
+  {
+    "id": "voxo",
+    "file": "voxo.json"
   }
 ]

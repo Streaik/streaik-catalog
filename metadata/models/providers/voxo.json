@@ -1,0 +1,19 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "voxo/higgs-tts-3-4b",
+      "object": "model",
+      "owned_by": "VOXO",
+      "name": "VOXO Higgs TTS 3 4B",
+      "type": "speech"
+    },
+    {
+      "id": "voxo/whisper-large-v3",
+      "object": "model",
+      "owned_by": "VOXO",
+      "name": "VOXO Whisper Large v3",
+      "type": "transcription"
+    }
+  ]
+}
