@@ -2420,6 +2420,10 @@
     "file": "alltoken.json"
   },
   {
+    "id": "alphaedge",
+    "file": "alphaedge.json"
+  },
+  {
     "id": "clod",
     "file": "clod.json"
   },

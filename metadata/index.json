@@ -590,6 +590,10 @@
       "sha256": "6a36eee3d3e26064e8a234d67571e0ecb7ca4e523a34377f59962d48f6dc4546"
     },
     {
+      "file": "models/providers/alphaedge.json",
+      "sha256": "bf0f6c3db422a22f7ba94830f6d382bbfa37e24c0e67a177c86d0f4a911d3769"
+    },
+    {
       "file": "models/providers/anyrouter.json",
       "sha256": "2f8ee235bea73736faf97f7c5609bebe5b3988471ed2455bfc4dd02d822cf224"
     },
@@ -1592,6 +1596,10 @@
     {
       "file": "providers/alltoken.json",
       "sha256": "9732a1eb7d27630473d8b9f0db99a3aa61b30085a45458d8e4f64b8c748b8d33"
+    },
+    {
+      "file": "providers/alphaedge.json",
+      "sha256": "e601618169cf529ea16dd5a6b41153dcc2cbd38e174341b7529e76c50425f06d"
     },
     {
       "file": "providers/alphaneural.json",
@@ -2807,7 +2815,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "db473a71b5a1373a51eddc989ecc1b04c0310b1a425577b04c7539eb799297ff"
+      "sha256": "5337d9adf03c822107c62d667a8880213e22e2cd6a18ec063e3b235d7954969c"
     },
     {
       "file": "providers/indierouter.json",
