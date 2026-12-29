@@ -19,7 +19,6 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  copilot-requests: write
 
 concurrency:
   group: catalog-maintenance
@@ -42,6 +41,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GH_TOKEN: ${{ github.token }}
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
           PROVIDER_ID: ${{ inputs.providerId }}
           PROVIDER_DISPLAY_NAME: ${{ inputs.providerDisplayName }}
           ADDITIONAL_INSTRUCTIONS: ${{ inputs.additionalInstructions }}
