@@ -2767,7 +2767,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0010e3b8e72379af3d42dbb1d5211cbcc6896bd7606074a947ba5a2ca128f733"
+      "sha256": "26b7134fe81e14442bc83ff7febc5bdddd4df144535580f5adb8ad9f5797a154"
     },
     {
       "file": "providers/indierouter.json",
@@ -4192,6 +4192,10 @@
     {
       "file": "providers/sapiom.json",
       "sha256": "3116a02e41e711bd5a9dc1c4ded84986d5aee1e8fbeaa1567f6d9097b93a648f"
+    },
+    {
+      "file": "providers/sarashina.json",
+      "sha256": "fd60a3cb9cda305a7dc1ff4ec1fedd4335ee9999a2bfdc1df1b5e4764f8468dd"
     },
     {
       "file": "providers/sargalay.json",
