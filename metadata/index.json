@@ -1722,6 +1722,10 @@
       "sha256": "5ef67368f06692e65c035708aae52a5989c69f3a9a5838fa48b9f2209d6e3be7"
     },
     {
+      "file": "providers/albastar.json",
+      "sha256": "ec5b99e63ad4e7994416d6da542b7d03157ee6faff98898b3c2184d2d5f464d3"
+    },
+    {
       "file": "providers/alemplus.json",
       "sha256": "1f8cfb72f55f507502e5c61eed04fb63e301948931e1af1dcc6cfb42a3bc91a2"
     },
@@ -3055,7 +3059,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "6846a07641fdd3fdef111eb33019e0b42f76009e6dcc76db0490d581060a9bd1"
+      "sha256": "30230194753430bbb8aa1e9938312a0ab16b5b67317916b9e50b96fb09225c98"
     },
     {
       "file": "providers/indierouter.json",

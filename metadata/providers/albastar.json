@@ -1,0 +1,10 @@
+{
+  "name": "Albastar",
+  "description": "Albastar API provides OpenAI-compatible chat completions on open-weight models, plus text to speech, voice cloning, speech to text, image, video and music generation.",
+  "urls": {
+    "homepage": "https://albastov.com/",
+    "docs": "https://docs.albastov.com/"
+  },
+  "providerCountry": "LU",
+  "category": "media_voice"
+}
