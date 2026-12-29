@@ -2851,7 +2851,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "15e0a5ec1b3e6cd3a2ef38396bf85551e9252fddc966d25078211586fea789af"
+      "sha256": "18b7ee1e6b68d84ec1b084f3f50484f727adeaf48bc247fad3455f6c82cc12ee"
     },
     {
       "file": "providers/indierouter.json",
@@ -4828,6 +4828,10 @@
     {
       "file": "providers/tokenspend.json",
       "sha256": "6fb510894eb43f644c6535559ebf709d70c076e384374e63de8d2deef180eb83"
+    },
+    {
+      "file": "providers/tokenware.json",
+      "sha256": "0739a7e454924b0bac87dcd00562e8d4b3f7632e721282f3a7467aca686ce333"
     },
     {
       "file": "providers/transcrevo.json",
