@@ -3,7 +3,9 @@
   "description": "Multi-model API for chat, embeddings, speech, and transcription.",
   "urls": {
     "homepage": "https://velqa.dev",
-    "docs": "https://velqa.dev/docs/en"
+    "docs": "https://velqa.dev/docs/en",
+    "termsOfService": "https://velqa.dev/en/terms",
+    "privacyPolicy": "https://velqa.dev/en/privacy"
   },
   "category": "gateway_router"
 }
