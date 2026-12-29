@@ -1,0 +1,16 @@
+{
+  "name": "INFINITEWARE",
+  "description": "Bahrain-based AI company offering Bahar, a family of Arabic-first foundation language models served through an enterprise API, alongside on-premises AI products.",
+  "icons": [
+    {
+      "src": "https://infiniteware.com/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://infiniteware.com",
+    "privacyPolicy": "https://infiniteware.com/privacy",
+    "termsOfService": "https://infiniteware.com/terms"
+  },
+  "providerCountry": "BH",
+  "category": "model_provider"
+}
