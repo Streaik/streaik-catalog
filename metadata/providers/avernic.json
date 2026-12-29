@@ -1,0 +1,12 @@
+{
+  "name": "Avernic",
+  "description": "Security research company offering proprietary models trained for vulnerability work, served through an OpenAI-compatible API.",
+  "urls": {
+    "homepage": "https://www.avernic.com"
+  },
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Americas",
+    "Europe"
+  ]
+}
