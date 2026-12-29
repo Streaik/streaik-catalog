@@ -1,0 +1,20 @@
+{
+  "name": "EZOLabs",
+  "description": "Affordable OpenAI-compatible inference API serving the unmodified DeepSeek V4.1 Flash open weights on owned GPUs in Dallas, with automatic prompt caching, no queueing and no prompt or completion storage.",
+  "icons": [
+    {
+      "src": "https://ezolabs.net/assets/apple-touch-icon.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://ezolabs.net",
+    "pricing": "https://ezolabs.net/inference",
+    "docs": "https://ezolabs.net/inference",
+    "privacyPolicy": "https://ezolabs.net/privacy-policy"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}

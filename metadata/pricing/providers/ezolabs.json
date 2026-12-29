@@ -1,0 +1,10 @@
+{
+  "ezolabs/deepseek-v4.1-flash-1017": {
+    "pricing": {
+      "input": "0.00000015",
+      "output": "0.0000006",
+      "input_cache_read": "0.000000003",
+      "input_cache_write": "0.00000015"
+    }
+  }
+}
