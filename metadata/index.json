@@ -2815,7 +2815,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5337d9adf03c822107c62d667a8880213e22e2cd6a18ec063e3b235d7954969c"
+      "sha256": "19bb055d44afc5aff10caf569149522881f66426c68cef9d7de033f56e70e149"
     },
     {
       "file": "providers/indierouter.json",
@@ -3460,6 +3460,10 @@
     {
       "file": "providers/moses.json",
       "sha256": "b726042b003c7eab0c1856c8d425f9c12042e0db75abf846ada59d5a8674c3b5"
+    },
+    {
+      "file": "providers/msingiai.json",
+      "sha256": "0c6c17aae015256e0394acbe909b3c608e861a82edb7c9d6a96f84f2dd172e57"
     },
     {
       "file": "providers/mulerouter.json",
