@@ -1054,6 +1054,10 @@
       "sha256": "916bd13bf09453084331f4230b64960f1e3ffee65ee1f9dba561c71f77a0d774"
     },
     {
+      "file": "pricing/providers/avernic.json",
+      "sha256": "8218b045f7800724b2f32041c48a76222bb3e164f5679674528670cf15c3cc8b"
+    },
+    {
       "file": "pricing/providers/avian.json",
       "sha256": "eeb85a04d63e8b3d91db98178dc2b8074e63e86a9b6aa331b1c0fd6cdd1dd50f"
     },
@@ -1764,6 +1768,10 @@
     {
       "file": "providers/avelin.json",
       "sha256": "745cfd4daaeb49c3518bd1e0658b15922d395dab3a5eb4b174b7ad84437c4329"
+    },
+    {
+      "file": "providers/avernic.json",
+      "sha256": "6b722ae5c11c68ee51d74809b9bf3e65994e15d5faa97dcf872fde3292a58fae"
     },
     {
       "file": "providers/avian.json",
@@ -2779,7 +2787,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "32e6914ec4a99a0e8456675320bb1789ceec8ffc7c27e054a8d536ed3e090b04"
+      "sha256": "9dd4f7328c2cda206b6a7b109b6e00415e4fea262c75682149a4d9710010fb4c"
     },
     {
       "file": "providers/indierouter.json",

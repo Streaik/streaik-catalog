@@ -1,0 +1,37 @@
+{
+  "avernic/atlas-72b": {
+    "pricing": {
+      "input": "0.0000006",
+      "output": "0.0000024",
+      "input_cache_read": "0.00000015"
+    }
+  },
+  "avernic/atlas-mini-8b": {
+    "pricing": {
+      "input": "0.00000006",
+      "output": "0.00000024",
+      "input_cache_read": "0.000000015"
+    }
+  },
+  "avernic/coder-34b": {
+    "pricing": {
+      "input": "0.0000004",
+      "output": "0.0000016",
+      "input_cache_read": "0.0000001"
+    }
+  },
+  "avernic/vision-30b": {
+    "pricing": {
+      "input": "0.0000008",
+      "output": "0.0000024",
+      "input_cache_read": "0.0000002"
+    }
+  },
+  "avernic/atlas-reason-72b": {
+    "pricing": {
+      "input": "0.0000015",
+      "output": "0.000006",
+      "input_cache_read": "0.000000375"
+    }
+  }
+}
