@@ -2895,7 +2895,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0ce38b1edda39cf0a83ca1b86354ddecd16e99e5a480fc042679582c731a1ce8"
+      "sha256": "6cd04f00803a297ea0c7470856dde0cf17d5436991a6b4b415e728898e00f70f"
     },
     {
       "file": "providers/indierouter.json",
@@ -4108,6 +4108,10 @@
     {
       "file": "providers/portkey.json",
       "sha256": "565459c0478d84a0b45bbcc7f9e852081d6be54fe7330351747bb934834d73e7"
+    },
+    {
+      "file": "providers/powerspring.json",
+      "sha256": "b5a1abafbb15fef06bd2d923b748aa3cbcbde2d33292062846afce7cc702d40b"
     },
     {
       "file": "providers/preapi.json",

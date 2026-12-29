@@ -3830,5 +3830,9 @@
   {
     "id": "lowrouter",
     "file": "lowrouter.json"
+  },
+  {
+    "id": "powerspring",
+    "file": "powerspring.json"
   }
 ]
