@@ -2243,7 +2243,7 @@
     },
     {
       "file": "providers/clarifai.json",
-      "sha256": "e8c8e05bcde16794f9078aaf51ab60b1fb7be02a7b58dbb5f47822de2be0bbc3"
+      "sha256": "80b000a1f3e3cfe7635e72890b3efd0666b496b309a084bb1b01e652becbde05"
     },
     {
       "file": "providers/clauddy.json",
