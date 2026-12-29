@@ -3714,5 +3714,9 @@
   {
     "id": "msingiai",
     "file": "msingiai.json"
+  },
+  {
+    "id": "finiflowlabs",
+    "file": "finiflowlabs.json"
   }
 ]
