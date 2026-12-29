@@ -1,0 +1,16 @@
+{
+  "name": "FlowModels",
+  "description": "German OpenAI-compatible model gateway with prepaid euro billing, per-key and per-team budgets, and chat, image, video, audio and embedding models from many vendors.",
+  "urls": {
+    "homepage": "https://flowmodels.one",
+    "docs": "https://flowmodels.one/docs",
+    "pricing": "https://flowmodels.one/preise",
+    "privacyPolicy": "https://flowmodels.one/datenschutz",
+    "termsOfService": "https://flowmodels.one/agb"
+  },
+  "providerCountry": "DE",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}

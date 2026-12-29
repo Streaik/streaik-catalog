@@ -3144,6 +3144,10 @@
     "file": "flexai.json"
   },
   {
+    "id": "flowmodels",
+    "file": "flowmodels.json"
+  },
+  {
     "id": "vakyamai",
     "file": "vakyamai.json"
   },
