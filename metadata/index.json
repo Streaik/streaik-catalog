@@ -1438,6 +1438,10 @@
       "sha256": "7cc00e50d9cb41f2f4f143c617587fc3c05eb9342f51c03f145081fb70f40c1d"
     },
     {
+      "file": "pricing/providers/via.json",
+      "sha256": "4f230a3b53a68c82ed6f35713df2e03bba8b25c61edcfddee007a8bfa5e9aedf"
+    },
+    {
       "file": "pricing/providers/xinference.json",
       "sha256": "99ce4aae3e5a7cc95fe186d79e97768f3656971a3ae50f86daf54d037401d40e"
     },
@@ -2903,7 +2907,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e2f9386130f17437a2f0345529ae76075804d511abaa0109c033b047f1cc6142"
+      "sha256": "d8238b1ef1ff31e94a5f4391353614bf5bcfd18e19a27351b12295d7e536233d"
     },
     {
       "file": "providers/indierouter.json",
@@ -5052,6 +5056,10 @@
     {
       "file": "providers/verda.json",
       "sha256": "5407b448ad0346c900cb76510ea438f03b026514e4bbc98b74becd375c4a655c"
+    },
+    {
+      "file": "providers/via.json",
+      "sha256": "5552c32e8095051e4bf3c310e7dca389c22a805dbc037d9bb8aad6afe2561ec3"
     },
     {
       "file": "providers/viablelab.json",
