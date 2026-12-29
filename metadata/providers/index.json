@@ -936,6 +936,10 @@
     "file": "roxy.json"
   },
   {
+    "id": "rucherio",
+    "file": "rucherio.json"
+  },
+  {
     "id": "perceptron",
     "file": "perceptron.json"
   },
