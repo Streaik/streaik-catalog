@@ -2847,7 +2847,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "87edb075a0796a30c24cb98f0f06ee4f223ff352baa42351664bbaa1d0757c62"
+      "sha256": "95fd0319854d71f2784e71c258b76be7a8ddc660b82b6ad10505e3e7c40cf876"
     },
     {
       "file": "providers/indierouter.json",
@@ -3732,6 +3732,10 @@
     {
       "file": "providers/occludra.json",
       "sha256": "cafceec1edc7c608c9e2e6e48cfb88e0bebd3984d5dc1d3f41fdfb17bf93616e"
+    },
+    {
+      "file": "providers/oceantoken.json",
+      "sha256": "83b1c66950d94b088e5c064d7ac5f0fef79405a0c25748f40f6bf7eed8986b33"
     },
     {
       "file": "providers/ocrrouter.json",
