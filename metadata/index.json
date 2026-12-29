@@ -2819,7 +2819,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c13fab5b3df7b0ef4b80e14cfc7e811e51323152c2b384285b412658730f2c9e"
+      "sha256": "4a41bffb6a10b6b546d14d82c71d8ccbc094d513edb067295c3a93b4c2f6f49d"
     },
     {
       "file": "providers/indierouter.json",
@@ -4260,6 +4260,10 @@
     {
       "file": "providers/rush.json",
       "sha256": "76bf35cc627b65e19e90ce24bef0bcfc2041d51a0a7b6e065e0d82bd27a56d43"
+    },
+    {
+      "file": "providers/s2speech.json",
+      "sha256": "fb32c45227e5e887fa88081c17168361148201201aa72a0fff4278e0739ca3c6"
     },
     {
       "file": "providers/sailresearch.json",
