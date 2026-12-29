@@ -610,6 +610,10 @@
       "sha256": "565d50036280ebc2c887e24d58aa6aac82b8c2b56827d676182ddd9053dd06f0"
     },
     {
+      "file": "models/providers/bodhanai.json",
+      "sha256": "a8f6e37bf087271d676276d2a3f6dfba20b5f037935b229d55f13ddcefbf24c7"
+    },
+    {
       "file": "models/providers/brave.json",
       "sha256": "97b28abdf9c44e0d5b1ab856172c7dbe8e05fea02cb8eff840e494196197a038"
     },
@@ -1866,6 +1870,10 @@
       "sha256": "108cef02e4bf9ebebd67724646921db6be445032e5e0fd28ab105e5b70d77467"
     },
     {
+      "file": "providers/bodhanai.json",
+      "sha256": "439ae4d9e0394b74e94cfb61756c840e854fc9cac41cf01a7088876458c2d3ad"
+    },
+    {
       "file": "providers/botnoi.json",
       "sha256": "1da690058ca4d0408fb82a2009b33c7802a91f7ed6047fe9b33839e01606956f"
     },
@@ -2799,7 +2807,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "aded266d85979ab7f0299471f42c9f57e4f5b94126d93533028e7ec5d2dbe720"
+      "sha256": "db473a71b5a1373a51eddc989ecc1b04c0310b1a425577b04c7539eb799297ff"
     },
     {
       "file": "providers/indierouter.json",
