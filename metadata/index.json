@@ -2843,7 +2843,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "6eb852dedc5b997687291c02580c9abac46ac10cac7d8a736fee2b05dfb0a024"
+      "sha256": "7f4004c920128ecd267831d62d4d06652ee0b01d9d89ee9663f8328fd36e02d2"
     },
     {
       "file": "providers/indierouter.json",
@@ -4492,6 +4492,10 @@
     {
       "file": "providers/softref.json",
       "sha256": "95f1bc7fa316e83dac1f51b6e26bb22f3242edf7d7c61bcbaeb6dfbc32d850f4"
+    },
+    {
+      "file": "providers/solheim.json",
+      "sha256": "c730b232cd28d0cb09f2f5797de88405fe11207200fa645302cd05394c352eb7"
     },
     {
       "file": "providers/sonexlabs.json",

@@ -1,0 +1,20 @@
+{
+  "name": "Solheim",
+  "description": "EU-hosted private LLM instances on open-weight models, billed as a flat monthly fee with an OpenAI-compatible API.",
+  "icons": [
+    {
+      "src": "https://www.solheim.ai/favicon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.solheim.ai",
+    "pricing": "https://www.solheim.ai/#pricing",
+    "privacyPolicy": "https://www.solheim.ai/privacy",
+    "termsOfService": "https://www.solheim.ai/terms"
+  },
+  "providerCountry": "EE",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
