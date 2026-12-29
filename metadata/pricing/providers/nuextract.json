@@ -1,0 +1,8 @@
+{
+  "nuextract/nuextract-3": {
+    "pricing": {
+      "input": "0.000001",
+      "output": "0.000005"
+    }
+  }
+}

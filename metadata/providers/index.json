@@ -3730,5 +3730,9 @@
   {
     "id": "pindo",
     "file": "pindo.json"
+  },
+  {
+    "id": "nuextract",
+    "file": "nuextract.json"
   }
 ]
