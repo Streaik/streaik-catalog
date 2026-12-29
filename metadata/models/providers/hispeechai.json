@@ -1,0 +1,21 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "hispeechai/model-19112026",
+      "object": "model",
+      "owned_by": "HispeechAI",
+      "name": "Mixed Language",
+      "description": "Armenian mixed with Russian and English, for phone calls, conversational speech and medical dictation.",
+      "type": "transcription"
+    },
+    {
+      "id": "hispeechai/model-01052025",
+      "object": "model",
+      "owned_by": "HispeechAI",
+      "name": "Formal",
+      "description": "Formal Armenian speech and text for publishing.",
+      "type": "transcription"
+    }
+  ]
+}
