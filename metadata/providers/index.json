@@ -2944,6 +2944,10 @@
     "file": "gwdg.json"
   },
   {
+    "id": "hackrouter",
+    "file": "hackrouter.json"
+  },
+  {
     "id": "twelvelabs",
     "file": "twelvelabs.json"
   },

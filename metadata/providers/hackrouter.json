@@ -1,0 +1,18 @@
+{
+  "name": "hackrouter",
+  "description": "OpenAI- and Anthropic-compatible LLM API for DeepSeek, Kimi, GLM and Qwen models, including uncensored variants, with one key and one prepaid balance billed per token.",
+  "icons": [
+    {
+      "src": "https://hackrouter.ai/apple-touch-icon.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://hackrouter.ai",
+    "docs": "https://hackrouter.ai/docs",
+    "pricing": "https://hackrouter.ai/models",
+    "privacyPolicy": "https://hackrouter.ai/privacy",
+    "termsOfService": "https://hackrouter.ai/terms"
+  },
+  "providerCountry": "GB",
+  "category": "gateway_router"
+}
