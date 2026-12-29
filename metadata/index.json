@@ -3051,7 +3051,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "07c6a2cbf2c6fffbdcfc87083f6e9007b96bf37238368b571748b42731ab1684"
+      "sha256": "58020b69ca76228b315b28942058d46b2544663f5043598bebcd3a00f98ff35f"
     },
     {
       "file": "providers/indierouter.json",
@@ -5144,6 +5144,10 @@
     {
       "file": "providers/ttsreader.json",
       "sha256": "3f34f22521c6404278eed6f4a7083baf1bdbfbcfc532fd71f0ea449180d06bbd"
+    },
+    {
+      "file": "providers/tuasai.json",
+      "sha256": "ef3bb3a8f8d1a4d94a56975eef605887a12965209d3e37223def5131e436a8a0"
     },
     {
       "file": "providers/twelvelabs.json",

@@ -1,0 +1,21 @@
+{
+  "name": "TuasAI",
+  "description": "Singapore-hosted inference for open models such as DeepSeek and GLM through an OpenAI-compatible API, with data kept onshore and no training or retention.",
+  "icons": [
+    {
+      "src": "https://tuas.ai/assets/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://tuas.ai/",
+    "privacyPolicy": "https://tuas.ai/privacy",
+    "termsOfService": "https://tuas.ai/terms"
+  },
+  "providerCountry": "SG",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}
