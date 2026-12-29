@@ -760,6 +760,10 @@
     "file": "shengsuanyun.json"
   },
   {
+    "id": "shihab",
+    "file": "shihab.json"
+  },
+  {
     "id": "occludra",
     "file": "occludra.json"
   },
@@ -1052,6 +1056,10 @@
     "file": "messari.json"
   },
   {
+    "id": "metaconnect",
+    "file": "metaconnect.json"
+  },
+  {
     "id": "devicai",
     "file": "devicai.json"
   },
@@ -1126,6 +1134,10 @@
   {
     "id": "tokenspend",
     "file": "tokenspend.json"
+  },
+  {
+    "id": "tokenware",
+    "file": "tokenware.json"
   },
   {
     "id": "auriko",
@@ -1462,6 +1474,10 @@
   {
     "id": "siamgpt",
     "file": "siamgpt.json"
+  },
+  {
+    "id": "siema_ai",
+    "file": "siema-ai.json"
   },
   {
     "id": "logicosllmhub",
@@ -1912,6 +1928,10 @@
     "file": "apiyi.json"
   },
   {
+    "id": "apollo11",
+    "file": "apollo11.json"
+  },
+  {
     "id": "zenmux",
     "file": "zenmux.json"
   },
@@ -1974,6 +1994,10 @@
   {
     "id": "kissapi",
     "file": "kissapi.json"
+  },
+  {
+    "id": "kittenml",
+    "file": "kittenml.json"
   },
   {
     "id": "groq",
@@ -2550,6 +2574,10 @@
   {
     "id": "async",
     "file": "async.json"
+  },
+  {
+    "id": "athanlab",
+    "file": "athanlab.json"
   },
   {
     "id": "azure",
@@ -3774,5 +3802,25 @@
   {
     "id": "eldrim",
     "file": "eldrim.json"
+  },
+  {
+    "id": "somark",
+    "file": "somark.json"
+  },
+  {
+    "id": "halx",
+    "file": "halx.json"
+  },
+  {
+    "id": "sawtakarabi",
+    "file": "sawtakarabi.json"
+  },
+  {
+    "id": "sm",
+    "file": "sm.json"
+  },
+  {
+    "id": "gputw",
+    "file": "gputw.json"
   }
 ]

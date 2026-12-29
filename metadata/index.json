@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "cadc6194efbc1505793aabfa1e599ff4fd93321298cd4f7abc0a440d51b51fee"
+      "sha256": "0967a83dff33c88c74d0f09612059006ef5e700172c4284a867e57475db8f23c"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -430,6 +430,10 @@
       "sha256": "9421922b7455ad73730f6b8f725eed9fb1706523b922261a15df9a4ff3ead1ad"
     },
     {
+      "file": "forms/sawtakarabi/speech.json",
+      "sha256": "8cd19dc63f1fc6ae3b96464929cf69e38e064ff186bb6be579f127348012065c"
+    },
+    {
       "file": "forms/smallestai/speech.json",
       "sha256": "8c7f7cbec58b7285c2208a533ad76ab329a4abfecac79fc4baa58cb2e78b6439"
     },
@@ -746,6 +750,10 @@
       "sha256": "a9a50c073d8e61553aa205a0c15058ec75da99a7a5f0b5726a7c4136a0bd10c5"
     },
     {
+      "file": "models/providers/kittenml.json",
+      "sha256": "076ba163d909b2ab8a621e78faa9b444624353d5389677d01b882d718272e185"
+    },
+    {
       "file": "models/providers/krutrim.json",
       "sha256": "90b6c107a128cf02bf03a13da6aaa95b3ec849956f114eba0333b2e2fcd7cf29"
     },
@@ -896,6 +904,10 @@
     {
       "file": "models/providers/segmind.json",
       "sha256": "504e2b8ec892a26113961e565d677608a789960d4fb39dd49eaaf83700f8d248"
+    },
+    {
+      "file": "models/providers/sm.json",
+      "sha256": "7e1d32ca2dffb68a3668ed49e26747634d45c21f015a1e2925b438dbcccf64ee"
     },
     {
       "file": "models/providers/sproutsdata.json",
@@ -1056,6 +1068,10 @@
     {
       "file": "pricing/providers/anthropic.json",
       "sha256": "152720f1456d5d2b35c189daf4752d87f2c483a9c5a35dc663cff82fe9811962"
+    },
+    {
+      "file": "pricing/providers/apollo11.json",
+      "sha256": "e4bcd9e2ed04604d21f93e09217b0a49f463734517c43707bb20a741c70b9875"
     },
     {
       "file": "pricing/providers/arklabs.json",
@@ -1246,6 +1262,10 @@
       "sha256": "72b2c540eaddee685200ec6246d55a8cd3fe9c9c9e605141dee3780f1315a7fa"
     },
     {
+      "file": "pricing/providers/kittenml.json",
+      "sha256": "0b385242abe1b0ad21669118c9615f087fb65588a507c8b6e386eb6c00b58a8a"
+    },
+    {
       "file": "pricing/providers/legionedge.json",
       "sha256": "c1b4fe297a3ad4f78ffc8c937d8a4a6a65d8cfcd761b8ebcee456b6a49ee5c88"
     },
@@ -1346,12 +1366,20 @@
       "sha256": "985316a34a5fe49b66e1bb384f62fd80625c437e551314bcb495389e608e34cd"
     },
     {
+      "file": "pricing/providers/sawtakarabi.json",
+      "sha256": "4b854f571a918f4a217873ec8472cf5c08706f0fcf288cd3b6a3f68b816fe99c"
+    },
+    {
       "file": "pricing/providers/selinaai.json",
       "sha256": "9a1524090a9cd10f3d2255b1ebcd1e969eb871b3f23b728f7eb49eca3a5e91e0"
     },
     {
       "file": "pricing/providers/shareai.json",
       "sha256": "da79d7177339bf619905e67334eb21bde328c356d5eceeb20daf92748c0ddb11"
+    },
+    {
+      "file": "pricing/providers/shihab.json",
+      "sha256": "2bbf0698d3d483ccdae84227f3871f954129d95c6f4657346a2ee5c366214273"
     },
     {
       "file": "pricing/providers/spacexsi.json",
@@ -1706,6 +1734,10 @@
       "sha256": "c3fa9d2ec4a68e987c4555f886d92665c8a21940cdd13acd22d36529e6921c03"
     },
     {
+      "file": "providers/apollo11.json",
+      "sha256": "aa6ea2c23e831bbe3db5aafafb50b0aec3419b2c7a4cf0513fe25e715913023e"
+    },
+    {
       "file": "providers/appnz.json",
       "sha256": "734bf28d2632e6da6659da69c3fdb891fa6ccb51c64b137d541144817880d27f"
     },
@@ -1764,6 +1796,10 @@
     {
       "file": "providers/async.json",
       "sha256": "cb4e3c6fd690a467cf30bbd52174d129d61082cf9613a3177e0e5097f645102e"
+    },
+    {
+      "file": "providers/athanlab.json",
+      "sha256": "b6b1757d12b5561021ad26cec1dbc3a6da5b75c7c32d1babd725ec2bb4866d08"
     },
     {
       "file": "providers/athena.json",
@@ -2654,6 +2690,10 @@
       "sha256": "4639c4900ef3a4ceb2d11733abcf22df1d1b7e5a5d440b98a27eaf79263ec1fe"
     },
     {
+      "file": "providers/gputw.json",
+      "sha256": "21ae057e2cd8a69dfdd84ac7fa37546ebb8562a0f6481bb38b50cbde6ff58596"
+    },
+    {
       "file": "providers/gradium.json",
       "sha256": "b5a4f7270c470e2cabb5f535e2e920f0f8ed7ea74919b5ccb9eb1f26719d27ae"
     },
@@ -2692,6 +2732,10 @@
     {
       "file": "providers/haimaker.json",
       "sha256": "b21dcc13be69f0750662a62e5988265a65390e989674ccf6bae9ddc151d1c6f1"
+    },
+    {
+      "file": "providers/halx.json",
+      "sha256": "9e1b7cf5b5516fd884b4cb6656da86ddbc47be1ad0cf6e7babce8f931650aae0"
     },
     {
       "file": "providers/hamsa.json",
@@ -2851,7 +2895,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "15e0a5ec1b3e6cd3a2ef38396bf85551e9252fddc966d25078211586fea789af"
+      "sha256": "772285ddfa87a2b5ca0e9595f36e916d4d8dea8ee959894654ed782c6e55c7ac"
     },
     {
       "file": "providers/indierouter.json",
@@ -3032,6 +3076,10 @@
     {
       "file": "providers/kissapi.json",
       "sha256": "e29545a643e15286c91ed7cd031d0e670cecb5e3dac5dda3a1e8faad68d6dcd2"
+    },
+    {
+      "file": "providers/kittenml.json",
+      "sha256": "3c78aedaa1947e9ef8e385db9151485684976a0c4ed1a003739cf141493fd30f"
     },
     {
       "file": "providers/klingai.json",
@@ -3376,6 +3424,10 @@
     {
       "file": "providers/messari.json",
       "sha256": "d2756bb096b897c6cc36a4d9fb602d7d4a438513bd43887cb902c6b26dba1536"
+    },
+    {
+      "file": "providers/metaconnect.json",
+      "sha256": "a63766497a81c5a37474c8e302d59da1acdc210ae2bec716028c20b1e06f2665"
     },
     {
       "file": "providers/mia21.json",
@@ -4350,6 +4402,10 @@
       "sha256": "cf19e3655b528ba20f6ea1409c8e0ba6d3f97e7eb63814d4870adec6373b1888"
     },
     {
+      "file": "providers/sawtakarabi.json",
+      "sha256": "00cc24d7b9038ced2c8bad9bdc04429ccade5ac8fe0c51eec9ff7fd403fabb70"
+    },
+    {
       "file": "providers/scaleway.json",
       "sha256": "9384a46c5ccec235bacd6ae9a766d5aeec3f1cb8fab9bbc42dd13482e02cefda"
     },
@@ -4430,6 +4486,10 @@
       "sha256": "5edddb96cf1bc6071bdd49d097512efac8d109b6537e8615d40d1a8d82ecf14a"
     },
     {
+      "file": "providers/shihab.json",
+      "sha256": "a84108763126404501c4afb47f1e9ab491c49c89ec410a868fc7e8d3f8bf861b"
+    },
+    {
       "file": "providers/shisaai.json",
       "sha256": "22ba12dceaa7b6d29bcc506009d70a1a5c78078708d2063cd00a079bfa7f69f0"
     },
@@ -4448,6 +4508,10 @@
     {
       "file": "providers/siamgpt.json",
       "sha256": "34ea62b0415e9626f27a032095f1b24ce0ea0cba435b87c578ef2d2039a0e4be"
+    },
+    {
+      "file": "providers/siema-ai.json",
+      "sha256": "0f773ee192fb949e890ac11ab5a560d85170467282708df71340662f96d58834"
     },
     {
       "file": "providers/siliconflow.json",
@@ -4494,6 +4558,10 @@
       "sha256": "ae2199587a4ea81d19e9dc40f07a76c22f896dd1b463a557fb10ab9b6dc9bc0f"
     },
     {
+      "file": "providers/sm.json",
+      "sha256": "1c4c329d70c4e8b1e3bd8f147bf81842bcb6376e70c8b0d5e25b595c78fb9cb1"
+    },
+    {
       "file": "providers/smallestai.json",
       "sha256": "bf23fd08c716ef0f3720d7fa129562fabf97cbcf2c90201ebdb8578aefadd592"
     },
@@ -4512,6 +4580,10 @@
     {
       "file": "providers/solheim.json",
       "sha256": "c730b232cd28d0cb09f2f5797de88405fe11207200fa645302cd05394c352eb7"
+    },
+    {
+      "file": "providers/somark.json",
+      "sha256": "83d01a0c719abe61563f406d9fd45121f5786788ca5c4d78763962ab6904f3bd"
     },
     {
       "file": "providers/sonexlabs.json",
@@ -4828,6 +4900,10 @@
     {
       "file": "providers/tokenspend.json",
       "sha256": "6fb510894eb43f644c6535559ebf709d70c076e384374e63de8d2deef180eb83"
+    },
+    {
+      "file": "providers/tokenware.json",
+      "sha256": "0739a7e454924b0bac87dcd00562e8d4b3f7632e721282f3a7467aca686ce333"
     },
     {
       "file": "providers/transcrevo.json",

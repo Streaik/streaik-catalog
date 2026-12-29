@@ -1,0 +1,14 @@
+{
+  "name": "AthanLab",
+  "description": "Burmese (Myanmar) text-to-speech platform with voice cloning and an asynchronous developer API with MP3/WAV output.",
+  "urls": {
+    "homepage": "https://www.athanlab.com",
+    "docs": "https://athanlab.com/docs",
+    "pricing": "https://athanlab.com/#pricing",
+    "console": "https://athanlab.com/dashboard/api",
+    "privacyPolicy": "https://athanlab.com/privacy",
+    "termsOfService": "https://athanlab.com/terms"
+  },
+  "providerCountry": "MM",
+  "category": "media_voice"
+}

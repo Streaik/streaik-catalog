@@ -1,0 +1,59 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "kittenml/kitten-tts-2-latest",
+      "object": "model",
+      "owned_by": "KittenML",
+      "name": "Kitten TTS 2",
+      "type": "speech",
+      "description": "Ternary 1.7B text-to-speech model with 172 voices, 20 languages, voice cloning and emotion tags.",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "kittenml/kitten-tts-2-mini",
+      "object": "model",
+      "owned_by": "KittenML",
+      "name": "Kitten TTS 2 Mini",
+      "type": "speech",
+      "description": "Small and fast 82M text-to-speech model with 118 voices in 16 languages.",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "kittenml/kitten-tts-2-nano",
+      "object": "model",
+      "owned_by": "KittenML",
+      "name": "Kitten TTS 2 Nano",
+      "type": "speech",
+      "description": "Compact 17M text-to-speech model with 37 voices in 8 languages.",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "kittenml/kitten-tts-2-pico",
+      "object": "model",
+      "owned_by": "KittenML",
+      "name": "Kitten TTS 2 Pico",
+      "type": "speech",
+      "description": "Smallest 7M text-to-speech model with 30 voices in 8 languages.",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "kittenml/kitten-tts-mini-0.8",
+      "object": "model",
+      "owned_by": "KittenML",
+      "name": "KittenTTS 0.8 Mini",
+      "type": "speech",
+      "description": "80M English text-to-speech model with eight classic voices.",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "kittenml/kitten-asr-pro-enhanced",
+      "object": "model",
+      "owned_by": "KittenML",
+      "name": "Kitten ASR Pro Enhanced",
+      "type": "transcription",
+      "description": "Emotion-aware speech to text that preserves vocal delivery in the transcript.",
+      "tags": ["realtime"]
+    }
+  ]
+}
