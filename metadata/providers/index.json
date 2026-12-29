@@ -3990,5 +3990,9 @@
   {
     "id": "miyang",
     "file": "miyang.json"
+  },
+  {
+    "id": "albastar",
+    "file": "albastar.json"
   }
 ]
