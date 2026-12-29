@@ -2787,7 +2787,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f27b234b9fe138829db996de3cc20f3746fef6ed442b63c5749689e8fd36af66"
+      "sha256": "047879ff83686193e11b3440549645be4c51c55521a8e490821c7266296946f5"
     },
     {
       "file": "providers/indierouter.json",
@@ -2836,6 +2836,10 @@
     {
       "file": "providers/inferway.json",
       "sha256": "3d2d11cc30a337ca5ea0b8eaa4b38c54ff4a0421dcbeb45fa6f845302a7155b5"
+    },
+    {
+      "file": "providers/infiniteware.json",
+      "sha256": "33fbcf1fd9c7ffb9e6e5d014c83c52c3f36437b4acfbb7575779dcdc9f84ac4b"
     },
     {
       "file": "providers/infomaniak.json",
