@@ -8,6 +8,8 @@
     "homepage": "https://ai.google.dev",
     "docs": "https://ai.google.dev/gemini-api/docs",
     "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
-    "console": "https://aistudio.google.com"
+    "console": "https://aistudio.google.com",
+    "privacyPolicy": "https://policies.google.com/privacy",
+    "termsOfService": "https://ai.google.dev/gemini-api/terms"
   }
 }

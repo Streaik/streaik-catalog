@@ -1667,7 +1667,7 @@
     },
     {
       "file": "providers/arceeai.json",
-      "sha256": "547b95c0549b3f942331b3cd4e51bee25e776d6d518afb477affac1e03d451bb"
+      "sha256": "f60ec4713b72e62cf9f1f560d223c2f9d5449952aa6ddd843a51783213eede4f"
     },
     {
       "file": "providers/aria.json",
@@ -2559,7 +2559,7 @@
     },
     {
       "file": "providers/google.json",
-      "sha256": "b484ca023b8cb685ecca9a69139be8ea39967e13b4dabb41613bb391219e9613"
+      "sha256": "2d9b082f8571d7bb434490f9be9e28c78907e73982a7d4f14621407f23d40a60"
     },
     {
       "file": "providers/googletranslate.json",

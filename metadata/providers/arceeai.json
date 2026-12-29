@@ -11,7 +11,8 @@
     "console": "https://chat.arcee.ai",
     "docs": "https://docs.arcee.ai",
     "pricing": "https://docs.arcee.ai/get-started/pricing",
-    "termsOfService": "https://www.arcee.ai/terms-and-conditions"
+    "termsOfService": "https://www.arcee.ai/terms-and-conditions",
+    "privacyPolicy": "https://www.arcee.ai/privacy-policy"
   },
   "providerCountry": "US",
   "category": "model_provider",
