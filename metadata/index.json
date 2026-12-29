@@ -1814,6 +1814,10 @@
       "sha256": "3c24f3ac372fbc5dbc80d2e777f4694d300e942fcbc44d14eb3f868bc7945de0"
     },
     {
+      "file": "providers/avis.json",
+      "sha256": "7cad31b48816976fe90ecd888c13e37cd6bbb78388e709c4be81a0387e4bb959"
+    },
+    {
       "file": "providers/axforge.json",
       "sha256": "098a5b8efdacc5530d908f85c41c4a23f4bda2cc5eb816872e69b6930524f561"
     },
@@ -2847,7 +2851,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "95fd0319854d71f2784e71c258b76be7a8ddc660b82b6ad10505e3e7c40cf876"
+      "sha256": "15e0a5ec1b3e6cd3a2ef38396bf85551e9252fddc966d25078211586fea789af"
     },
     {
       "file": "providers/indierouter.json",
