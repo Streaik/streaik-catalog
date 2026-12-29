@@ -1496,6 +1496,10 @@
     "file": "modelrouter.json"
   },
   {
+    "id": "modelrush",
+    "file": "modelrush.json"
+  },
+  {
     "id": "mixedbread",
     "file": "mixedbread.json"
   },
