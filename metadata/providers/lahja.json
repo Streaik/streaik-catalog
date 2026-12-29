@@ -1,0 +1,12 @@
+{
+  "name": "Lahja",
+  "description": "Arabic dialect router and OpenAI-compatible Arabic mode that makes AI models reply in the user's own dialect.",
+  "urls": {
+    "homepage": "https://lahja.dev",
+    "docs": "https://lahja.dev/docs/",
+    "termsOfService": "https://lahja.dev/terms/",
+    "privacyPolicy": "https://lahja.dev/privacy/",
+    "pricing": "https://lahja.dev/pricing/"
+  },
+  "category": "app_tools"
+}

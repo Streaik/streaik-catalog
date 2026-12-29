@@ -3650,5 +3650,9 @@
   {
     "id": "kraftonai",
     "file": "kraftonai.json"
+  },
+  {
+    "id": "lahja",
+    "file": "lahja.json"
   }
 ]
