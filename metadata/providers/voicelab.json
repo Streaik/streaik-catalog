@@ -1,0 +1,14 @@
+{
+  "name": "VoiceLab",
+  "description": "Uzbek-first voice AI platform with text-to-speech, speech-to-text in 33 languages, realtime voice agents, voice cloning, voice isolation and language models.",
+  "urls": {
+    "homepage": "https://voicelab.uz",
+    "docs": "https://docs.voicelab.uz",
+    "console": "https://voicelab.uz/app",
+    "pricing": "https://voicelab.uz/pricing",
+    "privacyPolicy": "https://voicelab.uz/privacy",
+    "termsOfService": "https://voicelab.uz/terms"
+  },
+  "providerCountry": "UZ",
+  "category": "media_voice"
+}
