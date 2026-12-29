@@ -8,6 +8,7 @@
     "privacyPolicy": "https://lightning.ai/legal/privacy",
     "docs": "https://lightning.ai/docs"
   },
+  "providerCountry": "US",
   "category": "inference_compute",
   "inferenceRegions": [
     "World"

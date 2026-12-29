@@ -832,6 +832,10 @@
     "file": "fortytwo.json"
   },
   {
+    "id": "fotohub",
+    "file": "fotohub.json"
+  },
+  {
     "id": "simplellm",
     "file": "simplellm.json"
   },
@@ -956,6 +960,10 @@
     "file": "miapi.json"
   },
   {
+    "id": "mibyan",
+    "file": "mibyan.json"
+  },
+  {
     "id": "ambient",
     "file": "ambient.json"
   },
@@ -1014,6 +1022,10 @@
   {
     "id": "gaterouter",
     "file": "gaterouter.json"
+  },
+  {
+    "id": "gebai",
+    "file": "gebai.json"
   },
   {
     "id": "ultrasafe",
@@ -2210,6 +2222,10 @@
   {
     "id": "ohmygpt",
     "file": "ohmygpt.json"
+  },
+  {
+    "id": "olaverselab",
+    "file": "olaverselab.json"
   },
   {
     "id": "thalam",
@@ -3544,6 +3560,10 @@
     "file": "avelin.json"
   },
   {
+    "id": "avernic",
+    "file": "avernic.json"
+  },
+  {
     "id": "dubheai",
     "file": "dubheai.json"
   },
@@ -3666,5 +3686,9 @@
   {
     "id": "skytells",
     "file": "skytells.json"
+  },
+  {
+    "id": "infiniteware",
+    "file": "infiniteware.json"
   }
 ]

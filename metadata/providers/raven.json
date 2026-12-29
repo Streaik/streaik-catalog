@@ -2,7 +2,8 @@
   "name": "Raven",
   "description": "OpenAI-compatible inference for chat, embeddings and reranking.",
   "urls": {
-    "homepage": "https://raven.graphn.ai"
+    "homepage": "https://raven.graphn.ai",
+    "docs": "https://raven.graphn.ai/docs"
   },
   "category": "inference_compute",
   "apiBaseUrl": "https://raven.graphn.ai/api/inference",

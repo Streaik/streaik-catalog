@@ -1,0 +1,18 @@
+{
+  "name": "OlaverseLab",
+  "description": "Small, task-specific open models for African and other languages, covering decisions, document extraction, language identification, diacritic restoration, text to speech and question generation.",
+  "icons": [
+    {
+      "src": "https://www.olaverselab.com/lovable-uploads/b3a511f8-03ca-4129-b1c8-d08e38558934.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.olaverselab.com",
+    "docs": "https://docs.olaverselab.com",
+    "pricing": "https://docs.olaverselab.com/reference/billing",
+    "privacyPolicy": "https://www.olaverselab.com/privacy",
+    "termsOfService": "https://www.olaverselab.com/terms"
+  },
+  "providerCountry": "GB",
+  "category": "model_provider"
+}

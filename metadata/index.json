@@ -1058,6 +1058,10 @@
       "sha256": "916bd13bf09453084331f4230b64960f1e3ffee65ee1f9dba561c71f77a0d774"
     },
     {
+      "file": "pricing/providers/avernic.json",
+      "sha256": "8218b045f7800724b2f32041c48a76222bb3e164f5679674528670cf15c3cc8b"
+    },
+    {
       "file": "pricing/providers/avian.json",
       "sha256": "eeb85a04d63e8b3d91db98178dc2b8074e63e86a9b6aa331b1c0fd6cdd1dd50f"
     },
@@ -1770,6 +1774,10 @@
       "sha256": "745cfd4daaeb49c3518bd1e0658b15922d395dab3a5eb4b174b7ad84437c4329"
     },
     {
+      "file": "providers/avernic.json",
+      "sha256": "6b722ae5c11c68ee51d74809b9bf3e65994e15d5faa97dcf872fde3292a58fae"
+    },
+    {
       "file": "providers/avian.json",
       "sha256": "3c24f3ac372fbc5dbc80d2e777f4694d300e942fcbc44d14eb3f868bc7945de0"
     },
@@ -1911,7 +1919,7 @@
     },
     {
       "file": "providers/bytez.json",
-      "sha256": "019821bfb22732dfbf2d0254000cf69c2289bffd47b341f5af5a250981caa39a"
+      "sha256": "66f24416af8418e9d2c9f18927d40ba54849ee060cbaa6cd7c5803ef5594bad9"
     },
     {
       "file": "providers/cadenya.json",
@@ -2139,7 +2147,7 @@
     },
     {
       "file": "providers/creeksidecompute.json",
-      "sha256": "05c87e21afe6d0d167267d1e57d31d00956499216f3b7edb1fae315d844d6597"
+      "sha256": "0689288cb28c071eba0ce01ad4ba55d98646f250eae852d03f19475dfb6bffeb"
     },
     {
       "file": "providers/creora.json",
@@ -2474,6 +2482,10 @@
       "sha256": "b485cb6478f2a1acc4e6e1e2ce939f41b36cae10361d0d983d72bd999aca16f5"
     },
     {
+      "file": "providers/fotohub.json",
+      "sha256": "166f26a905c430431c434fc43659ef4a0f976ace6a0b49d66bb20bf58da92a05"
+    },
+    {
       "file": "providers/founden.json",
       "sha256": "b02b74098994200ccfc410105e1186a6b20d16a28f234b345a64ccb55f911901"
     },
@@ -2516,6 +2528,10 @@
     {
       "file": "providers/gaterouter.json",
       "sha256": "a9cab3d4dbd167322e2cf49e35846d5755019e855bb89b5be05d3f435b4c3abb"
+    },
+    {
+      "file": "providers/gebai.json",
+      "sha256": "c3dd6fc3c4131b06832134fb4a4d0d6509c222e6b694e2ffa12cb91e2337adaf"
     },
     {
       "file": "providers/geekai.json",
@@ -2783,7 +2799,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "32e6914ec4a99a0e8456675320bb1789ceec8ffc7c27e054a8d536ed3e090b04"
+      "sha256": "97ac8d16f5743f37da5a883dc681595dbda63c8d5959ef88c5c39aac45456dee"
     },
     {
       "file": "providers/indierouter.json",
@@ -2832,6 +2848,10 @@
     {
       "file": "providers/inferway.json",
       "sha256": "3d2d11cc30a337ca5ea0b8eaa4b38c54ff4a0421dcbeb45fa6f845302a7155b5"
+    },
+    {
+      "file": "providers/infiniteware.json",
+      "sha256": "33fbcf1fd9c7ffb9e6e5d014c83c52c3f36437b4acfbb7575779dcdc9f84ac4b"
     },
     {
       "file": "providers/infomaniak.json",
@@ -3067,7 +3087,7 @@
     },
     {
       "file": "providers/litai.json",
-      "sha256": "af38bde542491053475955b2881548c6b2ed2bcf68bb34cfa9df4d34f1bd0894"
+      "sha256": "962e416bd43c386888f560e2e0f87fef557b56e1ce33bd11450178bafaea137a"
     },
     {
       "file": "providers/literouter.json",
@@ -3312,6 +3332,10 @@
     {
       "file": "providers/miapi.json",
       "sha256": "5f05925ed55fe02af5fc71e8103ea52cfc2b40eb5058e6d528752fe8422c6281"
+    },
+    {
+      "file": "providers/mibyan.json",
+      "sha256": "af01c4b2b449dccdaa66b15d3608e601e8987203593429483c81a311aeae9c01"
     },
     {
       "file": "providers/mihuai.json",
@@ -3664,6 +3688,10 @@
     {
       "file": "providers/ohmygpt.json",
       "sha256": "4ab589b55a11583826ae8289a82890f3b588a547ead4b20616da277f0ba50e35"
+    },
+    {
+      "file": "providers/olaverselab.json",
+      "sha256": "21a22aa01100096c1044a27989a50a7a4363040a45862611798c1bee7ccf3a8e"
     },
     {
       "file": "providers/olgu.json",
@@ -4019,7 +4047,7 @@
     },
     {
       "file": "providers/raven.json",
-      "sha256": "d23527daaa33cf78e683b5f17db6a2c841086fd8eaf9c151f174516e582c947d"
+      "sha256": "4ccddb1c1e1a8436054fc13335dcb1b1c3702a0963b12274c083dad79748fc5e"
     },
     {
       "file": "providers/raxai.json",

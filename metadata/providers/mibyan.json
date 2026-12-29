@@ -1,0 +1,18 @@
+{
+  "name": "Mibyan",
+  "description": "Arabic-first AI platform from Oman with an OpenAI-compatible API for Mibyan 4.1, a Kimi K2.5-based mixture-of-experts model, and a catalog of models from other providers.",
+  "icons": [
+    {
+      "src": "https://mibyanai.com/brand/icon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://mibyanai.com",
+    "docs": "https://docs.mibyanai.com",
+    "pricing": "https://mibyanai.com/pricing",
+    "privacyPolicy": "https://mibyanai.com/privacy",
+    "termsOfService": "https://mibyanai.com/terms"
+  },
+  "providerCountry": "OM",
+  "category": "model_provider"
+}
