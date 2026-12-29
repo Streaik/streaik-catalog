@@ -1994,6 +1994,10 @@
       "sha256": "a7c784aff1e068f32ce08a355588241bfb4297302a6b7db6528bfbf7a3bef6bc"
     },
     {
+      "file": "providers/butlercompute.json",
+      "sha256": "bf0804e4a99388623862d3f59af6907dab4d24511abf9c051283fe45bebd5e11"
+    },
+    {
       "file": "providers/byteit.json",
       "sha256": "662545cf8de027cc3cd3ad5506f96d1af48b97095b837753310b4b17444e0375"
     },
@@ -2915,7 +2919,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "8a2576ca20501bd2dce668ef56506bd88417ed335c9d1c0be734bab8be88b940"
+      "sha256": "5c0c4b1090e32aae0f7aac4c8e996716037d950b228e5416608355b9dee5ebf2"
     },
     {
       "file": "providers/indierouter.json",
