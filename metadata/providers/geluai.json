@@ -1,0 +1,11 @@
+{
+  "name": "GeluAI",
+  "description": "Fast, private inference for open and custom models, with zero data retention always on.",
+  "urls": {
+    "homepage": "https://gelu.ai",
+    "docs": "https://docs.gelu.ai",
+    "pricing": "https://gelu.ai/models"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute"
+}
