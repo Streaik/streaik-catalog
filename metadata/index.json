@@ -2814,6 +2814,10 @@
       "sha256": "458bc3fee24674a6e0637f3a7468558f330ab011f95cfdafa14bf68121ab9be4"
     },
     {
+      "file": "providers/hopscotchlabs.json",
+      "sha256": "8dd1476158b26012fc07f036c3052aaeeb14524de72d062c1d62b4c38990ddef"
+    },
+    {
       "file": "providers/horayai.json",
       "sha256": "1670560c014f272bbdd0a316bed8472afc3d31a35d872ce437363037cc75fd1b"
     },
@@ -2895,7 +2899,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "6cd04f00803a297ea0c7470856dde0cf17d5436991a6b4b415e728898e00f70f"
+      "sha256": "e19948f61384b107ade498d78d0380d30bd528eedc8c3399be8b69a0035b4dec"
     },
     {
       "file": "providers/indierouter.json",
