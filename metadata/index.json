@@ -3103,7 +3103,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9f5de6641f5700f7e7294d504d683e9b438af941e9e18e50552a0bf25a49ab97"
+      "sha256": "d05b9ca75aad1e71cc7c7b1eb0a5574b794a2370b2b14df07355bee2424eb0d3"
     },
     {
       "file": "providers/indierouter.json",
@@ -4148,6 +4148,10 @@
     {
       "file": "providers/openhands.json",
       "sha256": "52f9332f253d650d98476d8a6bf5e32a063a3fdf7a44704bb6488aaaf4cb9e7b"
+    },
+    {
+      "file": "providers/openinfer.json",
+      "sha256": "629158adf15f7db8caa07ac92ed25becd0c3b247298e5949cd2a0f4215d826a8"
     },
     {
       "file": "providers/openlimits.json",

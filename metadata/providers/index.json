@@ -4030,5 +4030,9 @@
   {
     "id": "tsubasa",
     "file": "tsubasa.json"
+  },
+  {
+    "id": "openinfer",
+    "file": "openinfer.json"
   }
 ]

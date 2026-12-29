@@ -1,0 +1,12 @@
+{
+  "name": "OpenInfer",
+  "description": "AI systems lab running inference on its own cloud with OpenAI-compatible and Anthropic-compatible APIs for open models.",
+  "urls": {
+    "homepage": "https://openinfer.ai",
+    "console": "https://console.openinfer.ai",
+    "privacyPolicy": "https://openinfer.ai/privacy/",
+    "termsOfService": "https://openinfer.ai/terms/"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute"
+}
