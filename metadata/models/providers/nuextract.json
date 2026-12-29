@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "nuextract/nuextract-3",
+      "object": "model",
+      "owned_by": "NuMind",
+      "name": "NuExtract 3",
+      "description": "Multimodal, multilingual structured extraction and Markdown conversion.",
+      "type": "language"
+    }
+  ]
+}
