@@ -9,11 +9,10 @@
   "urls": {
     "homepage": "https://sea-lion.ai",
     "docs": "https://docs.sea-lion.ai",
-    "console": "https://playground.sea-lion.ai"
+    "console": "https://playground.sea-lion.ai",
+    "privacyPolicy": "https://sea-lion.ai/privacy-policy/",
+    "termsOfService": "https://sea-lion.ai/terms-of-use/"
   },
   "providerCountry": "SG",
-  "category": "gateway_router",
-  "inferenceRegions": [
-    "World"
-  ]
+  "category": "model_provider"
 }
