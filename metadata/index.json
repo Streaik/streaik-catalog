@@ -614,6 +614,10 @@
       "sha256": "51a678cee16e55dff1561841b2b40e9441d7592fa4fda1c9df377f5e8179adfb"
     },
     {
+      "file": "models/providers/asicloud.json",
+      "sha256": "d3fb5556f7e9b449ff05754bce36d70ec5f24643b7c0bc8e6d73f4a7ceb48007"
+    },
+    {
       "file": "models/providers/asione.json",
       "sha256": "30d417d0ff66a6852b49a184c3952fc66daebd495e1d12e6a225390cd3d22fba"
     },
@@ -1846,6 +1850,10 @@
       "sha256": "ca94841d71ccfb9181e6ce52883670b94899aa085c1a24a42e40d10a53c5df6e"
     },
     {
+      "file": "providers/asicloud.json",
+      "sha256": "6d2dca85f4e5c1528ddc1e8596e21132d64ed4589301737f153402e17a6569f3"
+    },
+    {
       "file": "providers/asione.json",
       "sha256": "d15a6d2bb65fa44d060c68adc93621a18d72f46f9a1bde7ca8d46e19ba578055"
     },
@@ -3027,7 +3035,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "b65c629568d249fdb8fd80929a31f98ed8723da79dabd636844d8c60941da5a4"
+      "sha256": "9c58e9ed9b07a6ef3ef73bcf0c9c7aee202fab5a06106d7d7ac8669b3edff621"
     },
     {
       "file": "providers/indierouter.json",

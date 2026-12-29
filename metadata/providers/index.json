@@ -3942,5 +3942,9 @@
   {
     "id": "tessera",
     "file": "tessera.json"
+  },
+  {
+    "id": "asicloud",
+    "file": "asicloud.json"
   }
 ]
