@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "cadc6194efbc1505793aabfa1e599ff4fd93321298cd4f7abc0a440d51b51fee"
+      "sha256": "0967a83dff33c88c74d0f09612059006ef5e700172c4284a867e57475db8f23c"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -428,6 +428,10 @@
     {
       "file": "forms/sandai/video.json",
       "sha256": "9421922b7455ad73730f6b8f725eed9fb1706523b922261a15df9a4ff3ead1ad"
+    },
+    {
+      "file": "forms/sawtakarabi/speech.json",
+      "sha256": "8cd19dc63f1fc6ae3b96464929cf69e38e064ff186bb6be579f127348012065c"
     },
     {
       "file": "forms/smallestai/speech.json",
@@ -1356,6 +1360,10 @@
     {
       "file": "pricing/providers/sarvam.json",
       "sha256": "985316a34a5fe49b66e1bb384f62fd80625c437e551314bcb495389e608e34cd"
+    },
+    {
+      "file": "pricing/providers/sawtakarabi.json",
+      "sha256": "4b854f571a918f4a217873ec8472cf5c08706f0fcf288cd3b6a3f68b816fe99c"
     },
     {
       "file": "pricing/providers/selinaai.json",
@@ -2875,7 +2883,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "b334c7334c023cf70035fbd7408ea52d65ebd7d036a33de936bb75d85a5919ac"
+      "sha256": "019a5d83bff2bc033b7a4e5dcc31f3d141ed42a6710d9656a8648e1c7908faea"
     },
     {
       "file": "providers/indierouter.json",
@@ -4376,6 +4384,10 @@
     {
       "file": "providers/sarvam.json",
       "sha256": "cf19e3655b528ba20f6ea1409c8e0ba6d3f97e7eb63814d4870adec6373b1888"
+    },
+    {
+      "file": "providers/sawtakarabi.json",
+      "sha256": "00cc24d7b9038ced2c8bad9bdc04429ccade5ac8fe0c51eec9ff7fd403fabb70"
     },
     {
       "file": "providers/scaleway.json",

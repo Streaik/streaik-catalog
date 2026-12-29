@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SawtakArabi speech settings",
+  "type": "object",
+  "properties": {
+    "normalize_text": { "title": "Normalize text", "type": "boolean" },
+    "enhance_pronunciation": { "title": "Enhance pronunciation", "type": "boolean" },
+    "cfg_value": { "title": "Guidance", "type": "number", "minimum": 0, "maximum": 10 },
+    "temperature": { "title": "Temperature", "type": "number", "minimum": 0, "maximum": 2 }
+  }
+}

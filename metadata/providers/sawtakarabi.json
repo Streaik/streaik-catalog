@@ -1,0 +1,13 @@
+{
+  "name": "SawtakArabi",
+  "description": "Arabic text-to-speech for voice agents with natural pronunciation, local dialects and voice cloning.",
+  "urls": {
+    "homepage": "https://sawtakarabi.ai",
+    "docs": "https://sawtakarabi.ai/docs",
+    "console": "https://sawtakarabi.ai/dashboard",
+    "pricing": "https://sawtakarabi.ai/pricing",
+    "privacyPolicy": "https://sawtakarabi.ai/privacy",
+    "termsOfService": "https://sawtakarabi.ai/terms"
+  },
+  "category": "media_voice"
+}
