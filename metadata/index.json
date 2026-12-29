@@ -1062,6 +1062,10 @@
       "sha256": "152720f1456d5d2b35c189daf4752d87f2c483a9c5a35dc663cff82fe9811962"
     },
     {
+      "file": "pricing/providers/apollo11.json",
+      "sha256": "e4bcd9e2ed04604d21f93e09217b0a49f463734517c43707bb20a741c70b9875"
+    },
+    {
       "file": "pricing/providers/arklabs.json",
       "sha256": "cf8af09e39088763a4b83d73a40a78d9bb2d05144a1dd037d4a9ad90ff74415a"
     },
@@ -1716,6 +1720,10 @@
     {
       "file": "providers/apiyi.json",
       "sha256": "c3fa9d2ec4a68e987c4555f886d92665c8a21940cdd13acd22d36529e6921c03"
+    },
+    {
+      "file": "providers/apollo11.json",
+      "sha256": "aa6ea2c23e831bbe3db5aafafb50b0aec3419b2c7a4cf0513fe25e715913023e"
     },
     {
       "file": "providers/appnz.json",
@@ -2867,7 +2875,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d7afcf4017d714ffc3a864cf6153f443d6371634103e36ddfa588bef1ed8e00b"
+      "sha256": "b334c7334c023cf70035fbd7408ea52d65ebd7d036a33de936bb75d85a5919ac"
     },
     {
       "file": "providers/indierouter.json",
