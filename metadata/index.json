@@ -2891,7 +2891,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c1231a7de0892e2d9d746a42594f35d9a22c65e8d06fccb6297d7104f0ecc384"
+      "sha256": "944d225c237bd1281421baf0e1d74110191743423677464c1e05fdd8da0bb635"
     },
     {
       "file": "providers/indierouter.json",
@@ -3420,6 +3420,10 @@
     {
       "file": "providers/messari.json",
       "sha256": "d2756bb096b897c6cc36a4d9fb602d7d4a438513bd43887cb902c6b26dba1536"
+    },
+    {
+      "file": "providers/metaconnect.json",
+      "sha256": "a63766497a81c5a37474c8e302d59da1acdc210ae2bec716028c20b1e06f2665"
     },
     {
       "file": "providers/mia21.json",
