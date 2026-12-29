@@ -1,0 +1,12 @@
+{
+  "name": "DataVault",
+  "description": "Data Vault Cloud is Pakistan's sovereign AI cloud, offering GPU compute, fine-tuning and an OpenAI-compatible inference API for open-weight and Urdu models, served from Karachi and billed in PKR.",
+  "urls": {
+    "homepage": "https://datavault.com.pk/"
+  },
+  "providerCountry": "PK",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}

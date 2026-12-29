@@ -1660,6 +1660,10 @@
     "file": "dataforseo.json"
   },
   {
+    "id": "datavault",
+    "file": "datavault.json"
+  },
+  {
     "id": "cloudferro",
     "file": "cloudferro.json"
   },
