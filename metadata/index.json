@@ -1798,6 +1798,10 @@
       "sha256": "cb4e3c6fd690a467cf30bbd52174d129d61082cf9613a3177e0e5097f645102e"
     },
     {
+      "file": "providers/athanlab.json",
+      "sha256": "b6b1757d12b5561021ad26cec1dbc3a6da5b75c7c32d1babd725ec2bb4866d08"
+    },
+    {
       "file": "providers/athena.json",
       "sha256": "6871b436da17be4c9f29a8a3a3d659442faa84bc70027eeeded57d6018126a92"
     },
@@ -2887,7 +2891,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "6764be2ff81917f718a7d3eab4b4b05a2f06c8c2df24c041835dc1bbb278a46c"
+      "sha256": "c1231a7de0892e2d9d746a42594f35d9a22c65e8d06fccb6297d7104f0ecc384"
     },
     {
       "file": "providers/indierouter.json",
