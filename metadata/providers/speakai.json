@@ -10,7 +10,7 @@
     "console": "https://app.speakai.co/developers/apikeys"
   },
   "category": "media_voice",
-  "country": "CA",
+  "providerCountry": "CA",
   "inferenceRegions": [
     "Americas"
   ]

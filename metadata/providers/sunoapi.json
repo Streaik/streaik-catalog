@@ -13,7 +13,7 @@
     "termsOfService": "https://sunoapi.org/terms-of-use",
     "privacyPolicy": "https://sunoapi.org/privacy-policy"
   },
-  "country": "US",
+  "providerCountry": "US",
   "inferenceRegions": [
     "World"
   ]

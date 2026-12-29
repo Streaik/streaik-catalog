@@ -4895,7 +4895,7 @@
     },
     {
       "file": "providers/speakai.json",
-      "sha256": "1caefb30cb0f358ce9b6ee5862a0741940138e1f0e34ff45177c8767121a2fd3"
+      "sha256": "f490118485f95c2119e45bf74ae648b21434adac34a088c7d2a3c17219c7b010"
     },
     {
       "file": "providers/speechactors.json",
@@ -4991,7 +4991,7 @@
     },
     {
       "file": "providers/sunoapi.json",
-      "sha256": "985c2bdb9e91f32af5d747dfac36a8fc75d058af83bb407001b7178bee252ab1"
+      "sha256": "e225b874b1457c6fcb934eebb7dbbca0c6a617ee453aa747112bfea8c2cb8da9"
     },
     {
       "file": "providers/superagentslabs.json",
