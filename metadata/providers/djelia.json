@@ -1,0 +1,13 @@
+{
+  "name": "Djelia",
+  "description": "Bambara speech-to-text, text-to-speech and translation between Bambara, French and English through an OpenAI-compatible API.",
+  "urls": {
+    "homepage": "https://www.djelia.cloud",
+    "docs": "https://docs.djelia.cloud",
+    "console": "https://console.djelia.cloud",
+    "termsOfService": "https://www.djelia.cloud/terms",
+    "privacyPolicy": "https://www.djelia.cloud/privacy"
+  },
+  "providerCountry": "ML",
+  "category": "media_voice"
+}
