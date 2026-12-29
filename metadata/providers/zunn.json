@@ -1,0 +1,12 @@
+{
+  "name": "Zunn",
+  "description": "Sovereign applied AI platforms for legal and tax research, ecommerce customer support, and low-latency multilingual voice AI with text-to-speech, speech-to-text and WebSocket streaming.",
+  "urls": {
+    "homepage": "https://getzunn.com",
+    "docs": "https://getzunn.com/sono/developers",
+    "privacyPolicy": "https://getzunn.com/legal/privacy",
+    "termsOfService": "https://getzunn.com/legal/terms"
+  },
+  "providerCountry": "BD",
+  "category": "app_tools"
+}

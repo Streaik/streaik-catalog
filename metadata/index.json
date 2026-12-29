@@ -2939,7 +2939,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "96257b938503d5eafc8b3ced6be52307ae9a348d11581038df65ce1e4ba5a0e0"
+      "sha256": "0692776c68044efa3827374b14ee7572ddd12ec1d21eb57cfa4701672dd51451"
     },
     {
       "file": "providers/indierouter.json",
@@ -5340,6 +5340,10 @@
     {
       "file": "providers/zoom.json",
       "sha256": "d1eeb63d9d4b99a493c2d5d9f505da31107b7bb3a6cb0cc336d0e5bf010e4692"
+    },
+    {
+      "file": "providers/zunn.json",
+      "sha256": "50a5329ea98654a3d90bf315343848024dc19406867e6961132a59a54db0a027"
     },
     {
       "file": "providers/zyloapi.json",
