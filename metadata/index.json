@@ -678,6 +678,10 @@
       "sha256": "6dfd8ce15613e5863cf37bd9e996760e1ab29ff7265129292f03056df739f5aa"
     },
     {
+      "file": "models/providers/eevo.json",
+      "sha256": "b6878da073e7924998af5bf2d29f2a26df3ade33b6793427b5c9d15659b82abc"
+    },
+    {
       "file": "models/providers/epho.json",
       "sha256": "9ac44b0de6a1f2c8330683300e9ce169dec1b16599c52edf7dc20eb272755162"
     },
@@ -2414,6 +2418,10 @@
       "sha256": "56d0b4ac1b729c640fe3f33521d1dfd8e438f017dfbe962c62b7674c128ccd5d"
     },
     {
+      "file": "providers/eevo.json",
+      "sha256": "76cfea5677049b914b36d3e370b3e42178943affb06715d8d7b086e7f3fec7f6"
+    },
+    {
       "file": "providers/eldrim.json",
       "sha256": "e4cd3e0d47bc7793b107e2b5362e9743484f280029959fe37fb92b4fe2b09ecc"
     },
@@ -2919,7 +2927,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5c0c4b1090e32aae0f7aac4c8e996716037d950b228e5416608355b9dee5ebf2"
+      "sha256": "30e16a8f6599cd78e22f805800ba42fc70d073bc4d9ad44a516fa49639501de8"
     },
     {
       "file": "providers/indierouter.json",

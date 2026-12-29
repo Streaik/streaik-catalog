@@ -1608,6 +1608,10 @@
     "file": "edgespeak.json"
   },
   {
+    "id": "eevo",
+    "file": "eevo.json"
+  },
+  {
     "id": "libertai",
     "file": "libertai.json"
   },
