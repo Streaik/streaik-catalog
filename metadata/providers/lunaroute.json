@@ -1,0 +1,21 @@
+{
+  "name": "LunaRoute",
+  "description": "Fixed-price inference for agents on curated open-weight models, with priority concurrency, automatic overflow and zero retention of standard prompts and responses.",
+  "icons": [
+    {
+      "src": "https://www.lunaroute.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.lunaroute.com/",
+    "console": "https://app.lunaroute.com/",
+    "docs": "https://docs.lunaroute.com/",
+    "pricing": "https://www.lunaroute.com/pricing.md",
+    "privacyPolicy": "https://www.lunaroute.com/privacy-policy/",
+    "termsOfService": "https://www.lunaroute.com/terms/"
+  },
+  "providerCountry": "US",
+  "category": "inference_compute"
+}

@@ -412,6 +412,10 @@
     "file": "luminoai.json"
   },
   {
+    "id": "lunaroute",
+    "file": "lunaroute.json"
+  },
+  {
     "id": "llmtr",
     "file": "llmtr.json"
   },

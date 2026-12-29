@@ -3051,7 +3051,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "58020b69ca76228b315b28942058d46b2544663f5043598bebcd3a00f98ff35f"
+      "sha256": "611cdeb8f24caea47d2fba3f16ad751b18e2a776afb2dad3605b205e9772dbd2"
     },
     {
       "file": "providers/indierouter.json",
@@ -3468,6 +3468,10 @@
     {
       "file": "providers/luminoai.json",
       "sha256": "3ff77d0365c7e659dc14bee3a63fcec996b025c41787cf5b6814e78f81adbca4"
+    },
+    {
+      "file": "providers/lunaroute.json",
+      "sha256": "f81b1cd964b6fdbe09368849457e19571424ab2f120a7ee1e6c1a35e52cf967e"
     },
     {
       "file": "providers/lunoassist.json",
