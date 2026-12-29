@@ -3051,7 +3051,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "611cdeb8f24caea47d2fba3f16ad751b18e2a776afb2dad3605b205e9772dbd2"
+      "sha256": "e27fc3ec674ee9df8d3fcdd62aac9d97b15bfb32886d161efafc4f141682655c"
     },
     {
       "file": "providers/indierouter.json",
@@ -4800,6 +4800,10 @@
     {
       "file": "providers/sonnalabs.json",
       "sha256": "cc2d7e9851b1c1d05528b80aaf3c2e0d3a85ea8d111de7c51470f58a5ede96de"
+    },
+    {
+      "file": "providers/soverana.json",
+      "sha256": "4d4307632231b30dc156185ac41bf94effe2fe62dc4dd793ed80c8caf1b63fcb"
     },
     {
       "file": "providers/sovereigneg.json",
