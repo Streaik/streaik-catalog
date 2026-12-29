@@ -2799,7 +2799,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "97ac8d16f5743f37da5a883dc681595dbda63c8d5959ef88c5c39aac45456dee"
+      "sha256": "2e6fa4a9eea72e50f782a41d24c2dd2498b8e83c14b85afbdad11eea296f54f3"
     },
     {
       "file": "providers/indierouter.json",
@@ -3608,6 +3608,10 @@
     {
       "file": "providers/noduscompute.json",
       "sha256": "41e0a43cf85ae5b6789037a9d6453bae91431f83727f5fc32086e32cd36ab68b"
+    },
+    {
+      "file": "providers/noirdoc.json",
+      "sha256": "70026bc06d0be30b8f00c3ca2dc1a5e4157ffcd5aae1f86c7f1e87d1889f842b"
     },
     {
       "file": "providers/noiz.json",
