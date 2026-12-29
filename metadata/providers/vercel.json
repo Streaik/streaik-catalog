@@ -3,7 +3,9 @@
   "description": "A unified gateway for discovering, using, and observing AI models.",
   "urls": {
     "homepage": "https://vercel.com",
-    "docs": "https://vercel.com/docs/ai-gateway"
+    "docs": "https://vercel.com/docs/ai-gateway",
+    "privacyPolicy": "https://vercel.com/legal/privacy-notice",
+    "termsOfService": "https://vercel.com/legal/terms"
   },
   "providerCountry": "US",
   "category": "gateway_router"
