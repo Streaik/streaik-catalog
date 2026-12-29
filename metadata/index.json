@@ -3051,7 +3051,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "8fa644141e83a51185bbe58d8209e63f1f30bc77ce25c5f8ab6e02953b184d2e"
+      "sha256": "56084580f341cfed864908f3cb64bc259f564f9ed127af27771344c970f5447b"
     },
     {
       "file": "providers/indierouter.json",
@@ -4564,6 +4564,10 @@
     {
       "file": "providers/s2speech.json",
       "sha256": "fb32c45227e5e887fa88081c17168361148201201aa72a0fff4278e0739ca3c6"
+    },
+    {
+      "file": "providers/saidzoda.json",
+      "sha256": "88aabd2ca73c170b25b8b8e2784e2a4843e11545c1137579e009814ada125283"
     },
     {
       "file": "providers/sailresearch.json",
