@@ -13,6 +13,7 @@
     "privacyPolicy": "https://blade.sh/legal/privacy",
     "docs": "https://blade.sh/docs/api-reference"
   },
+  "providerCountry": "FR",
   "inferenceRegions": [
     "Europe"
   ],
