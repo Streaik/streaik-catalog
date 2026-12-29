@@ -1,0 +1,12 @@
+{
+  "name": "HOSTIN.UZ",
+  "description": "Uzbekistan hosting company with a Voice API for text-to-speech and speech-to-text in Uzbek, Russian, English and more.",
+  "urls": {
+    "homepage": "https://hostin.uz",
+    "docs": "https://api.hostin.uz/docs",
+    "console": "https://voice.hostin.uz",
+    "termsOfService": "https://hostin.uz/terms"
+  },
+  "providerCountry": "UZ",
+  "category": "media_voice"
+}

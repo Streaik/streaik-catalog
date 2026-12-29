@@ -762,6 +762,10 @@
       "sha256": "aa2d9023e2bfeda202179911d4949698a774e749644cd643aac10e95d160558b"
     },
     {
+      "file": "models/providers/hostinuz.json",
+      "sha256": "fe02c1727d90806a85010711bce862e3cb0d71e33321e648c43318de6b7f7de4"
+    },
+    {
       "file": "models/providers/hyperresearch.json",
       "sha256": "56b68774339401b925c8373258f3fe99e52a20aad5d11a11badc9b5270ec372b"
     },
@@ -2922,6 +2926,10 @@
       "sha256": "1670560c014f272bbdd0a316bed8472afc3d31a35d872ce437363037cc75fd1b"
     },
     {
+      "file": "providers/hostinuz.json",
+      "sha256": "a0ebb353ec165100f6908b5a293b9c1bf12d14690d037121a3cc81369cbfa314"
+    },
+    {
       "file": "providers/hostyourai.json",
       "sha256": "7682edf038b94ea0e99429c68d75dcee062ecd02e3e754194b377fdd933a7651"
     },
@@ -2999,7 +3007,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "b9df34a35bb35870902253ca18e8b8fd6b70a28fe30b6ab50afd91f26c847927"
+      "sha256": "2e0b5af7529a118eed818aa917b2c5dbcf09a1aa1eb8f1ffeca4aae68604eb31"
     },
     {
       "file": "providers/indierouter.json",
