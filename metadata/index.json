@@ -3035,7 +3035,7 @@
     },
     {
       "file": "providers/lighton.json",
-      "sha256": "997238019ffeaac971716de562876a26c3318777e9e1cdecbebe16964d22cfdb"
+      "sha256": "4e35839688d4728d7d830f6142b20c364ae3229c58e4ab26b9c7c1c466107792"
     },
     {
       "file": "providers/lilac.json",
@@ -3583,7 +3583,7 @@
     },
     {
       "file": "providers/nomic.json",
-      "sha256": "3e2afca109d372bf3e0d6a6b2cc3b0d68a7c00cec4a885474c63b6a7342a5a3b"
+      "sha256": "1213bca61fec7855443c0305ef813c49b5429dec666d9ec3398a3072da39ad47"
     },
     {
       "file": "providers/nonkycai.json",
@@ -5039,7 +5039,7 @@
     },
     {
       "file": "providers/zyphra.json",
-      "sha256": "73c19689c388fafe658af3c23452217d3d94da1c4a66183755d0db0823e043e8"
+      "sha256": "824ce23047fb62f186379ec63b2ee32d18646bc5fad59b58f9121ea8454623ae"
     }
   ]
 }

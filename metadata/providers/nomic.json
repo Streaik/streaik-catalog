@@ -3,7 +3,9 @@
   "description": "APIs for embedding, searching, and working with text and images.",
   "urls": {
     "homepage": "https://www.nomic.ai",
-    "docs": "https://docs.nomic.ai/api/overview"
+    "docs": "https://docs.nomic.ai/api/overview",
+    "privacyPolicy": "https://www.nomic.ai/privacy-policy",
+    "termsOfService": "https://www.nomic.ai/terms-of-service"
   },
   "providerCountry": "US",
   "category": "model_provider"

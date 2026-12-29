@@ -3,7 +3,9 @@
   "description": "Enterprise AI search platform for grounding applications in private document repositories.",
   "urls": {
     "homepage": "https://www.lighton.ai",
-    "docs": "https://developers.lighton.ai"
+    "docs": "https://developers.lighton.ai",
+    "privacyPolicy": "https://developers.lighton.ai/legal/privacy-policy",
+    "termsOfService": "https://developers.lighton.ai/legal/terms-of-service"
   },
   "providerCountry": "FR",
   "category": "search_data"
