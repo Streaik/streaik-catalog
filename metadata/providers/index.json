@@ -3874,5 +3874,9 @@
   {
     "id": "zunn",
     "file": "zunn.json"
+  },
+  {
+    "id": "cloudraker",
+    "file": "cloudraker.json"
   }
 ]
