@@ -1,0 +1,20 @@
+{
+  "name": "Shihab",
+  "description": "Arabic speech to text and text to speech API covering Palestinian Arabic and every other Arabic dialect, with pre-recorded, async and real-time streaming transcription.",
+  "icons": [
+    {
+      "src": "https://shihab.co.uk/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://voice.shihab.co.uk",
+    "docs": "https://voice.shihab.co.uk/docs",
+    "console": "https://voice.shihab.co.uk/console",
+    "pricing": "https://voice.shihab.co.uk/pricing",
+    "privacyPolicy": "https://voice.shihab.co.uk/legal/privacy",
+    "termsOfService": "https://voice.shihab.co.uk/legal/terms"
+  },
+  "providerCountry": "GB",
+  "category": "media_voice"
+}
