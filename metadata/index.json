@@ -1110,6 +1110,10 @@
       "sha256": "0c2598cec9f58d3c03eee2e4be033bb1a68bbc137ccf6c1fcdef3508acca2bc4"
     },
     {
+      "file": "pricing/providers/djelia.json",
+      "sha256": "fd97ceeb4d9d4b0405f90600974c095020a01334bae8e76b554b7f3fa77ec54e"
+    },
+    {
       "file": "pricing/providers/dubheai.json",
       "sha256": "50ef8c9946603788fe63b3ae5fe140d25ee32a085e0c2d9519ba38ad78418ddb"
     },
@@ -1770,6 +1774,10 @@
       "sha256": "7e13edb4d43e315df9f081ce5826a30d09e702e8a69a86590bda3a2b78468592"
     },
     {
+      "file": "providers/bairlab.json",
+      "sha256": "683bf64abd34fcf91e2585f303934ab7d80e6c13a92296f81bed86d40d6f5a2d"
+    },
+    {
       "file": "providers/bananapeel.json",
       "sha256": "da809bcf7f5f19d97c233abce6d68391f8bff50fe9cdeb44b22509d5b33304a3"
     },
@@ -2220,6 +2228,10 @@
     {
       "file": "providers/ditfa.json",
       "sha256": "639ec8c786e160e9a57d6a00769fcbd7dedef4f8cfab4dd1049e6cfc8fec9fdc"
+    },
+    {
+      "file": "providers/djelia.json",
+      "sha256": "d7515a5b085e1861eadc838b2ad2c4311037f4ece5f203b5f28247470367f98c"
     },
     {
       "file": "providers/docketrouter.json",
@@ -2751,7 +2763,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9dea2aa5dbe8262868a9b57608c1cdc80eed55dc643bd9e5f3aee37dee96c8e9"
+      "sha256": "e65c0bcab475c233edd5d61800dd72185314a4f75d4ff7aa6d884e5d17e344d5"
     },
     {
       "file": "providers/indierouter.json",

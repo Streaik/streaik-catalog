@@ -1,0 +1,10 @@
+{
+  "name": "BairLab",
+  "description": "African voice AI for speech-to-text, text-to-speech and translation, optimized for code-switching across Pidgin, English and French.",
+  "urls": {
+    "homepage": "https://bairlab.com",
+    "docs": "https://bairlab.com/docs"
+  },
+  "providerCountry": "CM",
+  "category": "media_voice"
+}
