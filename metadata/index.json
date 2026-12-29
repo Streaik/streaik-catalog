@@ -1014,6 +1014,10 @@
       "sha256": "a74305a97d07f2cb48d1a164d4963587f42c870e2e64abd14c973db3c82a3a72"
     },
     {
+      "file": "pricing/providers/agnesai.json",
+      "sha256": "855169d4bc86f3ee698e7cc0a56e192c562b3b29254e518fb1fe64df7c2986c3"
+    },
+    {
       "file": "pricing/providers/ai21.json",
       "sha256": "846cfc722694ea12f3a641cdfae58ff8ba85c398e67a098616c6a751ee46aa6c"
     },
