@@ -1,0 +1,14 @@
+{
+  "name": "OpenParser",
+  "description": "Document parsing and extraction API that turns PDFs and images into markdown, layout elements and schema-based JSON with source lineage.",
+  "urls": {
+    "homepage": "https://www.openparser.dev",
+    "docs": "https://docs.openparser.dev",
+    "termsOfService": "https://www.eigenpal.com/terms-of-service",
+    "privacyPolicy": "https://www.eigenpal.com/privacy-policy",
+    "console": "https://studio.openparser.dev",
+    "pricing": "https://www.openparser.dev/pricing"
+  },
+  "category": "app_tools",
+  "providerCountry": "US"
+}
