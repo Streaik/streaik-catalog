@@ -4002,5 +4002,9 @@
   {
     "id": "voxo",
     "file": "voxo.json"
+  },
+  {
+    "id": "deepscript",
+    "file": "deepscript.json"
   }
 ]

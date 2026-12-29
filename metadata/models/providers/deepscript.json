@@ -1,0 +1,29 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "deepscript/standard",
+      "object": "model",
+      "owned_by": "DeepScript",
+      "name": "DeepScript Standard",
+      "type": "transcription",
+      "description": "Fast multilingual speech-to-text with speaker diarization and custom vocabulary."
+    },
+    {
+      "id": "deepscript/premium",
+      "object": "model",
+      "owned_by": "DeepScript",
+      "name": "DeepScript Premium (Topaz)",
+      "type": "transcription",
+      "description": "Highest-accuracy speech-to-text with dialect optimization and a priority queue."
+    },
+    {
+      "id": "deepscript/premium_jade",
+      "object": "model",
+      "owned_by": "DeepScript",
+      "name": "DeepScript Premium (Jade)",
+      "type": "transcription",
+      "description": "Premium speech-to-text with dialect optimization, priority queue and audio event tagging."
+    }
+  ]
+}
