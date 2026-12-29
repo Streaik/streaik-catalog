@@ -2895,7 +2895,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "772285ddfa87a2b5ca0e9595f36e916d4d8dea8ee959894654ed782c6e55c7ac"
+      "sha256": "ab5b26e0e0f82d79017f7a5d99f20db53954baca9f7d70e17df50dddbde15e28"
     },
     {
       "file": "providers/indierouter.json",
@@ -3264,6 +3264,10 @@
     {
       "file": "providers/lovelyrouter.json",
       "sha256": "f738e2528085334b0eb74913e9b53ffee506a148496b7c6d15c7fdebce3e52c6"
+    },
+    {
+      "file": "providers/lowrouter.json",
+      "sha256": "e5797a22b74cb9b97a6dbff4cd821eb763f165fd1b5f03447ba723811a1b65ae"
     },
     {
       "file": "providers/loynd.json",
