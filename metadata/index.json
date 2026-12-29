@@ -2819,7 +2819,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4a41bffb6a10b6b546d14d82c71d8ccbc094d513edb067295c3a93b4c2f6f49d"
+      "sha256": "28a915b4188121bdca0010c0cad7fe0d74a0a52e75f70bfaf82c58e1967873e5"
     },
     {
       "file": "providers/indierouter.json",
@@ -3956,6 +3956,10 @@
     {
       "file": "providers/picsart.json",
       "sha256": "9a3d29b6af6f06285d2610ec462a83033e17601eb94421b47e8f2546513e45a9"
+    },
+    {
+      "file": "providers/pindo.json",
+      "sha256": "9d531a526c5b43c05493dba8ce6199f11c108eb39a3846717c1da414dbb927be"
     },
     {
       "file": "providers/pinecone.json",

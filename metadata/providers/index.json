@@ -3726,5 +3726,9 @@
   {
     "id": "s2speech",
     "file": "s2speech.json"
+  },
+  {
+    "id": "pindo",
+    "file": "pindo.json"
   }
 ]
