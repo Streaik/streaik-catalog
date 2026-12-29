@@ -639,7 +639,7 @@
     },
     {
       "file": "models/providers/bespokelabs.json",
-      "sha256": "565d50036280ebc2c887e24d58aa6aac82b8c2b56827d676182ddd9053dd06f0"
+      "sha256": "48c8a09b5f6335b7bf5629ca899fad9d17524bdadb59b079282235ac3aece67d"
     },
     {
       "file": "models/providers/bodhanai.json",
