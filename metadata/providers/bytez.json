@@ -9,6 +9,7 @@
   "urls": {
     "homepage": "https://bytez.com",
     "pricing": "https://bytez.com/api/pricing",
+    "privacyPolicy": "https://cdn.bytez.com/privacy.html",
     "docs": "https://docs.bytez.com"
   },
   "providerCountry": "US",
