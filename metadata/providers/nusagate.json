@@ -1,0 +1,17 @@
+{
+  "name": "NusaGate",
+  "description": "Indonesian AI gateway offering one API key for DeepSeek, GLM, GPT, Kimi and other models through OpenAI- and Anthropic-compatible endpoints, billed per token from a prepaid balance.",
+  "icons": [
+    {
+      "src": "https://nusagate.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://nusagate.com/",
+    "docs": "https://nusagate.com/docs"
+  },
+  "providerCountry": "ID",
+  "category": "gateway_router"
+}

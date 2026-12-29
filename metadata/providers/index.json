@@ -3954,5 +3954,9 @@
   {
     "id": "genziai",
     "file": "genziai.json"
+  },
+  {
+    "id": "nusagate",
+    "file": "nusagate.json"
   }
 ]
