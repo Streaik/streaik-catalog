@@ -3950,5 +3950,9 @@
   {
     "id": "asicloud",
     "file": "asicloud.json"
+  },
+  {
+    "id": "genziai",
+    "file": "genziai.json"
   }
 ]
