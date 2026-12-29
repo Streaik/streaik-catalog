@@ -336,6 +336,10 @@
     "file": "radiance.json"
   },
   {
+    "id": "hetaf",
+    "file": "hetaf.json"
+  },
+  {
     "id": "hetzner",
     "file": "hetzner.json"
   },

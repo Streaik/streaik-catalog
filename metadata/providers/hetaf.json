@@ -1,0 +1,9 @@
+{
+  "name": "Hetaf",
+  "description": "Arabic and English voice and messaging agent platform with OpenAI-compatible chat, Saudi-dialect speech-to-text and text-to-speech APIs.",
+  "urls": {
+    "homepage": "https://hetaf.ai/"
+  },
+  "providerCountry": "SA",
+  "category": "media_voice"
+}
