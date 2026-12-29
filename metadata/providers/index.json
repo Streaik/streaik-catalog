@@ -3750,5 +3750,9 @@
   {
     "id": "trueopen",
     "file": "trueopen.json"
+  },
+  {
+    "id": "solheim",
+    "file": "solheim.json"
   }
 ]
