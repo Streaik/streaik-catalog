@@ -1,0 +1,85 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "tessera/Qwen/Qwen4-35B-A3B",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Qwen4 35B A3B",
+      "type": "language",
+      "description": "Chat, tool calling, code and image understanding with a 1M token context window in direct mode."
+    },
+    {
+      "id": "tessera/Qwen/Qwen4-35B-A3B-thinking",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Qwen4 35B A3B Thinking",
+      "type": "language",
+      "description": "Extended reasoning mode of Qwen4 35B A3B for agents, planning and multi-step tasks."
+    },
+    {
+      "id": "tessera/Qwen/Qwen3-Embedding-8B",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Qwen3 Embedding 8B",
+      "type": "embedding",
+      "description": "Text embeddings for semantic search and retrieval."
+    },
+    {
+      "id": "tessera/Qwen/Qwen3-Reranker-4B",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Qwen3 Reranker 4B",
+      "type": "rerank",
+      "description": "Second-stage reranking for retrieval-augmented generation."
+    },
+    {
+      "id": "tessera/nvidia/canary-1b-v2",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Canary 1B v2",
+      "type": "transcription",
+      "description": "Transcription with speaker diarization for 25 European languages, most accurate on Spanish."
+    },
+    {
+      "id": "tessera/nvidia/parakeet-tdt-0.6b-v3",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Parakeet TDT 0.6B v3",
+      "type": "transcription",
+      "description": "Fast transcription with speaker diarization for 25 European languages, strongest on English."
+    },
+    {
+      "id": "tessera/whisper-large-v3",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Whisper Large v3",
+      "type": "transcription",
+      "description": "Transcription with automatic language detection across 99 languages."
+    },
+    {
+      "id": "tessera/whisper-large-v3-turbo",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Whisper Large v3 Turbo",
+      "type": "transcription",
+      "description": "Faster Whisper variant with automatic language detection."
+    },
+    {
+      "id": "tessera/qwen3-tts",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Qwen3 TTS 1.7B",
+      "type": "speech",
+      "description": "Natural speech synthesis with regional Spanish and English accents."
+    },
+    {
+      "id": "tessera/kokoro-82m",
+      "object": "model",
+      "owned_by": "Tessera",
+      "name": "Kokoro 82M",
+      "type": "speech",
+      "description": "Fast speech synthesis in six languages."
+    }
+  ]
+}
