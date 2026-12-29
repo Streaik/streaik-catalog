@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "asrge/transcribe",
+      "object": "model",
+      "owned_by": "ASRGE",
+      "name": "ASRGE Transcribe",
+      "type": "transcription",
+      "description": "Georgian, English and Russian speech-to-text with optional grammar correction and punctuation."
+    }
+  ]
+}

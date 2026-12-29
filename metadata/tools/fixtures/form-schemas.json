@@ -2264,6 +2264,16 @@
     },
     {
       "context": {
+        "provider": "asrge",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "asrge/transcribe",
+        "tags": []
+      },
+      "schema": "forms/asrge/transcription.json"
+    },
+    {
+      "context": {
         "provider": "cohere",
         "type": "transcription",
         "route": "/api/transcriptions",
@@ -4724,6 +4734,14 @@
       },
       "invalid": {
         "num_step": 0
+      }
+    },
+    "forms/asrge/transcription.json": {
+      "valid": {
+        "correction": "spoken"
+      },
+      "invalid": {
+        "correction": "literary"
       }
     },
     "forms/cohere/transcription.json": {
