@@ -10,7 +10,8 @@
     "homepage": "https://www.zyphra.com",
     "docs": "https://cloud.zyphra.com/docs",
     "console": "https://cloud.zyphra.com",
-    "termsOfService": "https://www.zyphra.com/terms-of-use"
+    "privacyPolicy": "https://www.zyphra.com/legal/privacy-policy",
+    "termsOfService": "https://www.zyphra.com/legal/terms-of-use"
   },
   "providerCountry": "US",
   "category": "inference_compute",
