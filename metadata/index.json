@@ -2170,6 +2170,10 @@
       "sha256": "af963c3fb29044d42fc8ebf1d4ef5373942fdb546631cf12dbb1f7337188df1c"
     },
     {
+      "file": "providers/cloudraker.json",
+      "sha256": "72a42ee854f9cdcc3e218b14e720d4b19d8dde3b673a1da52018aea0991218f5"
+    },
+    {
       "file": "providers/cloudrift.json",
       "sha256": "870646e8c373424c749e90648b32e0a3a74547e9ccab2b2e8aa77ab48864c600"
     },
@@ -2939,7 +2943,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0692776c68044efa3827374b14ee7572ddd12ec1d21eb57cfa4701672dd51451"
+      "sha256": "c093898c70d98f3296cb0b37eeb8f63793e670002e608455d133127ee879463d"
     },
     {
       "file": "providers/indierouter.json",
