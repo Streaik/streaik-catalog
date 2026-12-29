@@ -1,0 +1,11 @@
+{
+  "name": "TegeurinAI",
+  "description": "Kazakhstan AI services for Kazakh, Russian and English: chat, speech synthesis and recognition, text tools, video, music and document processing.",
+  "urls": {
+    "homepage": "https://tegeurin.kz",
+    "docs": "https://tegeurin.kz/docs",
+    "pricing": "https://tegeurin.kz/pricing"
+  },
+  "providerCountry": "KZ",
+  "category": "model_provider"
+}
