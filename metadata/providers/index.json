@@ -3894,5 +3894,9 @@
   {
     "id": "freedomspeech",
     "file": "freedomspeech.json"
+  },
+  {
+    "id": "voicelab",
+    "file": "voicelab.json"
   }
 ]
