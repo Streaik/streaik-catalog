@@ -2135,7 +2135,7 @@
     },
     {
       "file": "providers/creeksidecompute.json",
-      "sha256": "05c87e21afe6d0d167267d1e57d31d00956499216f3b7edb1fae315d844d6597"
+      "sha256": "0689288cb28c071eba0ce01ad4ba55d98646f250eae852d03f19475dfb6bffeb"
     },
     {
       "file": "providers/creora.json",
@@ -4015,7 +4015,7 @@
     },
     {
       "file": "providers/raven.json",
-      "sha256": "d23527daaa33cf78e683b5f17db6a2c841086fd8eaf9c151f174516e582c947d"
+      "sha256": "4ccddb1c1e1a8436054fc13335dcb1b1c3702a0963b12274c083dad79748fc5e"
     },
     {
       "file": "providers/raxai.json",
