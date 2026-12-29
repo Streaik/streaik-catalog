@@ -1,0 +1,10 @@
+{
+  "name": "VILAO",
+  "description": "Vietnamese AI model API gateway offering 300+ models through OpenAI-compatible, Anthropic and Gemini formats with multi-provider routing and pay-per-token billing.",
+  "urls": {
+    "homepage": "https://vilao.vn/",
+    "docs": "https://vilao.ai/docs"
+  },
+  "providerCountry": "VN",
+  "category": "gateway_router"
+}
