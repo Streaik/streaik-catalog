@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "5973ca5ba77c51a20136954bd44e035ebf1ea414b9f7f0b847a0a03eb7c7e6b4"
+      "sha256": "a7b08479cbc7eb1022e367c1c895c10b7831946654aefe70bf6ccbadbfcb4466"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -140,6 +140,10 @@
     {
       "file": "forms/deepgram/transcription/tag/realtime.json",
       "sha256": "caa5ad1422f586230c1254755d36688a5434b67f9f6ee4ff82478ad23f66fefa"
+    },
+    {
+      "file": "forms/deepscript/transcription.json",
+      "sha256": "cd89e0fba04787ed6cd5aac34184b7f985aef18b7ddfaaa1a3f1a8a1f1d62824"
     },
     {
       "file": "forms/ditfa/language.json",
@@ -680,6 +684,10 @@
     {
       "file": "models/providers/deepbricks.json",
       "sha256": "c7feb1837772b6b2131b29ca3bf8365fe8eab57e05378b54b5248718b9537c51"
+    },
+    {
+      "file": "models/providers/deepscript.json",
+      "sha256": "57127e733268ab6882ca4a35e795bee4c2b24df73414e15730f4bf3485558cd9"
     },
     {
       "file": "models/providers/dowse.json",
@@ -2434,6 +2442,10 @@
       "sha256": "cfd4df4b58215894ff9e4a0eb254ece6d2a4a63231331ee4ca874a89405dfe6e"
     },
     {
+      "file": "providers/deepscript.json",
+      "sha256": "1d4fc440b13b782ff3e88ab4a95c0e57fec7d4a0a4d0a9f6c559e385746219c4"
+    },
+    {
       "file": "providers/deepseek.json",
       "sha256": "a03f5146f32675140105bbf7be4d1fe9e95ecaf00a4ba01514d5c4bffb2864b1"
     },
@@ -3063,7 +3075,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5392edca67b043a99726aee581cb6798141dde6a4a279f88b95a6ae7ac752be1"
+      "sha256": "a910caa97ef4f0154e9cd36e588603a1efa02044fe1c31803d9e2727e719c52d"
     },
     {
       "file": "providers/indierouter.json",

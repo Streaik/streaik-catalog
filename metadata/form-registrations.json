@@ -441,6 +441,9 @@
   "forms/asrge/transcription.json": [
     "/api/transcriptions"
   ],
+  "forms/deepscript/transcription.json": [
+    "/api/transcriptions"
+  ],
   "forms/cohere/transcription.json": [
     "/api/transcriptions",
     "/v1/audio/transcriptions"

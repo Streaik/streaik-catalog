@@ -2274,6 +2274,16 @@
     },
     {
       "context": {
+        "provider": "deepscript",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "deepscript/standard",
+        "tags": []
+      },
+      "schema": "forms/deepscript/transcription.json"
+    },
+    {
+      "context": {
         "provider": "cohere",
         "type": "transcription",
         "route": "/api/transcriptions",
@@ -4742,6 +4752,15 @@
       },
       "invalid": {
         "correction": "literary"
+      }
+    },
+    "forms/deepscript/transcription.json": {
+      "valid": {
+        "vocabulary": ["Aliru", "DeepScript"],
+        "num_speakers": 2
+      },
+      "invalid": {
+        "num_speakers": 0
       }
     },
     "forms/cohere/transcription.json": {
