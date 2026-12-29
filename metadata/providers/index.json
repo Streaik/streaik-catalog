@@ -3778,5 +3778,9 @@
   {
     "id": "eldrim",
     "file": "eldrim.json"
+  },
+  {
+    "id": "somark",
+    "file": "somark.json"
   }
 ]

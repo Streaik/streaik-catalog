@@ -2851,7 +2851,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "18b7ee1e6b68d84ec1b084f3f50484f727adeaf48bc247fad3455f6c82cc12ee"
+      "sha256": "ab07c5e9ca8114782ddbb0d589dbbb6e931e07098a5da245f9d84743518c723f"
     },
     {
       "file": "providers/indierouter.json",
@@ -4512,6 +4512,10 @@
     {
       "file": "providers/solheim.json",
       "sha256": "c730b232cd28d0cb09f2f5797de88405fe11207200fa645302cd05394c352eb7"
+    },
+    {
+      "file": "providers/somark.json",
+      "sha256": "83d01a0c719abe61563f406d9fd45121f5786788ca5c4d78763962ab6904f3bd"
     },
     {
       "file": "providers/sonexlabs.json",
