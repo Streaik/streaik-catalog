@@ -1,0 +1,14 @@
+{
+  "name": "Soynade",
+  "description": "Open-source speech and language models for West African languages, including Wolof and Bambara speech recognition, translation and text-to-speech.",
+  "urls": {
+    "homepage": "https://soynade.ai",
+    "docs": "https://developers.soynade.ai/docs",
+    "console": "https://console.soynade.ai",
+    "pricing": "https://developers.soynade.ai/docs/pricing",
+    "privacyPolicy": "https://soynade.ai/privacy-policy",
+    "termsOfService": "https://soynade.ai/terms-of-service"
+  },
+  "providerCountry": "SN",
+  "category": "media_voice"
+}

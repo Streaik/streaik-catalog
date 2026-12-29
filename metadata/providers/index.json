@@ -3886,5 +3886,9 @@
   {
     "id": "cloudraker",
     "file": "cloudraker.json"
+  },
+  {
+    "id": "soynade",
+    "file": "soynade.json"
   }
 ]
