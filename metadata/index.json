@@ -2947,7 +2947,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "92bff51ed211b3f51c8c48fc7ed1f30a3d3728c416a863308ccff3f1c75ec28a"
+      "sha256": "5879fecf8ce62fdc748489f70a1ccfe0140b104b56a91fa0be95d78702f66993"
     },
     {
       "file": "providers/indierouter.json",
@@ -4848,6 +4848,10 @@
     {
       "file": "providers/tapas.json",
       "sha256": "c634186984fb647c84e276028c564973df2a41f0ac42269ca5211c5a8b4c8ec0"
+    },
+    {
+      "file": "providers/tarka.json",
+      "sha256": "25a9b89e4185331a411ab72eee0b5e9075fadba24f82a33ae11e17d5eb57833b"
     },
     {
       "file": "providers/tavily.json",
