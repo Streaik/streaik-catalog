@@ -1,0 +1,19 @@
+{
+  "name": "ModelRush",
+  "description": "ModelRush is a unified API for text, image, video and voice models, with asynchronous video generation and regional routing.",
+  "icons": [
+    {
+      "src": "https://modelrush.ai/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://modelrush.ai",
+    "docs": "https://modelrush.ai/docs",
+    "console": "https://modelrush.ai/dashboard",
+    "termsOfService": "https://modelrush.ai/terms",
+    "privacyPolicy": "https://modelrush.ai/privacy",
+    "pricing": "https://modelrush.ai/pricing"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}

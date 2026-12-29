@@ -2843,7 +2843,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "7f4004c920128ecd267831d62d4d06652ee0b01d9d89ee9663f8328fd36e02d2"
+      "sha256": "138fe5da1eed9ff44b154c310a098003d9d282cb20d1c6f12f72e42e40c74d87"
     },
     {
       "file": "providers/indierouter.json",
@@ -3444,6 +3444,10 @@
     {
       "file": "providers/modelrouter.json",
       "sha256": "622f31d543a19503741aeb5d7c0ec910de421738fe179fddb4944f3aedbd8f42"
+    },
+    {
+      "file": "providers/modelrush.json",
+      "sha256": "cacf1335986c6f36967432f5136070aa768b82f3018dd8093dde1166cbd0aa0c"
     },
     {
       "file": "providers/modelscope.json",
