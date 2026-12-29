@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "0967a83dff33c88c74d0f09612059006ef5e700172c4284a867e57475db8f23c"
+      "sha256": "5973ca5ba77c51a20136954bd44e035ebf1ea414b9f7f0b847a0a03eb7c7e6b4"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -44,6 +44,10 @@
     {
       "file": "forms/anthropic/language.json",
       "sha256": "2d4b9e593204a49a1315524d165fc310f8b32dcd10c328f873a9548901b349cb"
+    },
+    {
+      "file": "forms/asrge/transcription.json",
+      "sha256": "4a61bea2f6e47fa9e398428e3544f23b9fc2737b17e078d62bca0568500b2625"
     },
     {
       "file": "forms/assemblyai/transcription/model/universal-3-6-pro.json",
@@ -612,6 +616,10 @@
     {
       "file": "models/providers/asione.json",
       "sha256": "30d417d0ff66a6852b49a184c3952fc66daebd495e1d12e6a225390cd3d22fba"
+    },
+    {
+      "file": "models/providers/asrge.json",
+      "sha256": "8f09d05603953b47ed8a3f2f100d4d0a103340e5991c613e6af0bc87b6b2f5eb"
     },
     {
       "file": "models/providers/avian.json",
@@ -1822,6 +1830,10 @@
       "sha256": "0ae23de6b77ac6f350511e51f1998dd9ab54f2b0153ce3e7451bd5fa30c22e57"
     },
     {
+      "file": "providers/asrge.json",
+      "sha256": "5fd40e946c23c069547584dc07005f6d8e8501abb2cf07483e152ec384ef63d9"
+    },
+    {
       "file": "providers/assemblyai.json",
       "sha256": "0b2e240a90c021a5df3c4cfed39b0a96c9e642021b81b09cf5557a831f0f94fa"
     },
@@ -2979,7 +2991,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2fc82a1a41276b40920bd96f48b3ac29c6325f95772505672b2bc2d76df196b1"
+      "sha256": "2aa6596e8bf4d4753cc2ad0c923afa4df447922dd41df72cdffc6403905abbf6"
     },
     {
       "file": "providers/indierouter.json",
