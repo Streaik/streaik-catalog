@@ -3,7 +3,10 @@
   "description": "API access to generative AI models for images, video, and audio.",
   "urls": {
     "homepage": "https://wavespeed.ai",
-    "docs": "https://wavespeed.ai/docs/docs-api"
+    "docs": "https://wavespeed.ai/docs/docs-api",
+    "termsOfService": "https://wavespeed.ai/static/terms",
+    "privacyPolicy": "https://wavespeed.ai/static/privacy"
   },
-  "category": "media_voice"
+  "category": "media_voice",
+  "providerCountry": "SG"
 }
