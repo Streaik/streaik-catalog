@@ -3,7 +3,10 @@
   "description": "A platform for accessing and using AI models and inference APIs.",
   "urls": {
     "homepage": "https://www.modelscope.ai",
-    "docs": "https://www.modelscope.ai/docs/model-service/API-Inference/limits"
+    "docs": "https://www.modelscope.ai/docs/model-service/API-Inference/limits",
+    "termsOfService": "https://www.modelscope.ai/docs/agreements/terms",
+    "privacyPolicy": "https://www.modelscope.ai/docs/agreements/privacy"
   },
+  "providerCountry": "CN",
   "category": "model_provider"
 }
