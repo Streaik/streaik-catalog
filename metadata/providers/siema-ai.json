@@ -1,0 +1,17 @@
+{
+  "name": "siema_ai",
+  "description": "OpenAI-compatible API for open-weight language models optimized for Polish, including Bielik and Qwen, with prepaid PLN billing, no prompt storage and processing within the European Union.",
+  "urls": {
+    "homepage": "https://siema-ai.pl",
+    "console": "https://console.siema-ai.pl",
+    "docs": "https://docs.siema-ai.pl",
+    "pricing": "https://siema-ai.pl/pricing",
+    "termsOfService": "https://console.siema-ai.pl/legal/regulamin",
+    "privacyPolicy": "https://docs.siema-ai.pl/platform/data-handling/"
+  },
+  "providerCountry": "PL",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
