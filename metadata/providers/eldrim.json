@@ -1,0 +1,22 @@
+{
+  "name": "Eldrim",
+  "description": "OpenAI-compatible gateway for running open models on approved European infrastructure, with account-level residency policies and recorded execution routes.",
+  "icons": [
+    {
+      "src": "https://eldrim.ai/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://eldrim.ai",
+    "docs": "https://eldrim.ai/developers.html",
+    "console": "https://api.eldrim.net/console",
+    "termsOfService": "https://eldrim.ai/terms.html",
+    "privacyPolicy": "https://eldrim.ai/privacy.html"
+  },
+  "providerCountry": "SE",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}

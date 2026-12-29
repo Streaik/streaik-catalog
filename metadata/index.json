@@ -2358,6 +2358,10 @@
       "sha256": "56d0b4ac1b729c640fe3f33521d1dfd8e438f017dfbe962c62b7674c128ccd5d"
     },
     {
+      "file": "providers/eldrim.json",
+      "sha256": "b9850adf666fd3ad1c3b25f9c136f73b98b5743b984d598e05ffdd9d3fc3281d"
+    },
+    {
       "file": "providers/electronhub.json",
       "sha256": "b0ac19d22682f8e4490f5d51e64151ae717bb6052de712f885dfdd352521eae4"
     },
@@ -2843,7 +2847,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0e182bcef2eae6fea8c84e39e7fe30d91180fdcf0673cd1797eb6128d518063d"
+      "sha256": "87edb075a0796a30c24cb98f0f06ee4f223ff352baa42351664bbaa1d0757c62"
     },
     {
       "file": "providers/indierouter.json",
