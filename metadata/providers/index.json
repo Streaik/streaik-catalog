@@ -3236,6 +3236,10 @@
     "file": "naive.json"
   },
   {
+    "id": "namu",
+    "file": "namu.json"
+  },
+  {
     "id": "veralens",
     "file": "veralens.json"
   },

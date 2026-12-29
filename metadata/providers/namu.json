@@ -1,0 +1,18 @@
+{
+  "name": "Namu",
+  "description": "Speech recognition, text-to-speech, translation and a voice agent for Hausa, Zarma, Fulfulde, Kanuri, Tamasheq and French.",
+  "icons": [
+    {
+      "src": "https://www.namuai-lab.com/icon2.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.namuai-lab.com",
+    "docs": "https://developers.namuai-lab.com",
+    "console": "https://platform.namuai-lab.com",
+    "pricing": "https://developers.namuai-lab.com/pricing-and-limits",
+    "termsOfService": "https://www.namuai-lab.com/terms",
+    "privacyPolicy": "https://www.namuai-lab.com/privacy"
+  },
+  "category": "media_voice"
+}
