@@ -438,6 +438,9 @@
     "/api/speech/stream",
     "/v1/audio/speech"
   ],
+  "forms/asrge/transcription.json": [
+    "/api/transcriptions"
+  ],
   "forms/cohere/transcription.json": [
     "/api/transcriptions",
     "/v1/audio/transcriptions"

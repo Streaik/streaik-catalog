@@ -1,0 +1,12 @@
+{
+  "name": "ASRGE",
+  "description": "Georgian speech-to-text API for audio files, with optional punctuation and grammar correction.",
+  "urls": {
+    "homepage": "https://asr.ge",
+    "docs": "https://asr.ge/georgian-speech-to-text-api",
+    "console": "https://asr.ge/balance",
+    "privacyPolicy": "https://asr.ge/privacy-policy"
+  },
+  "providerCountry": "GE",
+  "category": "media_voice"
+}

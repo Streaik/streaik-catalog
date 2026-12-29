@@ -1,0 +1,12 @@
+{
+  "name": "LexiAfrik",
+  "description": "Speech-to-text API for more than 30 African languages, including Wolof, Hausa, Yoruba, Swahili and Zulu.",
+  "urls": {
+    "homepage": "https://lexiafrik.com",
+    "docs": "https://docs.lexiafrik.com",
+    "console": "https://lexiafrik.com/dashboard",
+    "pricing": "https://lexiafrik.com/pricing"
+  },
+  "providerCountry": "SN",
+  "category": "media_voice"
+}

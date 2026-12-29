@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "asicloud/qwen-35b-chat",
+      "object": "model",
+      "owned_by": "Qwen",
+      "name": "Qwen3.6 35B A3B",
+      "type": "language",
+      "context_window": 131072
+    }
+  ]
+}

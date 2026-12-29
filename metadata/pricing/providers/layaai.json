@@ -1,0 +1,14 @@
+{
+  "layaai/english": {
+    "pricing": {
+      "input": "0.0000004",
+      "output": "0"
+    }
+  },
+  "layaai/multilingual": {
+    "pricing": {
+      "input": "0.0000004",
+      "output": "0"
+    }
+  }
+}

@@ -556,6 +556,10 @@
     "file": "hinow.json"
   },
   {
+    "id": "hispeechai",
+    "file": "hispeechai.json"
+  },
+  {
     "id": "logfare",
     "file": "logfare.json"
   },
@@ -1656,6 +1660,10 @@
     "file": "dataforseo.json"
   },
   {
+    "id": "datavault",
+    "file": "datavault.json"
+  },
+  {
     "id": "cloudferro",
     "file": "cloudferro.json"
   },
@@ -2174,6 +2182,10 @@
   {
     "id": "horayai",
     "file": "horayai.json"
+  },
+  {
+    "id": "hostinuz",
+    "file": "hostinuz.json"
   },
   {
     "id": "tencenthunyuan",
@@ -2800,6 +2812,10 @@
     "file": "levantolabs.json"
   },
   {
+    "id": "lexiafrik",
+    "file": "lexiafrik.json"
+  },
+  {
     "id": "meragpt",
     "file": "meragpt.json"
   },
@@ -3346,6 +3362,10 @@
   {
     "id": "vidmanai",
     "file": "vidmanai.json"
+  },
+  {
+    "id": "vidmodel",
+    "file": "vidmodel.json"
   },
   {
     "id": "incord",
@@ -3902,5 +3922,33 @@
   {
     "id": "aishaai",
     "file": "aishaai.json"
+  },
+  {
+    "id": "voicesaz",
+    "file": "voicesaz.json"
+  },
+  {
+    "id": "asrge",
+    "file": "asrge.json"
+  },
+  {
+    "id": "layaai",
+    "file": "layaai.json"
+  },
+  {
+    "id": "openparser",
+    "file": "openparser.json"
+  },
+  {
+    "id": "dynapictures",
+    "file": "dynapictures.json"
+  },
+  {
+    "id": "tessera",
+    "file": "tessera.json"
+  },
+  {
+    "id": "asicloud",
+    "file": "asicloud.json"
   }
 ]

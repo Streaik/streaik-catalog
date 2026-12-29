@@ -1,0 +1,14 @@
+{
+  "name": "Voicesaz",
+  "description": "Azerbaijani text-to-speech with voices in Azerbaijani, Russian, English, Turkish, Kazakh, Georgian and Tatar, plus speech-to-text, video dubbing and voice design.",
+  "urls": {
+    "homepage": "https://voices.az/en",
+    "docs": "https://voices.az/docs/",
+    "console": "https://app.voices.az",
+    "pricing": "https://voices.az/en/pricing",
+    "privacyPolicy": "https://voices.az/en/page/privacy",
+    "termsOfService": "https://voices.az/en/page/terms"
+  },
+  "providerCountry": "AZ",
+  "category": "media_voice"
+}

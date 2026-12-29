@@ -1,0 +1,253 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "vidmodel/vidgen2.0-i2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidGen 2.0 Image to Video",
+      "type": "video",
+      "description": "15s per generation, extendable to 2 minutes, for intricate action scenes."
+    },
+    {
+      "id": "vidmodel/vidgen2.0-video-extend",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidGen 2.0 Video Extend",
+      "type": "video",
+      "description": "15s per generation for multi-pose sequences."
+    },
+    {
+      "id": "vidmodel/vidvox2.0-i2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox 2.0 Image to Video",
+      "type": "video",
+      "description": "Image-to-video with lipsync for talking and audio scenes."
+    },
+    {
+      "id": "vidmodel/vidvox2.0-turbo-i2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox 2.0 Turbo Image to Video",
+      "type": "video",
+      "description": "Same quality as VidVox 2.0 with faster generation."
+    },
+    {
+      "id": "vidmodel/vidvox2.0-t2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox 2.0 Text to Video",
+      "type": "video",
+      "description": "Text-to-video with lipsync for talking and audio scenes."
+    },
+    {
+      "id": "vidmodel/vidvox2.0-r2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox 2.0 Reference to Video",
+      "type": "video",
+      "description": "Reference-to-video with lipsync for talking and audio scenes."
+    },
+    {
+      "id": "vidmodel/vidvox2.0-video-edit",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox 2.0 Video Edit",
+      "type": "video",
+      "description": "Video editing with lipsync for talking and audio scenes."
+    },
+    {
+      "id": "vidmodel/vidvox2.0-turbo-video-edit",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox 2.0 Turbo Video Edit",
+      "type": "video",
+      "description": "Same quality as VidVox 2.0 Video Edit with faster generation."
+    },
+    {
+      "id": "vidmodel/seedance2.0-i2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Seedance 2.0 Image to Video",
+      "type": "video",
+      "description": "Animates still images into cinematic video with native audio sync and up to 4K output."
+    },
+    {
+      "id": "vidmodel/seedance2.0-t2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Seedance 2.0 Text to Video",
+      "type": "video",
+      "description": "Cinematic text-to-video with automatic camera planning and native audio sync."
+    },
+    {
+      "id": "vidmodel/seedance2.0-r2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Seedance 2.0 Reference to Video",
+      "type": "video",
+      "description": "Multi-reference video generation with images, video clips and audio for consistent identity."
+    },
+    {
+      "id": "vidmodel/seedance2.0-r2v-fast",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Seedance 2.0 Fast Reference to Video",
+      "type": "video",
+      "description": "Speed-optimized Seedance 2.0 reference-to-video at lower cost."
+    },
+    {
+      "id": "vidmodel/kling-v3-pro-i2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Kling v3-pro Image to Video",
+      "type": "video",
+      "description": "Flagship image-to-video up to 15s at 1080p with optional start and end frames and native audio."
+    },
+    {
+      "id": "vidmodel/kling-v3-i2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Kling v3 Image to Video",
+      "type": "video",
+      "description": "Cost-effective image-to-video up to 15s at 1080p with native audio."
+    },
+    {
+      "id": "vidmodel/kling-v3-t2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Kling v3 Text to Video",
+      "type": "video",
+      "description": "Text-to-video with multi-shot generation up to 15s, native audio and up to 1080p."
+    },
+    {
+      "id": "vidmodel/kling-v2.5-turbo-i2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Kling v2.5-turbo Image to Video",
+      "type": "video",
+      "description": "Speed-optimized image-to-video with 720p output, 5 or 10s clips and first and last frame control."
+    },
+    {
+      "id": "vidmodel/wan-2.7-i2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Wan 2.7 Image to Video",
+      "type": "video",
+      "description": "Image-to-video up to 15s at 1080p with first and last frame guidance."
+    },
+    {
+      "id": "vidmodel/wan-2.7-t2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Wan 2.7 Text to Video",
+      "type": "video",
+      "description": "Text-to-video up to 15s at 1080p with multi-shot storytelling."
+    },
+    {
+      "id": "vidmodel/wan-2.7-r2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Wan 2.7 Reference to Video",
+      "type": "video",
+      "description": "Reference-to-video accepting up to 5 reference videos, up to 15s at 1080p."
+    },
+    {
+      "id": "vidmodel/wan-2.7-edit",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Wan 2.7 Edit",
+      "type": "video",
+      "description": "Instruction-based video editing that preserves original motion and timing."
+    },
+    {
+      "id": "vidmodel/wan-2.7-pro-edit",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Wan 2.7 Pro Edit",
+      "type": "image",
+      "description": "Professional-tier instruction-guided image editing with up to 9 reference images."
+    },
+    {
+      "id": "vidmodel/wan-2.6-i2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Wan 2.6 Image to Video",
+      "type": "video",
+      "description": "Image-to-video up to 15s at 1080p with optional audio sync."
+    },
+    {
+      "id": "vidmodel/wan-2.6-t2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Wan 2.6 Text to Video",
+      "type": "video",
+      "description": "Text-to-video up to 15s at 1080p with multi-shot segmentation and native audio."
+    },
+    {
+      "id": "vidmodel/wan-2.6-r2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "Wan 2.6 Reference to Video",
+      "type": "video",
+      "description": "Reference-to-video with up to 3 reference videos, 5 or 10s output at 1080p."
+    },
+    {
+      "id": "vidmodel/vidgen1.0-facesync-image",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "FaceSync Character Generator",
+      "type": "image",
+      "description": "Generates AI characters with high facial identity preservation from a reference face."
+    },
+    {
+      "id": "vidmodel/vidgen1.0-stylesync-image",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "StyleSync Character Generator",
+      "type": "image",
+      "description": "Generates AI characters preserving the reference face's style and hairstyle."
+    },
+    {
+      "id": "vidmodel/vidgen1.0-skinreal-image",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "SkinReal Character Generator",
+      "type": "image",
+      "description": "Generates full-body AI character images with natural skin texture."
+    },
+    {
+      "id": "vidmodel/vidgen1.0-portraitlive-image",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "PortraitLive Character Generator",
+      "type": "image",
+      "description": "Generates detailed half-body portraits with vivid expressions."
+    },
+    {
+      "id": "vidmodel/vidgen1.0-image-edit",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidGen Image Edit",
+      "type": "image",
+      "description": "Prompt-driven image editing, best for removing objects from complex scenes."
+    },
+    {
+      "id": "vidmodel/vidvox1.0-image-edit",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox Image Edit",
+      "type": "image",
+      "description": "Prompt-driven image editing that preserves fine details and renders legible text."
+    },
+    {
+      "id": "vidmodel/vidvox1.0-image-edit-pro",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox Pro Image Edit",
+      "type": "image",
+      "description": "Pro-tier image editing with enhanced detail and sharper text."
+    }
+  ]
+}

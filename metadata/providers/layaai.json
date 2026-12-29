@@ -1,0 +1,13 @@
+{
+  "name": "LayaAI",
+  "description": "Hosted prepaid API for the open-source Laya model, returning typed decisions (choice, score and yes/no) in a single forward pass.",
+  "urls": {
+    "homepage": "https://laya-model.com",
+    "docs": "https://laya-model.com/docs",
+    "console": "https://laya-model.com/account",
+    "pricing": "https://laya-model.com/pricing",
+    "privacyPolicy": "https://laya-model.com/privacy",
+    "termsOfService": "https://laya-model.com/terms"
+  },
+  "category": "model_provider"
+}

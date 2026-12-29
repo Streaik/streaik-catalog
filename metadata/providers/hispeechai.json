@@ -1,0 +1,13 @@
+{
+  "name": "HispeechAI",
+  "description": "Armenian speech-to-text API for audio and video files, including speech that mixes Armenian with Russian and English.",
+  "urls": {
+    "homepage": "https://hispeech.ai/en/",
+    "docs": "https://hispeech.ai/api.html",
+    "console": "https://app.hispeech.ai",
+    "pricing": "https://hispeech.ai/en/#pricing",
+    "privacyPolicy": "https://hispeech.ai/privacy-policy-en.html"
+  },
+  "providerCountry": "AM",
+  "category": "media_voice"
+}

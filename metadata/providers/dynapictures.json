@@ -1,0 +1,14 @@
+{
+  "name": "DynaPictures",
+  "description": "Dynamic image generation platform that turns templates and data into personalized banners, certificates and social media visuals through a REST API, forms, URL parameters and spreadsheets.",
+  "urls": {
+    "homepage": "https://dynapictures.com",
+    "docs": "https://dynapictures.com/docs/",
+    "termsOfService": "https://dynapictures.com/p/terms",
+    "privacyPolicy": "https://dynapictures.com/p/privacy-policy",
+    "console": "https://dynapictures.com/login",
+    "pricing": "https://dynapictures.com/p/pricing"
+  },
+  "category": "app_tools",
+  "providerCountry": "DE"
+}

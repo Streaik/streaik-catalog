@@ -1,0 +1,21 @@
+{
+  "name": "ASICloud",
+  "description": "ASI Cloud is a New Zealand self-service cloud offering virtual machines, S3-compatible storage and OpenAI- and Anthropic-compatible AI inference on GPUs hosted in New Zealand, billed in NZD.",
+  "icons": [
+    {
+      "src": "https://asi.co.nz/favicon.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://asi.co.nz/cloud/self-service/ai-inference/",
+    "docs": "https://asi.co.nz/docs/ai-inference/",
+    "termsOfService": "https://asi.co.nz/terms/",
+    "privacyPolicy": "https://asi.co.nz/privacy/",
+    "pricing": "https://asi.co.nz/cloud/self-service/ai-inference/"
+  },
+  "providerCountry": "NZ",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Oceania"
+  ]
+}

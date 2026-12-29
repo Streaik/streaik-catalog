@@ -1,0 +1,21 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "hostinuz/tts",
+      "object": "model",
+      "owned_by": "HOSTIN.UZ",
+      "name": "HOSTIN.UZ Text to Speech",
+      "type": "speech",
+      "description": "Text-to-speech in Uzbek (Latin and Cyrillic), Russian, English, Kazakh, Tajik, Kyrgyz, Tatar, German and French with style control."
+    },
+    {
+      "id": "hostinuz/stt",
+      "object": "model",
+      "owned_by": "HOSTIN.UZ",
+      "name": "HOSTIN.UZ Speech to Text",
+      "type": "transcription",
+      "description": "Transcription of audio and video files up to 3 hours, plus YouTube, TikTok and Instagram links, with SRT subtitles."
+    }
+  ]
+}
