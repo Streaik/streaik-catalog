@@ -3710,5 +3710,9 @@
   {
     "id": "waymore",
     "file": "waymore.json"
+  },
+  {
+    "id": "msingiai",
+    "file": "msingiai.json"
   }
 ]

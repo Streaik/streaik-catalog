@@ -1,0 +1,14 @@
+{
+  "name": "MsingiAI",
+  "description": "Nairobi-based AI platform with Sauti Swahili speech synthesis and transcription APIs for East African voice applications.",
+  "urls": {
+    "homepage": "https://www.msingiai.com",
+    "docs": "https://platform.msingiai.com/docs",
+    "console": "https://platform.msingiai.com",
+    "pricing": "https://platform.msingiai.com/pricing",
+    "privacyPolicy": "https://www.msingiai.com/legal/privacy",
+    "termsOfService": "https://www.msingiai.com/legal/terms"
+  },
+  "providerCountry": "KE",
+  "category": "media_voice"
+}
