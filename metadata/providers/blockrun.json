@@ -13,6 +13,7 @@
     "termsOfService": "https://blockrun.ai/terms",
     "pricing": "https://blockrun.ai/pricing"
   },
+  "providerCountry": "US",
   "category": "gateway_router",
   "inferenceRegions": [
     "World"
