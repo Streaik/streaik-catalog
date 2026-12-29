@@ -1,0 +1,20 @@
+{
+  "name": "KittenML",
+  "description": "Small speech models with big voices: expressive multilingual text to speech with voice cloning and emotion-aware speech to text.",
+  "icons": [
+    {
+      "src": "https://kittenml.com/assets/images/kittenml-mark.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://kittenml.com",
+    "docs": "https://docs.kittenml.com",
+    "console": "https://platform.kittenml.com",
+    "pricing": "https://kittenml.com/#pricing",
+    "privacyPolicy": "https://kittenml.com/privacy",
+    "termsOfService": "https://kittenml.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}

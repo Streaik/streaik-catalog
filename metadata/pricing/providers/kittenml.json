@@ -1,0 +1,12 @@
+{
+  "kittenml/kitten-tts-2-latest": {
+    "pricing": {
+      "input": "0.000015"
+    }
+  },
+  "kittenml/kitten-asr-pro-enhanced": {
+    "pricing": {
+      "input": "0.0002777777777778"
+    }
+  }
+}

@@ -746,6 +746,10 @@
       "sha256": "a9a50c073d8e61553aa205a0c15058ec75da99a7a5f0b5726a7c4136a0bd10c5"
     },
     {
+      "file": "models/providers/kittenml.json",
+      "sha256": "076ba163d909b2ab8a621e78faa9b444624353d5389677d01b882d718272e185"
+    },
+    {
       "file": "models/providers/krutrim.json",
       "sha256": "90b6c107a128cf02bf03a13da6aaa95b3ec849956f114eba0333b2e2fcd7cf29"
     },
@@ -1244,6 +1248,10 @@
     {
       "file": "pricing/providers/jina.json",
       "sha256": "72b2c540eaddee685200ec6246d55a8cd3fe9c9c9e605141dee3780f1315a7fa"
+    },
+    {
+      "file": "pricing/providers/kittenml.json",
+      "sha256": "0b385242abe1b0ad21669118c9615f087fb65588a507c8b6e386eb6c00b58a8a"
     },
     {
       "file": "pricing/providers/legionedge.json",
@@ -2855,7 +2863,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e69453b11f4bbf09cf32ea178569c77af16a01a0a69b54296f755e9b91109377"
+      "sha256": "5c919ee9382171d05e32d6547d4d94d2c97a848e69b592476673d693c3fe2dc3"
     },
     {
       "file": "providers/indierouter.json",
@@ -3036,6 +3044,10 @@
     {
       "file": "providers/kissapi.json",
       "sha256": "e29545a643e15286c91ed7cd031d0e670cecb5e3dac5dda3a1e8faad68d6dcd2"
+    },
+    {
+      "file": "providers/kittenml.json",
+      "sha256": "3c78aedaa1947e9ef8e385db9151485684976a0c4ed1a003739cf141493fd30f"
     },
     {
       "file": "providers/klingai.json",

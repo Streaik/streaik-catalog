@@ -1980,6 +1980,10 @@
     "file": "kissapi.json"
   },
   {
+    "id": "kittenml",
+    "file": "kittenml.json"
+  },
+  {
     "id": "groq",
     "file": "groq.json"
   },
