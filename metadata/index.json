@@ -2730,6 +2730,10 @@
       "sha256": "fd3a31518cafd3941e63cf132667e2958f0b18235e0d445245e7547a7fd73e13"
     },
     {
+      "file": "providers/hackrouter.json",
+      "sha256": "c2573a033db56500176a096370cf5d3c376007ea0b17160f8eb90f9217e6faf8"
+    },
+    {
       "file": "providers/haimaker.json",
       "sha256": "b21dcc13be69f0750662a62e5988265a65390e989674ccf6bae9ddc151d1c6f1"
     },
@@ -2899,7 +2903,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e19948f61384b107ade498d78d0380d30bd528eedc8c3399be8b69a0035b4dec"
+      "sha256": "e2f9386130f17437a2f0345529ae76075804d511abaa0109c033b047f1cc6142"
     },
     {
       "file": "providers/indierouter.json",
