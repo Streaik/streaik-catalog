@@ -1,0 +1,46 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "bodhanai/indic-transcribe",
+      "object": "model",
+      "owned_by": "BodhanAI",
+      "name": "Indic-Transcribe",
+      "description": "Speech to text for 25+ Indian languages and English, with accent and code-switching support.",
+      "type": "transcription"
+    },
+    {
+      "id": "bodhanai/indic-translate",
+      "object": "model",
+      "owned_by": "BodhanAI",
+      "name": "Indic-Translate",
+      "description": "Translation between English and the 22 scheduled Indian languages.",
+      "type": "language",
+      "context_window": 32000
+    },
+    {
+      "id": "bodhanai/indic-transliterate",
+      "object": "model",
+      "owned_by": "BodhanAI",
+      "name": "Indic-Transliterate",
+      "description": "Script conversion for 22 Indian languages without translating the text.",
+      "type": "language"
+    },
+    {
+      "id": "bodhanai/indic-speak",
+      "object": "model",
+      "owned_by": "BodhanAI",
+      "name": "Indic-Speak",
+      "description": "Text to speech in 22 Indian languages and English with 45 voices.",
+      "type": "speech"
+    },
+    {
+      "id": "bodhanai/indic-ocr",
+      "object": "model",
+      "owned_by": "BodhanAI",
+      "name": "Indic-OCR",
+      "description": "Document OCR for printed and handwritten pages in 22 Indian languages and English.",
+      "type": "language"
+    }
+  ]
+}

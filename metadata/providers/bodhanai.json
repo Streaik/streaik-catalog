@@ -1,0 +1,14 @@
+{
+  "name": "BodhanAI",
+  "description": "IIT Madras-incubated AI for education offering open Indic models for translation, transliteration, speech to text, text to speech and document OCR across Indian languages.",
+  "urls": {
+    "homepage": "https://bodhan.ai",
+    "docs": "https://bodhan.ai/api/docs",
+    "console": "https://bodhan.ai/api",
+    "pricing": "https://bodhan.ai/api/pricing",
+    "privacyPolicy": "https://bodhan.ai/privacy-policy",
+    "termsOfService": "https://bodhan.ai/terms-and-conditions"
+  },
+  "providerCountry": "IN",
+  "category": "model_provider"
+}
