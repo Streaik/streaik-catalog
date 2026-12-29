@@ -1,0 +1,24 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "soynade/oolel-speech-v1",
+      "object": "model",
+      "owned_by": "Soynade",
+      "name": "Oolel Speech V1",
+      "type": "language",
+      "description": "Speech LLM for text and speech translation and speech recognition between Wolof, English and French.",
+      "tags": [
+        "translate"
+      ]
+    },
+    {
+      "id": "soynade/oolel-voices-v3",
+      "object": "model",
+      "owned_by": "Soynade",
+      "name": "Oolel Voices V3",
+      "type": "speech",
+      "description": "Text-to-speech in Wolof, Bambara, French and English with built-in voices and reference voice guidance."
+    }
+  ]
+}

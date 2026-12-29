@@ -1,0 +1,13 @@
+{
+  "soynade/oolel-speech-v1": {
+    "pricing": {
+      "input": "0.0000015",
+      "output": "0.000006"
+    }
+  },
+  "soynade/oolel-voices-v3": {
+    "pricing": {
+      "input": "0.00022"
+    }
+  }
+}

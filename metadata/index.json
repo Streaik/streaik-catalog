@@ -926,6 +926,10 @@
       "sha256": "acd1932c220bdd1d6b94c6406a7609827022bb9524e87e82d889927cbb4ebf3e"
     },
     {
+      "file": "models/providers/soynade.json",
+      "sha256": "391adbe2f373a4a754dc82db69035b7bf404b99fa16cc56669c09d3ebdd415de"
+    },
+    {
       "file": "models/providers/sproutsdata.json",
       "sha256": "4b15b5ca4b00e98bd8ac39e831126c4ba4303cb1703e5d8e246e02104c1c03e5"
     },
@@ -1400,6 +1404,10 @@
     {
       "file": "pricing/providers/shihab.json",
       "sha256": "2bbf0698d3d483ccdae84227f3871f954129d95c6f4657346a2ee5c366214273"
+    },
+    {
+      "file": "pricing/providers/soynade.json",
+      "sha256": "cc9b3eb34b4a8e8b1482904de0d74c6f01c9c2c417706a75256f9a7c90ab52fb"
     },
     {
       "file": "pricing/providers/spacexsi.json",
@@ -2947,7 +2955,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5879fecf8ce62fdc748489f70a1ccfe0140b104b56a91fa0be95d78702f66993"
+      "sha256": "ba54769f322c1890f21bf3b6f1ec62f25e83edfc69fd6aa0dfd2b801887ac8cd"
     },
     {
       "file": "providers/indierouter.json",
@@ -4688,6 +4696,10 @@
     {
       "file": "providers/sovrgpt.json",
       "sha256": "82da3136d0276cb8a580f45824fd5b448f2500173706e731ec0334274ec1c4b7"
+    },
+    {
+      "file": "providers/soynade.json",
+      "sha256": "0334dcef8794b495bdb745182a22f779c1af33fda66338eab232087769f1b2dd"
     },
     {
       "file": "providers/spacexsi.json",
