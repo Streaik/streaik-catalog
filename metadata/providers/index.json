@@ -2180,6 +2180,10 @@
     "file": "horayai.json"
   },
   {
+    "id": "hostinuz",
+    "file": "hostinuz.json"
+  },
+  {
     "id": "tencenthunyuan",
     "file": "tencenthunyuan.json"
   },
