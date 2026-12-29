@@ -1362,6 +1362,10 @@
       "sha256": "da79d7177339bf619905e67334eb21bde328c356d5eceeb20daf92748c0ddb11"
     },
     {
+      "file": "pricing/providers/shihab.json",
+      "sha256": "2bbf0698d3d483ccdae84227f3871f954129d95c6f4657346a2ee5c366214273"
+    },
+    {
       "file": "pricing/providers/spacexsi.json",
       "sha256": "9cdc70fd3d74656bdde0900a732b6b2ab70b6aae36b8a974a857c0b92c40aff0"
     },
@@ -2863,7 +2867,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5c919ee9382171d05e32d6547d4d94d2c97a848e69b592476673d693c3fe2dc3"
+      "sha256": "d7afcf4017d714ffc3a864cf6153f443d6371634103e36ddfa588bef1ed8e00b"
     },
     {
       "file": "providers/indierouter.json",
@@ -4444,6 +4448,10 @@
     {
       "file": "providers/shengsuanyun.json",
       "sha256": "5edddb96cf1bc6071bdd49d097512efac8d109b6537e8615d40d1a8d82ecf14a"
+    },
+    {
+      "file": "providers/shihab.json",
+      "sha256": "a84108763126404501c4afb47f1e9ab491c49c89ec410a868fc7e8d3f8bf861b"
     },
     {
       "file": "providers/shisaai.json",
