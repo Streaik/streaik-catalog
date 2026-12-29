@@ -3051,7 +3051,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e27fc3ec674ee9df8d3fcdd62aac9d97b15bfb32886d161efafc4f141682655c"
+      "sha256": "8fa644141e83a51185bbe58d8209e63f1f30bc77ce25c5f8ab6e02953b184d2e"
     },
     {
       "file": "providers/indierouter.json",
@@ -5284,6 +5284,10 @@
     {
       "file": "providers/viktor.json",
       "sha256": "53e447dd4ccf0361610e08ef16b96bd842660582fb7e89d83c36fc27d3e966da"
+    },
+    {
+      "file": "providers/vilao.json",
+      "sha256": "664a0bf507426ede16deda163aaf7b05dde31cb45a781faa5f7b82a823e1ef62"
     },
     {
       "file": "providers/vivgrid.json",
