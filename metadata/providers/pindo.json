@@ -1,0 +1,14 @@
+{
+  "name": "Pindo",
+  "description": "Voice AI for African languages with speech-to-text in Kinyarwanda, Kiswahili and Luganda, Kinyarwanda text-to-speech and named entity recognition, plus SMS messaging and phone-based services.",
+  "urls": {
+    "homepage": "https://pindo.ai",
+    "docs": "https://docs.pindo.ai",
+    "console": "https://app.pindo.ai",
+    "pricing": "https://pindo.ai/pricing",
+    "termsOfService": "https://pindo.ai/terms-of-service",
+    "privacyPolicy": "https://pindo.ai/privacy-policy"
+  },
+  "providerCountry": "RW",
+  "category": "media_voice"
+}
