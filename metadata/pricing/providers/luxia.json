@@ -1,0 +1,54 @@
+{
+  "luxia/luxia3-llm-8b-0731": {
+    "pricing": {
+      "input": "0.00000006",
+      "output": "0.00000006"
+    }
+  },
+  "luxia/luxia3-llm-32b-0731": {
+    "pricing": {
+      "input": "0.0000002",
+      "output": "0.0000008"
+    }
+  },
+  "luxia/luxia3-deep-32b-0731": {
+    "pricing": {
+      "input": "0.00000012",
+      "output": "0.00000044"
+    }
+  },
+  "luxia/luxia2.5-llm-32b-0505": {
+    "pricing": {
+      "input": "0.00000015",
+      "output": "0.00000015"
+    }
+  },
+  "luxia/luxia2.5-deep-32b-0505": {
+    "pricing": {
+      "input": "0.00000012",
+      "output": "0.00000044"
+    }
+  },
+  "luxia/luxia2.5-llm-8b-0401": {
+    "pricing": {
+      "input": "0.00000006",
+      "output": "0.00000006"
+    }
+  },
+  "luxia/luxia2.5-llm-32b-0401": {
+    "pricing": {
+      "input": "0.00000015",
+      "output": "0.00000015"
+    }
+  },
+  "luxia/luxia-embedding": {
+    "pricing": {
+      "input": "0.000000002"
+    }
+  },
+  "luxia/luxia-rerank-2501": {
+    "pricing": {
+      "input": "0.000000004"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "luxia/luxia3-llm-8b-0731",
+      "object": "model",
+      "owned_by": "LUXIA",
+      "name": "LUXIA 3 LLM 8B 0731",
+      "type": "language"
+    },
+    {
+      "id": "luxia/luxia3-llm-32b-0731",
+      "object": "model",
+      "owned_by": "LUXIA",
+      "name": "LUXIA 3 LLM 32B 0731",
+      "type": "language"
+    },
+    {
+      "id": "luxia/luxia3-deep-32b-0731",
+      "object": "model",
+      "owned_by": "LUXIA",
+      "name": "LUXIA 3 Deep 32B 0731",
+      "type": "language"
+    },
+    {
+      "id": "luxia/luxia2.5-llm-32b-0505",
+      "object": "model",
+      "owned_by": "LUXIA",
+      "name": "LUXIA 2.5 LLM 32B 0505",
+      "type": "language"
+    },
+    {
+      "id": "luxia/luxia2.5-deep-32b-0505",
+      "object": "model",
+      "owned_by": "LUXIA",
+      "name": "LUXIA 2.5 Deep 32B 0505",
+      "type": "language"
+    },
+    {
+      "id": "luxia/luxia2.5-llm-8b-0401",
+      "object": "model",
+      "owned_by": "LUXIA",
+      "name": "LUXIA 2.5 LLM 8B 0401",
+      "type": "language"
+    },
+    {
+      "id": "luxia/luxia2.5-llm-32b-0401",
+      "object": "model",
+      "owned_by": "LUXIA",
+      "name": "LUXIA 2.5 LLM 32B 0401",
+      "type": "language"
+    },
+    {
+      "id": "luxia/luxia-embedding",
+      "object": "model",
+      "owned_by": "LUXIA",
+      "name": "LUXIA Embedding",
+      "type": "embedding"
+    },
+    {
+      "id": "luxia/luxia-rerank-2501",
+      "object": "model",
+      "owned_by": "LUXIA",
+      "name": "LUXIA Rerank 2501",
+      "type": "rerank"
+    }
+  ]
+}

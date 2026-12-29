@@ -1,0 +1,12 @@
+{
+  "name": "LUXIA",
+  "description": "Korean-specialized LLMs from Saltlux with chat, embedding and reranking APIs.",
+  "category": "model_provider",
+  "providerCountry": "KR",
+  "urls": {
+    "homepage": "https://platform.luxiacloud.com",
+    "docs": "https://platform.luxiacloud.com/docs",
+    "console": "https://platform.luxiacloud.com",
+    "pricing": "https://platform.luxiacloud.com/docs/model-price"
+  }
+}

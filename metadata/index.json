@@ -750,6 +750,10 @@
       "sha256": "e936acb25a6bd0450002d0006845b5a16bea7ffa36624ac43bdc4e6b087e3922"
     },
     {
+      "file": "models/providers/luxia.json",
+      "sha256": "7d4f84e6c5da7365387c14ea039cdb380e69e3d275cfba9c9763d320a10df775"
+    },
+    {
       "file": "models/providers/mansa.json",
       "sha256": "eda5504f5da4ad29dd90ea8182a7539f51d6cc7da29b9258a3d3594f77833433"
     },
@@ -1220,6 +1224,10 @@
     {
       "file": "pricing/providers/llmbase.json",
       "sha256": "0f44ad8a091162086062875ac66246013a53bc7d77043509003779cba7702573"
+    },
+    {
+      "file": "pricing/providers/luxia.json",
+      "sha256": "d9ff35405da6a655c07771556a4a9f86d15d9578ba4ffece1289873f0a0205e8"
     },
     {
       "file": "pricing/providers/mansa.json",
@@ -2767,7 +2775,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "26b7134fe81e14442bc83ff7febc5bdddd4df144535580f5adb8ad9f5797a154"
+      "sha256": "4b07741889d66870bd9326aa608d7ade6d08dfd09086122505b39648fc6e1f7e"
     },
     {
       "file": "providers/indierouter.json",
@@ -3160,6 +3168,10 @@
     {
       "file": "providers/lutheos.json",
       "sha256": "7053bffd72c85d9cb2086ace33c70d1b7acd17029ecc47784977be4ff581f788"
+    },
+    {
+      "file": "providers/luxia.json",
+      "sha256": "1d0a24ba0a453b2f53b74b59dc6e1b745d2ef73a9abde52cb0019a77cac9e784"
     },
     {
       "file": "providers/lxg2it.json",
