@@ -1,0 +1,51 @@
+{
+  "apollo11/apollo11-fusion": {
+    "pricing": {
+      "input": "0.000002",
+      "output": "0.000006",
+      "input_cache_read": "0.0000004"
+    }
+  },
+  "apollo11/apollo11-fusion-xcontext": {
+    "pricing": {
+      "input": "0.000002",
+      "output": "0.000006",
+      "input_cache_read": "0.0000004"
+    }
+  },
+  "apollo11/apollo11-fusion-coder-xcontext": {
+    "pricing": {
+      "input": "0.0000015",
+      "output": "0.000005",
+      "input_cache_read": "0.0000004"
+    }
+  },
+  "apollo11/apollo11-fusion-base": {
+    "pricing": {
+      "input": "0.0000015",
+      "output": "0.000005",
+      "input_cache_read": "0.0000004"
+    }
+  },
+  "apollo11/apollo11-fusion-next": {
+    "pricing": {
+      "input": "0.0000036",
+      "output": "0.000021",
+      "input_cache_read": "0.0000006"
+    }
+  },
+  "apollo11/apollo11-fusion-instant": {
+    "pricing": {
+      "input": "0.0000015",
+      "output": "0.000005",
+      "input_cache_read": "0.0000004"
+    }
+  },
+  "apollo11/apollo11-fusion-coder": {
+    "pricing": {
+      "input": "0.0000015",
+      "output": "0.000005",
+      "input_cache_read": "0.0000004"
+    }
+  }
+}

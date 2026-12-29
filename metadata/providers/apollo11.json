@@ -1,0 +1,20 @@
+{
+  "name": "APOLLO11",
+  "description": "Japanese OpenAI-compatible LLM API with zero data retention, up to 1M token context and pay-as-you-go pricing, hosted in domestic data centers.",
+  "icons": [
+    {
+      "src": "https://apollo11.co.jp/wp-content/themes/apollo11/assets/images/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://apollo11.co.jp",
+    "console": "https://platform.apollo11.ai",
+    "docs": "https://platform.apollo11.ai/quickstart",
+    "pricing": "https://apollo11.co.jp/fusion-llm/#pricing",
+    "privacyPolicy": "https://apollo11.co.jp/privacy-policy/",
+    "termsOfService": "https://apollo11.co.jp/terms/"
+  },
+  "providerCountry": "JP",
+  "category": "model_provider"
+}
