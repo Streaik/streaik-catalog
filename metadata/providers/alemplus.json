@@ -1,0 +1,22 @@
+{
+  "name": "AlemPlus",
+  "description": "Kazakhstan AI platform from Alem.ai with OpenAI-compatible access to AlemLLM, KazLLM and open models, plus embeddings and reranking.",
+  "urls": {
+    "homepage": "https://alem.ai",
+    "docs": "https://doc.alem.ai"
+  },
+  "providerCountry": "KZ",
+  "category": "model_provider",
+  "apiBaseUrl": "https://llm.alem.ai",
+  "endpoints": {
+    "language": [
+      "/v1/chat/completions"
+    ],
+    "embedding": [
+      "/v1/embeddings"
+    ],
+    "reranking": [
+      "/v1/rerank"
+    ]
+  }
+}

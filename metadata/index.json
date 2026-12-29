@@ -1566,6 +1566,10 @@
       "sha256": "a55852ec59ecb0e54ae5915007f15965bc0ba507beecbc615e36c68c7afc01c2"
     },
     {
+      "file": "providers/alemplus.json",
+      "sha256": "1f8cfb72f55f507502e5c61eed04fb63e301948931e1af1dcc6cfb42a3bc91a2"
+    },
+    {
       "file": "providers/alibaba.json",
       "sha256": "273ad818caa6e572fd083e15509e4cd7e718aa06caa22dabb0e3277dfb025e20"
     },
@@ -2775,7 +2779,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "485b76a9bda6a19b6be5073f196e5dc6cfbbf467d6c23b7b769ef599e924373b"
+      "sha256": "efd52cd7110719527d0b6abea7499637ab0bef16de580a0e50bed8a8840da2be"
     },
     {
       "file": "providers/indierouter.json",
