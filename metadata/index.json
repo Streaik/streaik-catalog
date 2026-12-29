@@ -2930,6 +2930,10 @@
       "sha256": "89cec217007e58d7f55303b0c2dc59c5b5ba058fd35affe61f4366460d0c765e"
     },
     {
+      "file": "providers/hetaf.json",
+      "sha256": "b12f3586f06fd14e6ad4214f6d8084184b558ef93de6b2b2a8d8644558ec2202"
+    },
+    {
       "file": "providers/hetzner.json",
       "sha256": "c89704ca291c16c5bb3283bdf30aaf703dcf55a1ff908da54572dee298e18711"
     },
@@ -3051,7 +3055,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c5b5bc2e58028e254c54e46d293d4ac60f5d0799b71ecdf6bfe03d206f6fdbff"
+      "sha256": "75fa9463f475b6938cd68eabf56584598b5f2842c674fb7609f7ba9a8fa08752"
     },
     {
       "file": "providers/indierouter.json",
