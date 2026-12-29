@@ -3055,7 +3055,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "75fa9463f475b6938cd68eabf56584598b5f2842c674fb7609f7ba9a8fa08752"
+      "sha256": "6846a07641fdd3fdef111eb33019e0b42f76009e6dcc76db0490d581060a9bd1"
     },
     {
       "file": "providers/indierouter.json",
@@ -3664,6 +3664,10 @@
     {
       "file": "providers/mixlayer.json",
       "sha256": "2504feee051d25096ee3313c772bb84ec10d8f058770f5eef45ab9a84db341a4"
+    },
+    {
+      "file": "providers/miyang.json",
+      "sha256": "8c6fbee372b2121b74069e28b034f9bed17cdc5b0b8290ec764b14750946de97"
     },
     {
       "file": "providers/mljunction.json",

@@ -1,0 +1,9 @@
+{
+  "name": "Miyang",
+  "description": "Miyang Gateway provides OpenAI-compatible access to language, image, video, 3D, speech and web search models through a single API.",
+  "urls": {
+    "homepage": "https://miyang.cn/"
+  },
+  "providerCountry": "CN",
+  "category": "gateway_router"
+}
