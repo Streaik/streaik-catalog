@@ -1,0 +1,10 @@
+{
+  "name": "Saidzoda",
+  "description": "Central Asian AI lab offering chat LLMs, speech-to-text, text-to-speech and search models for Tajik, Uzbek, Kazakh and Kyrgyz.",
+  "urls": {
+    "homepage": "https://www.saidzoda.com/",
+    "console": "https://ai.saidzoda.com/"
+  },
+  "providerCountry": "TJ",
+  "category": "model_provider"
+}
