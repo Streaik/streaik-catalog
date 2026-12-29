@@ -2284,6 +2284,16 @@
     },
     {
       "context": {
+        "provider": "rucherio",
+        "type": "transcription",
+        "route": "/api/transcriptions",
+        "model": "rucherio/standard-1",
+        "tags": []
+      },
+      "schema": "forms/rucherio/transcription.json"
+    },
+    {
+      "context": {
         "provider": "cohere",
         "type": "transcription",
         "route": "/api/transcriptions",
@@ -4761,6 +4771,14 @@
       },
       "invalid": {
         "num_speakers": 0
+      }
+    },
+    "forms/rucherio/transcription.json": {
+      "valid": {
+        "diarize": true
+      },
+      "invalid": {
+        "diarize": "yes"
       }
     },
     "forms/cohere/transcription.json": {

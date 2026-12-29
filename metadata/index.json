@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "a7b08479cbc7eb1022e367c1c895c10b7831946654aefe70bf6ccbadbfcb4466"
+      "sha256": "962265aa09c8c98cc541542fb0d147892be665d77f7f83de4a1c765d6c9c4bd1"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -432,6 +432,10 @@
     {
       "file": "forms/readaloudai/transcription.json",
       "sha256": "ce82488a95935e9f2aab74e2a72c361b153905009d6cf09b4b0f7dc8051d9eba"
+    },
+    {
+      "file": "forms/rucherio/transcription.json",
+      "sha256": "5ed322e278c61ac3c8163ee3fd6a9b25867de150265533a1ee67f661c7a3dc70"
     },
     {
       "file": "forms/sandai/video.json",
@@ -948,6 +952,10 @@
     {
       "file": "models/providers/replicate.json",
       "sha256": "ca5a7b49bcec811d48274466246e51698ce505f03f556a911c8388a54187d81c"
+    },
+    {
+      "file": "models/providers/rucherio.json",
+      "sha256": "2fb3e806abab1cbb524bd4eb49b798827e5b61a14a2fe4766e4d5866da1a439d"
     },
     {
       "file": "models/providers/runway.json",
@@ -3075,7 +3083,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a910caa97ef4f0154e9cd36e588603a1efa02044fe1c31803d9e2727e719c52d"
+      "sha256": "80ad3cf99f0aa4e25dc9084bb099cd605b0264b7b49ce65fd345bd618810069f"
     },
     {
       "file": "providers/indierouter.json",
@@ -4548,6 +4556,10 @@
     {
       "file": "providers/roxy.json",
       "sha256": "b2b5a3e2b2a0cd44f94026bb3c2e633a6184615e0a9230b8969f808c72c5e1d8"
+    },
+    {
+      "file": "providers/rucherio.json",
+      "sha256": "7f57e902a4781939a3fb68689c4d2dfeafe50556011de267d4b86d89d32d8708"
     },
     {
       "file": "providers/runaii.json",

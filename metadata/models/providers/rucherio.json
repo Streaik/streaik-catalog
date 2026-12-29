@@ -1,0 +1,21 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "rucherio/standard-1",
+      "object": "model",
+      "owned_by": "Rucherio",
+      "name": "Rucherio Standard 1",
+      "type": "transcription",
+      "description": "Whisper large-v3-turbo speech-to-text in 99 languages with speaker diarization."
+    },
+    {
+      "id": "rucherio/swift-1",
+      "object": "model",
+      "owned_by": "Rucherio",
+      "name": "Rucherio Swift 1",
+      "type": "transcription",
+      "description": "Same Whisper large-v3-turbo model as Standard 1, served at lower queue priority."
+    }
+  ]
+}

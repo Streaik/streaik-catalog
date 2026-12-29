@@ -1,0 +1,11 @@
+{
+  "name": "Rucherio",
+  "description": "Speech-to-text API on self-hosted open-weight Whisper models in 99 languages, billed only for seconds that contain speech.",
+  "urls": {
+    "homepage": "https://rucherio.com",
+    "docs": "https://rucherio.com/en/docs",
+    "console": "https://rucherio.com/en/app",
+    "pricing": "https://rucherio.com/en/pricing"
+  },
+  "category": "media_voice"
+}

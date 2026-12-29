@@ -444,6 +444,9 @@
   "forms/deepscript/transcription.json": [
     "/api/transcriptions"
   ],
+  "forms/rucherio/transcription.json": [
+    "/api/transcriptions"
+  ],
   "forms/cohere/transcription.json": [
     "/api/transcriptions",
     "/v1/audio/transcriptions"
