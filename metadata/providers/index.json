@@ -776,6 +776,10 @@
     "file": "trustedtokens.json"
   },
   {
+    "id": "trustroute",
+    "file": "trustroute.json"
+  },
+  {
     "id": "nouswise",
     "file": "nouswise.json"
   },

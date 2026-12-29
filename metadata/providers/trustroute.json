@@ -1,0 +1,19 @@
+{
+  "name": "TrustRoute",
+  "description": "Swiss-hosted OpenAI-compatible gateway with data-classification routing, per-workload sovereignty policies and an audit trail for every call.",
+  "icons": [
+    {
+      "src": "https://trustroute.ch/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://trustroute.ch",
+    "docs": "https://trustroute.ch/docs",
+    "console": "https://app.trustroute.ch/dashboard",
+    "termsOfService": "https://trustroute.ch/terms",
+    "privacyPolicy": "https://trustroute.ch/privacy",
+    "pricing": "https://trustroute.ch/pricing"
+  },
+  "providerCountry": "CH",
+  "category": "gateway_router"
+}
