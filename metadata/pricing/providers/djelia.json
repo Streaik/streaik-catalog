@@ -1,0 +1,17 @@
+{
+  "djelia/sunjata-1": {
+    "pricing": {
+      "input": "0.0011666667"
+    }
+  },
+  "djelia/jifili-1": {
+    "pricing": {
+      "input": "0.00006"
+    }
+  },
+  "djelia/banjugu-1": {
+    "pricing": {
+      "input": "0.00005"
+    }
+  }
+}
