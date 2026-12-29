@@ -9,7 +9,7 @@
   "urls": {
     "homepage": "https://ollama.com",
     "docs": "https://docs.ollama.com",
-    "pricing": "https://ollama.com/pricing"
+    "pricing": "https://ollama.com/pricing", "privacyPolicy": "https://ollama.com/privacy", "termsOfService": "https://ollama.com/terms"
   },
   "providerCountry": "US",
   "category": "gateway_router",

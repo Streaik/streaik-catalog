@@ -3659,7 +3659,7 @@
     },
     {
       "file": "providers/ollama.json",
-      "sha256": "4f8ad42fa9173106985765b7a6a7072490def5b94dca755b54e6e662e0b55d3f"
+      "sha256": "78c82dec0d6b7b69e1720088194ef9507fe3d1c656803ee74249f25ff8b0bbb8"
     },
     {
       "file": "providers/omneity.json",
@@ -3751,7 +3751,7 @@
     },
     {
       "file": "providers/openrouter.json",
-      "sha256": "e629a21dc7b590c8639c5356dba4c781732d50630ee6bd15c8fec6b7b4c49db0"
+      "sha256": "c5de313067486570c01c3fbac1c180fd71bc346582a5b18971f8bffccd7c6384"
     },
     {
       "file": "providers/openspeech.json",

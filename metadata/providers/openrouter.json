@@ -1,7 +1,7 @@
 {
   "name": "OpenRouter",
   "description": "Model gateway with support for chat, embeddings, and reranking.",
-  "urls": { "homepage": "https://openrouter.ai", "docs": "https://openrouter.ai/docs", "pricing": "https://openrouter.ai/pricing" },
+  "urls": { "homepage": "https://openrouter.ai", "docs": "https://openrouter.ai/docs", "pricing": "https://openrouter.ai/pricing", "privacyPolicy": "https://openrouter.ai/privacy", "termsOfService": "https://openrouter.ai/terms" },
   "providerCountry": "US",
   "category": "gateway_router",
   "inferenceRegions": ["World"],
