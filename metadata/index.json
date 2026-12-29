@@ -1774,6 +1774,10 @@
       "sha256": "7e13edb4d43e315df9f081ce5826a30d09e702e8a69a86590bda3a2b78468592"
     },
     {
+      "file": "providers/bairlab.json",
+      "sha256": "683bf64abd34fcf91e2585f303934ab7d80e6c13a92296f81bed86d40d6f5a2d"
+    },
+    {
       "file": "providers/bananapeel.json",
       "sha256": "da809bcf7f5f19d97c233abce6d68391f8bff50fe9cdeb44b22509d5b33304a3"
     },
@@ -2759,7 +2763,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "7241333d4613068a686623e35ae9dff02a3bf896c91508c453ef19cd40eb6eda"
+      "sha256": "e65c0bcab475c233edd5d61800dd72185314a4f75d4ff7aa6d884e5d17e344d5"
     },
     {
       "file": "providers/indierouter.json",
