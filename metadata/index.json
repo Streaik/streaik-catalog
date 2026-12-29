@@ -734,6 +734,10 @@
       "sha256": "eb781222d8908be6f523fb25c3f7951109336c55050ec8e615c166742b732cfc"
     },
     {
+      "file": "models/providers/freedomspeech.json",
+      "sha256": "ee760f74359c6162e59bcc408e7b5dd613f1d95a190d7979b86cc633e25bcdc7"
+    },
+    {
       "file": "models/providers/friendli.json",
       "sha256": "b3ef1413126abd71a9bfc57231dc809e194bef441de475b2fbe7d38cb0b66fc8"
     },
@@ -2642,6 +2646,10 @@
       "sha256": "f3961144c524cbf63d3e30d9c59335ecb577f0561763458a1c745dc2769e9eab"
     },
     {
+      "file": "providers/freedomspeech.json",
+      "sha256": "e85ca45720eed1495b9c0a601bb43473c755fa69277bc7e0c59c3a4f70563059"
+    },
+    {
       "file": "providers/freeinference.json",
       "sha256": "c0a29d1fcebbecf04b8f696393883907323ed241f856bf869601ecc06c846e2e"
     },
@@ -2955,7 +2963,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ba54769f322c1890f21bf3b6f1ec62f25e83edfc69fd6aa0dfd2b801887ac8cd"
+      "sha256": "19083f5ed440935562bac59aeb7b28ca7113b7a9f796a23d2e8eb2bc10603781"
     },
     {
       "file": "providers/indierouter.json",
