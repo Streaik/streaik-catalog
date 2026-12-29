@@ -2716,6 +2716,10 @@
     "file": "novita.json"
   },
   {
+    "id": "nrouter",
+    "file": "nrouter.json"
+  },
+  {
     "id": "speechify",
     "file": "speechify.json"
   },
