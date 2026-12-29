@@ -794,6 +794,10 @@
       "sha256": "f9d0332e66f3b4732ea3dcaec11e97dfe8eae5c390a8bb3e40e08e4649b7e220"
     },
     {
+      "file": "models/providers/layaai.json",
+      "sha256": "2c70a84dfe6b81a20dc842bd748a0846b7538375c97b716b63d583223188010c"
+    },
+    {
       "file": "models/providers/lelapaai.json",
       "sha256": "cec60625b9d3ace8ad7ca1df23e25398869fd4c7cf2c88c1637582c8c41f84a1"
     },
@@ -1316,6 +1320,10 @@
     {
       "file": "pricing/providers/kittenml.json",
       "sha256": "0b385242abe1b0ad21669118c9615f087fb65588a507c8b6e386eb6c00b58a8a"
+    },
+    {
+      "file": "pricing/providers/layaai.json",
+      "sha256": "0e6c4899af16e10c617fa973b37d202bd0f71a2fbbd77fd30b72974fd0b7d93e"
     },
     {
       "file": "pricing/providers/legionedge.json",
@@ -3007,7 +3015,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2e0b5af7529a118eed818aa917b2c5dbcf09a1aa1eb8f1ffeca4aae68604eb31"
+      "sha256": "9837cc29117bb762c24541aa4422d38afe2c53efa2e9908ecbb451499b19f808"
     },
     {
       "file": "providers/indierouter.json",
@@ -3244,6 +3252,10 @@
     {
       "file": "providers/latentstack.json",
       "sha256": "0f5997d11321e09f41dfd13d60738dead72a2e36a258e6ac86ed5b9ed198d02d"
+    },
+    {
+      "file": "providers/layaai.json",
+      "sha256": "53598c168d6f1a97e29643226a218cd81929fb79544804b4652a459e886abdf6"
     },
     {
       "file": "providers/lazu.json",

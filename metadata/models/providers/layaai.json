@@ -1,0 +1,21 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "layaai/english",
+      "object": "model",
+      "owned_by": "LayaAI",
+      "name": "Laya English",
+      "type": "decision",
+      "description": "Laya System One decision model for English text, returning typed choice, score and yes/no answers with confidence."
+    },
+    {
+      "id": "layaai/multilingual",
+      "object": "model",
+      "owned_by": "LayaAI",
+      "name": "Laya Multilingual",
+      "type": "decision",
+      "description": "Laya System One decision model for multilingual text, returning typed choice, score and yes/no answers with confidence."
+    }
+  ]
+}
