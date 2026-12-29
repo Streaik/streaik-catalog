@@ -1,0 +1,11 @@
+{
+  "name": "Sarashina",
+  "description": "Japanese language models from SB Intuitions with chat, vision, embeddings, reranking, translation, speech recognition and text-to-speech APIs.",
+  "category": "model_provider",
+  "providerCountry": "JP",
+  "urls": {
+    "homepage": "https://sarashina.ai",
+    "docs": "https://docs.sarashina.ai",
+    "console": "https://chat.sarashina.ai/dashboard/api-keys"
+  }
+}

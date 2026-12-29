@@ -1164,6 +1164,10 @@
     "file": "infercom.json"
   },
   {
+    "id": "sarashina",
+    "file": "sarashina.json"
+  },
+  {
     "id": "sargalay",
     "file": "sargalay.json"
   },
