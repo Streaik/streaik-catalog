@@ -3926,5 +3926,9 @@
   {
     "id": "layaai",
     "file": "layaai.json"
+  },
+  {
+    "id": "openparser",
+    "file": "openparser.json"
   }
 ]

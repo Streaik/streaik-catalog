@@ -3015,7 +3015,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9837cc29117bb762c24541aa4422d38afe2c53efa2e9908ecbb451499b19f808"
+      "sha256": "02620188c2a6811505559c042ad9d79c8d8c840df1e1676044152d8c9ba7038f"
     },
     {
       "file": "providers/indierouter.json",
@@ -4056,6 +4056,10 @@
     {
       "file": "providers/openocr.json",
       "sha256": "09a15f141b9382dc9d77379f7fb2c6ddf72a9584af098ebf1007468430eb0ffa"
+    },
+    {
+      "file": "providers/openparser.json",
+      "sha256": "8cd5de5200a9aadda37425aaa8c17a5ce7c866e26950d9855b99f6cd85a851c7"
     },
     {
       "file": "providers/openpaths.json",
