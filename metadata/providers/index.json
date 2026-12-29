@@ -1020,6 +1020,10 @@
     "file": "gaterouter.json"
   },
   {
+    "id": "gebai",
+    "file": "gebai.json"
+  },
+  {
     "id": "ultrasafe",
     "file": "ultrasafe.json"
   },
