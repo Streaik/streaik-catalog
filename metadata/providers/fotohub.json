@@ -1,0 +1,19 @@
+{
+  "name": "FOTOhub",
+  "description": "FOTOhub is an AI creative platform and API with 200+ models for image, video, audio, music, chat and 3D generation, plus editing studios, agents and publishing tools.",
+  "icons": [
+    {
+      "src": "https://fotohub.app/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://fotohub.app",
+    "docs": "https://docs.fotohub.app",
+    "console": "https://console.fotohub.app",
+    "termsOfService": "https://fotohub.app/terms",
+    "privacyPolicy": "https://fotohub.app/privacy",
+    "pricing": "https://fotohub.app/pricing"
+  },
+  "providerCountry": "PL",
+  "category": "gateway_router"
+}
