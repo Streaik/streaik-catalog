@@ -1523,7 +1523,7 @@
     },
     {
       "file": "providers/aihubmix.json",
-      "sha256": "c63966e1dee5e153a5110f0387b7747bc44b7016f22cf0ddbc164db999879876"
+      "sha256": "04ee8a45ae5316559fddba289ed238e8eacc39f7536fb05be45685f7da37678e"
     },
     {
       "file": "providers/aimagicx.json",
@@ -2219,7 +2219,7 @@
     },
     {
       "file": "providers/deepdub.json",
-      "sha256": "60b06341a072fabab0e74e7598d50d0f5e478d46871f9e26dc42eb3b36805bbc"
+      "sha256": "eb41bb15ca7de74e2c9b2ebea58bce941ee699a85bae40f0c781223a3bf2e35f"
     },
     {
       "file": "providers/deepgram.json",
@@ -3251,7 +3251,7 @@
     },
     {
       "file": "providers/mangoboost.json",
-      "sha256": "759c59c5f129aec3947804831d871c4dc393f61e60ec3ed21239942203dedf8a"
+      "sha256": "639bfbeb64f26e7c8e0e0118cc27fd3f8a9362da53011527fdac92c0010f00e4"
     },
     {
       "file": "providers/mansa.json",
@@ -3767,7 +3767,7 @@
     },
     {
       "file": "providers/opengateway.json",
-      "sha256": "d924c47d653c4d79ed5915e75f7fa55a442e4c24b07ab67de69caac913cdb606"
+      "sha256": "d012e55bfb9f027bbe5acbb29a2a38e3b66ed0517bbb41e0249c928cb5682c6e"
     },
     {
       "file": "providers/openhands.json",
@@ -3879,7 +3879,7 @@
     },
     {
       "file": "providers/particle.json",
-      "sha256": "d4887749cb3443bbe78fbb06d54ec9e3e5cfc8373e908fe64db3e17ebd24052d"
+      "sha256": "42696b5bdc1318c372d328b40b765c1b0e9dd17e3719b929a7aa1e3c978d6e0b"
     },
     {
       "file": "providers/paul.json",

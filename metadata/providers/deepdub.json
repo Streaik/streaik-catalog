@@ -4,7 +4,9 @@
   "icons": [],
   "urls": {
     "homepage": "https://deepdub.ai",
-    "docs": "https://docs.deepdub.ai"
+    "docs": "https://docs.deepdub.ai",
+    "termsOfService": "https://deepdub.ai/legal/terms-of-use",
+    "privacyPolicy": "https://deepdub.ai/legal/privacy"
   },
   "providerCountry": "IL",
   "category": "media_voice",
