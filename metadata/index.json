@@ -2775,7 +2775,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4b07741889d66870bd9326aa608d7ade6d08dfd09086122505b39648fc6e1f7e"
+      "sha256": "c01f6aa0a81d1dd366b4d6f6e6c9e7affa390dd435498b8f7f2cdefc29f2626f"
     },
     {
       "file": "providers/indierouter.json",
@@ -2960,6 +2960,10 @@
     {
       "file": "providers/knoxchat.json",
       "sha256": "6aab3c8d20a3abc6706cb549a2dd0d21744c4cbd08f5ac22b07bac5b421f9390"
+    },
+    {
+      "file": "providers/kraftonai.json",
+      "sha256": "a769b51f651eff0f982bde88e24e15a40d9c0c4bd3aa59574b8aa627e961d135"
     },
     {
       "file": "providers/krutrim.json",
