@@ -20,6 +20,15 @@
       "tags": ["realtime"]
     },
     {
+      "id": "readaloudai/instant-voice-cloning",
+      "object": "model",
+      "owned_by": "ReadAloudAI",
+      "name": "ReadAloud Instant Voice Cloning",
+      "type": "speech",
+      "description": "Consent-gated instant voice cloning with private cloned voices that can be used for text-to-speech generation.",
+      "tags": ["voice-cloning"]
+    },
+    {
       "id": "readaloudai/speech-to-text",
       "object": "model",
       "owned_by": "ReadAloudAI",

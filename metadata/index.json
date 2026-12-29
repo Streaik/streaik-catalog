@@ -847,7 +847,7 @@
     },
     {
       "file": "models/providers/readaloudai.json",
-      "sha256": "c41e18aa3fd48e53a28545ed4520027e21a3c1893f0e05fede00cda8bf59e423"
+      "sha256": "1c13fc4e70484b2858f9af19ed9e3df88b42844da60e32b5aac2d4314fe41ee1"
     },
     {
       "file": "models/providers/rebytemodels.json",
@@ -3987,7 +3987,7 @@
     },
     {
       "file": "providers/readaloudai.json",
-      "sha256": "78a5d3b6163f36c6a910368a823144eb9e5c6a9d4c67a15d5e7978fea484ed6a"
+      "sha256": "ac1e82965c5216dc2d0ec1f40494ce3c78482a7f6e9cc99c09b42d5aba7532b9"
     },
     {
       "file": "providers/readspeaker.json",
