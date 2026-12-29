@@ -2718,6 +2718,10 @@
       "sha256": "f9005da975e6c3abeea3c39e4d90a41a8efa40269fd1a88378c2ea630e2944f8"
     },
     {
+      "file": "providers/flowmodels.json",
+      "sha256": "9963ee47bf50fb45a5555f34dd0cc58d57f9787ab021ea899303919b8044b0bf"
+    },
+    {
       "file": "providers/fluence.json",
       "sha256": "f8bba3701cd6a56e43d580363e59c6a8c5e6e2e9f5ae55a2374f9039d5b511e4"
     },
@@ -3095,7 +3099,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5693c22146291f88d7a2c88c1a6cf1881cabef3c99db7eacf83ed369eb2c8e6b"
+      "sha256": "71dbd5590cd24f561c3fefb2441672abd4c69b86a661994a0f27973080f46f4f"
     },
     {
       "file": "providers/indierouter.json",
