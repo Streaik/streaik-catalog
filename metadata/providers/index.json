@@ -236,6 +236,10 @@
     "file": "buildprint.json"
   },
   {
+    "id": "butlercompute",
+    "file": "butlercompute.json"
+  },
+  {
     "id": "mycoai",
     "file": "mycoai.json"
   },

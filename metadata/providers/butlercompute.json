@@ -1,0 +1,20 @@
+{
+  "name": "ButlerCompute",
+  "description": "Independent American AI lab training open-weight models, including Cicero, and serving them on its own inference stack with zero data retention.",
+  "icons": [
+    {
+      "src": "https://butlercompute.com/images/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://butlercompute.com",
+    "console": "https://butlercompute.com/console",
+    "pricing": "https://butlercompute.com/models",
+    "docs": "https://butlercompute.com/platform/api",
+    "privacyPolicy": "https://butlercompute.com/privacy",
+    "termsOfService": "https://butlercompute.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "model_provider"
+}
