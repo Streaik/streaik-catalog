@@ -3,8 +3,11 @@
   "description": "Create AI-generated videos and expressive digital characters from text, images, and audio.",
   "urls": {
     "homepage": "https://www.hedra.com",
-    "docs": "https://www.hedra.com/docs/pages/developer/v3/quickstart"
+    "docs": "https://www.hedra.com/docs/pages/developer/v3/quickstart",
+    "privacyPolicy": "https://www.hedra.com/privacy",
+    "termsOfService": "https://www.hedra.com/terms"
   },
+  "providerCountry": "US",
   "category": "media_voice",
   "inferenceRegions": [
     "World"
