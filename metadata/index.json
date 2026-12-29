@@ -2767,7 +2767,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e65c0bcab475c233edd5d61800dd72185314a4f75d4ff7aa6d884e5d17e344d5"
+      "sha256": "0010e3b8e72379af3d42dbb1d5211cbcc6896bd7606074a947ba5a2ca128f733"
     },
     {
       "file": "providers/indierouter.json",
@@ -4280,6 +4280,10 @@
     {
       "file": "providers/shengsuanyun.json",
       "sha256": "5edddb96cf1bc6071bdd49d097512efac8d109b6537e8615d40d1a8d82ecf14a"
+    },
+    {
+      "file": "providers/shisaai.json",
+      "sha256": "22ba12dceaa7b6d29bcc506009d70a1a5c78078708d2063cd00a079bfa7f69f0"
     },
     {
       "file": "providers/shunyalabs.json",
