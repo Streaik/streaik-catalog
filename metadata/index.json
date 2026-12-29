@@ -2787,7 +2787,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4ab6bb5b0d30db11f90a547850f6b1da4858d86ebbb5d86e1673da6374b2cf44"
+      "sha256": "f27b234b9fe138829db996de3cc20f3746fef6ed442b63c5749689e8fd36af66"
     },
     {
       "file": "providers/indierouter.json",
@@ -3316,6 +3316,10 @@
     {
       "file": "providers/miapi.json",
       "sha256": "5f05925ed55fe02af5fc71e8103ea52cfc2b40eb5058e6d528752fe8422c6281"
+    },
+    {
+      "file": "providers/mibyan.json",
+      "sha256": "af01c4b2b449dccdaa66b15d3608e601e8987203593429483c81a311aeae9c01"
     },
     {
       "file": "providers/mihuai.json",
