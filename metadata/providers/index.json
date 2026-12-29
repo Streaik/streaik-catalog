@@ -832,6 +832,10 @@
     "file": "fortytwo.json"
   },
   {
+    "id": "fotohub",
+    "file": "fotohub.json"
+  },
+  {
     "id": "simplellm",
     "file": "simplellm.json"
   },

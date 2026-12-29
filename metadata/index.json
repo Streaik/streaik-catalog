@@ -2478,6 +2478,10 @@
       "sha256": "b485cb6478f2a1acc4e6e1e2ce939f41b36cae10361d0d983d72bd999aca16f5"
     },
     {
+      "file": "providers/fotohub.json",
+      "sha256": "166f26a905c430431c434fc43659ef4a0f976ace6a0b49d66bb20bf58da92a05"
+    },
+    {
       "file": "providers/founden.json",
       "sha256": "b02b74098994200ccfc410105e1186a6b20d16a28f234b345a64ccb55f911901"
     },
@@ -2791,7 +2795,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "82330d46acc0a0bb6f50f4f72525c2848aeb282cefb219dc66ed3e458d7022f6"
+      "sha256": "97ac8d16f5743f37da5a883dc681595dbda63c8d5959ef88c5c39aac45456dee"
     },
     {
       "file": "providers/indierouter.json",
