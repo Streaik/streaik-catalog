@@ -1,0 +1,13 @@
+{
+  "name": "ai&",
+  "description": "Japanese AI inference platform serving open-weight LLMs from company-owned data centers in Japan through OpenAI- and Anthropic-compatible APIs, with video generation and post-training.",
+  "urls": {
+    "homepage": "https://www.aiand.com",
+    "docs": "https://docs.aiand.com"
+  },
+  "providerCountry": "JP",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}
