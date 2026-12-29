@@ -1638,10 +1638,6 @@
       "sha256": "5ef67368f06692e65c035708aae52a5989c69f3a9a5838fa48b9f2209d6e3be7"
     },
     {
-      "file": "providers/akumi.json",
-      "sha256": "a55852ec59ecb0e54ae5915007f15965bc0ba507beecbc615e36c68c7afc01c2"
-    },
-    {
       "file": "providers/alemplus.json",
       "sha256": "1f8cfb72f55f507502e5c61eed04fb63e301948931e1af1dcc6cfb42a3bc91a2"
     },
@@ -2915,7 +2911,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "fe491a6637980cea1a24623b401c20d77d7472a51332f34613c0716ea1d95d08"
+      "sha256": "318c61fc432b961be1cce3a0213910394bf343f88f2bef63a5d3bda61e9d4e32"
     },
     {
       "file": "providers/indierouter.json",
