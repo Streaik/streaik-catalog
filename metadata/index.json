@@ -2843,7 +2843,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "138fe5da1eed9ff44b154c310a098003d9d282cb20d1c6f12f72e42e40c74d87"
+      "sha256": "0e182bcef2eae6fea8c84e39e7fe30d91180fdcf0673cd1797eb6128d518063d"
     },
     {
       "file": "providers/indierouter.json",
@@ -4840,6 +4840,10 @@
     {
       "file": "providers/trustedtokens.json",
       "sha256": "f1b6e03a960f4c45b8723a467fb9a207ee033e84c999121d52fdc42515d42084"
+    },
+    {
+      "file": "providers/trustroute.json",
+      "sha256": "bf233f9ccbd00924eebed49afbba6c1834e7fea9b732f6b983d2a0174971a58d"
     },
     {
       "file": "providers/ttsreader.json",
