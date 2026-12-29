@@ -3,8 +3,11 @@
   "description": "Frontière AI is an OpenAI-compatible gateway to open-source models, with per-model jurisdiction labels distinguishing EU-sovereign providers from US-operated fast access.",
   "urls": {
     "homepage": "https://getfrontiereai.eu",
-    "docs": "https://getfrontiereai.eu/openapi.json"
+    "docs": "https://getfrontiereai.eu/openapi.json",
+    "privacyPolicy": "https://getfrontiereai.eu/privacy",
+    "termsOfService": "https://getfrontiereai.eu/terms"
   },
+  "providerCountry": "FR",
   "category": "gateway_router",
   "apiBaseUrl": "https://getfrontiereai.eu/api/v1",
   "endpoints": {

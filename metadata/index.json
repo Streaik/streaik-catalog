@@ -2783,7 +2783,7 @@
     },
     {
       "file": "providers/frontiereai.json",
-      "sha256": "52ddba97683cb6ea48b1a482ae144763229de6b8dfc8e3c8fa83c636ed4fc8a9"
+      "sha256": "7606f494e84045c1bf36a7fae74d8e7f793a9f74c6febeb6e99e05c1c96677d4"
     },
     {
       "file": "providers/fullai.json",
@@ -5055,7 +5055,7 @@
     },
     {
       "file": "providers/tarka.json",
-      "sha256": "ba0186143ef6131a711c2fa4784e2f1560923237ef03281dab8af6333b99d815"
+      "sha256": "24404c77f73824c1a9380192bb5b7b3796a9d1a00610981e3346e7b7607ee16e"
     },
     {
       "file": "providers/tavily.json",
