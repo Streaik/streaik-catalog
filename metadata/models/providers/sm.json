@@ -1,0 +1,29 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "sm/sm-tts-v1",
+      "object": "model",
+      "owned_by": "sm",
+      "name": "SM-TTS-V1",
+      "description": "Text to speech with Arabic (Najdi and Egyptian) and English voices.",
+      "type": "speech"
+    },
+    {
+      "id": "sm/sm-asr-v1",
+      "object": "model",
+      "owned_by": "sm",
+      "name": "SM-ASR-V1",
+      "description": "Arabic speech recognition that transcribes audio to text.",
+      "type": "transcription"
+    },
+    {
+      "id": "sm/sm-asr-v2",
+      "object": "model",
+      "owned_by": "sm",
+      "name": "SM-ASR-V2",
+      "description": "Preview Arabic speech recognition that transcribes audio to text.",
+      "type": "transcription"
+    }
+  ]
+}
