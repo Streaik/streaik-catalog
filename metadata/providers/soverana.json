@@ -1,0 +1,11 @@
+{
+  "name": "Soverana",
+  "description": "EU AI gateway that routes OpenAI-compatible requests to sovereign European providers with data residency policies and compliance reporting.",
+  "urls": {
+    "homepage": "https://soverana.eu/"
+  },
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
