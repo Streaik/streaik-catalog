@@ -1,0 +1,34 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "tegeurinai/tegeurin-chat",
+      "object": "model",
+      "owned_by": "tegeurin",
+      "name": "Tegeurin Chat",
+      "type": "language",
+      "max_tokens": 4096
+    },
+    {
+      "id": "tegeurinai/tegeurin-voice",
+      "object": "model",
+      "owned_by": "tegeurin",
+      "name": "Tegeurin Voice",
+      "type": "speech"
+    },
+    {
+      "id": "tegeurinai/tegeurin-listen",
+      "object": "model",
+      "owned_by": "tegeurin",
+      "name": "Tegeurin Listen",
+      "type": "transcription"
+    },
+    {
+      "id": "tegeurinai/tegeurin-diarization",
+      "object": "model",
+      "owned_by": "tegeurin",
+      "name": "Tegeurin Diarization",
+      "type": "transcription"
+    }
+  ]
+}

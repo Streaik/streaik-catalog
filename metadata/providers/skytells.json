@@ -1,6 +1,6 @@
 {
   "name": "Skytells",
-  "description": "Enterprise AI platform with a unified Inference API for LLMs, reasoning, code and embeddings, plus predictions for image, video and audio generation models.",
+  "description": "OpenAI-compatible Chat Completions, Responses and embeddings, with a separate Predictions API for image, video and audio generation.",
   "icons": [
     {
       "src": "https://skytells.ai/favicon.ico"

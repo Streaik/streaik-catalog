@@ -922,6 +922,10 @@
       "sha256": "e8e7fcddd1318994234b1cd264c619331173a27c6c28857d4a5d096eb0e20711"
     },
     {
+      "file": "models/providers/tegeurinai.json",
+      "sha256": "6c02994c7a20eff2002009e7a7a0db8845accea7241f8402fa0f9731f14411a9"
+    },
+    {
       "file": "models/providers/textsynth.json",
       "sha256": "7b67ee4f9598d486b85fafef1e45268a37b9753e0a3c06aad37c452d37843721"
     },
@@ -2979,7 +2983,7 @@
     },
     {
       "file": "providers/lahja.json",
-      "sha256": "a8e80f9f7c17b2d033f197e6034e8de7160246396f40c6ba0f8cb02021f4f99e"
+      "sha256": "7510e9c1e631258ead1cf87352cd0318fbc7a4f3723a00068852b705604e42c7"
     },
     {
       "file": "providers/langbaseagent.json",
@@ -4359,7 +4363,7 @@
     },
     {
       "file": "providers/skytells.json",
-      "sha256": "4734e965e7f3a691faddc832978acd6ddb084d3550a6652c04c84e28d35758ef"
+      "sha256": "ca4f678a83aa6fcd1445aaf3157e01fcc7c1fdeaa83fb1277f5ce6bf3abaf9b3"
     },
     {
       "file": "providers/skyvern.json",
@@ -4587,7 +4591,7 @@
     },
     {
       "file": "providers/tegeurinai.json",
-      "sha256": "dea268156af8f896c633b175848e795f8bb7289460ede8d783134769cf1a4436"
+      "sha256": "b119ada7ccfb6fd050d1f11a39c10f3b1fe71d2706358a574a833316fab28345"
     },
     {
       "file": "providers/telenow.json",

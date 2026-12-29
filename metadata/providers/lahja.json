@@ -1,6 +1,6 @@
 {
   "name": "Lahja",
-  "description": "Arabic dialect router and OpenAI-compatible Arabic mode that makes AI models reply in the user's own dialect.",
+  "description": "OpenAI-compatible Gemma chat with automatic dialect selection or fixed Gulf, Egyptian, Levantine, Moroccan and Modern Standard Arabic modes.",
   "urls": {
     "homepage": "https://lahja.dev",
     "docs": "https://lahja.dev/docs/",
