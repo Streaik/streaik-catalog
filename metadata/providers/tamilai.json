@@ -1,0 +1,12 @@
+{
+  "name": "TamilAI",
+  "description": "Sovereign Indian AI platform offering Tamil and Indic language models, speech, vision and translation.",
+  "urls": {
+    "homepage": "https://www.tamil-ai.com/"
+  },
+  "providerCountry": "IN",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}

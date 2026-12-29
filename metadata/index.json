@@ -3051,7 +3051,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "56084580f341cfed864908f3cb64bc259f564f9ed127af27771344c970f5447b"
+      "sha256": "c5b5bc2e58028e254c54e46d293d4ac60f5d0799b71ecdf6bfe03d206f6fdbff"
     },
     {
       "file": "providers/indierouter.json",
@@ -4980,6 +4980,10 @@
     {
       "file": "providers/tako.json",
       "sha256": "bba9060428fbe26cac9fe2701f73aa6a15baac07a956674bfaf3bd72d5b09c14"
+    },
+    {
+      "file": "providers/tamilai.json",
+      "sha256": "ed5be95ac33b13ace45de1aa90f94b9701799bcf2b837b63d91e4ae2b01279f5"
     },
     {
       "file": "providers/tapas.json",
