@@ -40,5 +40,5 @@ jobs:
           copilot \
             -p "$(cat .github/prompts/catalog-evolution.md)" \
             --allow-all-tools \
-            --allow-all-urls
+            --allow-all-urls \
             --no-ask-user
