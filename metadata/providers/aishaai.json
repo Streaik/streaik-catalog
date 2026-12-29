@@ -1,0 +1,13 @@
+{
+  "name": "AishaAI",
+  "description": "Uzbek-first voice AI with text-to-speech and speech-to-text APIs for Uzbek, Russian and English, plus voice agents.",
+  "urls": {
+    "homepage": "https://aisha.group",
+    "docs": "https://aisha.group/en/api-documentation",
+    "console": "https://voicelab.uz/app",
+    "pricing": "https://aisha.group/en/pricing",
+    "privacyPolicy": "https://aisha.group/en/privacy"
+  },
+  "providerCountry": "UZ",
+  "category": "media_voice"
+}
