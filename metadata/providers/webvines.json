@@ -1,0 +1,21 @@
+{
+  "name": "Webvines",
+  "description": "Webvines AI API is an OpenAI-compatible interface for language and embedding models run in Germany, with per-key monthly budgets, content-free request logs and prepaid credit.",
+  "icons": [
+    {
+      "src": "https://webvines.de/apple-icon-180x180.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://webvines.de",
+    "console": "https://kunden.webvines.de",
+    "pricing": "https://webvines.de/en/products/ai-api/pricing",
+    "docs": "https://webvines.de/en/products/ai-api",
+    "privacyPolicy": "https://webvines.de/en/privacy"
+  },
+  "providerCountry": "DE",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}

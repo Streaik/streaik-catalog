@@ -2831,7 +2831,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "29cf342ad056b1babeb09fdbbaf6df2fd7f945b342b7f76445e864faf5f37b33"
+      "sha256": "19a5cb0c053718e4a3b4f95e6b315fc875f0f33ebfc3b829b9c120f97fae2d2c"
     },
     {
       "file": "providers/indierouter.json",
@@ -5036,6 +5036,10 @@
     {
       "file": "providers/websearchapi.json",
       "sha256": "008eb4de5a2345291bd1c62f6847ef70b0276f25c5bf37d5e1082e8bfe9e3a6c"
+    },
+    {
+      "file": "providers/webvines.json",
+      "sha256": "dd95e3a5aeb791734b62de9f2fb55fda9014b21be13bd6124dd302a02c92dac2"
     },
     {
       "file": "providers/wellsaid.json",
