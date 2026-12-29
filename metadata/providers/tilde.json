@@ -3,6 +3,8 @@
   "description": "Translate text with Tilde and TildeOpen machine translation engines.",
   "urls": {
     "homepage": "https://tilde.ai",
+    "docs": "https://help.tilde.ai/tilde-mt/for-developers/tilde-mt-api/",
+    "privacyPolicy": "https://tilde.ai/privacy-policy/",
     "console": "https://translate.tilde.ai"
   },
   "category": "model_provider",
