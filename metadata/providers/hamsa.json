@@ -5,7 +5,9 @@
     "homepage": "https://tryhamsa.com",
     "docs": "https://docs.tryhamsa.com",
     "console": "https://agents.tryhamsa.com",
-    "pricing": "https://tryhamsa.com/pricing"
+    "pricing": "https://tryhamsa.com/pricing",
+    "privacyPolicy": "https://tryhamsa.com/privacy-policy",
+    "termsOfService": "https://tryhamsa.com/terms-and-services"
   },
   "providerCountry": "AE",
   "category": "media_voice",
