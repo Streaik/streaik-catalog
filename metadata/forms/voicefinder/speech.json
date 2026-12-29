@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Voicefinder speech",
+  "type": "object",
+  "properties": {
+    "style_id": { "title": "Style ID", "type": "string" },
+    "direction": { "title": "Direction", "type": "string", "maxLength": 500 },
+    "natural_direction": { "title": "Interpret directions", "type": "boolean" },
+    "emotion_intensity": { "title": "Emotion intensity", "type": "number", "minimum": 1, "maximum": 6 },
+    "cfg_scale": { "title": "Voice fidelity", "type": "number", "minimum": 1, "maximum": 4 },
+    "inference_steps": { "title": "Steps", "type": "integer", "enum": [24, 32] },
+    "seed": { "title": "Seed", "type": "integer", "minimum": 0, "maximum": 4294967295 }
+  }
+}

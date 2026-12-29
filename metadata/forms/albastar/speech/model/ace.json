@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Albastar music",
+  "type": "object",
+  "properties": {
+    "title": { "title": "Title", "type": "string", "maxLength": 80 },
+    "lyrics": { "title": "Lyrics", "type": "string", "maxLength": 6000 },
+    "instrumental": { "title": "Instrumental", "type": "boolean" },
+    "duration_s": { "title": "Duration (s)", "type": "number", "minimum": 10, "maximum": 300 },
+    "seed": { "title": "Seed", "type": "integer", "minimum": 1, "maximum": 2147483647 }
+  }
+}

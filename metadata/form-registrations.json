@@ -1,6 +1,14 @@
 {
   "forms/abliteration/language.json": ["/api/chat", "/v1/responses"],
   "forms/abliteration/language/route/v1/messages.json": ["/v1/messages"],
+  "forms/albastar/language.json": ["/api/chat", "/v1/chat/completions"],
+  "forms/albastar/image.json": ["/api/chat", "/api/images", "/v1/images/generations", "/v1/images/edits"],
+  "forms/albastar/video.json": ["/api/chat", "/api/videos"],
+  "forms/albastar/speech/model/ace.json": {
+    "routes": ["/api/chat", "/api/speech", "/v1/audio/speech"],
+    "models": ["albastar/ace", "albastar/yue2"]
+  },
+  "forms/voicefinder/speech.json": ["/api/chat", "/api/speech", "/v1/audio/speech"],
   "forms/jassieai/speech/model/jassie-beat.json": ["/api/speech", "/v1/audio/speech", "/api/chat"],
   "forms/giggy/speech.json": ["/api/speech", "/api/speech/stream", "/v1/audio/speech", "/api/chat"],
   "forms/giggy/speech/tag/realtime.json": ["websocket"],
@@ -441,9 +449,7 @@
   "forms/asrge/transcription.json": [
     "/api/transcriptions"
   ],
-  "forms/deepscript/transcription.json": [
-    "/api/transcriptions"
-  ],
+  "forms/deepscript/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/rucherio/transcription.json": [
     "/api/transcriptions"
   ],

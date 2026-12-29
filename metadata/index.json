@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "962265aa09c8c98cc541542fb0d147892be665d77f7f83de4a1c765d6c9c4bd1"
+      "sha256": "3824ce02079de83b784b53a20f5de14be9e235703ed4763ed6255599e3d9fb0f"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -36,6 +36,22 @@
     {
       "file": "forms/aircapsai/transcription/model/aircaps-live-1.json",
       "sha256": "14680ef23ff0dee8be6f8d21b1823d95d27ce8f96a9807965a710ee2c82d49ec"
+    },
+    {
+      "file": "forms/albastar/image.json",
+      "sha256": "6e27f0f7fe595f0db5f53231a146ea0f0440df6849a1c7e775f797e9aea59839"
+    },
+    {
+      "file": "forms/albastar/language.json",
+      "sha256": "d5aae809c79e725f68e84a688a09b34561d654129e1176e77ba6496eaa4b05b1"
+    },
+    {
+      "file": "forms/albastar/speech/model/ace.json",
+      "sha256": "6d8c30d019563495713696eecba298623b865e4e8319a3865fcb2338b10ab20b"
+    },
+    {
+      "file": "forms/albastar/video.json",
+      "sha256": "90ceb13243fcf066abcb5eec8913e1b53de2d15f9e05cad1f07d48f461aedb05"
     },
     {
       "file": "forms/amp/language.json",
@@ -143,7 +159,7 @@
     },
     {
       "file": "forms/deepscript/transcription.json",
-      "sha256": "cd89e0fba04787ed6cd5aac34184b7f985aef18b7ddfaaa1a3f1a8a1f1d62824"
+      "sha256": "f846e8c2db0aaa36e37df183f582383e3c529468d689447f7afdece383c1a1f5"
     },
     {
       "file": "forms/ditfa/language.json",
@@ -548,6 +564,10 @@
     {
       "file": "forms/vatistech/transcription/tag/realtime.json",
       "sha256": "238fe51dcd977cbc144b569da27f900f21d443248ca766b61fdd8e21d6813f84"
+    },
+    {
+      "file": "forms/voicefinder/speech.json",
+      "sha256": "870281a673587f6477ce28b0ec5873d98a44bb031730cdec707537c4608db107"
     },
     {
       "file": "forms/voicely/speech.json",

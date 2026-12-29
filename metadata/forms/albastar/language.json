@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Albastar chat",
+  "type": "object",
+  "properties": {
+    "chat_template_kwargs": {
+      "title": "Template",
+      "type": "object",
+      "properties": { "enable_thinking": { "title": "Thinking", "type": "boolean" } }
+    },
+    "priority": { "title": "Priority", "type": "string", "enum": ["low", "normal", "high"] }
+  }
+}

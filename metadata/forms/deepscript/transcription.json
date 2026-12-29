@@ -4,6 +4,14 @@
   "type": "object",
   "properties": {
     "vocabulary": { "title": "Custom vocabulary", "type": "array", "items": { "type": "string" } },
-    "num_speakers": { "title": "Number of speakers", "type": "integer", "minimum": 1, "maximum": 50 }
+    "vocabulary_id": { "title": "Vocabulary ID", "type": "string" },
+    "num_speakers": { "title": "Number of speakers", "type": "integer", "minimum": 1, "maximum": 50 },
+    "min_speakers": { "title": "Minimum speakers", "type": "integer", "minimum": 1, "maximum": 50 },
+    "max_speakers": { "title": "Maximum speakers", "type": "integer", "minimum": 1, "maximum": 50 }
+  },
+  "dependencies": {
+    "min_speakers": ["max_speakers"],
+    "max_speakers": ["min_speakers"],
+    "num_speakers": { "properties": { "min_speakers": false, "max_speakers": false } }
   }
 }

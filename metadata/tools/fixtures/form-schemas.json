@@ -1,5 +1,22 @@
 {
   "selection": [
+    { "context": { "provider": "deepscript", "type": "transcription", "model": "deepscript/premium", "route": "/v1/audio/transcriptions" }, "schema": "forms/deepscript/transcription.json" },
+    { "context": { "provider": "deepscript", "type": "transcription", "model": "deepscript/premium_jade", "route": "/api/chat" }, "schema": "forms/deepscript/transcription.json" },
+    { "context": { "provider": "voicefinder", "type": "speech", "model": "voicefinder/voyager-1", "route": "/api/chat" }, "schema": "forms/voicefinder/speech.json" },
+    { "context": { "provider": "voicefinder", "type": "speech", "model": "voicefinder/voyager-1", "route": "/v1/audio/speech" }, "schema": "forms/voicefinder/speech.json" },
+    { "context": { "provider": "voicefinder", "type": "speech", "model": "voicefinder/voyager-1/carmen", "route": "/api/speech", "tags": ["voice"] }, "schema": "forms/voicefinder/speech.json" },
+    { "context": { "provider": "albastar", "type": "language", "model": "albastar/auto", "route": "/v1/chat/completions" }, "schema": "forms/albastar/language.json" },
+    { "context": { "provider": "albastar", "type": "image", "model": "albastar/flux-dev", "route": "/api/chat" }, "schema": "forms/albastar/image.json" },
+    { "context": { "provider": "albastar", "type": "image", "model": "albastar/zimage-turbo", "route": "/v1/images/generations" }, "schema": "forms/albastar/image.json" },
+    { "context": { "provider": "albastar", "type": "image", "model": "albastar/minimax-h3-image", "route": "/v1/images/edits" }, "schema": "forms/albastar/image.json" },
+    { "context": { "provider": "albastar", "type": "video", "model": "albastar/ltx-2.3", "route": "/api/chat" }, "schema": "forms/albastar/video.json" },
+    { "context": { "provider": "albastar", "type": "speech", "model": "albastar/yue2", "route": "/v1/audio/speech" }, "schema": "forms/albastar/speech/model/ace.json" },
+    { "context": { "provider": "albastar", "type": "language", "model": "albastar/auto", "route": "/api/chat" }, "schema": "forms/albastar/language.json" },
+    { "context": { "provider": "albastar", "type": "image", "model": "albastar/flux-dev", "route": "/api/images" }, "schema": "forms/albastar/image.json" },
+    { "context": { "provider": "albastar", "type": "video", "model": "albastar/ltx-2.3", "route": "/api/videos" }, "schema": "forms/albastar/video.json" },
+    { "context": { "provider": "albastar", "type": "speech", "model": "albastar/ace", "route": "/api/speech" }, "schema": "forms/albastar/speech/model/ace.json" },
+    { "context": { "provider": "albastar", "type": "speech", "model": "albastar/yue2", "route": "/api/chat" }, "schema": "forms/albastar/speech/model/ace.json" },
+    { "context": { "provider": "albastar", "type": "speech", "model": "albastar/kokoro", "route": "/api/speech" }, "schema": null },
     { "context": { "provider": "abliteration", "type": "language", "model": "abliteration/arlen-1", "route": "/api/chat" }, "schema": "forms/abliteration/language.json" },
     { "context": { "provider": "abliteration", "type": "language", "model": "abliteration/arlen-1", "route": "/v1/responses" }, "schema": "forms/abliteration/language.json" },
     { "context": { "provider": "abliteration", "type": "language", "model": "abliteration/arlen-1", "route": "/v1/messages" }, "schema": "forms/abliteration/language/route/v1/messages.json" },
@@ -4764,6 +4781,11 @@
         "correction": "literary"
       }
     },
+    "forms/voicefinder/speech.json": { "valid": { "emotion_intensity": 4.5, "inference_steps": 32 }, "invalid": { "inference_steps": 25 } },
+    "forms/albastar/language.json": { "valid": { "chat_template_kwargs": { "enable_thinking": false } }, "invalid": { "priority": "urgent" } },
+    "forms/albastar/image.json": { "valid": { "steps": 24 }, "invalid": { "steps": 0 } },
+    "forms/albastar/video.json": { "valid": { "cfg": 2.5 }, "invalid": { "cfg": 6 } },
+    "forms/albastar/speech/model/ace.json": { "valid": { "instrumental": true, "duration_s": 30 }, "invalid": { "duration_s": 9 } },
     "forms/deepscript/transcription.json": {
       "valid": {
         "vocabulary": ["Aliru", "DeepScript"],
