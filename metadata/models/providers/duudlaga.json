@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "duudlaga/duudlaga-stt-1",
+      "object": "model",
+      "owned_by": "duudlaga",
+      "name": "Duudlaga STT 1",
+      "description": "Mongolian and mixed Mongolian-English speech recognition.",
+      "type": "transcription"
+    }
+  ]
+}

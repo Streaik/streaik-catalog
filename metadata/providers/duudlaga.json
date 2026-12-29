@@ -1,0 +1,14 @@
+{
+  "name": "duudlaga",
+  "description": "Mongolian and mixed Mongolian-English speech-to-text API for file and live transcription.",
+  "urls": {
+    "homepage": "https://www.duudlaga.dev",
+    "docs": "https://www.duudlaga.dev/api",
+    "console": "https://console.duudlaga.dev",
+    "pricing": "https://www.duudlaga.dev/api",
+    "privacyPolicy": "https://www.duudlaga.dev/privacy",
+    "termsOfService": "https://www.duudlaga.dev/terms"
+  },
+  "providerCountry": "MN",
+  "category": "media_voice"
+}

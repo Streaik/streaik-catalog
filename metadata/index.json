@@ -674,6 +674,10 @@
       "sha256": "1c79d7dbd1201cb85e1be6f0562be3d9905d78e77dca7efab99104de02756957"
     },
     {
+      "file": "models/providers/duudlaga.json",
+      "sha256": "7eb920605e44bcf0c23713a32d3833f08a61f7c2bb012c8d222da257744c004f"
+    },
+    {
       "file": "models/providers/ecoia.json",
       "sha256": "6dfd8ce15613e5863cf37bd9e996760e1ab29ff7265129292f03056df739f5aa"
     },
@@ -1176,6 +1180,10 @@
     {
       "file": "pricing/providers/dubheai.json",
       "sha256": "50ef8c9946603788fe63b3ae5fe140d25ee32a085e0c2d9519ba38ad78418ddb"
+    },
+    {
+      "file": "pricing/providers/duudlaga.json",
+      "sha256": "98f9b30cb4ff0462a8bcfdd777e3a9be1022f53e9c398cb28d53376ecc0dccf0"
     },
     {
       "file": "pricing/providers/euqai.json",
@@ -2382,6 +2390,10 @@
       "sha256": "5360f9e22c13425754d694739b6ac1934e6f00e62f5078a479d824aec149ccb1"
     },
     {
+      "file": "providers/duudlaga.json",
+      "sha256": "7af6943a731396cbd63a92162b354c7e592afd692741ebb9045b68b7fcaab21a"
+    },
+    {
       "file": "providers/eachlabs.json",
       "sha256": "71437eab801e0de40a0fa18c619d0043414e6d7d62385bf08e052b4212d9292d"
     },
@@ -2927,7 +2939,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "24f62bac8df8e38ef3b0ffa1a3c34a3a2119cadbdba6b64ad31e4cbe098aec73"
+      "sha256": "96257b938503d5eafc8b3ced6be52307ae9a348d11581038df65ce1e4ba5a0e0"
     },
     {
       "file": "providers/indierouter.json",
