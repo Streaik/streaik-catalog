@@ -2663,7 +2663,7 @@
     },
     {
       "file": "providers/ezolabs.json",
-      "sha256": "e4629fff255d7283ea1f9c63acaad33926480053b0e1954f448c482e4e1fb9d5"
+      "sha256": "3ed7a96aafecf64b2b9f989f36477625e6f2bcef36a5be0d67718dd22ba8ad1d"
     },
     {
       "file": "providers/fabryka.json",
@@ -4147,7 +4147,7 @@
     },
     {
       "file": "providers/openhands.json",
-      "sha256": "52f9332f253d650d98476d8a6bf5e32a063a3fdf7a44704bb6488aaaf4cb9e7b"
+      "sha256": "e7f682be68f40e947f721842fe802f0c58da71217f91f9c1c24d81fcd1ae778c"
     },
     {
       "file": "providers/openinfer.json",
@@ -5151,7 +5151,7 @@
     },
     {
       "file": "providers/tilde.json",
-      "sha256": "551727a750115e5a4ba24c72c76aaea9428568a2a27b90f30e4ec8bebe66b411"
+      "sha256": "f568aab1bdc519d8fe8b3f46c023be744e495d15d83de289272312264e8488d5"
     },
     {
       "file": "providers/tinfoil.json",
