@@ -3906,5 +3906,9 @@
   {
     "id": "aishaai",
     "file": "aishaai.json"
+  },
+  {
+    "id": "voicesaz",
+    "file": "voicesaz.json"
   }
 ]

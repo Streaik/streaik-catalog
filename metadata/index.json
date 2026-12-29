@@ -2979,7 +2979,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2080234a091c3bc7a1d2ab3c2f37aa8da21c43ead876abffcbab405bf11e22aa"
+      "sha256": "2fc82a1a41276b40920bd96f48b3ac29c6325f95772505672b2bc2d76df196b1"
     },
     {
       "file": "providers/indierouter.json",
@@ -5208,6 +5208,10 @@
     {
       "file": "providers/voicemaker.json",
       "sha256": "0895d1f3a0ac755456c90d3f7757c2a23a27124fcbb29bd79dbce032e94d92e3"
+    },
+    {
+      "file": "providers/voicesaz.json",
+      "sha256": "750beb0c37c58dcc287db789d9868a607423b253a7ef2918bba76a2f1042e0af"
     },
     {
       "file": "providers/voizum.json",
