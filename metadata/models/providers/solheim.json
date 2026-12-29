@@ -1,0 +1,29 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "solheim/qwen4-35b-a3b",
+      "object": "model",
+      "owned_by": "Qwen",
+      "name": "Qwen4-35B-A3B",
+      "type": "language",
+      "context_window": 262144
+    },
+    {
+      "id": "solheim/qwen3.8-27b",
+      "object": "model",
+      "owned_by": "Qwen",
+      "name": "Qwen3.8-27B",
+      "type": "language",
+      "context_window": 262144
+    },
+    {
+      "id": "solheim/deepseek-v4.1-flash-1017",
+      "object": "model",
+      "owned_by": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "type": "language",
+      "context_window": 262144
+    }
+  ]
+}

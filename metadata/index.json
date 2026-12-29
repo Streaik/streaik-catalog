@@ -706,6 +706,10 @@
       "sha256": "6557dee8b17b87cb51ea3f3f68c66b65df7c813ce4d6457284857997b1377a30"
     },
     {
+      "file": "models/providers/ezolabs.json",
+      "sha256": "ea1b6f4c482351266baf5001be4a3ac55a45a30c115a8b1813f436919685be9b"
+    },
+    {
       "file": "models/providers/fikra.json",
       "sha256": "72d1fc2b1fef6cc38e463d794c695b9f46e48a7f50bb24143225dce3b11e74b9"
     },
@@ -908,6 +912,10 @@
     {
       "file": "models/providers/sm.json",
       "sha256": "7e1d32ca2dffb68a3668ed49e26747634d45c21f015a1e2925b438dbcccf64ee"
+    },
+    {
+      "file": "models/providers/solheim.json",
+      "sha256": "acd1932c220bdd1d6b94c6406a7609827022bb9524e87e82d889927cbb4ebf3e"
     },
     {
       "file": "models/providers/sproutsdata.json",
@@ -2495,7 +2503,7 @@
     },
     {
       "file": "providers/ezolabs.json",
-      "sha256": "8136dd3fa7dc6fd1723d0d9a55f21f8c58e79f378882538d36a4ce7eafa06f96"
+      "sha256": "e4629fff255d7283ea1f9c63acaad33926480053b0e1954f448c482e4e1fb9d5"
     },
     {
       "file": "providers/fabryka.json",
@@ -2895,7 +2903,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "772285ddfa87a2b5ca0e9595f36e916d4d8dea8ee959894654ed782c6e55c7ac"
+      "sha256": "f3ccd2bbfa93229a2416cc8bd01a9d59693a05323d063715f754f17236117f19"
     },
     {
       "file": "providers/indierouter.json",
@@ -4010,10 +4018,6 @@
       "sha256": "42696b5bdc1318c372d328b40b765c1b0e9dd17e3719b929a7aa1e3c978d6e0b"
     },
     {
-      "file": "providers/paul.json",
-      "sha256": "b9df9c0f2bcecf5550bb26647dda1a303565ed1dbeba200465ea43b10a857b85"
-    },
-    {
       "file": "providers/pawaai.json",
       "sha256": "2d5d8916479dda20a6e5d97dffabda1a332763860d651e72af0127be15bad6ec"
     },
@@ -4579,7 +4583,7 @@
     },
     {
       "file": "providers/solheim.json",
-      "sha256": "c730b232cd28d0cb09f2f5797de88405fe11207200fa645302cd05394c352eb7"
+      "sha256": "1da5eea42599bc52ccf6b9c8f941ee8ecb5502cf841981c3f4ca77b86cc850e6"
     },
     {
       "file": "providers/somark.json",
@@ -4919,7 +4923,7 @@
     },
     {
       "file": "providers/trueopen.json",
-      "sha256": "291e660506d8b816b5090895b5d1d9c9fd1e02598f9f7298652ec5e71b85715b"
+      "sha256": "85ae81a38e22b66618b85e865578419894ab94a6de384f9bc543ae751c588899"
     },
     {
       "file": "providers/trustedrouter.json",

@@ -538,11 +538,7 @@
   {
     "id": "cheaperinference",
     "file": "cheaperinference.json"
-  },
-  {
-    "id": "paul",
-    "file": "paul.json"
-  },
+  }, 
   {
     "id": "ramprouter",
     "file": "ramprouter.json"

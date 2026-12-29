@@ -1,5 +1,5 @@
 {
-  "name": "EZOLabs",
+  "name": "EZO Labs",
   "description": "Affordable OpenAI-compatible inference API serving the unmodified DeepSeek V4.1 Flash open weights on owned GPUs in Dallas, with automatic prompt caching, no queueing and no prompt or completion storage.",
   "icons": [
     {

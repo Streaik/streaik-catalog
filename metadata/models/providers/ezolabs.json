@@ -1,0 +1,14 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "ezolabs/deepseek-v4.1-flash-1017",
+      "object": "model",
+      "owned_by": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "type": "language",
+      "context_window": 262144,
+      "max_tokens": 131072
+    }
+  ]
+}
