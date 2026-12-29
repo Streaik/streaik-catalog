@@ -3,6 +3,7 @@
   "description": "Fast inference for open-weight models with OpenAI-compatible Chat Completions, Responses and Anthropic Messages, streaming, tool calling and reasoning.",
   "urls": {
     "homepage": "https://creeksidecompute.ai",
+    "docs": "https://creeksidecompute.ai/docs",
     "console": "https://creeksidecompute.ai/account",
     "termsOfService": "https://creeksidecompute.ai/terms",
     "privacyPolicy": "https://creeksidecompute.ai/privacy"
