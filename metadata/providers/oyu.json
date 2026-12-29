@@ -1,0 +1,14 @@
+{
+  "name": "oyu",
+  "description": "Mongolian AI platform by Novelsoft LLC offering Mongolian language models for chat, speech-to-text, text-to-speech, translation, OCR and image generation through a single API, running on GPU servers in Ulaanbaatar.",
+  "urls": {
+    "homepage": "https://oyu.so",
+    "docs": "https://dev.oyu.so",
+    "console": "https://oyu.so/account/apikeys"
+  },
+  "providerCountry": "MN",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}
