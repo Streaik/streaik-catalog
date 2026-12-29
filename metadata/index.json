@@ -2690,6 +2690,10 @@
       "sha256": "4639c4900ef3a4ceb2d11733abcf22df1d1b7e5a5d440b98a27eaf79263ec1fe"
     },
     {
+      "file": "providers/gputw.json",
+      "sha256": "21ae057e2cd8a69dfdd84ac7fa37546ebb8562a0f6481bb38b50cbde6ff58596"
+    },
+    {
       "file": "providers/gradium.json",
       "sha256": "b5a4f7270c470e2cabb5f535e2e920f0f8ed7ea74919b5ccb9eb1f26719d27ae"
     },
@@ -2891,7 +2895,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5da6b9c8ac3dc46f15dd878193ea959d49aec86b9a7b8c5db1a6488ec792ba54"
+      "sha256": "772285ddfa87a2b5ca0e9595f36e916d4d8dea8ee959894654ed782c6e55c7ac"
     },
     {
       "file": "providers/indierouter.json",
