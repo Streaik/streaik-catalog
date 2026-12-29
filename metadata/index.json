@@ -1050,6 +1050,10 @@
       "sha256": "54bb0e87c06000af36bddf7fa99b0e0778b050be38a58f86a6aa52a3045e8c3c"
     },
     {
+      "file": "models/providers/vidmodel.json",
+      "sha256": "f2affad39307f7e2711116459d225e473a728d74f891838540facb31111164dc"
+    },
+    {
       "file": "models/providers/vidu.json",
       "sha256": "d96ce60b699d451f7efef1bdeebda2fd337efad7f7c25d5d75cbfd18bfa0aacd"
     },
@@ -3019,7 +3023,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5dcf8d9656d9f72f5c2b4542c917e183b6aeff01c271768a1cdf32c03a3a91d2"
+      "sha256": "805b70932a463be4539dfcf6b9821d2a5bb7a0196d47d0c5002079aea46b9a72"
     },
     {
       "file": "providers/indierouter.json",
@@ -5216,6 +5220,10 @@
     {
       "file": "providers/vidmanai.json",
       "sha256": "3668a0f6f7597684fe8be6147eb5c5e33690fc68f212ccba7a924bb420048be1"
+    },
+    {
+      "file": "providers/vidmodel.json",
+      "sha256": "a269ffa1c8acf98bb1f1c09461a704b243cda3d4fff9cd403e1699b4a84fad03"
     },
     {
       "file": "providers/vidu.json",
