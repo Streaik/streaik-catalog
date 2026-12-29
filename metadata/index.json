@@ -2779,7 +2779,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ebea94e1983ebf98405454efe2cbee96856eb03f939df63dff16633c5e3b8532"
+      "sha256": "32e6914ec4a99a0e8456675320bb1789ceec8ffc7c27e054a8d536ed3e090b04"
     },
     {
       "file": "providers/indierouter.json",
@@ -4356,6 +4356,10 @@
     {
       "file": "providers/skypooltoken.json",
       "sha256": "71ae3728df7fcc4518cc784880563bfd4f9cb891f57fcadbed2e4c616062b391"
+    },
+    {
+      "file": "providers/skytells.json",
+      "sha256": "4734e965e7f3a691faddc832978acd6ddb084d3550a6652c04c84e28d35758ef"
     },
     {
       "file": "providers/skyvern.json",
