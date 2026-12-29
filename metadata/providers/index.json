@@ -236,6 +236,10 @@
     "file": "buildprint.json"
   },
   {
+    "id": "butlercompute",
+    "file": "butlercompute.json"
+  },
+  {
     "id": "mycoai",
     "file": "mycoai.json"
   },
@@ -266,6 +270,10 @@
   {
     "id": "tapas",
     "file": "tapas.json"
+  },
+  {
+    "id": "tarka",
+    "file": "tarka.json"
   },
   {
     "id": "oneinfer",
@@ -722,6 +730,10 @@
   {
     "id": "geekai",
     "file": "geekai.json"
+  },
+  {
+    "id": "geluai",
+    "file": "geluai.json"
   },
   {
     "id": "finora",
@@ -1604,6 +1616,10 @@
     "file": "edgespeak.json"
   },
   {
+    "id": "eevo",
+    "file": "eevo.json"
+  },
+  {
     "id": "libertai",
     "file": "libertai.json"
   },
@@ -2238,6 +2254,10 @@
   {
     "id": "morpheus",
     "file": "morpheus.json"
+  },
+  {
+    "id": "morse",
+    "file": "morse.json"
   },
   {
     "id": "matterai",
@@ -3850,5 +3870,21 @@
   {
     "id": "aurora",
     "file": "aurora.json"
+  },
+  {
+    "id": "oyu",
+    "file": "oyu.json"
+  },
+  {
+    "id": "duudlaga",
+    "file": "duudlaga.json"
+  },
+  {
+    "id": "zunn",
+    "file": "zunn.json"
+  },
+  {
+    "id": "cloudraker",
+    "file": "cloudraker.json"
   }
 ]

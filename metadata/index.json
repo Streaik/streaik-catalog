@@ -674,8 +674,16 @@
       "sha256": "1c79d7dbd1201cb85e1be6f0562be3d9905d78e77dca7efab99104de02756957"
     },
     {
+      "file": "models/providers/duudlaga.json",
+      "sha256": "7eb920605e44bcf0c23713a32d3833f08a61f7c2bb012c8d222da257744c004f"
+    },
+    {
       "file": "models/providers/ecoia.json",
       "sha256": "6dfd8ce15613e5863cf37bd9e996760e1ab29ff7265129292f03056df739f5aa"
+    },
+    {
+      "file": "models/providers/eevo.json",
+      "sha256": "b6878da073e7924998af5bf2d29f2a26df3ade33b6793427b5c9d15659b82abc"
     },
     {
       "file": "models/providers/epho.json",
@@ -1172,6 +1180,10 @@
     {
       "file": "pricing/providers/dubheai.json",
       "sha256": "50ef8c9946603788fe63b3ae5fe140d25ee32a085e0c2d9519ba38ad78418ddb"
+    },
+    {
+      "file": "pricing/providers/duudlaga.json",
+      "sha256": "98f9b30cb4ff0462a8bcfdd777e3a9be1022f53e9c398cb28d53376ecc0dccf0"
     },
     {
       "file": "pricing/providers/euqai.json",
@@ -1994,6 +2006,10 @@
       "sha256": "a7c784aff1e068f32ce08a355588241bfb4297302a6b7db6528bfbf7a3bef6bc"
     },
     {
+      "file": "providers/butlercompute.json",
+      "sha256": "bf0804e4a99388623862d3f59af6907dab4d24511abf9c051283fe45bebd5e11"
+    },
+    {
       "file": "providers/byteit.json",
       "sha256": "662545cf8de027cc3cd3ad5506f96d1af48b97095b837753310b4b17444e0375"
     },
@@ -2152,6 +2168,10 @@
     {
       "file": "providers/cloudflare.json",
       "sha256": "af963c3fb29044d42fc8ebf1d4ef5373942fdb546631cf12dbb1f7337188df1c"
+    },
+    {
+      "file": "providers/cloudraker.json",
+      "sha256": "72a42ee854f9cdcc3e218b14e720d4b19d8dde3b673a1da52018aea0991218f5"
     },
     {
       "file": "providers/cloudrift.json",
@@ -2374,6 +2394,10 @@
       "sha256": "5360f9e22c13425754d694739b6ac1934e6f00e62f5078a479d824aec149ccb1"
     },
     {
+      "file": "providers/duudlaga.json",
+      "sha256": "7af6943a731396cbd63a92162b354c7e592afd692741ebb9045b68b7fcaab21a"
+    },
+    {
       "file": "providers/eachlabs.json",
       "sha256": "71437eab801e0de40a0fa18c619d0043414e6d7d62385bf08e052b4212d9292d"
     },
@@ -2408,6 +2432,10 @@
     {
       "file": "providers/edgespeak.json",
       "sha256": "56d0b4ac1b729c640fe3f33521d1dfd8e438f017dfbe962c62b7674c128ccd5d"
+    },
+    {
+      "file": "providers/eevo.json",
+      "sha256": "76cfea5677049b914b36d3e370b3e42178943affb06715d8d7b086e7f3fec7f6"
     },
     {
       "file": "providers/eldrim.json",
@@ -2636,6 +2664,10 @@
     {
       "file": "providers/geekai.json",
       "sha256": "e141029563ac7f6ed75e98023b7acececc318ab7f91772af78f7a5e3c187068e"
+    },
+    {
+      "file": "providers/geluai.json",
+      "sha256": "4f2c0948a24b97de7098824af634f0bbd861f9111cacb0fa95d3acc12f8b9562"
     },
     {
       "file": "providers/generalcompute.json",
@@ -2915,7 +2947,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e4f6747af981fa7757768143db1546b8665bc462d59ebd67c09ebe5b00d558dc"
+      "sha256": "5879fecf8ce62fdc748489f70a1ccfe0140b104b56a91fa0be95d78702f66993"
     },
     {
       "file": "providers/indierouter.json",
@@ -3582,6 +3614,10 @@
       "sha256": "d9e48b93d5e31b9c174a4859011aefe17048641ecc3f523de60ba4d4cce84648"
     },
     {
+      "file": "providers/morse.json",
+      "sha256": "c782a2c590c462c002cc0a0a765ad44b99857f1d9f8b638c452ec56e6ba9d96c"
+    },
+    {
       "file": "providers/moses.json",
       "sha256": "b726042b003c7eab0c1856c8d425f9c12042e0db75abf846ada59d5a8674c3b5"
     },
@@ -4008,6 +4044,10 @@
     {
       "file": "providers/ovhcloud.json",
       "sha256": "fb6f9a6499b611c69fc55206f93f3a306c586a89d3dd2c40a2c1c002b20f5384"
+    },
+    {
+      "file": "providers/oyu.json",
+      "sha256": "1da751fe96547f0765acbdd5fba48414c2f720b4c732f0de02d23fed7f69182c"
     },
     {
       "file": "providers/palabraai.json",
@@ -4810,6 +4850,10 @@
       "sha256": "c634186984fb647c84e276028c564973df2a41f0ac42269ca5211c5a8b4c8ec0"
     },
     {
+      "file": "providers/tarka.json",
+      "sha256": "25a9b89e4185331a411ab72eee0b5e9075fadba24f82a33ae11e17d5eb57833b"
+    },
+    {
       "file": "providers/tavily.json",
       "sha256": "d032a92add88d40a0e71c8ea2d669f82bf49e562a6b97728144734f6ac57a75c"
     },
@@ -5308,6 +5352,10 @@
     {
       "file": "providers/zoom.json",
       "sha256": "d1eeb63d9d4b99a493c2d5d9f505da31107b7bb3a6cb0cc336d0e5bf010e4692"
+    },
+    {
+      "file": "providers/zunn.json",
+      "sha256": "50a5329ea98654a3d90bf315343848024dc19406867e6961132a59a54db0a027"
     },
     {
       "file": "providers/zyloapi.json",

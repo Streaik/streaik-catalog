@@ -1,0 +1,17 @@
+{
+  "name": "Eevo",
+  "description": "Eevo by Upright is a System One decision model for consequence-based decisions, with a SystemOne API and a Consequence-based Decision API.",
+  "urls": {
+    "homepage": "https://eevo.io",
+    "docs": "https://eevo.io/docs",
+    "console": "https://eevo.io/keys",
+    "pricing": "https://eevo.io/docs/reference/models-pricing",
+    "termsOfService": "https://eevo.io/terms",
+    "privacyPolicy": "https://eevo.io/privacy"
+  },
+  "providerCountry": "FI",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}

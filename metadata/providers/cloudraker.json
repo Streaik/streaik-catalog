@@ -1,0 +1,13 @@
+{
+  "name": "CloudRaker",
+  "description": "Agentic paperwork platform with APIs to parse documents, transcribe audio, classify, extract, fill, redact, redline and sign.",
+  "urls": {
+    "homepage": "https://cloudraker.com/",
+    "docs": "https://docs.cloudraker.com/paperwork/v2/api/",
+    "pricing": "https://cloudraker.com/pricing/",
+    "privacyPolicy": "https://cloudraker.com/legal/privacy",
+    "termsOfService": "https://cloudraker.com/legal/terms"
+  },
+  "providerCountry": "CA",
+  "category": "app_tools"
+}
