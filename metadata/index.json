@@ -2454,6 +2454,10 @@
       "sha256": "7af6943a731396cbd63a92162b354c7e592afd692741ebb9045b68b7fcaab21a"
     },
     {
+      "file": "providers/dynapictures.json",
+      "sha256": "82265bfb888eb18ac48d56d93232f9aacf1b289010a08975102ecb2e291aab42"
+    },
+    {
       "file": "providers/eachlabs.json",
       "sha256": "71437eab801e0de40a0fa18c619d0043414e6d7d62385bf08e052b4212d9292d"
     },
@@ -3015,7 +3019,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "02620188c2a6811505559c042ad9d79c8d8c840df1e1676044152d8c9ba7038f"
+      "sha256": "5dcf8d9656d9f72f5c2b4542c917e183b6aeff01c271768a1cdf32c03a3a91d2"
     },
     {
       "file": "providers/indierouter.json",

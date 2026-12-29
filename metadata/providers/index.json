@@ -3930,5 +3930,9 @@
   {
     "id": "openparser",
     "file": "openparser.json"
+  },
+  {
+    "id": "dynapictures",
+    "file": "dynapictures.json"
   }
 ]
