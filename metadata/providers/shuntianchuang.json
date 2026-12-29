@@ -1,0 +1,16 @@
+{
+  "name": "ShunTianChuang",
+  "description": "Shenzhen enterprise AI infrastructure platform offering GPU cloud computing and TokenHub, a model-as-a-service API for text, vision, embeddings, audio, image, video and decision models.",
+  "icons": [
+    {
+      "src": "https://shuntianchuang.cn/favicon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://shuntianchuang.cn",
+    "docs": "https://docs.shuntianchuang.cn/en/tokenhub/intro.html",
+    "console": "https://api-model.shuntianchuang.cn/console"
+  },
+  "providerCountry": "CN",
+  "category": "inference_compute"
+}
