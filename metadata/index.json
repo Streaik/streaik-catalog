@@ -1002,6 +1002,10 @@
       "sha256": "6c02994c7a20eff2002009e7a7a0db8845accea7241f8402fa0f9731f14411a9"
     },
     {
+      "file": "models/providers/tessera.json",
+      "sha256": "b439b97dc77456163a2ec1dfc12b121b8cb88e2e7981293aa335839f15624d9f"
+    },
+    {
       "file": "models/providers/textsynth.json",
       "sha256": "7b67ee4f9598d486b85fafef1e45268a37b9753e0a3c06aad37c452d37843721"
     },
@@ -3023,7 +3027,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "805b70932a463be4539dfcf6b9821d2a5bb7a0196d47d0c5002079aea46b9a72"
+      "sha256": "b65c629568d249fdb8fd80929a31f98ed8723da79dabd636844d8c60941da5a4"
     },
     {
       "file": "providers/indierouter.json",
@@ -4988,6 +4992,10 @@
     {
       "file": "providers/terminalskills.json",
       "sha256": "0344037b32ef4176a884fad7ea4628f1e2bcd94a2726914c22ab00e2afcfc02e"
+    },
+    {
+      "file": "providers/tessera.json",
+      "sha256": "924c28ea28cc4997a5614e0e89130d5a75b8edc28ffbe708e1b8757656e5a38c"
     },
     {
       "file": "providers/tetrate.json",

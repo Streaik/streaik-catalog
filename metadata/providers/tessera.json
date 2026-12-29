@@ -1,0 +1,22 @@
+{
+  "name": "Tessera",
+  "description": "Tessera runs AI agents for SEO, websites, courses and customer conversations on its own engine of open models, with an OpenAI-compatible API for chat, vision, embeddings, reranking, transcription and speech for a flat monthly fee.",
+  "icons": [
+    {
+      "src": "https://tesseraai.cloud/favicon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://tesseraai.cloud",
+    "docs": "https://tesseraai.cloud/en/docs/",
+    "termsOfService": "https://tesseraai.cloud/terms/",
+    "privacyPolicy": "https://tesseraai.cloud/privacy/",
+    "pricing": "https://tesseraai.cloud/en/#precios"
+  },
+  "providerCountry": "ES",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe",
+    "Americas"
+  ]
+}
