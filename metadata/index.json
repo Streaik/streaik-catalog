@@ -2799,7 +2799,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "8c5cba11f3f16682252e8b02fed84be4d3273df51a9257fc0dbd86298d84dd38"
+      "sha256": "aded266d85979ab7f0299471f42c9f57e4f5b94126d93533028e7ec5d2dbe720"
     },
     {
       "file": "providers/indierouter.json",
@@ -4964,6 +4964,10 @@
     {
       "file": "providers/wavetranscribe.json",
       "sha256": "575eea8e1eeac35c5c8d73f74a7b5e1ff77cad8c5e9caabe1809f90fa2ff897d"
+    },
+    {
+      "file": "providers/waymore.json",
+      "sha256": "9e05f24888de3c2dafe61150ec6a2be6f67568266ee588d522494338bae6430c"
     },
     {
       "file": "providers/wayscloud.json",
