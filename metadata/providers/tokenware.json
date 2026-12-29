@@ -1,0 +1,18 @@
+{
+  "name": "Tokenware",
+  "description": "AI gateway with one API key and pay-as-you-go billing for language, image, video and audio models from leading AI providers, with OpenAI compatible routes.",
+  "icons": [
+    {
+      "src": "https://www.tokenware.ai/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.tokenware.ai",
+    "docs": "https://www.tokenware.ai/docs",
+    "pricing": "https://www.tokenware.ai/pricing",
+    "termsOfService": "https://www.tokenware.ai/terms",
+    "privacyPolicy": "https://www.tokenware.ai/privacy"
+  },
+  "category": "gateway_router"
+}

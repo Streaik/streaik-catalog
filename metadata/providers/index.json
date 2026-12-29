@@ -1128,6 +1128,10 @@
     "file": "tokenspend.json"
   },
   {
+    "id": "tokenware",
+    "file": "tokenware.json"
+  },
+  {
     "id": "auriko",
     "file": "auriko.json"
   },
