@@ -3,7 +3,9 @@
   "description": "Chat with published Coze bots and discover available bots across your Coze workspaces.",
   "urls": {
     "homepage": "https://www.coze.com/",
-    "docs": "https://www.coze.com/open/docs"
+    "docs": "https://www.coze.com/open/docs",
+    "termsOfService": "https://www.coze.com/open/docs/guides/terms_of_service",
+    "privacyPolicy": "https://www.coze.com/legal/privacy"
   },
   "category": "inference_compute"
 }
