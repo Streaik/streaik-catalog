@@ -1,0 +1,18 @@
+{
+  "name": "MetaConnect",
+  "description": "OpenAI-compatible AI APIs served from Vietnam, covering chat completions, Vietnamese speech-to-text and text-to-speech, embeddings and realtime voice, alongside governed agents and cloud phones.",
+  "icons": [
+    {
+      "src": "https://metaconnect.vn/icon-192.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://metaconnect.vn",
+    "docs": "https://metaconnect.vn/docs",
+    "pricing": "https://metaconnect.vn/pricing",
+    "termsOfService": "https://metaconnect.vn/terms",
+    "privacyPolicy": "https://metaconnect.vn/privacy"
+  },
+  "providerCountry": "VN",
+  "category": "model_provider"
+}
