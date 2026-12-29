@@ -1386,6 +1386,10 @@
       "sha256": "9424827569ded0397995fbc96623ee58c4a5dd633374eb3329787d150e86b12e"
     },
     {
+      "file": "pricing/providers/trueopen.json",
+      "sha256": "aa687aba3510cd4a745008c263a0d839fc52d76ecad87be4a32cf92c7ded03e4"
+    },
+    {
       "file": "pricing/providers/ultrasafe.json",
       "sha256": "7d9b96f878e3252b00f4ef525e5584c58bda368cf431047234bcae5e26a9b75a"
     },
@@ -2839,7 +2843,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d5322f40cf3d98450db094eb761ab8ea6f3d71b1548922ceb6fb5957c63f57d4"
+      "sha256": "6eb852dedc5b997687291c02580c9abac46ac10cac7d8a736fee2b05dfb0a024"
     },
     {
       "file": "providers/indierouter.json",
@@ -4816,6 +4820,10 @@
     {
       "file": "providers/truefoundry.json",
       "sha256": "43e28c3a2c5ae70706f042ce3ddfc4131afaf027037b3a75eb6c51c50d5534ec"
+    },
+    {
+      "file": "providers/trueopen.json",
+      "sha256": "291e660506d8b816b5090895b5d1d9c9fd1e02598f9f7298652ec5e71b85715b"
     },
     {
       "file": "providers/trustedrouter.json",

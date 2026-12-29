@@ -1,0 +1,21 @@
+{
+  "name": "TrueOpen",
+  "description": "OpenAI-compatible inference API for open-weight and uncensored models served on dedicated GPUs with zero data retention, plus image, video and speech models.",
+  "icons": [
+    {
+      "src": "https://trueopen.ai/assets/brand/icon-512-20260928.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://trueopen.ai",
+    "docs": "https://trueopen.ai/en/docs/",
+    "pricing": "https://platform.trueopen.ai/pricing",
+    "privacyPolicy": "https://platform.trueopen.ai/privacy",
+    "termsOfService": "https://platform.trueopen.ai/terms"
+  },
+  "providerCountry": "HK",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
