@@ -2260,6 +2260,10 @@
     "file": "helicone.json"
   },
   {
+    "id": "hellocloud",
+    "file": "hellocloud.json"
+  },
+  {
     "id": "jina",
     "file": "jina.json"
   },

@@ -1,0 +1,14 @@
+{
+  "name": "HelloCloud",
+  "description": "Japanese zero-data-retention LLM inference API (ZDR router) running on company-owned GPUs, with OpenAI- and Anthropic-compatible endpoints, JPY-denominated prepaid billing and text, embedding, image, video, speech and transcription models.",
+  "urls": {
+    "homepage": "https://router.hello.ai",
+    "docs": "https://router.hello.ai/docs",
+    "pricing": "https://router.hello.ai/pricing"
+  },
+  "providerCountry": "JP",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}
