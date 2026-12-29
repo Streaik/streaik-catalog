@@ -14,7 +14,7 @@
     "termsOfService": "https://textsynth.com/tos.html"
   },
   "providerCountry": "FR",
-  "category": "media_voice",
+  "category": "model_provider",
   "inferenceRegions": [
     "Europe"
   ]
