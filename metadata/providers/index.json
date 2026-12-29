@@ -3658,5 +3658,9 @@
   {
     "id": "lahja",
     "file": "lahja.json"
+  },
+  {
+    "id": "tegeurinai",
+    "file": "tegeurinai.json"
   }
 ]

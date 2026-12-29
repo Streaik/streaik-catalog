@@ -2779,7 +2779,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "efd52cd7110719527d0b6abea7499637ab0bef16de580a0e50bed8a8840da2be"
+      "sha256": "ebea94e1983ebf98405454efe2cbee96856eb03f939df63dff16633c5e3b8532"
     },
     {
       "file": "providers/indierouter.json",
@@ -4580,6 +4580,10 @@
     {
       "file": "providers/teamday.json",
       "sha256": "2e1d9305b6fa07ee15689d53dfbb3b9a5372628bff5102e4b2f3441e83332345"
+    },
+    {
+      "file": "providers/tegeurinai.json",
+      "sha256": "dea268156af8f896c633b175848e795f8bb7289460ede8d783134769cf1a4436"
     },
     {
       "file": "providers/telenow.json",
