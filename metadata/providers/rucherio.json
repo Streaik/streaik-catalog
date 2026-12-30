@@ -5,7 +5,9 @@
     "homepage": "https://rucherio.com",
     "docs": "https://rucherio.com/en/docs",
     "console": "https://rucherio.com/en/app",
-    "pricing": "https://rucherio.com/en/pricing"
+    "pricing": "https://rucherio.com/en/pricing",
+    "privacyPolicy": "https://rucherio.com/legal/privacy",
+    "termsOfService": "https://rucherio.com/legal/terms"
   },
   "category": "media_voice"
 }

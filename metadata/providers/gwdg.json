@@ -4,7 +4,8 @@
   "urls": {
     "homepage": "https://gwdg.de",
     "docs": "https://docs.hpc.gwdg.de/services/ai-services/index.html",
-    "privacyPolicy": "https://docs.hpc.gwdg.de/services/ai-services/chat-ai/data-privacy/index.html"
+    "privacyPolicy": "https://docs.hpc.gwdg.de/services/ai-services/chat-ai/data-privacy/index.html",
+    "termsOfService": "https://docs.ai.gwdg.de/en/user/terms-and-conditions/terms-of-use/index.html"
   },
   "category": "gateway_router",
   "providerCountry": "DE",

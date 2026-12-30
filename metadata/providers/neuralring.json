@@ -3,7 +3,8 @@
   "description": "One OpenAI-compatible API in front of Europe's sovereign AI endpoints. Every answer arrives with a signed, independently verifiable record of where it ran and under whose jurisdiction.",
   "urls": {
     "homepage": "https://neuralring.eu",
-    "docs": "https://neuralring.eu/docs"
+    "docs": "https://neuralring.eu/docs",
+    "privacyPolicy": "https://neuralring.eu/privacy"
   },
   "category": "gateway_router",
   "inferenceRegions": [

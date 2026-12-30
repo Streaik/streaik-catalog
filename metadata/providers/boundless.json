@@ -4,7 +4,8 @@
   "urls": {
     "homepage": "https://inference.boundless.network",
     "docs": "https://inference.boundless.network/docs",
-    "pricing": "https://inference.boundless.network/models"
+    "pricing": "https://inference.boundless.network/models",
+    "termsOfService": "https://inference.boundless.network/terms"
   },
   "category": "inference_compute"
 }
