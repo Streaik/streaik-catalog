@@ -7,5 +7,6 @@
     "pricing": "https://inference.boundless.network/models",
     "termsOfService": "https://inference.boundless.network/terms"
   },
+  "providerCountry": "US",
   "category": "inference_compute"
 }
