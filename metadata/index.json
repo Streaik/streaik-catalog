@@ -1430,6 +1430,10 @@
       "sha256": "cb15384de71ffed2eb0b6a83a8cfeb74d18483b1bc08d3abc526f235841616ad"
     },
     {
+      "file": "pricing/providers/multiversecomputing.json",
+      "sha256": "b7804439602884b4edf56f2e7e3df0eebee7a8cf5d67d69557168080cedca22b"
+    },
+    {
       "file": "pricing/providers/munito.json",
       "sha256": "47271810f22545834d61923fce9e2850fe997b55ca4a7049f06630f1ca2ec79f"
     },
@@ -3127,7 +3131,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a2b4161259ff59adbfe3946c54daa153cb0e01609dcce09015d868cc6d6d0558"
+      "sha256": "3da2cb5545b49615beab5017021a2dcc398094e29e5426e63d82bd2b9fbc769c"
     },
     {
       "file": "providers/indierouter.json",
@@ -3828,6 +3832,10 @@
     {
       "file": "providers/mulerun.json",
       "sha256": "e64cd865573c0467bea2b68600171dbcb282174f52642d841b2e0cf7149cb0fd"
+    },
+    {
+      "file": "providers/multiversecomputing.json",
+      "sha256": "b279e20a6d51a732a1ffa1e9c76b15aa27c5504db0c045ef5b1ef002e5b0ac43"
     },
     {
       "file": "providers/mumeai.json",
