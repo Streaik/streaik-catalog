@@ -400,6 +400,10 @@
     "file": "hostyourai.json"
   },
   {
+    "id": "hotapi",
+    "file": "hotapi.json"
+  },
+  {
     "id": "myrouter",
     "file": "myrouter.json"
   },
