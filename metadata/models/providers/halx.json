@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "halx/thx-01",
+      "object": "model",
+      "owned_by": "HALX",
+      "name": "THX-01",
+      "type": "decision",
+      "description": "Choice, score and yes/no decisions with probabilities for text or JSON state."
+    }
+  ]
+}

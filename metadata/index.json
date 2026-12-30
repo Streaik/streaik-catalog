@@ -783,7 +783,7 @@
     },
     {
       "file": "models/providers/freedomspeech.json",
-      "sha256": "ee760f74359c6162e59bcc408e7b5dd613f1d95a190d7979b86cc633e25bcdc7"
+      "sha256": "2aeddd7f175116e1ffe28ea550afa53c33f6a63606198820d66e2325d477b85a"
     },
     {
       "file": "models/providers/friendli.json",
@@ -796,6 +796,10 @@
     {
       "file": "models/providers/gputw.json",
       "sha256": "f575d2fbd3f4dba6908dad97c9052b169c0a0f53344832af8b03d36c4079eed4"
+    },
+    {
+      "file": "models/providers/halx.json",
+      "sha256": "869850d52607ac6a766675bd94302ab1ba2fe4a6786052110deac43398430dda"
     },
     {
       "file": "models/providers/helmcode.json",
@@ -2795,7 +2799,7 @@
     },
     {
       "file": "providers/freedomspeech.json",
-      "sha256": "e85ca45720eed1495b9c0a601bb43473c755fa69277bc7e0c59c3a4f70563059"
+      "sha256": "2f8670050ec2f0d6531409a0c9b4c8126885a6b1ef1a480d57aac0b0dcca1880"
     },
     {
       "file": "providers/freeinference.json",
@@ -2951,7 +2955,7 @@
     },
     {
       "file": "providers/halx.json",
-      "sha256": "9e1b7cf5b5516fd884b4cb6656da86ddbc47be1ad0cf6e7babce8f931650aae0"
+      "sha256": "cbbe6c1cdb62e9722b970a272f5186b559b725672e82618901f2b4db15a82999"
     },
     {
       "file": "providers/hamsa.json",
@@ -3375,7 +3379,7 @@
     },
     {
       "file": "providers/layaai.json",
-      "sha256": "53598c168d6f1a97e29643226a218cd81929fb79544804b4652a459e886abdf6"
+      "sha256": "ae022b347017e170245d579bcbf7a4d33107d8ea9dc3de873d843317a0cf0e9b"
     },
     {
       "file": "providers/lazu.json",

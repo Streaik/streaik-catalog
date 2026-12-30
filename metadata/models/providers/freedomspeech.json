@@ -7,26 +7,15 @@
       "owned_by": "FreedomSpeech",
       "name": "FreedomSpeech",
       "description": "Speech recognition for Kazakh, Russian and English, including mixed Kazakh-Russian speech and noisy calls, with speaker diarization.",
-      "type": "transcription",
-      "tags": ["realtime"]
+      "type": "transcription"
     },
     {
       "id": "freedomspeech/freedomspeech",
       "object": "model",
       "owned_by": "FreedomSpeech",
       "name": "FreedomSpeech",
-      "description": "Text-to-speech in Kazakh and Russian with a catalog of voices.",
-      "type": "speech",
-      "tags": ["realtime"]
-    },
-    {
-      "id": "freedomspeech/freedomspeech-flash",
-      "object": "model",
-      "owned_by": "FreedomSpeech",
-      "name": "FreedomSpeech Flash",
-      "description": "Faster text-to-speech with lower time to first audio.",
-      "type": "speech",
-      "tags": ["realtime"]
+      "description": "WAV speech synthesis in Kazakh, Russian and English using catalog voices.",
+      "type": "speech"
     }
   ]
 }
