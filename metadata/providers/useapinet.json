@@ -1,0 +1,20 @@
+{
+  "name": "useapinet",
+  "description": "useapi.net is an independent third-party REST API service for Google Flow, Muse, HappyWan, Dreamina, Kling, PixVerse, Mureka, MiniMax, Runway, ACE Music and other AI video, image and music websites, using your own subscriptions on those services.",
+  "icons": [
+    {
+      "src": "https://useapi.net/assets/images/favicon-192.png?v=2",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://useapi.net",
+    "docs": "https://useapi.net/docs",
+    "pricing": "https://useapi.net/prices",
+    "termsOfService": "https://useapi.net/docs/legal",
+    "privacyPolicy": "https://useapi.net/docs/legal"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}
