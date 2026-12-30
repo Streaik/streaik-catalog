@@ -460,7 +460,8 @@
   ],
   "forms/deepscript/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/rucherio/transcription.json": [
-    "/api/transcriptions"
+    "/api/transcriptions",
+    "/api/chat"
   ],
   "forms/cohere/transcription.json": [
     "/api/transcriptions",

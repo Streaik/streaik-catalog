@@ -2467,6 +2467,16 @@
     },
     {
       "context": {
+        "provider": "rucherio",
+        "type": "transcription",
+        "route": "/api/chat",
+        "model": "rucherio/swift-1",
+        "tags": []
+      },
+      "schema": "forms/rucherio/transcription.json"
+    },
+    {
+      "context": {
         "provider": "cohere",
         "type": "transcription",
         "route": "/api/transcriptions",

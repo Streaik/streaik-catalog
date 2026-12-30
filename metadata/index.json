@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "3128473a27655feb653c072e10775c45dd55759fbb0bf65acc0dc7857e71464a"
+      "sha256": "520370cc67f3abc7b9c4b091e5fb5e67b0eb49a96561f2accfdfc4bbef96ec32"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -5351,7 +5351,7 @@
     },
     {
       "file": "providers/tsubasa.json",
-      "sha256": "54653774e4b3469bc4b0ae303ee91135ee1b180d326571139a6adc1b065a667c"
+      "sha256": "607993b78c516284b49f452765d31759b881e51113f35218625fecedfaeaa653"
     },
     {
       "file": "providers/ttsai.json",
