@@ -5,7 +5,8 @@
     "homepage": "https://about.nuextract.ai",
     "docs": "https://nuextract.ai/docs",
     "console": "https://nuextract.ai",
-    "pricing": "https://about.nuextract.ai/pricing"
+    "pricing": "https://about.nuextract.ai/pricing",
+    "termsOfService": "https://about.nuextract.ai/terms/saas"
   },
   "providerCountry": "FR",
   "category": "app_tools"
