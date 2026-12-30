@@ -1,6 +1,6 @@
 {
   "name": "WayMore",
-  "description": "Enterprise-grade AI workspaces and API with OpenAI- and Anthropic-compatible endpoints, multimodal PDF and video input, live web search and deep research, hosted on SOC 3 European cloud infrastructure.",
+  "description": "OpenAI-compatible Chat Completions and Anthropic-compatible Messages with image, PDF and video input, standalone audio on selected models, PDF OCR and Deep Research.",
   "icons": [
     {
       "src": "https://chat.waymore.ai/favicon.ico"

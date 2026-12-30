@@ -4811,7 +4811,7 @@
     },
     {
       "file": "providers/shisaai.json",
-      "sha256": "22ba12dceaa7b6d29bcc506009d70a1a5c78078708d2063cd00a079bfa7f69f0"
+      "sha256": "f8b3bd29cc4b976b09dfe78088887ec51419a141978bd66a9fa7ede58ccdc076"
     },
     {
       "file": "providers/shuntianchuang.json",
@@ -5499,7 +5499,7 @@
     },
     {
       "file": "providers/waibee.json",
-      "sha256": "c35b15c3881c1c30784756798d3bc39f5f3d05e2dc8048073f4d7b20af1138e5"
+      "sha256": "fd250721b709246f04073312c2ceb86cd7b5e074131a2e23f420ac558747b545"
     },
     {
       "file": "providers/waslo.json",
@@ -5523,7 +5523,7 @@
     },
     {
       "file": "providers/waymore.json",
-      "sha256": "9e05f24888de3c2dafe61150ec6a2be6f67568266ee588d522494338bae6430c"
+      "sha256": "47c8d1cd0e986845a53ede074dfe10d959560591012d5fdad5bed2657dbdb9f7"
     },
     {
       "file": "providers/wayscloud.json",

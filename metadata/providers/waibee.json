@@ -1,6 +1,6 @@
 {
   "name": "Waibee",
-  "description": "Unified enterprise AI platform with a multi-model router compatible with OpenAI and Anthropic request formats.",
+  "description": "Multi-provider router for Chat Completions, Messages, Responses, embeddings and structured System One decisions.",
   "urls": {
     "homepage": "https://waibee.com",
     "docs": "https://docs.waibee.com/router/",

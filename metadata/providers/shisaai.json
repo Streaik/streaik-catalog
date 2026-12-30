@@ -1,6 +1,6 @@
 {
-  "name": "ShisaAI",
-  "description": "Japanese-first AI platform with OpenAI-compatible chat completions, speech recognition, text-to-speech, and translation.",
+  "name": "Shisa AI",
+  "description": "Japanese-first AI platform with chat completions, text translation, timestamped batch transcription and HTTP speech synthesis with selectable voices.",
   "category": "model_provider",
   "providerCountry": "JP",
   "inferenceRegions": ["Asia"],
