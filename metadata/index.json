@@ -2755,7 +2755,7 @@
     },
     {
       "file": "providers/fikra.json",
-      "sha256": "664dbbbbc3a6e1245787a5eab8f95387727767fbfc99656935926a07694e9df5"
+      "sha256": "bd4a0b0cc7cece1d92596d3da07e161f5fe4ed5c2d6a601ae966a5e5b2b6745a"
     },
     {
       "file": "providers/finiflowlabs.json",
@@ -2891,7 +2891,7 @@
     },
     {
       "file": "providers/gizmo.json",
-      "sha256": "9d648013ced91fd5463789b4c7084e1f39ea46068601ecf91124115b8190c35e"
+      "sha256": "600f5b375e9d385fbd898d667d6a0fc590cbb1f01a1924d808aa5008a3cde581"
     },
     {
       "file": "providers/gladia.json",
@@ -4255,7 +4255,7 @@
     },
     {
       "file": "providers/opinference.json",
-      "sha256": "bbdf921f5c2d89a6c76bee1933de5a68f86e908e5cb1c5d239ba09004ed90402"
+      "sha256": "c1cad5033d0312d1a626f1ed96888f29f364118d1d1cfa04c7ff79964958b044"
     },
     {
       "file": "providers/opperai.json",
@@ -5467,7 +5467,7 @@
     },
     {
       "file": "providers/vocalstack.json",
-      "sha256": "187e0ece35f7c2493b0d2b820163eaf28408a5358cb59de5efbc2a37e3b29201"
+      "sha256": "af3ae08282ef9e54d2cdded30c18f1a548ffc64ff08cea69611e45844501436e"
     },
     {
       "file": "providers/vogent.json",

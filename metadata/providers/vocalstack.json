@@ -9,6 +9,7 @@
     "termsOfService": "https://vocalstack.com/terms",
     "privacyPolicy": "https://vocalstack.com/privacy"
   },
+  "providerCountry": "GB",
   "category": "media_voice",
   "inferenceRegions": [
     "World"
