@@ -3,8 +3,11 @@
   "description": "Hatz AI provides access to models through native Chat Completions with recursive tool calling and server-side tools, OpenAI-compatible Responses, and Anthropic-compatible Messages.",
   "urls": {
     "homepage": "https://www.hatz.ai",
-    "docs": "https://api-docs.hatz.ai/"
+    "docs": "https://api-docs.hatz.ai/",
+    "privacyPolicy": "https://www.hatz.ai/privacy-policy",
+    "termsOfService": "https://www.hatz.ai/terms-of-use"
   },
+  "providerCountry": "US",
   "category": "gateway_router",
   "apiBaseUrl": "https://ai.hatz.ai/v1"
 }

@@ -3,8 +3,11 @@
   "description": "Ampersand runs stateful agent sessions with function tools and optional multi-agent collaboration.",
   "urls": {
     "homepage": "https://ampersand.humansand.ai",
-    "docs": "https://ampersand.humansand.ai/docs/"
+    "docs": "https://ampersand.humansand.ai/docs/",
+    "termsOfService": "https://ampersand.humansand.ai/terms",
+    "privacyPolicy": "https://ampersand.humansand.ai/privacy"
   },
+  "providerCountry": "US",
   "category": "app_tools",
   "apiBaseUrl": "https://ampersand.humansand.ai/v1"
 }

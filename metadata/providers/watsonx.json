@@ -6,7 +6,9 @@
   },
   "urls": {
     "homepage": "https://www.ibm.com/watsonx",
-    "docs": "https://cloud.ibm.com/apidocs/watsonx-ai"
+    "docs": "https://cloud.ibm.com/apidocs/watsonx-ai",
+    "privacyPolicy": "https://www.ibm.com/us-en/privacy",
+    "termsOfService": "https://www.ibm.com/support/customer/csol/terms/"
   },
   "providerCountry": "US",
   "category": "inference_compute"

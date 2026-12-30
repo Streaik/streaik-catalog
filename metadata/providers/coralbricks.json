@@ -7,6 +7,7 @@
     "console": "https://www.coralbricks.ai/api-keys",
     "pricing": "https://www.coralbricks.ai/models"
   },
+  "providerCountry": "US",
   "category": "inference_compute",
   "apiBaseUrl": "https://inference.coralbricks.ai/v1",
   "endpoints": {
