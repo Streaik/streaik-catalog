@@ -5467,7 +5467,7 @@
     },
     {
       "file": "providers/vocalstack.json",
-      "sha256": "187e0ece35f7c2493b0d2b820163eaf28408a5358cb59de5efbc2a37e3b29201"
+      "sha256": "af3ae08282ef9e54d2cdded30c18f1a548ffc64ff08cea69611e45844501436e"
     },
     {
       "file": "providers/vogent.json",
