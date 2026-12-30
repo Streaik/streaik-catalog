@@ -4034,5 +4034,9 @@
   {
     "id": "openinfer",
     "file": "openinfer.json"
+  },
+  {
+    "id": "rendergrid",
+    "file": "rendergrid.json"
   }
 ]

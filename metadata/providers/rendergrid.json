@@ -1,0 +1,20 @@
+{
+  "name": "Rendergrid",
+  "description": "Rendergrid is a pay-per-use API for image, video and text generation with one key and one balance for all models.",
+  "icons": [
+    {
+      "src": "https://rendergrid.io/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://rendergrid.io",
+    "docs": "https://rendergrid.io/docs/quickstart",
+    "console": "https://rendergrid.io/portal",
+    "termsOfService": "https://rendergrid.io/legal/terms",
+    "privacyPolicy": "https://rendergrid.io/legal/privacy",
+    "pricing": "https://rendergrid.io/pricing"
+  },
+  "providerCountry": "UZ",
+  "category": "gateway_router"
+}
