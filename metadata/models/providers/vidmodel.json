@@ -42,12 +42,28 @@
       "description": "Text-to-video with lipsync for talking and audio scenes."
     },
     {
+      "id": "vidmodel/vidvox2.0-turbo-t2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox 2.0 Turbo Text to Video",
+      "type": "video",
+      "description": "Faster video generation from text."
+    },
+    {
       "id": "vidmodel/vidvox2.0-r2v",
       "object": "model",
       "owned_by": "VidModel",
       "name": "VidVox 2.0 Reference to Video",
       "type": "video",
       "description": "Reference-to-video with lipsync for talking and audio scenes."
+    },
+    {
+      "id": "vidmodel/vidvox2.0-turbo-r2v",
+      "object": "model",
+      "owned_by": "VidModel",
+      "name": "VidVox 2.0 Turbo Reference to Video",
+      "type": "video",
+      "description": "Faster video generation from reference images or videos."
     },
     {
       "id": "vidmodel/vidvox2.0-video-edit",
