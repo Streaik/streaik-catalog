@@ -13,6 +13,7 @@
     "privacyPolicy": "https://runtimo.com/privacy",
     "termsOfService": "https://runtimo.com/terms"
   },
+  "providerCountry": "GB",
   "category": "media_voice",
   "inferenceRegions": [
     "World"
