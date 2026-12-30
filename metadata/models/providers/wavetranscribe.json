@@ -4,10 +4,10 @@
     {
       "id": "wavetranscribe/wave-transcribe-1",
       "object": "model",
-      "owned_by": "WaveTranscribe",
+      "owned_by": "Wave Transcribe",
       "name": "Wave Transcribe 1",
       "type": "transcription",
-      "description": "Batch speech-to-text model with built-in speaker diarization, punctuated transcripts, and optional word-level timestamps."
+      "description": "Synchronous speech-to-text for files up to 25 MB with speaker labels and optional word timestamps."
     }
   ]
 }

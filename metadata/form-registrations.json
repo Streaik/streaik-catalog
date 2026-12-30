@@ -551,7 +551,10 @@
     "/api/transcriptions/stream",
     "/v1/audio/transcriptions"
   ],
+  "forms/simular/language.json": ["/api/chat", "/v1/responses", "/v1/chat/completions", "/v1/messages"],
+  "forms/sonilo/speech.json": ["/api/chat", "/api/speech", "/v1/audio/speech"],
   "forms/wavetranscribe/transcription.json": [
+    "/api/chat",
     "/api/transcriptions",
     "/v1/audio/transcriptions"
   ],

@@ -1,5 +1,13 @@
 {
   "selection": [
+    { "context": { "provider": "simular", "type": "language", "model": "simular/m_7f2a", "tags": ["agent"], "route": "/api/chat" }, "schema": "forms/simular/language.json" },
+    { "context": { "provider": "simular", "type": "language", "model": "simular/m_7f2a", "route": "/v1/responses" }, "schema": "forms/simular/language.json" },
+    { "context": { "provider": "simular", "type": "language", "model": "simular/m_7f2a", "route": "/v1/messages" }, "schema": "forms/simular/language.json" },
+    { "context": { "provider": "simular", "type": "language", "model": "simular/m_7f2a", "route": "/v1/chat/completions" }, "schema": "forms/simular/language.json" },
+    { "context": { "provider": "sonilo", "type": "speech", "model": "sonilo/text-to-music", "route": "/api/chat" }, "schema": "forms/sonilo/speech.json" },
+    { "context": { "provider": "sonilo", "type": "speech", "model": "sonilo/text-to-music", "route": "/api/speech" }, "schema": "forms/sonilo/speech.json" },
+    { "context": { "provider": "sonilo", "type": "speech", "model": "sonilo/text-to-music", "route": "/v1/audio/speech" }, "schema": "forms/sonilo/speech.json" },
+    { "context": { "provider": "wavetranscribe", "type": "transcription", "model": "wavetranscribe/wave-transcribe-1", "route": "/api/chat" }, "schema": "forms/wavetranscribe/transcription.json" },
     { "context": { "provider": "sttai", "type": "language", "model": "sttai/MadLAD-400", "route": "/api/chat" }, "schema": "forms/sttai/language.json" },
     { "context": { "provider": "sttai", "type": "language", "model": "sttai/MadLAD-400", "route": "/v1/chat/completions" }, "schema": "forms/sttai/language.json" },
     { "context": { "provider": "sttai", "type": "transcription", "model": "sttai/medium", "route": "/api/chat" }, "schema": "forms/sttai/transcription.json" },
@@ -4703,12 +4711,19 @@
         "speakers": -1
       }
     },
+    "forms/simular/language.json": {
+      "valid": { "model": "auto", "autonomous": false, "options": { "thinkingLevel": "medium" } },
+      "invalid": { "autonomous": "true" }
+    },
+    "forms/sonilo/speech.json": {
+      "valid": { "duration": 30 },
+      "invalid": { "duration": 361 }
+    },
     "forms/wavetranscribe/transcription.json": {
       "valid": {
         "diarize": true,
         "include_words": true,
-        "speaker_similarity": 0.65,
-        "zero_retention": true
+        "speaker_similarity": 0.65
       },
       "invalid": {
         "speaker_similarity": 1.1

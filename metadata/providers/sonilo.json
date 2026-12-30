@@ -1,6 +1,6 @@
 {
   "name": "Sonilo",
-  "description": "API platform for generating licensed music, sound effects, and dubbed video audio from text and video inputs.",
+  "description": "Language model gateway with image, video and text-to-music generation.",
   "urls": {
     "homepage": "https://sonilo.com",
     "docs": "https://platform.sonilo.com/docs",
@@ -10,6 +10,5 @@
     "termsOfService": "https://sonilo.com/terms-of-service"
   },
   "providerCountry": "US",
-  "category": "media_voice",
-  "apiBaseUrl": "https://api.sonilo.com"
+  "category": "media_voice"
 }

@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "b487da86326df7d5d570d79cdc617c9aeba2d374650817250dc7f12e0a13068c"
+      "sha256": "ed581b42d6bdd203c43c81176fb10e4706599bc42d743d59bfe0f348c5962303"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -474,12 +474,20 @@
       "sha256": "8cd19dc63f1fc6ae3b96464929cf69e38e064ff186bb6be579f127348012065c"
     },
     {
+      "file": "forms/simular/language.json",
+      "sha256": "47a1388f9c34ae64225941fd9035c8de612aa8c5111b3bd7b249db2cf8326832"
+    },
+    {
       "file": "forms/smallestai/speech.json",
       "sha256": "8c7f7cbec58b7285c2208a533ad76ab329a4abfecac79fc4baa58cb2e78b6439"
     },
     {
       "file": "forms/smallestai/transcription/model/pulse.json",
       "sha256": "fa4f806db9109975a013d44cd73c5f04ef80ec466dfad94a9ed54bef962c69c5"
+    },
+    {
+      "file": "forms/sonilo/speech.json",
+      "sha256": "e89d6a104226de90d59de76fed2ed15b2eea7c9c001960d0b0c88b1cfa9f6081"
     },
     {
       "file": "forms/soniox/transcription/tag/realtime.json",
@@ -611,7 +619,7 @@
     },
     {
       "file": "forms/wavetranscribe/transcription.json",
-      "sha256": "0d0980ede65493c9cec34313cfea1e26ff4b5ba602647a24630097ca21e113bf"
+      "sha256": "aa3a0e1ca311c0b244de411f2126e9cd19f1120aed6c3ca8ef0ce1e23e803b5c"
     },
     {
       "file": "forms/zebracat/language.json",
@@ -1038,6 +1046,10 @@
       "sha256": "acd1932c220bdd1d6b94c6406a7609827022bb9524e87e82d889927cbb4ebf3e"
     },
     {
+      "file": "models/providers/sonilo.json",
+      "sha256": "79393bc0a0c4a043aafae09fc8f8793b123305e720831816515bc24a89e7278d"
+    },
+    {
       "file": "models/providers/soynade.json",
       "sha256": "391adbe2f373a4a754dc82db69035b7bf404b99fa16cc56669c09d3ebdd415de"
     },
@@ -1163,7 +1175,7 @@
     },
     {
       "file": "models/providers/wavetranscribe.json",
-      "sha256": "4d02e2a73d32297e29ebb42f48a727e3ac2f39a38ab52ef045443ebdd4c73172"
+      "sha256": "24f33d084f9aa59dda6ac47a6e9fb4ddd2273c0903fd3fcd9b5c960a722e17fe"
     },
     {
       "file": "models/providers/webcrawlerapi.json",
@@ -4879,7 +4891,7 @@
     },
     {
       "file": "providers/simular.json",
-      "sha256": "725b64d3be9714b288610060d32861e078fd6c8c2a095480633726b11f451f7b"
+      "sha256": "8087d83c469939c73c24c6cdba9d729152a11d94de86fea2618d14cd2ef52d0e"
     },
     {
       "file": "providers/sippulseai.json",
@@ -4939,7 +4951,7 @@
     },
     {
       "file": "providers/sonilo.json",
-      "sha256": "1fa82e22f7a1e865da9ad0fc652bd1f2c7ba36abd5e7c5694787e339a7549c11"
+      "sha256": "a960bc85a8d88923c1b9bc5e21833542e2490f699e7d573c3dc794465c4c7630"
     },
     {
       "file": "providers/soniox.json",
@@ -5551,7 +5563,7 @@
     },
     {
       "file": "providers/wavetranscribe.json",
-      "sha256": "575eea8e1eeac35c5c8d73f74a7b5e1ff77cad8c5e9caabe1809f90fa2ff897d"
+      "sha256": "c5448cf71fa03bb61e4b1e82ae0f6852f8f66ffc3be1acc9ab6a5ae7bc48218d"
     },
     {
       "file": "providers/waymore.json",

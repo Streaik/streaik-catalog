@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Sai",
+  "type": "object",
+  "properties": {
+    "model": { "title": "Sai model", "type": "string", "minLength": 1, "default": "auto" },
+    "autonomous": { "title": "Run without approvals", "type": "boolean", "default": false },
+    "options": {
+      "title": "Turn",
+      "type": "object",
+      "properties": {
+        "thinkingLevel": { "title": "Thinking", "type": "string", "enum": ["off", "low", "medium", "high", "xhigh"] },
+        "recordTrajectory": { "title": "Record steps and screenshots", "type": "boolean", "default": false }
+      }
+    }
+  }
+}

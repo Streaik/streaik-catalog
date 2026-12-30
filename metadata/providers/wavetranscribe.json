@@ -1,6 +1,6 @@
 {
-  "name": "WaveTranscribe",
-  "description": "Speaker-diarized speech-to-text API with synchronous and asynchronous transcription workflows.",
+  "name": "Wave Transcribe",
+  "description": "Synchronous file transcription with speaker diarization, word timestamps and zero transcript retention.",
   "urls": {
     "homepage": "https://transcribe.wave.co",
     "docs": "https://transcribe.wave.co/docs",
