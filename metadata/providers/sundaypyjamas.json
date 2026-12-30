@@ -9,6 +9,7 @@
     "termsOfService": "https://sundaypyjamas.com/terms",
     "privacyPolicy": "https://sundaypyjamas.com/privacy"
   },
+  "providerCountry": "CA",
   "category": "app_tools",
   "apiBaseUrl": "https://suite.sundaypyjamas.com/api/v1"
 }
