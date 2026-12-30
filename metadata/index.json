@@ -3179,7 +3179,7 @@
     },
     {
       "file": "providers/inferenceapis.json",
-      "sha256": "dc7cea8a9c8cc6c564e41ae9fd9d3de16f9818eeddbe4a897185131ae273c217"
+      "sha256": "013acf88cf8586b9b0a5372ffbbbd2cfed49fc58fc5e38b3c062f4d223ec8708"
     },
     {
       "file": "providers/inferenceclub.json",
@@ -3335,7 +3335,7 @@
     },
     {
       "file": "providers/kiosapi.json",
-      "sha256": "a17e883b751e6093bad118152e70fde94dc8427d49cb4e12ffefd7c1aac8ec8e"
+      "sha256": "0a372996766b979508f28dfce6217c25c837154cb674141e478ea245e9646073"
     },
     {
       "file": "providers/kirha.json",
@@ -3431,7 +3431,7 @@
     },
     {
       "file": "providers/lexiafrik.json",
-      "sha256": "ee59d94fc413a61cbb07308146975b80b69a6fb33f78f0751753e2151d3a7de8"
+      "sha256": "26bd271464f4434bdb1a920a4297204ba58f31b004aed89f6b40efe09269a8d8"
     },
     {
       "file": "providers/lexico.json",
@@ -3547,7 +3547,7 @@
     },
     {
       "file": "providers/lowrouter.json",
-      "sha256": "6315b8b09304ec5bc05fad9954bfeaf8e2011c7223f8441670bdd9552d26ff91"
+      "sha256": "fd966892a6ab906bb4b3892e84c63803d68d478275d19f30bd110ed930448840"
     },
     {
       "file": "providers/loynd.json",
@@ -4087,7 +4087,7 @@
     },
     {
       "file": "providers/nusagate.json",
-      "sha256": "c2abce00a5d0a4b195d38decaad8243444c344a843ecb1d1e2b602452566e840"
+      "sha256": "2e2900d7cd53ba61cbfb7dd906ef13972fc6b520ad6b49bb7768d3618c5429c0"
     },
     {
       "file": "providers/nvidia.json",

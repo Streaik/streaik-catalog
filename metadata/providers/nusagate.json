@@ -10,7 +10,9 @@
   ],
   "urls": {
     "homepage": "https://nusagate.com/",
-    "docs": "https://nusagate.com/docs"
+    "docs": "https://nusagate.com/docs",
+    "privacyPolicy": "https://nusagate.com/privacy",
+    "termsOfService": "https://nusagate.com/terms"
   },
   "providerCountry": "ID",
   "category": "gateway_router"

@@ -3,7 +3,9 @@
   "description": "Kiosapi is an Indonesian AI gateway offering hosted agents and access to AI models.",
   "urls": {
     "homepage": "https://kiosapi.id",
-    "docs": "https://docs.kiosapi.com/"
+    "docs": "https://docs.kiosapi.com/",
+    "privacyPolicy": "https://kiosapi.id/privacy",
+    "termsOfService": "https://kiosapi.id/terms"
   },
   "providerCountry": "ID",
   "category": "gateway_router",
