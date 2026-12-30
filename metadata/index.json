@@ -2406,6 +2406,10 @@
       "sha256": "b79b3802d9f2a3f59066bbe865e30909da76e7408d89de82370ddd350f4b511f"
     },
     {
+      "file": "providers/cuddler.json",
+      "sha256": "0d52aba525d3ce33691790b4cd5ea10eb575f9c8ee97db65dcc186fd8fa8bf38"
+    },
+    {
       "file": "providers/cursor.json",
       "sha256": "4c6a5a82e938d6c04429b27d1e951388758f782c5c09a4a43b4dcc3802da9b14"
     },
@@ -3123,7 +3127,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0f798ae2910a7247ff43f47965a054981bd0d0e9d7b9353e11e154e5b3a30d9e"
+      "sha256": "19046a45b9c3e7fc985c50dfb4078b7cf81893ebd4d5a212bf17f257d96bc9ef"
     },
     {
       "file": "providers/indierouter.json",
