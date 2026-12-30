@@ -1,0 +1,33 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "pindo/stt/rw",
+      "object": "model",
+      "owned_by": "pindo",
+      "name": "Kinyarwanda speech to text",
+      "type": "transcription"
+    },
+    {
+      "id": "pindo/stt/sw",
+      "object": "model",
+      "owned_by": "pindo",
+      "name": "Kiswahili speech to text",
+      "type": "transcription"
+    },
+    {
+      "id": "pindo/stt/lg",
+      "object": "model",
+      "owned_by": "pindo",
+      "name": "Luganda speech to text",
+      "type": "transcription"
+    },
+    {
+      "id": "pindo/tts/rw",
+      "object": "model",
+      "owned_by": "pindo",
+      "name": "Kinyarwanda text to speech",
+      "type": "speech"
+    }
+  ]
+}

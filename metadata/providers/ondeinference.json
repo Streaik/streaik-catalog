@@ -1,6 +1,6 @@
 {
-  "name": "OndeInference",
-  "description": "On-device AI inference runtime with Apple Silicon support and OpenAI-compatible cloud fallback.",
+  "name": "Onde Inference",
+  "description": "On-device inference and OpenAI-compatible Onde Cloud chat with app-specific model discovery. Use the app ID and secret together as app-id:app-secret.",
   "icons": [
     {
       "src": "https://ondeinference.com/onde-logo.png"

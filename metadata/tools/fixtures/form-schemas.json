@@ -890,6 +890,22 @@
       "schema": "forms/mansa/language.json"
     },
     {
+      "context": { "provider": "olgu", "type": "language", "model": "olgu/olgu-8b", "route": "/api/chat" },
+      "schema": "forms/olgu/language.json"
+    },
+    {
+      "context": { "provider": "olgu", "type": "language", "model": "olgu/olgu-8b", "route": "/v1/chat/completions" },
+      "schema": "forms/olgu/language.json"
+    },
+    {
+      "context": { "provider": "olgu", "type": "language", "model": "olgu/olgu-8b", "route": "/v1/messages" },
+      "schema": "forms/olgu/language.json"
+    },
+    {
+      "context": { "provider": "olgu", "type": "language", "model": "olgu/olgu-8b", "route": "/v1/responses" },
+      "schema": "forms/olgu/language.json"
+    },
+    {
       "context": {
         "provider": "thaura",
         "type": "language",
@@ -3825,6 +3841,10 @@
           }
         ]
       }
+    },
+    "forms/olgu/language.json": {
+      "valid": { "web_search": true },
+      "invalid": { "web_search": "true" }
     },
     "forms/amp/language.json": {
       "valid": {

@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Olgu chat settings",
+  "type": "object",
+  "properties": {
+    "web_search": { "type": "boolean", "title": "Web search", "default": false }
+  }
+}

@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "3824ce02079de83b784b53a20f5de14be9e235703ed4763ed6255599e3d9fb0f"
+      "sha256": "6699d1673bbc87fc8959e56f14fa6cd9eb3299baa1b7b797c623f5655f1bbd65"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -352,6 +352,10 @@
     {
       "file": "forms/navana/transcription.json",
       "sha256": "afdfa8d210334b8cfc7cbddf5d38ddc516c54310d8c03846faf1c34774e1a305"
+    },
+    {
+      "file": "forms/olgu/language.json",
+      "sha256": "1bf11d046fd0bd7e1df83b55d20b6abe1a2f19e7a576a15eed8cab3e76f206e3"
     },
     {
       "file": "forms/openai/audio.json",
@@ -952,6 +956,10 @@
     {
       "file": "models/providers/picsart.json",
       "sha256": "71272634f2e93690d11657fb5cbb842b5c40db1e1b454cf97a8cde05002c204b"
+    },
+    {
+      "file": "models/providers/pindo.json",
+      "sha256": "5d288dd672d720980486d1d53bf1deded226453562ef0b668cdd491e9427f813"
     },
     {
       "file": "models/providers/prunaai.json",
@@ -4119,7 +4127,7 @@
     },
     {
       "file": "providers/olgu.json",
-      "sha256": "a4db7750174462dd0167212892e486ec0ac37f88885ad66251d3f808523ab983"
+      "sha256": "49f671cf24a2c9b2bbe526fad9ea5ab60b0956378a495a21a8b7f154aa245504"
     },
     {
       "file": "providers/ollama.json",
@@ -4143,7 +4151,7 @@
     },
     {
       "file": "providers/ondeinference.json",
-      "sha256": "aba051da55a8b5c8ea16a8e9265cb46e22d82344bc1dad6d564eef2b1dd41b01"
+      "sha256": "b1348b26c0d6248a471b07eaa8f91d4edfed37680c34a00ea06dc5d05b49c7f7"
     },
     {
       "file": "providers/oneinfer.json",
@@ -5087,7 +5095,7 @@
     },
     {
       "file": "providers/systemone.json",
-      "sha256": "fbfdfc27ce56f37d3dabaea53a665806931cd2229366628b56872ec17b11ff7b"
+      "sha256": "85653443f8c62babefb866956a44fdcab7ee35f93f73090a593c024b7ef96c38"
     },
     {
       "file": "providers/systemonemodels.json",
