@@ -3620,10 +3620,6 @@
     "file": "fluxions.json"
   },
   {
-    "id": "makuai",
-    "file": "makuai.json"
-  },
-  {
     "id": "inferenceportai",
     "file": "inferenceportai.json"
   },
