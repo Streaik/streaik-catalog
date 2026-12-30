@@ -7,6 +7,7 @@
     "privacyPolicy": "https://agentsky.dev/privacy",
     "termsOfService": "https://agentsky.dev/terms"
   },
+  "providerCountry": "US",
   "category": "app_tools",
   "inferenceRegions": [
     "World"
