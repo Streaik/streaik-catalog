@@ -1995,7 +1995,7 @@
     },
     {
       "file": "providers/aurora.json",
-      "sha256": "3c5d6497d0a400a0719ab8114b450aba7d4d6887bf2f8940009046e5f2d1e4b3"
+      "sha256": "06cba802f29b2b8dcec5d76f7fefb0d9ae51e5a94c4cebbb1a3e898e0503b74d"
     },
     {
       "file": "providers/authoric.json",
@@ -3527,7 +3527,7 @@
     },
     {
       "file": "providers/lowrouter.json",
-      "sha256": "e5797a22b74cb9b97a6dbff4cd821eb763f165fd1b5f03447ba723811a1b65ae"
+      "sha256": "6315b8b09304ec5bc05fad9954bfeaf8e2011c7223f8441670bdd9552d26ff91"
     },
     {
       "file": "providers/loynd.json",
@@ -4051,7 +4051,7 @@
     },
     {
       "file": "providers/nrouter.json",
-      "sha256": "cd702849fe503eecf9ac767530c0f0140e553664c1b51648c2cce8a85c9c0118"
+      "sha256": "dc6986a7471919043a0f89dcefcb828a34df2321a2eab393567a7e8ecfeccaab"
     },
     {
       "file": "providers/nrpnautilus.json",

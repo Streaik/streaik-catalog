@@ -1,6 +1,6 @@
 {
   "name": "nRouter",
-  "description": "Enterprise LLM gateway with active AI guardrails, deterministic smart routing, and token budget enforcement, included on every multi-tenant cloud account.",
+  "description": "AI gateway with automatic model routing, guardrails and request-level usage reporting for chat, System One decisions, embeddings, images, audio and video.",
   "icons": [
     {
       "src": "https://nrouter.ai/favicon.ico"

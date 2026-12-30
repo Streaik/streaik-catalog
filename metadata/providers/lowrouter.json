@@ -1,6 +1,6 @@
 {
   "name": "LowRouter",
-  "description": "Sovereign European AI gateway routing open and closed models across many providers by price, carbon and jurisdiction, with one key and one euro invoice.",
+  "description": "European gateway for chat, Responses, Messages and embeddings with regional routing, data retention controls and per-request energy and carbon estimates.",
   "urls": {
     "homepage": "https://www.lowrouter.ai",
     "docs": "https://www.lowrouter.ai/docs",
