@@ -10,16 +10,5 @@
     "termsOfService": "https://proto.cx/legal/terms-of-use/"
   },
   "providerCountry": "CA",
-  "category": "app_tools",
-  "apiBaseUrl": "https://v3-api.proto.cx",
-  "endpoints": {
-    "speech": [
-      "/api/platform/v1/voice/{teamspaceId}/tts"
-    ],
-    "transcription": [
-      "/api/platform/v1/voice/{teamspaceId}/asr",
-      "/api/platform/v1/voice/{teamspaceId}/asr-async",
-      "/api/platform/v1/voice/{teamspaceId}/asr-async/{jobId}"
-    ]
-  }
+  "category": "app_tools"
 }
