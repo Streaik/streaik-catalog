@@ -1959,7 +1959,7 @@
     },
     {
       "file": "providers/athena.json",
-      "sha256": "6871b436da17be4c9f29a8a3a3d659442faa84bc70027eeeded57d6018126a92"
+      "sha256": "c9da2d5faa0f367be09efccb0ba10d153a10904adc066947ebc933c22daa2561"
     },
     {
       "file": "providers/atlascloud.json",
