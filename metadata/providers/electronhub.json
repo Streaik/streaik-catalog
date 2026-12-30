@@ -8,6 +8,7 @@
     "privacyPolicy": "https://privacy.electronhub.ai",
     "termsOfService": "https://tos.electronhub.ai"
   },
+  "providerCountry": "SG",
   "category": "gateway_router",
   "inferenceRegions": [
     "World"
