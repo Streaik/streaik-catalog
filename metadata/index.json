@@ -4311,7 +4311,7 @@
     },
     {
       "file": "providers/paperinstruments.json",
-      "sha256": "a31fa21e15f78bc54803d82124376192a9394916b76140cfb8691c98e54f3531"
+      "sha256": "cdeb875eb92bd8ccf615fde30b3355129cd18003e39e088ea7268467105b1615"
     },
     {
       "file": "providers/parallel.json",
@@ -4339,7 +4339,7 @@
     },
     {
       "file": "providers/particle.json",
-      "sha256": "42696b5bdc1318c372d328b40b765c1b0e9dd17e3719b929a7aa1e3c978d6e0b"
+      "sha256": "e662ba22fb5eee50266f78465d2b9154a5e4207f043d715992e266a83ade9637"
     },
     {
       "file": "providers/pawaai.json",
