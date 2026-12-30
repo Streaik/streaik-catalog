@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "s2speech/transcribe",
+      "object": "model",
+      "owned_by": "AIVISION",
+      "name": "S2Speech Transcription",
+      "type": "transcription",
+      "description": "Vietnamese file transcription with word timestamps and confidence scores."
+    }
+  ]
+}

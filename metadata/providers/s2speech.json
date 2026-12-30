@@ -1,6 +1,6 @@
 {
-  "name": "s2speech",
-  "description": "Vietnamese speech AI platform with speech-to-text, text-to-speech, an OpenAI-style Vietnamese language model, live translation and AI voice experts.",
+  "name": "S2Speech",
+  "description": "AIVISION Vietnamese file transcription with word timestamps and confidence scores, and OpenAI-compatible chat completions.",
   "urls": {
     "homepage": "https://s2speech.com",
     "docs": "https://s2speech.com/developers",

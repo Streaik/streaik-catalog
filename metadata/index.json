@@ -687,7 +687,7 @@
     },
     {
       "file": "models/providers/cantogen.json",
-      "sha256": "d12be4b355f19500642651242ea92bca6c7bfa33e1cee091ed7f3f5277d82b7f"
+      "sha256": "91e6c9cd8b6e3e4d81e8216d481a42d7bf39ab64d5568ae4a429f87ddc53e3b8"
     },
     {
       "file": "models/providers/clankie.json",
@@ -992,6 +992,10 @@
     {
       "file": "models/providers/runway.json",
       "sha256": "9806ee3b657b20db75581ac9a6ed6fa78829db305b31b4b7dd1cc36576038ee3"
+    },
+    {
+      "file": "models/providers/s2speech.json",
+      "sha256": "b2031ba6bcd1ab98da9eb61689d2c7a2ee6f7c8f67998746c36180f3d6417634"
     },
     {
       "file": "models/providers/sandai.json",
@@ -2211,7 +2215,7 @@
     },
     {
       "file": "providers/cantogen.json",
-      "sha256": "1d3399949afed302e716f5dc88cf701f75937fdd2784faa9231075dd2c2f5cac"
+      "sha256": "2f0f64206f60ce836b4853377753cecf1f25ed295fc8bd44a7d5ded08888c046"
     },
     {
       "file": "providers/carouter.json",
@@ -3183,7 +3187,7 @@
     },
     {
       "file": "providers/inferenceportai.json",
-      "sha256": "88ef792c6bfe78dd20ff1ed2fc0766ce8c8d6e17fc94457c96b2d1164986421d"
+      "sha256": "1e7fe8c855be3217aee6dfb40d46a840ac2d789ceb588090c9c5f78602872a94"
     },
     {
       "file": "providers/inferenceshell.json",
@@ -4687,7 +4691,7 @@
     },
     {
       "file": "providers/s2speech.json",
-      "sha256": "fb32c45227e5e887fa88081c17168361148201201aa72a0fff4278e0739ca3c6"
+      "sha256": "7dcafacc1cfb950a2717b11668357f5095be755eb73f25258e99776b100efee7"
     },
     {
       "file": "providers/saidzoda.json",

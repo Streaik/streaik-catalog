@@ -1,6 +1,6 @@
 {
-  "name": "CantoGen",
-  "description": "Cantonese-first speech platform for text-to-speech and speech-to-text APIs, plus voice cloning and realtime dictation.",
+  "name": "Canto-Gen",
+  "description": "Cantonese-first speech synthesis with preset and designed voices, and audio file transcription.",
   "urls": {
     "homepage": "https://canto-gen.com",
     "docs": "https://canto-gen.com/v1/docs",

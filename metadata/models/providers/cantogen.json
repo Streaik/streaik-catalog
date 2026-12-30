@@ -4,18 +4,18 @@
     {
       "id": "cantogen/cantogen-tts",
       "object": "model",
-      "owned_by": "CantoGen",
-      "name": "CantoGen TTS",
+      "owned_by": "Canto-Gen",
+      "name": "Canto-Gen TTS",
       "type": "speech",
-      "description": "Cantonese-optimized text-to-speech model for preset voices, voice design, and voice cloning."
+      "description": "Cantonese-optimized text-to-speech with preset voices and voice design."
     },
     {
       "id": "cantogen/cantogen-asr",
       "object": "model",
-      "owned_by": "CantoGen",
-      "name": "CantoGen ASR",
+      "owned_by": "Canto-Gen",
+      "name": "Canto-Gen ASR",
       "type": "transcription",
-      "description": "Cantonese-focused speech-to-text model for file transcription and realtime dictation."
+      "description": "Cantonese-focused audio file transcription with optional keyword biasing."
     }
   ]
 }
