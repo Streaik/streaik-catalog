@@ -5503,7 +5503,7 @@
     },
     {
       "file": "providers/watsonx.json",
-      "sha256": "e51fd577647d07bdfed0e902afea8820740fcca3122c27d1e134f3443ff7896f"
+      "sha256": "beb959cdb4a0efddb0d6dc14aee29f0af6144b087ce5d3c526069d9f4b739dc5"
     },
     {
       "file": "providers/wavenai.json",
