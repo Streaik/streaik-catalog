@@ -7,7 +7,9 @@
   "urls": {
     "homepage": "https://agenticworkforce.me",
     "docs": "https://developer.agenticworkforce.me",
-    "console": "https://console.agenticworkforce.me"
+    "console": "https://console.agenticworkforce.me",
+    "privacyPolicy": "https://agenticworkforce.me/privacy",
+    "termsOfService": "https://agenticworkforce.me/terms"
   },
   "category": "app_tools",
   "apiBaseUrl": "https://console.agenticworkforce.me/v1"

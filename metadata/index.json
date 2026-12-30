@@ -1739,7 +1739,7 @@
     },
     {
       "file": "providers/agenticworkforceme.json",
-      "sha256": "fa569df7db13852619aed540666213933ce61492c22ae56431b040d30544f086"
+      "sha256": "8786701f8724ebbc737d69dfddd0ab1631e37626d6e7615d918ec65a8c56f586"
     },
     {
       "file": "providers/agentphone.json",
@@ -1747,7 +1747,7 @@
     },
     {
       "file": "providers/agentsky.json",
-      "sha256": "b7b9eef8d2581b1df5a1b5a2beee5e5665491ee794e4c304f56d1a167511afa3"
+      "sha256": "5896b3d04e73956771f69c5e31a5685418bd3f9d96cfbda2619d4236b14c17b8"
     },
     {
       "file": "providers/agnesai.json",
@@ -2195,7 +2195,7 @@
     },
     {
       "file": "providers/boundless.json",
-      "sha256": "f40293b4f4d9d77fc41298152f14f7cf6f3734af092cce600d24a1bed8a9fe94"
+      "sha256": "64219a7ce8e00e3a782d77db1576550f78eef16029adfa77ceeb33116e7da074"
     },
     {
       "file": "providers/brainiall.json",
@@ -2679,7 +2679,7 @@
     },
     {
       "file": "providers/electronhub.json",
-      "sha256": "b0ac19d22682f8e4490f5d51e64151ae717bb6052de712f885dfdd352521eae4"
+      "sha256": "c953235f849a0ce15c984022c81b3b951c841f14c069012396116cce9d9097a9"
     },
     {
       "file": "providers/elevenlabs.json",
@@ -3495,7 +3495,7 @@
     },
     {
       "file": "providers/libertai.json",
-      "sha256": "13ddd6bbbcf73d9df50a9f69a0eeef4918a40db77079a0dae8c5f00c759146be"
+      "sha256": "99ed1dd0881100bce0345e1ab1137c9f2301627a82a1d8a653d5364a3f298a0b"
     },
     {
       "file": "providers/lightcone.json",
@@ -3667,7 +3667,7 @@
     },
     {
       "file": "providers/lyravox.json",
-      "sha256": "86a2f3772b9bd92aec9859a4ac67967149f8c043cd67ed73dbee73ad19988d06"
+      "sha256": "18034671301e45a04bf044fca21aae816260460c0a2fe3fca394280497e86974"
     },
     {
       "file": "providers/m8tes.json",
@@ -5115,7 +5115,7 @@
     },
     {
       "file": "providers/sundaypyjamas.json",
-      "sha256": "2b7e9225a1cc9c94aa7f32b03781cd969917e27a3b5dba815c1912cabc149d60"
+      "sha256": "7fa4b1974581ce98f29f89421479445158f27cee32d1247820a705461158b567"
     },
     {
       "file": "providers/sunoapi.json",
@@ -5443,7 +5443,7 @@
     },
     {
       "file": "providers/velqa.json",
-      "sha256": "9d89dcfed01f94de5d1d873ff5c232cb162f98b11c918960873433ec7067ad75"
+      "sha256": "a7af0f4a7b50d409fa71eee874f7122d792e58109e29687cfbbb5684f2e74076"
     },
     {
       "file": "providers/venice.json",
