@@ -3,6 +3,8 @@
   "description": "GDPR-compliant speech-to-text in 99+ languages with speaker diarization and custom vocabulary, processed on servers in Germany.",
   "urls": {
     "homepage": "https://deepscript.com",
+    "privacyPolicy": "https://deepscript.com/en/privacy-policy",
+    "termsOfService": "https://deepscript.com/en/terms",
     "docs": "https://deepscript.com/en/speech-to-text-api",
     "console": "https://app.deepscript.com",
     "pricing": "https://deepscript.com/en/pricing"

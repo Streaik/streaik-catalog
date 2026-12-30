@@ -5,9 +5,10 @@
     "homepage": "https://oraicle.me",
     "docs": "https://docs.oraicle.me",
     "pricing": "https://oraicle.me/#pricing",
-    "privacyPolicy": "https://oraicle.me/privacy"
+    "privacyPolicy": "https://oraicle.me/privacy",
+    "termsOfService": "https://oraicle.me/terms"
   },
-  "providerCountry": "HK",
+  "providerCountry": "ME",
   "category": "gateway_router",
   "inferenceRegions": [
     "World"

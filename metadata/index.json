@@ -1999,7 +1999,7 @@
     },
     {
       "file": "providers/aurora.json",
-      "sha256": "06cba802f29b2b8dcec5d76f7fefb0d9ae51e5a94c4cebbb1a3e898e0503b74d"
+      "sha256": "c54d8b7d56b8743bb0270016a7d6eeafd25823da2dd939a96ef9df0a255af444"
     },
     {
       "file": "providers/authoric.json",
@@ -2499,7 +2499,7 @@
     },
     {
       "file": "providers/deepscript.json",
-      "sha256": "1d4fc440b13b782ff3e88ab4a95c0e57fec7d4a0a4d0a9f6c559e385746219c4"
+      "sha256": "399989302741363f34e2ae70166e1f09fdf95db43d33ea9a14080d1b031f927f"
     },
     {
       "file": "providers/deepseek.json",
@@ -3059,7 +3059,7 @@
     },
     {
       "file": "providers/hostinuz.json",
-      "sha256": "a0ebb353ec165100f6908b5a293b9c1bf12d14690d037121a3cc81369cbfa314"
+      "sha256": "8b2c0eb063c16acd1dc34f244b45061152c1842fdb1540d9ca04c2353f078eb3"
     },
     {
       "file": "providers/hostyourai.json",
@@ -4247,7 +4247,7 @@
     },
     {
       "file": "providers/oraicle.json",
-      "sha256": "0506130f65c62b09ed5e91d5ae5895560e89d7621c9cd62ed0b4238ee2f9457c"
+      "sha256": "cbfdf150c840f1bb9b332335e131028c9574211189e6047619ffa4c2f05c801b"
     },
     {
       "file": "providers/orbigpu.json",
