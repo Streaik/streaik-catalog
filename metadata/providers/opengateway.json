@@ -13,6 +13,7 @@
     "termsOfService": "https://opengateway.ai/legal/terms-of-service",
     "privacyPolicy": "https://opengateway.ai/legal/privacy-policy"
   },
+  "providerCountry": "KR",
   "category": "gateway_router",
   "inferenceRegions": [
     "World"
