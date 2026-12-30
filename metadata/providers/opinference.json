@@ -7,6 +7,7 @@
     "privacyPolicy": "https://opinference.com/privacy",
     "termsOfService": "https://opinference.com/terms"
   },
+  "providerCountry": "US",
   "category": "gateway_router",
   "apiBaseUrl": "https://api.opinference.com/v1",
   "endpoints": {
