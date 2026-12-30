@@ -10,6 +10,7 @@
     "homepage": "https://bytez.com",
     "pricing": "https://bytez.com/api/pricing",
     "privacyPolicy": "https://cdn.bytez.com/privacy.html",
+    "termsOfService": "https://cdn.bytez.com/tos.html",
     "docs": "https://docs.bytez.com"
   },
   "providerCountry": "US",
