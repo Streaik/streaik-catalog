@@ -3127,7 +3127,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "add8a7ce039ea3217910f33e7ec4c5af92fde1a3ef84cfd7937d63f149bf3f89"
+      "sha256": "4c6fcd4ce881c9d01f4b1d0347890c2bb8555c43d0d25a544bf5cc5c5d486be5"
     },
     {
       "file": "providers/indierouter.json",
@@ -5308,6 +5308,10 @@
     {
       "file": "providers/upstage.json",
       "sha256": "b2879b8c9fd5d399cf82285b8cc56094e9b0868527b1e702fda84b47b45bfaa8"
+    },
+    {
+      "file": "providers/useapinet.json",
+      "sha256": "7e36f344827d9ced55f119d8b259690d994363b7d72503e1b3c11a793ed24ff9"
     },
     {
       "file": "providers/uvoiceai.json",
