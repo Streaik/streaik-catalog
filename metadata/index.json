@@ -2983,7 +2983,7 @@
     },
     {
       "file": "providers/guidai.json",
-      "sha256": "b14aec9ca4ec99d299ddeb12ca4886e2595811c399b750eec663cc2906e6dbcd"
+      "sha256": "f7f165728b1c3bcf7e5d60bdafab932436c7d5fd8dcae41046822db20d932ba5"
     },
     {
       "file": "providers/gwdg.json",
@@ -4339,7 +4339,7 @@
     },
     {
       "file": "providers/parel.json",
-      "sha256": "019abc3f7089fc18601fad99203c26a3b9617fc3169531700eaf85bec8c447fe"
+      "sha256": "adc1f9925cc1839f935f0f9ae29fa918ef59475b0b54bc3eedb5dae56c481ba3"
     },
     {
       "file": "providers/parse.json",
@@ -5323,7 +5323,7 @@
     },
     {
       "file": "providers/ttsai.json",
-      "sha256": "897a15cbc2277ab3cfbfd7d4276db99cda288b04fc6b9230eca77f8e5f334956"
+      "sha256": "358c4d876f5ee85f6004e0cf13f29ea2c4c1cff099f9898ec3c1f08a6b764a93"
     },
     {
       "file": "providers/ttsreader.json",
@@ -5371,7 +5371,7 @@
     },
     {
       "file": "providers/upivia.json",
-      "sha256": "90de8c39da86ea5cfff88232f4705d5ed7912675dd17a7f761be1804d86c8569"
+      "sha256": "c6c5d0bbee2adb5729c9746f746f03ebe6cf194ab320fbf4c8fdf450b952b110"
     },
     {
       "file": "providers/upstage.json",
@@ -5611,7 +5611,7 @@
     },
     {
       "file": "providers/xalen.json",
-      "sha256": "a263bd8d6f5cf9ec068990be0a2fee4dfbdf92362d4042975efa1ec0ae652fcb"
+      "sha256": "abeaf7977d6beaa5f8029e579416dcd2cafdae4caab989d8ee14664b837c7d09"
     },
     {
       "file": "providers/xantly.json",

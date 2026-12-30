@@ -9,6 +9,7 @@
     "termsOfService": "https://www.guid.ai/legal/terms",
     "docs": "https://www.guid.ai/help"
   },
+  "providerCountry": "GB",
   "category": "gateway_router",
   "apiBaseUrl": "https://www.guid.ai/v1",
   "endpoints": {
