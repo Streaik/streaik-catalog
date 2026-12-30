@@ -8,6 +8,7 @@
     "termsOfService": "https://app.agencyosx.ai/terms",
     "privacyPolicy": "https://app.agencyosx.ai/privacy"
   },
+  "providerCountry": "GB",
   "category": "app_tools",
   "apiBaseUrl": "https://app.agencyosx.ai/api/v1"
 }
