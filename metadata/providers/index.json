@@ -4062,5 +4062,9 @@
   {
     "id": "multiversecomputing",
     "file": "multiversecomputing.json"
+  },
+  {
+    "id": "retellai",
+    "file": "retellai.json"
   }
 ]

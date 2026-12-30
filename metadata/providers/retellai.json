@@ -1,0 +1,21 @@
+{
+  "name": "RetellAI",
+  "description": "Build, test, and deploy AI voice agents for inbound and outbound calls. Book appointments, update CRMs during calls, and transfer callers to your team.",
+  "icons": [
+    {
+      "src": "https://cdn.prod.website-files.com/6ac6896398b3111db55d12d6/6ad769406cf03be51f82c672_webclip.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.retellai.com",
+    "docs": "https://docs.retellai.com",
+    "console": "https://dashboard.retellai.com",
+    "pricing": "https://www.retellai.com/pricing",
+    "privacyPolicy": "https://www.retellai.com/privacy-policy",
+    "termsOfService": "https://www.retellai.com/terms-of-service"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}
