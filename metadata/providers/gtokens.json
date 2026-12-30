@@ -3,7 +3,9 @@
   "description": "Prepaid AI model gateway with OpenAI-compatible API access.",
   "urls": {
     "homepage": "https://gtokens.io",
-    "docs": "https://gtokens.io/docs/"
+    "docs": "https://gtokens.io/docs/",
+    "privacyPolicy": "https://gtokens.io/privacy",
+    "termsOfService": "https://gtokens.io/terms"
   },
   "category": "gateway_router"
 }

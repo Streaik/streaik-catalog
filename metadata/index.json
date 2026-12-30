@@ -1683,7 +1683,7 @@
     },
     {
       "file": "providers/agentsky.json",
-      "sha256": "0b16855a1774606ce94896acc6437b697f3bf4b943dc5bd231ae9d6e3a406bb2"
+      "sha256": "b7b9eef8d2581b1df5a1b5a2beee5e5665491ee794e4c304f56d1a167511afa3"
     },
     {
       "file": "providers/agnesai.json",
@@ -2131,7 +2131,7 @@
     },
     {
       "file": "providers/boundless.json",
-      "sha256": "91431493f0c072ac36a5e6a2fccbfaf313f843b0e4354f7d0322973013b3773d"
+      "sha256": "f40293b4f4d9d77fc41298152f14f7cf6f3734af092cce600d24a1bed8a9fe94"
     },
     {
       "file": "providers/brainiall.json",
@@ -2159,7 +2159,7 @@
     },
     {
       "file": "providers/buildprint.json",
-      "sha256": "a7c784aff1e068f32ce08a355588241bfb4297302a6b7db6528bfbf7a3bef6bc"
+      "sha256": "44dd1f06babb1d1f77675def71694d982a230c16ed0e8b58b4ff1d40f55e2d85"
     },
     {
       "file": "providers/butlercompute.json",
@@ -2871,7 +2871,7 @@
     },
     {
       "file": "providers/gizmo.json",
-      "sha256": "9aa17dc50bfab436d6782ba0e54f085d32b0c658bba9c253690314ca3b103b8b"
+      "sha256": "9d648013ced91fd5463789b4c7084e1f39ea46068601ecf91124115b8190c35e"
     },
     {
       "file": "providers/gladia.json",
@@ -2943,7 +2943,7 @@
     },
     {
       "file": "providers/gtokens.json",
-      "sha256": "06ab2d8d6c4ad732a8fd434d9f55df774b63c79485da610c4874c53e6000c725"
+      "sha256": "131459697112f877885d1ed530c36a1a2520b4f3354e5166d5043362d4c67810"
     },
     {
       "file": "providers/gtranslate.json",
@@ -3955,7 +3955,7 @@
     },
     {
       "file": "providers/neuralring.json",
-      "sha256": "307b42f94ec22640f5af284c776681b684cbd897d5f797bc074a746631dabd3e"
+      "sha256": "183a7cbff2d4f79405d471c22c84f8430ea3d77603413316ed0403ae273b4365"
     },
     {
       "file": "providers/neuralwatt.json",
@@ -3983,7 +3983,7 @@
     },
     {
       "file": "providers/niavoice.json",
-      "sha256": "b6888bc147449879db1ae58c4929be35815f35c3d43f7cea5895c7bd9a86d320"
+      "sha256": "362955d6809045d18b5399a37c724e6a4e20554a3f0528ffdaeb3bc4f84decd9"
     },
     {
       "file": "providers/nileai.json",
@@ -4235,7 +4235,7 @@
     },
     {
       "file": "providers/opinference.json",
-      "sha256": "644ab60949ce2864b6d64f18f9d72389cc7335ea7d7e40fccf9476278c1036ac"
+      "sha256": "bbdf921f5c2d89a6c76bee1933de5a68f86e908e5cb1c5d239ba09004ed90402"
     },
     {
       "file": "providers/opperai.json",
@@ -4291,7 +4291,7 @@
     },
     {
       "file": "providers/paperinstruments.json",
-      "sha256": "31bddffcf31d68c9c3a37393aee0bd615ecdebb5b6c4ca2f57c8eb7ec1cc2bb4"
+      "sha256": "a31fa21e15f78bc54803d82124376192a9394916b76140cfb8691c98e54f3531"
     },
     {
       "file": "providers/parallel.json",
@@ -4307,7 +4307,7 @@
     },
     {
       "file": "providers/parel.json",
-      "sha256": "c6485e601fa4030916ea5a5f6c4fa250d27358065a0f66d7fabc472e1fd58402"
+      "sha256": "019abc3f7089fc18601fad99203c26a3b9617fc3169531700eaf85bec8c447fe"
     },
     {
       "file": "providers/parse.json",
@@ -4315,7 +4315,7 @@
     },
     {
       "file": "providers/parserkit.json",
-      "sha256": "968961d3ca9ef2f9ca149f64bb5c0473a4752e4f972054819cd268e57d6396cb"
+      "sha256": "fcfb7f768385c2adfe35f610159d75eb5f59d9c89f559c00dd652746de419dd9"
     },
     {
       "file": "providers/particle.json",
@@ -4643,7 +4643,7 @@
     },
     {
       "file": "providers/rucherio.json",
-      "sha256": "7f57e902a4781939a3fb68689c4d2dfeafe50556011de267d4b86d89d32d8708"
+      "sha256": "1224d6ea823a6e85fe48645349e235391b5091d1222112ba6d2c02e7be5ffc68"
     },
     {
       "file": "providers/runaii.json",
@@ -4895,7 +4895,7 @@
     },
     {
       "file": "providers/smartaipi.json",
-      "sha256": "bee0fffbcd42e33f7f610c6a5ce5b2fe2705e77eb7aed162a01a69598234b5ab"
+      "sha256": "b53e5bcbefb40c55dbe288c81b7790e8b3ec8a2823da220345505c72eb40098f"
     },
     {
       "file": "providers/smooth.json",

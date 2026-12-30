@@ -3,7 +3,9 @@
   "description": "AI agents for Bubble apps and Buildprint projects.",
   "urls": {
     "homepage": "https://buildprint.ai",
-    "docs": "https://docs.buildprint.ai/api-reference/getting-started-9tpqr"
+    "docs": "https://docs.buildprint.ai/api-reference/getting-started-9tpqr",
+    "privacyPolicy": "https://buildprint.ai/privacy",
+    "termsOfService": "https://buildprint.ai/terms"
   },
   "category": "app_tools",
   "apiBaseUrl": "https://api.buildprint.ai/api/v1"

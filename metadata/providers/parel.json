@@ -4,7 +4,9 @@
   "urls": {
     "homepage": "https://parel.sh",
     "docs": "https://parel.sh/docs",
-    "console": "https://parel.sh"
+    "console": "https://parel.sh",
+    "privacyPolicy": "https://parel.sh/privacy",
+    "termsOfService": "https://parel.sh/terms"
   },
   "category": "app_tools",
   "apiBaseUrl": "https://api.parel.sh"
