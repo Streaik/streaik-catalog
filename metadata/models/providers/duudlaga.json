@@ -7,7 +7,8 @@
       "owned_by": "duudlaga",
       "name": "Duudlaga STT 1",
       "description": "Mongolian and mixed Mongolian-English speech recognition.",
-      "type": "transcription"
+      "type": "transcription",
+      "tags": ["realtime"]
     }
   ]
 }

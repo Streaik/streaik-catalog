@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "ed581b42d6bdd203c43c81176fb10e4706599bc42d743d59bfe0f348c5962303"
+      "sha256": "3128473a27655feb653c072e10775c45dd55759fbb0bf65acc0dc7857e71464a"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -180,6 +180,10 @@
     {
       "file": "forms/dowse/language/model/visibility.json",
       "sha256": "3e8b0671193601bcf2b231f8752b046c96b083fd9108bafc795d01a8eac33bdd"
+    },
+    {
+      "file": "forms/duudlaga/transcription.json",
+      "sha256": "c1158afa75c4fb5d71c74baf7f654ea063f4aba7cb1ffbc458f01d38d4738082"
     },
     {
       "file": "forms/elevenlabs/speech.json",
@@ -474,6 +478,10 @@
       "sha256": "8cd19dc63f1fc6ae3b96464929cf69e38e064ff186bb6be579f127348012065c"
     },
     {
+      "file": "forms/siema_ai/language.json",
+      "sha256": "a185d0b4097ba53462fa49ea289bb1846af5f240833936f9d4f6aabda72a974f"
+    },
+    {
       "file": "forms/simular/language.json",
       "sha256": "47a1388f9c34ae64225941fd9035c8de612aa8c5111b3bd7b249db2cf8326832"
     },
@@ -592,6 +600,30 @@
     {
       "file": "forms/voicefinder/speech.json",
       "sha256": "870281a673587f6477ce28b0ec5873d98a44bb031730cdec707537c4608db107"
+    },
+    {
+      "file": "forms/voicelab/audio/model/lison-v2-live.json",
+      "sha256": "d716c900fe33e7aad91582efc96cf1fd02f0ed038afdda7983e9a623abc12c36"
+    },
+    {
+      "file": "forms/voicelab/speech.json",
+      "sha256": "cc34a256e5741c8fd835f0710b56514fd032deeb8d69a65eca36288ae2535d25"
+    },
+    {
+      "file": "forms/voicelab/speech/tag/realtime.json",
+      "sha256": "2de48e54c7f44339f59a2c1f84a12d6d4085046d5afbb2ddaa3b6376463fdeca"
+    },
+    {
+      "file": "forms/voicelab/transcription.json",
+      "sha256": "aa90221640ae38d6f6527a67f1b20febdc791c3dad2f06730b2d1caad7e15e84"
+    },
+    {
+      "file": "forms/voicelab/transcription/model/sado-v2-live.json",
+      "sha256": "870ce811b50619ef9e16b734b7fd1ee7ed8c8ba40bf522f6c391eac716f772aa"
+    },
+    {
+      "file": "forms/voicelab/transcription/model/stt.json",
+      "sha256": "967e0f599942a44ce60032ab7f7c067e713417c786066f640c9bc34ec83ffc72"
     },
     {
       "file": "forms/voicely/speech.json",
@@ -747,7 +779,7 @@
     },
     {
       "file": "models/providers/duudlaga.json",
-      "sha256": "7eb920605e44bcf0c23713a32d3833f08a61f7c2bb012c8d222da257744c004f"
+      "sha256": "3c0a2c200801935bbc30b6fb075645d696d32df400c7fec5a603328e88837bed"
     },
     {
       "file": "models/providers/ecoia.json",
