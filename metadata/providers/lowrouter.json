@@ -4,7 +4,9 @@
   "urls": {
     "homepage": "https://www.lowrouter.ai",
     "docs": "https://www.lowrouter.ai/docs",
-    "pricing": "https://www.lowrouter.ai/pricing"
+    "pricing": "https://www.lowrouter.ai/pricing",
+    "privacyPolicy": "https://www.lowrouter.ai/privacy",
+    "termsOfService": "https://www.lowrouter.ai/terms"
   },
   "providerCountry": "FR",
   "category": "gateway_router",

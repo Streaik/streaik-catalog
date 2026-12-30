@@ -5,7 +5,9 @@
     "homepage": "https://lexiafrik.com",
     "docs": "https://docs.lexiafrik.com",
     "console": "https://lexiafrik.com/dashboard",
-    "pricing": "https://lexiafrik.com/pricing"
+    "pricing": "https://lexiafrik.com/pricing",
+    "privacyPolicy": "https://lexiafrik.com/privacy",
+    "termsOfService": "https://lexiafrik.com/terms"
   },
   "providerCountry": "SN",
   "category": "media_voice"
