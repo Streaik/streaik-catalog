@@ -8,7 +8,9 @@
   ],
   "urls": {
     "homepage": "https://groovedev.ai",
-    "docs": "https://docs.groovedev.ai"
+    "docs": "https://docs.groovedev.ai",
+    "termsOfService": "https://groovedev.ai/terms-of-service.html",
+    "privacyPolicy": "https://groovedev.ai/privacy-policy.html"
   },
   "category": "gateway_router",
   "providerCountry": "US"
