@@ -1,0 +1,29 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "suprsonic/images",
+      "object": "model",
+      "owned_by": "Suprsonic",
+      "name": "Suprsonic Image Generation",
+      "type": "image",
+      "description": "Text-to-image generation with aspect ratio and size controls."
+    },
+    {
+      "id": "suprsonic/tts",
+      "object": "model",
+      "owned_by": "Suprsonic",
+      "name": "Suprsonic Text to Speech",
+      "type": "speech",
+      "description": "Speech synthesis in MP3 or raw 16-bit mono PCM."
+    },
+    {
+      "id": "suprsonic/stt",
+      "object": "model",
+      "owned_by": "Suprsonic",
+      "name": "Suprsonic Speech to Text",
+      "type": "transcription",
+      "description": "Audio transcription with word timestamps and confidence scores."
+    }
+  ]
+}

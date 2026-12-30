@@ -1,0 +1,9 @@
+{
+  "name": "TTSai",
+  "description": "Multilingual speech synthesis and transcription with model and voice discovery, word timestamps and speaker diarization.",
+  "urls": {
+    "homepage": "https://tts.ai",
+    "pricing": "https://tts.ai/pricing/"
+  },
+  "category": "media_voice"
+}

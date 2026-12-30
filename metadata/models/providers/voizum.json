@@ -7,7 +7,7 @@
       "owned_by": "Voizum",
       "name": "Voizum TTS",
       "type": "speech",
-      "description": "Asynchronous multilingual text-to-speech with voice library and cloning support."
+      "description": "Multilingual MP3 synthesis using an existing voice ID."
     },
     {
       "id": "voizum/dialogue",
@@ -23,7 +23,7 @@
       "owned_by": "Voizum",
       "name": "Voizum Subtitles",
       "type": "transcription",
-      "description": "Audio/video subtitle and transcription generation with SRT, VTT, TXT, and JSON outputs."
+      "description": "Transcription from audio or video with subtitle segments and available word timings."
     },
     {
       "id": "voizum/avatar-video",
@@ -39,7 +39,7 @@
       "owned_by": "Voizum",
       "name": "Voizum AI Video",
       "type": "video",
-      "description": "Short AI video generation from prompts or images, including batch scene workflows."
+      "description": "Short AI video generation from a prompt with an optional first-frame image."
     }
   ]
 }

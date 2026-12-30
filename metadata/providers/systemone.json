@@ -1,5 +1,5 @@
 {
-  "name": "System One",
+  "name": "SystemOne",
   "description": "Hosted API for typed choice, score, and yes/no decisions over text, JSON, and inline images on supported models.",
   "urls": {
     "homepage": "https://system-one.dev",

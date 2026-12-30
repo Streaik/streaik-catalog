@@ -1030,6 +1030,10 @@
       "sha256": "929ff0d106c2f12961080c9fe5a851f17ad436e6c198a81c175deaaf025e58fc"
     },
     {
+      "file": "models/providers/suprsonic.json",
+      "sha256": "c57a70cd28def0bc8aa9f51ce19220256aad644271100aaeb2c8271fedbda931"
+    },
+    {
       "file": "models/providers/sutra.json",
       "sha256": "cc92531fccc8849428578f97872f7f0aefb703ce76b8f7cd8937342c2f325a8f"
     },
@@ -1119,7 +1123,7 @@
     },
     {
       "file": "models/providers/voizum.json",
-      "sha256": "320e34048ee726b7b0dcaa4608a9f9d2d1ff23d0f65b397ea6e2dc4da7aa6c9f"
+      "sha256": "b79f3e3917ea2c300cd9bd1431b03015025a4e55c57075e808e2a64c212ac4b2"
     },
     {
       "file": "models/providers/voxo.json",
@@ -3139,7 +3143,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "67ab6104d5a4af6c5b94cfd79769ba60224e283422f8e71960e549c0dfbff1f3"
+      "sha256": "41afb7670f7b2ba4d8040786079d6acbd7e16e11c12b08757612ae39eceb16e0"
     },
     {
       "file": "providers/indierouter.json",
@@ -5280,6 +5284,10 @@
     {
       "file": "providers/tsubasa.json",
       "sha256": "54653774e4b3469bc4b0ae303ee91135ee1b180d326571139a6adc1b065a667c"
+    },
+    {
+      "file": "providers/ttsai.json",
+      "sha256": "897a15cbc2277ab3cfbfd7d4276db99cda288b04fc6b9230eca77f8e5f334956"
     },
     {
       "file": "providers/ttsreader.json",
