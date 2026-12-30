@@ -2411,7 +2411,7 @@
     },
     {
       "file": "providers/cuddler.json",
-      "sha256": "0d52aba525d3ce33691790b4cd5ea10eb575f9c8ee97db65dcc186fd8fa8bf38"
+      "sha256": "38edf78f3ed9835da1d9916404d45f18a0559dd94e5fec7b507fb33e0dd4bc97"
     },
     {
       "file": "providers/cursor.json",
@@ -4543,7 +4543,7 @@
     },
     {
       "file": "providers/rendergrid.json",
-      "sha256": "a61d5cf9b1b2e558f31e24b8eaaec5abeb4cdb4a355c07d93381f385d49fa4c6"
+      "sha256": "6fbde79661ccea7fb47dce21be9272efd34784e56a4e514d2010996a7dd2a8dc"
     },
     {
       "file": "providers/replicate.json",
@@ -4571,7 +4571,7 @@
     },
     {
       "file": "providers/retellai.json",
-      "sha256": "f79879f6d3e5c6fcf2ba007a1590f8f8445e05567cc53ac6e4d1030660d9512a"
+      "sha256": "52347a0db3016699881819066990b2ffd6c1fde1e7afc1a3b5e866e96ff383c9"
     },
     {
       "file": "providers/reve.json",

@@ -1,6 +1,6 @@
 {
   "name": "Rendergrid",
-  "description": "Rendergrid is a pay-per-use API for image, video and text generation with one key and one balance for all models.",
+  "description": "Rendergrid offers text generation in OpenAI, Anthropic, Gemini and Interactions formats, image generation and editing, and video generation.",
   "icons": [
     {
       "src": "https://rendergrid.io/icon.svg",

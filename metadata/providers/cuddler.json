@@ -1,6 +1,6 @@
 {
   "name": "Cuddler",
-  "description": "Cuddler is an AI video studio and prepaid API giving one key access to video, image, speech and music models from ByteDance, Kling, Google, OpenAI, MiniMax and others.",
+  "description": "Cuddler is a prepaid API for video, image, speech and music generation, with reference-based editing, image and video upscaling and background removal.",
   "icons": [
     {
       "src": "https://cuddler.ai/icon-512.png",

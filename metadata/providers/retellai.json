@@ -1,6 +1,6 @@
 {
-  "name": "RetellAI",
-  "description": "Build, test, and deploy AI voice agents for inbound and outbound calls. Book appointments, update CRMs during calls, and transfer callers to your team.",
+  "name": "Retell AI",
+  "description": "Retell AI hosts conversational chat and voice agents with configured tools, session history and real-time WebRTC calls.",
   "icons": [
     {
       "src": "https://cdn.prod.website-files.com/6ac6896398b3111db55d12d6/6ad769406cf03be51f82c672_webclip.png",
