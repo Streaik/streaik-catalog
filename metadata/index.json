@@ -3879,7 +3879,7 @@
     },
     {
       "file": "providers/nagaai.json",
-      "sha256": "fce01a24261ebe6e21818b67811f7ebbf8685ee9823406963b5d63be1bd0f3cd"
+      "sha256": "c448cd6f61b4db4468d2f9dcfe02069e753334380d5b295b323cb45ed037da85"
     },
     {
       "file": "providers/naive.json",
