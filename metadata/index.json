@@ -3127,7 +3127,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4c6fcd4ce881c9d01f4b1d0347890c2bb8555c43d0d25a544bf5cc5c5d486be5"
+      "sha256": "a2b4161259ff59adbfe3946c54daa153cb0e01609dcce09015d868cc6d6d0558"
     },
     {
       "file": "providers/indierouter.json",
@@ -3944,6 +3944,10 @@
     {
       "file": "providers/neuronai.json",
       "sha256": "4a58cf48ab13ae51321d39ae3f100d8f63acf5968c0d7f86151feea0a1540acd"
+    },
+    {
+      "file": "providers/newportai.json",
+      "sha256": "59616bda56f919d32292229ba663e35b41126bb999848169102c7f2a26559ae4"
     },
     {
       "file": "providers/nexosai.json",
