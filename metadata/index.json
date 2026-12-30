@@ -3011,7 +3011,7 @@
     },
     {
       "file": "providers/hetaf.json",
-      "sha256": "b12f3586f06fd14e6ad4214f6d8084184b558ef93de6b2b2a8d8644558ec2202"
+      "sha256": "a5cce36aa8b7377018064a4cf48aaf0fcde75c59c213fd86921bd356c8548d46"
     },
     {
       "file": "providers/hetzner.json",
@@ -3347,7 +3347,7 @@
     },
     {
       "file": "providers/kugelaudio.json",
-      "sha256": "82dd23ecb3c6ddf0f66c12548275f558ff197b0026db9c6d57f8f1ba238dc047"
+      "sha256": "3d368d81d5ff03c5bd4a2a2df3a2c4ffd1380b434421e62ae2ff2a4cfb16338e"
     },
     {
       "file": "providers/kyzon.json",
@@ -4279,7 +4279,7 @@
     },
     {
       "file": "providers/palabraai.json",
-      "sha256": "f889d38d96b8fbe6a9c6340deacfaf16a8c7c16323fd7b9d9166e1ac3f750767"
+      "sha256": "4e76e1bd3fb263f6e284aff2b1a97ad7329426865ecb243f188acea696606abb"
     },
     {
       "file": "providers/paperinstruments.json",

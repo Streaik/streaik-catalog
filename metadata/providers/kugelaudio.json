@@ -8,7 +8,9 @@
   ],
   "urls": {
     "homepage": "https://kugelaudio.com",
-    "docs": "https://docs.kugelaudio.com/api-reference/tts/generate"
+    "docs": "https://docs.kugelaudio.com/api-reference/tts/generate",
+    "privacyPolicy": "https://kugelaudio.com/privacy/",
+    "termsOfService": "https://kugelaudio.com/terms/"
   },
   "providerCountry": "DE",
   "category": "media_voice",

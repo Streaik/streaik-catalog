@@ -5,7 +5,9 @@
     "homepage": "https://palabra.ai",
     "docs": "https://docs.palabra.ai",
     "console": "https://platform.palabra.ai",
-    "pricing": "https://palabra.ai/pricing"
+    "pricing": "https://palabra.ai/pricing",
+    "privacyPolicy": "https://app.palabra.ai/legal/privacy",
+    "termsOfService": "https://app.palabra.ai/legal/terms"
   },
   "providerCountry": "GB",
   "category": "media_voice",
