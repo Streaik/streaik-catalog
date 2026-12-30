@@ -4071,7 +4071,7 @@
     },
     {
       "file": "providers/nuextract.json",
-      "sha256": "9d717eb779b4cb6ec751b98d2bc97ed867d7c4fa0bc99709e527347ff88fbb4b"
+      "sha256": "3895b37c4a2462a2890546b7d014fab9268f1ef36b48f07de8795234169d1dd4"
     },
     {
       "file": "providers/nurion.json",
@@ -4299,7 +4299,7 @@
     },
     {
       "file": "providers/paraloncloud.json",
-      "sha256": "77df364c8294de0541a88b265ff2068f6712e39f5a37e1b211586483ece88c6b"
+      "sha256": "9c9ba81b3eb8fa3f874898db32e630d36e278fd3378dae69e62f32b1b3427652"
     },
     {
       "file": "providers/parasail.json",
