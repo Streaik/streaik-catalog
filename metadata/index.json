@@ -3058,6 +3058,10 @@
       "sha256": "7682edf038b94ea0e99429c68d75dcee062ecd02e3e754194b377fdd933a7651"
     },
     {
+      "file": "providers/hotapi.json",
+      "sha256": "10ed1aa6c2a5dab27058a800d5e3dfb30410154d013bf3b324ae8a426a8c5114"
+    },
+    {
       "file": "providers/huggingface.json",
       "sha256": "446d6bd6f7b30777ad82ad977b5480419ecce0a67a01c5bf569b5f84243824d1"
     },
@@ -3131,7 +3135,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "3da2cb5545b49615beab5017021a2dcc398094e29e5426e63d82bd2b9fbc769c"
+      "sha256": "a6deec4e52e8640a35c0e34890e89a350db7050907e6e9847414b1a15463e05a"
     },
     {
       "file": "providers/indierouter.json",
