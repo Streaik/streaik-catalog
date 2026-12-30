@@ -4327,7 +4327,7 @@
     },
     {
       "file": "providers/parel.json",
-      "sha256": "019abc3f7089fc18601fad99203c26a3b9617fc3169531700eaf85bec8c447fe"
+      "sha256": "adc1f9925cc1839f935f0f9ae29fa918ef59475b0b54bc3eedb5dae56c481ba3"
     },
     {
       "file": "providers/parse.json",
@@ -5311,7 +5311,7 @@
     },
     {
       "file": "providers/ttsai.json",
-      "sha256": "897a15cbc2277ab3cfbfd7d4276db99cda288b04fc6b9230eca77f8e5f334956"
+      "sha256": "358c4d876f5ee85f6004e0cf13f29ea2c4c1cff099f9898ec3c1f08a6b764a93"
     },
     {
       "file": "providers/ttsreader.json",
@@ -5599,7 +5599,7 @@
     },
     {
       "file": "providers/xalen.json",
-      "sha256": "a263bd8d6f5cf9ec068990be0a2fee4dfbdf92362d4042975efa1ec0ae652fcb"
+      "sha256": "abeaf7977d6beaa5f8029e579416dcd2cafdae4caab989d8ee14664b837c7d09"
     },
     {
       "file": "providers/xantly.json",

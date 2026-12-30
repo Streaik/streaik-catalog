@@ -8,6 +8,7 @@
     "privacyPolicy": "https://parel.sh/privacy",
     "termsOfService": "https://parel.sh/terms"
   },
+  "providerCountry": "SG",
   "category": "app_tools",
   "apiBaseUrl": "https://api.parel.sh"
 }
