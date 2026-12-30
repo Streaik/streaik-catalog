@@ -3,7 +3,9 @@
   "description": "AgentCommons runs persistent AI agents with sessions, tools, memory, knowledge, and managed runtimes.",
   "urls": {
     "homepage": "https://agentcommons.io",
-    "docs": "https://agentcommons.io/docs"
+    "docs": "https://agentcommons.io/docs",
+    "termsOfService": "https://www.agentcommons.io/terms",
+    "privacyPolicy": "https://www.agentcommons.io/privacy"
   },
   "category": "app_tools",
   "inferenceRegions": [

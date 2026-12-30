@@ -8,7 +8,9 @@
   ],
   "urls": {
     "homepage": "https://clawhub.ai",
-    "docs": "https://documentation.openclaw.ai/clawhub"
+    "docs": "https://documentation.openclaw.ai/clawhub",
+    "termsOfService": "https://clawhub.ai/legal/skills/terms",
+    "privacyPolicy": "https://clawhub.ai/legal/skills/privacy"
   },
   "category": "search_data",
   "providerCountry": "US"
