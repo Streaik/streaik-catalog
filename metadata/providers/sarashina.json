@@ -5,6 +5,8 @@
   "providerCountry": "JP",
   "urls": {
     "homepage": "https://sarashina.ai",
+    "privacyPolicy": "https://www.sbintuitions.co.jp/privacy-policy/",
+    "termsOfService": "https://sarashina.ai/terms",
     "docs": "https://docs.sarashina.ai",
     "console": "https://chat.sarashina.ai/dashboard/api-keys"
   }
