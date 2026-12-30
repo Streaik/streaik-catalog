@@ -5,7 +5,9 @@
     "homepage": "https://parserkit.com/",
     "docs": "https://parserkit.com/docs",
     "console": "https://parserkit.com/app",
-    "pricing": "https://parserkit.com/pricing"
+    "pricing": "https://parserkit.com/pricing",
+    "privacyPolicy": "https://parserkit.com/privacy",
+    "termsOfService": "https://parserkit.com/terms"
   },
   "category": "app_tools",
   "inferenceRegions": [

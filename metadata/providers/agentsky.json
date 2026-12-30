@@ -4,6 +4,7 @@
   "urls": {
     "homepage": "https://agentsky.dev",
     "docs": "https://agentsky.dev/docs",
+    "privacyPolicy": "https://agentsky.dev/privacy",
     "termsOfService": "https://agentsky.dev/terms"
   },
   "category": "app_tools",

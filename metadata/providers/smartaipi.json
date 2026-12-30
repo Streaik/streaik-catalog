@@ -9,7 +9,9 @@
   "urls": {
     "homepage": "https://smartaipi.com",
     "docs": "https://smartaipi.com/docs",
-    "pricing": "https://smartaipi.com/#pricing"
+    "pricing": "https://smartaipi.com/#pricing",
+    "privacyPolicy": "https://smartaipi.com/privacy-policy",
+    "termsOfService": "https://smartaipi.com/terms"
   },
   "category": "gateway_router",
   "inferenceRegions": [

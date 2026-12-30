@@ -3,7 +3,9 @@
   "description": "One OpenAI-compatible API for text, image, video, speech, transcription and music.",
   "urls": {
     "homepage": "https://opinference.com",
-    "docs": "https://docs.opinference.com/docs/api-reference"
+    "docs": "https://docs.opinference.com/docs/api-reference",
+    "privacyPolicy": "https://opinference.com/privacy",
+    "termsOfService": "https://opinference.com/terms"
   },
   "category": "gateway_router",
   "apiBaseUrl": "https://api.opinference.com/v1",
