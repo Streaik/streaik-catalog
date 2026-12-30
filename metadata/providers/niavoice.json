@@ -7,6 +7,7 @@
     "privacyPolicy": "https://niavoices.com/privacy",
     "termsOfService": "https://niavoices.com/terms"
   },
+  "providerCountry": "IN",
   "category": "media_voice",
   "apiBaseUrl": "https://niavoices.com"
 }
