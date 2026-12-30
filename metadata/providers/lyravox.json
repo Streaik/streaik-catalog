@@ -4,7 +4,9 @@
   "urls": {
     "homepage": "https://lyravox.app",
     "pricing":"https://lyravox.app/pricing",
-    "docs": "https://lyravox.app/developers"
+    "docs": "https://lyravox.app/developers",
+    "privacyPolicy": "https://lyravox.app/privacy",
+    "termsOfService": "https://lyravox.app/terms"
   },
   "category": "media_voice",
   "providerCountry": "AZ"
