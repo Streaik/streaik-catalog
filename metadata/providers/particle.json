@@ -8,6 +8,7 @@
     "termsOfService": "https://particle.ai/legal/terms",
     "privacyPolicy": "https://particle.ai/legal/privacy"
   },
+  "providerCountry": "US",
   "category": "model_provider",
   "apiBaseUrl": "https://api.particle.ai",
   "endpoints": {

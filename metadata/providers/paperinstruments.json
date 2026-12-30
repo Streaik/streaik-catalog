@@ -7,6 +7,7 @@
     "privacyPolicy": "https://paperinstruments.com/privacy",
     "termsOfService": "https://paperinstruments.com/terms"
   },
+  "providerCountry": "US",
   "category": "model_provider",
   "apiBaseUrl": "https://api.paperinstruments.com/v1",
   "endpoints": {
