@@ -4054,5 +4054,9 @@
   {
     "id": "useapinet",
     "file": "useapinet.json"
+  },
+  {
+    "id": "multiversecomputing",
+    "file": "multiversecomputing.json"
   }
 ]
