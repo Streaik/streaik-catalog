@@ -8,7 +8,7 @@
     "numbers": { "title": "Number formatting", "enum": ["digits", "words"] },
     "vocabulary_id": { "title": "Vocabulary ID", "type": "string" },
     "vocabulary_strength": { "title": "Vocabulary strength", "type": "number", "minimum": 0, "maximum": 2 },
-    "store": { "title": "Store transcript", "type": "boolean" },
-    "improve_model": { "title": "Improve model", "type": "boolean" }
+    "diarize": { "title": "Speakers", "type": "boolean" },
+    "num_speakers": { "title": "Speaker count", "type": "integer", "minimum": 1, "maximum": 32 }
   }
 }

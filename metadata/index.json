@@ -575,11 +575,11 @@
     },
     {
       "file": "forms/vatistech/transcription.json",
-      "sha256": "02e17bb1d391cfedfefba805af97cd1f50ab753523501a9b69582c7362d9fcd9"
+      "sha256": "d47944f7a818cc5cd9a7b873f97230c9e70858c2f7e100ea9f918b0a7d624e7e"
     },
     {
       "file": "forms/vatistech/transcription/tag/realtime.json",
-      "sha256": "238fe51dcd977cbc144b569da27f900f21d443248ca766b61fdd8e21d6813f84"
+      "sha256": "e71dbaebfc33109792441a506a08a5786239d186958cd919b805dc8aa12e02de"
     },
     {
       "file": "forms/voicefinder/speech.json",

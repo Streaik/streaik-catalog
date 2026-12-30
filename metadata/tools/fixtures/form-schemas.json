@@ -5114,8 +5114,8 @@
         "numbers": "digits",
         "vocabulary_id": "voc_3f9c1a2b7d4e",
         "vocabulary_strength": 1.2,
-        "store": true,
-        "improve_model": false
+        "diarize": true,
+        "num_speakers": 2
       },
       "invalid": {
         "vocabulary_strength": 2.5
@@ -5127,13 +5127,11 @@
         "vad_silence_s": 0.6,
         "turn_sensitivity": 0.7,
         "speaker_updates": true,
-        "entities": true,
-        "multichannel": false,
+        "diarize": true,
+        "timestamps": true,
         "numbers": "words",
         "vocabulary_id": "voc_1a2b3c4d5e",
-        "vocabulary_strength": 0.8,
-        "store": false,
-        "improve_model": false
+        "vocabulary_strength": 0.8
       },
       "invalid": {
         "commit": "auto"
