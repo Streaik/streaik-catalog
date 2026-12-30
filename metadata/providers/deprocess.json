@@ -4,6 +4,8 @@
   "urls": {
     "homepage": "https://deprocess.ai/",
     "docs": "https://deprocess.ai/docs",
+    "termsOfService": "https://deprocess.ai/terms",
+    "privacyPolicy": "https://deprocess.ai/privacy",
     "pricing": "https://deprocess.ai/docs#pricing"
   },
   "providerCountry": "US",

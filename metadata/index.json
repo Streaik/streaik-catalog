@@ -1663,7 +1663,7 @@
     },
     {
       "file": "providers/agencyosx.json",
-      "sha256": "68c1082ef5b55fd3b2d4faebff92bf6f220949e6f7bd24a480a34d7afbe2cb9b"
+      "sha256": "9bd619f97238e8e81acff926884ad7af34b927d64650ba0fdb7409ffbade4750"
     },
     {
       "file": "providers/agent37.json",
@@ -1675,7 +1675,7 @@
     },
     {
       "file": "providers/agentcommons.json",
-      "sha256": "2bc92f9e28d539ac6b3c1db6a1e9426d1cb98a439e91e6db8b12bc7ac7bf3b81"
+      "sha256": "7124fc1c84f84af1ff22dfba8970f58249667d3b2b7e10e03079a13c26995692"
     },
     {
       "file": "providers/agentcontainer.json",
@@ -2315,7 +2315,7 @@
     },
     {
       "file": "providers/clawhub.json",
-      "sha256": "ca7d76d52e97fb4bea89c668ae8a23dca7b56f001f5409eef6bbd5582ee6c883"
+      "sha256": "af9930c1aae3a0eb576212bfd485164958299f875882244e947440af9b6acc8a"
     },
     {
       "file": "providers/clawlite.json",
@@ -2539,7 +2539,7 @@
     },
     {
       "file": "providers/deprocess.json",
-      "sha256": "7c5dc90415ed9c40c7de529530ae6a2b7cb65581701d4e280a45d9d0988d0b1e"
+      "sha256": "071fb27f923213385e2e4492afb4660f1de4bfc0b289c49c81084c2f2cfeb3d2"
     },
     {
       "file": "providers/devicai.json",
