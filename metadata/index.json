@@ -3019,7 +3019,7 @@
     },
     {
       "file": "providers/hedra.json",
-      "sha256": "bf0010cda23e6a50b242ffa6f2d991619f6020567166f5c9d443d2f9f236643b"
+      "sha256": "245b0c0f3d2a3af605d9359057d8055aa02c4830b8207dc490e169cf9d2b3a69"
     },
     {
       "file": "providers/helicone.json",
@@ -3139,7 +3139,7 @@
     },
     {
       "file": "providers/ideogram.json",
-      "sha256": "7ec9022e491074a8f124adeea687268941c5e4b639ca0317eb3e71ebc5e5d5bf"
+      "sha256": "d1c331cb472ab9af180ded24e34df098510137aa4ba56273c6bc61e75f67f438"
     },
     {
       "file": "providers/igpt.json",
