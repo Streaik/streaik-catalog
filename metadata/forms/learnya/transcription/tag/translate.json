@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Learnya translation",
+  "type": "object",
+  "properties": {
+    "target_language": { "title": "Target language", "type": "string", "pattern": "^[a-z]{2}$", "default": "en" }
+  }
+}

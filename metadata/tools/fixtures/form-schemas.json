@@ -3458,9 +3458,19 @@
         "tags": []
       },
       "schema": "forms/castreader/speech.json"
-    }
+    },
+    {"context":{"provider":"learnya","type":"transcription","route":"/api/transcriptions","model":"learnya/transcription/translate","tags":["translate"]},"schema":"forms/learnya/transcription/tag/translate.json"},
+    {"context":{"provider":"learnya","type":"transcription","route":"/api/transcriptions/stream","model":"learnya/transcription/translate","tags":["translate"]},"schema":"forms/learnya/transcription/tag/translate.json"},
+    {"context":{"provider":"learnya","type":"transcription","route":"/v1/audio/transcriptions","model":"learnya/transcription/translate","tags":["translate"]},"schema":"forms/learnya/transcription/tag/translate.json"},
+    {"context":{"provider":"neuroblock","type":"language","route":"/api/chat","model":"neuroblock/neuroai-9b","tags":[]},"schema":"forms/neuroblock/language.json"},
+    {"context":{"provider":"neuroblock","type":"language","route":"/v1/chat/completions","model":"neuroblock/neuroai-9b","tags":[]},"schema":"forms/neuroblock/language.json"},
+    {"context":{"provider":"neuroblock","type":"language","route":"/v1/messages","model":"neuroblock/neuroai-9b","tags":[]},"schema":"forms/neuroblock/language.json"},
+    {"context":{"provider":"neuroblock","type":"language","route":"/v1/responses","model":"neuroblock/neuroai-9b","tags":[]},"schema":"forms/neuroblock/language.json"},
+    {"context":{"provider":"transcrevo","type":"transcription","route":"/api/transcriptions/stream","model":"transcrevo/trv-1","tags":[]},"schema":"forms/transcrevo/transcription.json"}
   ],
   "validation": {
+    "forms/learnya/transcription/tag/translate.json": {"valid":{"target_language":"fr"},"invalid":{"target_language":"fra"}},
+    "forms/neuroblock/language.json": {"valid":{"allowed_tools":["web_search"]},"invalid":{"allowed_tools":["search"]}},
     "forms/sttai/language.json": { "valid": { "source": "en", "target": "es" }, "invalid": { "target": "" } },
     "forms/abliteration/language.json": {
       "valid": { "tools": [{ "type": "web_search" }] },
@@ -4707,7 +4717,6 @@
     "forms/transcrevo/transcription.json": {
       "valid": {
         "speakers": "2-5",
-        "reuseIfIdentical": true,
         "glossary": {
           "streeik": "Streaik"
         }

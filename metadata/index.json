@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "769f6ae2d39aedd5bffef28540c23b577c5f25acf1227a2e2a06c626a7510364"
+      "sha256": "b487da86326df7d5d570d79cdc617c9aeba2d374650817250dc7f12e0a13068c"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -286,6 +286,10 @@
       "sha256": "16d728158bbbea09abb14f819e812fa5b6b899352cc57bca6b520177de64dfd0"
     },
     {
+      "file": "forms/learnya/transcription/tag/translate.json",
+      "sha256": "e98b006cb87423952ac940d9a73e907dacecec516615bb19fabae8661560d097"
+    },
+    {
       "file": "forms/lyravox/speech.json",
       "sha256": "8afa780861c99e057681fa79ac59a8412530c66b110a0faba3ab0c17a7c9cb2d"
     },
@@ -352,6 +356,10 @@
     {
       "file": "forms/navana/transcription.json",
       "sha256": "afdfa8d210334b8cfc7cbddf5d38ddc516c54310d8c03846faf1c34774e1a305"
+    },
+    {
+      "file": "forms/neuroblock/language.json",
+      "sha256": "aa5694948413026abb1cd110b3780bda42d4a408575361ba15107698dbcb59e1"
     },
     {
       "file": "forms/olgu/language.json",
@@ -551,7 +559,7 @@
     },
     {
       "file": "forms/transcrevo/transcription.json",
-      "sha256": "9b11d8656553a052dba2c89190cdcf1b2121da98d4f8c096a256a51f05c129e3"
+      "sha256": "4d57f6be36285640a89232b41dcbcbbd31e838fc326dd948f2ef0676bb229cfa"
     },
     {
       "file": "forms/twigg/language.json",
@@ -854,6 +862,10 @@
       "sha256": "2c70a84dfe6b81a20dc842bd748a0846b7538375c97b716b63d583223188010c"
     },
     {
+      "file": "models/providers/learnya.json",
+      "sha256": "a03c0a5498810fda0c717e432e8e5d82017387f8d2267b468902a8585fbdb1eb"
+    },
+    {
       "file": "models/providers/lelapaai.json",
       "sha256": "cec60625b9d3ace8ad7ca1df23e25398869fd4c7cf2c88c1637582c8c41f84a1"
     },
@@ -924,6 +936,10 @@
     {
       "file": "models/providers/navana.json",
       "sha256": "e8b8b75152b0c655a3dfc45b5d86f669a6ab98c39049e5f371097e40ea0c80c1"
+    },
+    {
+      "file": "models/providers/neuroblock.json",
+      "sha256": "cdc7f371a2f0f769b293644658c005535acfea480ee9d1ef82f26764807360e5"
     },
     {
       "file": "models/providers/nousresearch.json",
@@ -1564,10 +1580,6 @@
     {
       "file": "pricing/providers/tierup.json",
       "sha256": "b1395a464af6e3fd794588043a1fb13ddd4a6900c045fa1e8b5829645f8f52e1"
-    },
-    {
-      "file": "pricing/providers/transcrevo.json",
-      "sha256": "9424827569ded0397995fbc96623ee58c4a5dd633374eb3329787d150e86b12e"
     },
     {
       "file": "pricing/providers/trueopen.json",

@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NeuroBlock chat",
+  "type": "object",
+  "properties": {
+    "allowed_tools": {
+      "title": "Search",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "enum": ["web_search", "rag"] }
+    },
+    "dataset_uuids": { "title": "Document IDs", "type": "array", "items": { "type": "string" } }
+  }
+}
