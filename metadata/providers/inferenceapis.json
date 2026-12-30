@@ -4,7 +4,9 @@
   "urls": {
     "homepage": "https://inferenceapis.com",
     "pricing": "https://inferenceapis.com/pricing",
-    "docs": "https://inferenceapis.com/docs"
+    "docs": "https://inferenceapis.com/docs",
+    "privacyPolicy": "https://inferenceapis.com/privacy",
+    "termsOfService": "https://inferenceapis.com/terms"
   },
   "category": "gateway_router",
   "providerCountry": "US"
