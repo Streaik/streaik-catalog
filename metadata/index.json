@@ -3127,7 +3127,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "19046a45b9c3e7fc985c50dfb4078b7cf81893ebd4d5a212bf17f257d96bc9ef"
+      "sha256": "add8a7ce039ea3217910f33e7ec4c5af92fde1a3ef84cfd7937d63f149bf3f89"
     },
     {
       "file": "providers/indierouter.json",
@@ -4948,6 +4948,10 @@
     {
       "file": "providers/spero.json",
       "sha256": "b16072a2b3b2b7c28fa1a5e5352d382ef510e491d9a8ff6ee3bd5fe399b71c5a"
+    },
+    {
+      "file": "providers/spicyapi.json",
+      "sha256": "2da6775d990e4757c8806aa45c0c48a63ff0a310ab3a765fd3627b804fa9707a"
     },
     {
       "file": "providers/sproutsdata.json",

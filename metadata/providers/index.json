@@ -4042,5 +4042,9 @@
   {
     "id": "cuddler",
     "file": "cuddler.json"
+  },
+  {
+    "id": "spicyapi",
+    "file": "spicyapi.json"
   }
 ]
