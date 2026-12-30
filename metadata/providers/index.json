@@ -3228,6 +3228,10 @@
     "file": "neuronai.json"
   },
   {
+    "id": "newportai",
+    "file": "newportai.json"
+  },
+  {
     "id": "t0",
     "file": "t0.json"
   },
