@@ -2159,7 +2159,7 @@
     },
     {
       "file": "providers/buildprint.json",
-      "sha256": "44dd1f06babb1d1f77675def71694d982a230c16ed0e8b58b4ff1d40f55e2d85"
+      "sha256": "833cefb909b58106bea720c60a6387a290b4b7ba25eca921efffcbb44d21967f"
     },
     {
       "file": "providers/butlercompute.json",
