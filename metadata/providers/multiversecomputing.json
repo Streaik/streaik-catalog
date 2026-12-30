@@ -1,0 +1,22 @@
+{
+  "name": "MultiverseComputing",
+  "description": "Multiverse Computing offers the CompactifAI inference API, serving its compressed models and leading open models through OpenAI-compatible endpoints.",
+  "icons": [
+    {
+      "src": "https://multiversecomputing.com/icon.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://multiversecomputing.com",
+    "docs": "https://docs.compactif.ai",
+    "pricing": "https://docs.compactif.ai/pricing",
+    "termsOfService": "https://docs.compactif.ai/terms-of-service",
+    "privacyPolicy": "https://multiversecomputing.com/privacy-policy"
+  },
+  "providerCountry": "ES",
+  "category": "model_provider",
+  "inferenceRegions": [
+    "Europe",
+    "Americas"
+  ]
+}

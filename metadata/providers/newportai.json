@@ -1,0 +1,17 @@
+{
+  "name": "NewportAI",
+  "description": "NewportAI is a generative AI platform for avatar, voice, image and video generation, offering the DreamAPI model APIs for lip sync, video, image and audio generation.",
+  "icons": [
+    {
+      "src": "https://newportai.com/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://newportai.com",
+    "docs": "https://api.newportai.com",
+    "termsOfService": "https://newportai.com/terms-of-service",
+    "privacyPolicy": "https://newportai.com/privacy-policy"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}

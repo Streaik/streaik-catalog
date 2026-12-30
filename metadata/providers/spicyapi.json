@@ -1,0 +1,21 @@
+{
+  "name": "SpicyAPI",
+  "description": "SpicyAPI is an uncensored AI API and studio giving one key access to image, video, audio and chat models from ByteDance, Alibaba, OpenAI, Google, xAI and others, billed per call from a prepaid balance.",
+  "icons": [
+    {
+      "src": "https://spicyapi.ai/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://spicyapi.ai",
+    "docs": "https://docs.spicyapi.ai/docs",
+    "console": "https://spicyapi.ai/console",
+    "termsOfService": "https://spicyapi.ai/legal/terms",
+    "privacyPolicy": "https://spicyapi.ai/legal/privacy",
+    "pricing": "https://spicyapi.ai/pricing"
+  },
+  "providerCountry": "US",
+  "category": "gateway_router"
+}

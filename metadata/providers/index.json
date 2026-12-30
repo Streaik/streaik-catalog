@@ -400,6 +400,10 @@
     "file": "hostyourai.json"
   },
   {
+    "id": "hotapi",
+    "file": "hotapi.json"
+  },
+  {
     "id": "myrouter",
     "file": "myrouter.json"
   },
@@ -3228,6 +3232,10 @@
     "file": "neuronai.json"
   },
   {
+    "id": "newportai",
+    "file": "newportai.json"
+  },
+  {
     "id": "t0",
     "file": "t0.json"
   },
@@ -4034,5 +4042,29 @@
   {
     "id": "openinfer",
     "file": "openinfer.json"
+  },
+  {
+    "id": "rendergrid",
+    "file": "rendergrid.json"
+  },
+  {
+    "id": "cuddler",
+    "file": "cuddler.json"
+  },
+  {
+    "id": "spicyapi",
+    "file": "spicyapi.json"
+  },
+  {
+    "id": "useapinet",
+    "file": "useapinet.json"
+  },
+  {
+    "id": "multiversecomputing",
+    "file": "multiversecomputing.json"
+  },
+  {
+    "id": "retellai",
+    "file": "retellai.json"
   }
 ]
