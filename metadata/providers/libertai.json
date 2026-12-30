@@ -5,7 +5,9 @@
     "homepage": "https://libertai.io",
     "docs": "https://docs.libertai.io/apis",
     "console": "https://console.libertai.io",
-    "pricing": "https://docs.libertai.io/apis/text/#pricing"
+    "pricing": "https://docs.libertai.io/apis/text/#pricing",
+    "privacyPolicy": "https://libertai.io/privacy-policy",
+    "termsOfService": "https://libertai.io/terms"
   },
   "providerCountry": "FR",
   "category": "inference_compute",

@@ -1707,7 +1707,7 @@
     },
     {
       "file": "providers/agenticworkforceme.json",
-      "sha256": "fa569df7db13852619aed540666213933ce61492c22ae56431b040d30544f086"
+      "sha256": "8786701f8724ebbc737d69dfddd0ab1631e37626d6e7615d918ec65a8c56f586"
     },
     {
       "file": "providers/agentphone.json",
@@ -3463,7 +3463,7 @@
     },
     {
       "file": "providers/libertai.json",
-      "sha256": "13ddd6bbbcf73d9df50a9f69a0eeef4918a40db77079a0dae8c5f00c759146be"
+      "sha256": "99ed1dd0881100bce0345e1ab1137c9f2301627a82a1d8a653d5364a3f298a0b"
     },
     {
       "file": "providers/lightcone.json",
@@ -3635,7 +3635,7 @@
     },
     {
       "file": "providers/lyravox.json",
-      "sha256": "86a2f3772b9bd92aec9859a4ac67967149f8c043cd67ed73dbee73ad19988d06"
+      "sha256": "18034671301e45a04bf044fca21aae816260460c0a2fe3fca394280497e86974"
     },
     {
       "file": "providers/m8tes.json",
