@@ -544,7 +544,9 @@
   "forms/varmir/transcription/tag/realtime.json": [
     "websocket"
   ],
+  "forms/sttai/language.json": ["/api/chat", "/v1/chat/completions"],
   "forms/sttai/transcription.json": [
+    "/api/chat",
     "/api/transcriptions",
     "/api/transcriptions/stream",
     "/v1/audio/transcriptions"

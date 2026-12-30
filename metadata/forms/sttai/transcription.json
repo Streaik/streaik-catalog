@@ -1,15 +1,9 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "STTAI transcription settings",
+  "title": "STT.ai transcription",
   "type": "object",
   "properties": {
-    "model": {
-      "title": "Model",
-      "enum": ["large-v3-turbo", "large-v3", "stt-ai-enhanced", "medium", "small"]
-    },
-    "language": { "title": "Language", "type": "string" },
     "diarize": { "title": "Speaker diarization", "type": "boolean" },
-    "speakers": { "title": "Expected speakers", "type": "integer", "minimum": 0, "maximum": 20 },
-    "response_format": { "title": "Response format", "enum": ["json", "txt", "srt", "vtt"] }
+    "speakers": { "title": "Speakers (0 = auto)", "type": "integer", "minimum": 0 }
   }
 }

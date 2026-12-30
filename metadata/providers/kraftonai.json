@@ -1,6 +1,6 @@
 {
   "name": "KraftonAI",
-  "description": "KRAFTON AI's Raon API serving the raon-1-mini language model through OpenAI Chat Completions, OpenAI Responses and Anthropic Messages formats.",
+  "description": "KRAFTON AI's Raon API supports reasoning, tool calls, structured output and native web search through Chat Completions, Responses and Messages.",
   "icons": [
     {
       "src": "https://krafton.ai/wp-content/uploads/2026/01/KRAFTON_AI_Fabicon.png"
@@ -11,7 +11,7 @@
   "urls": {
     "homepage": "https://krafton.ai",
     "docs": "https://raon.krafton.ai/en/docs",
-    "console": "https://raon.krafton.ai",
+    "console": "https://raon-console.krafton.ai",
     "privacyPolicy": "https://raon.krafton.ai/en/privacy",
     "termsOfService": "https://raon.krafton.ai/en/terms"
   }

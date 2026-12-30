@@ -1,5 +1,8 @@
 {
   "selection": [
+    { "context": { "provider": "sttai", "type": "language", "model": "sttai/MadLAD-400", "route": "/api/chat" }, "schema": "forms/sttai/language.json" },
+    { "context": { "provider": "sttai", "type": "language", "model": "sttai/MadLAD-400", "route": "/v1/chat/completions" }, "schema": "forms/sttai/language.json" },
+    { "context": { "provider": "sttai", "type": "transcription", "model": "sttai/medium", "route": "/api/chat" }, "schema": "forms/sttai/transcription.json" },
     { "context": { "provider": "deepscript", "type": "transcription", "model": "deepscript/premium", "route": "/v1/audio/transcriptions" }, "schema": "forms/deepscript/transcription.json" },
     { "context": { "provider": "deepscript", "type": "transcription", "model": "deepscript/premium_jade", "route": "/api/chat" }, "schema": "forms/deepscript/transcription.json" },
     { "context": { "provider": "voicefinder", "type": "speech", "model": "voicefinder/voyager-1", "route": "/api/chat" }, "schema": "forms/voicefinder/speech.json" },
@@ -3317,7 +3320,7 @@
         "provider": "sttai",
         "type": "transcription",
         "route": "/api/transcriptions",
-        "model": "sttai/whisper",
+        "model": "sttai/large-v3-turbo",
         "tags": []
       },
       "schema": "forms/sttai/transcription.json"
@@ -3327,7 +3330,7 @@
         "provider": "sttai",
         "type": "transcription",
         "route": "/api/transcriptions/stream",
-        "model": "sttai/whisper",
+        "model": "sttai/large-v3-turbo",
         "tags": []
       },
       "schema": "forms/sttai/transcription.json"
@@ -3337,7 +3340,7 @@
         "provider": "sttai",
         "type": "transcription",
         "route": "/v1/audio/transcriptions",
-        "model": "sttai/whisper",
+        "model": "sttai/large-v3-turbo",
         "tags": []
       },
       "schema": "forms/sttai/transcription.json"
@@ -3458,6 +3461,7 @@
     }
   ],
   "validation": {
+    "forms/sttai/language.json": { "valid": { "source": "en", "target": "es" }, "invalid": { "target": "" } },
     "forms/abliteration/language.json": {
       "valid": { "tools": [{ "type": "web_search" }] },
       "invalid": { "tools": ["web_search"] }
@@ -4682,14 +4686,11 @@
     },
     "forms/sttai/transcription.json": {
       "valid": {
-        "model": "large-v3-turbo",
-        "language": "auto",
-        "diarize": true,
-        "speakers": 0,
-        "response_format": "json"
+        "diarize": false,
+        "speakers": 0
       },
       "invalid": {
-        "response_format": "pdf"
+        "speakers": -1
       }
     },
     "forms/wavetranscribe/transcription.json": {

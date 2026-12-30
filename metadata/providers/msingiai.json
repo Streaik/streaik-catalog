@@ -1,6 +1,6 @@
 {
-  "name": "MsingiAI",
-  "description": "Nairobi-based AI platform with Sauti Swahili speech synthesis and transcription APIs for East African voice applications.",
+  "name": "Msingi AI",
+  "description": "Swahili speech synthesis with workspace voices, WAV files and streaming PCM audio, plus audio transcription.",
   "urls": {
     "homepage": "https://www.msingiai.com",
     "docs": "https://platform.msingiai.com/docs",

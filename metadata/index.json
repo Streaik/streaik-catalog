@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "6699d1673bbc87fc8959e56f14fa6cd9eb3299baa1b7b797c623f5655f1bbd65"
+      "sha256": "769f6ae2d39aedd5bffef28540c23b577c5f25acf1227a2e2a06c626a7510364"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -506,8 +506,12 @@
       "sha256": "ce15453a32638662a0a87beb5ca6d871dc343f56b08851d7f93711ed92701f4a"
     },
     {
+      "file": "forms/sttai/language.json",
+      "sha256": "7a971b0d1536cc58212421a0737615e53e5428f38a53571381a4a82f692796c0"
+    },
+    {
       "file": "forms/sttai/transcription.json",
-      "sha256": "c201b854393175eb1e83fece329662c293e74e23c13b02f3aec404cf7e835880"
+      "sha256": "9959b87a21efb3e8bc4b353730aa92d55cd442631df2991b4884cb780dc83931"
     },
     {
       "file": "forms/suissespeech/audio.json",
@@ -3355,7 +3359,7 @@
     },
     {
       "file": "providers/kraftonai.json",
-      "sha256": "a769b51f651eff0f982bde88e24e15a40d9c0c4bd3aa59574b8aa627e961d135"
+      "sha256": "12fd7832dbc8e25e4149fa5fceab11a9a51b919864d903041b6dd3997c1b4767"
     },
     {
       "file": "providers/krutrim.json",
@@ -3843,7 +3847,7 @@
     },
     {
       "file": "providers/msingiai.json",
-      "sha256": "0c6c17aae015256e0394acbe909b3c608e861a82edb7c9d6a96f84f2dd172e57"
+      "sha256": "520e96cb1f98416f36b0b06e7f026032dd224b20e0d30ccfa81a96632ab3fc39"
     },
     {
       "file": "providers/mulerouter.json",
@@ -5027,7 +5031,7 @@
     },
     {
       "file": "providers/sttai.json",
-      "sha256": "58a2f102d29795aef892484ce2d8b31c9e31d8233d61e5ac90d678bca12b270f"
+      "sha256": "8c80c2e25c7ff9439dea3f9ab4f75c8987bce66c4beab0abfcf887f9220ed792"
     },
     {
       "file": "providers/subq.json",

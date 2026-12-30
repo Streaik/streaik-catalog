@@ -1,6 +1,6 @@
 {
-  "name": "STTAI",
-  "description": "Speech-to-text platform with hosted Whisper models, speaker diarization, and realtime streaming API.",
+  "name": "STT.ai",
+  "description": "Audio and video transcription with speaker diarization and word timestamps, MadLAD-400 translation and all-MiniLM-L6-v2 sentence embeddings.",
   "urls": {
     "homepage": "https://stt.ai",
     "docs": "https://stt.ai/api/",

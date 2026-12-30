@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "STT.ai translation",
+  "type": "object",
+  "properties": {
+    "target": { "title": "Target language code", "type": "string", "minLength": 1 },
+    "source": { "title": "Source language code", "type": "string", "minLength": 1 }
+  }
+}
