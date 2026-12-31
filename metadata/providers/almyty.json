@@ -1,0 +1,22 @@
+{
+  "name": "almyty",
+  "description": "almyty is a platform for building AI assistants and apps visually or from your own AI chat over MCP, with choice of models, tools, memory and approvals.",
+  "icons": [
+    {
+      "src": "https://almyty.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "urls": {
+    "homepage": "https://almyty.com",
+    "docs": "https://docs.almyty.com",
+    "pricing": "https://almyty.com/pricing",
+    "privacyPolicy": "https://almyty.com/privacy",
+    "termsOfService": "https://almyty.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}

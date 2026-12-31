@@ -1974,6 +1974,10 @@
       "sha256": "9732a1eb7d27630473d8b9f0db99a3aa61b30085a45458d8e4f64b8c748b8d33"
     },
     {
+      "file": "providers/almyty.json",
+      "sha256": "6d755d665a677f5df64ee2bca375442603f7e24447781c0cbaba4e39ce60369a"
+    },
+    {
       "file": "providers/alphaedge.json",
       "sha256": "e601618169cf529ea16dd5a6b41153dcc2cbd38e174341b7529e76c50425f06d"
     },
@@ -3327,7 +3331,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "1bfc802666d22960e429ab145dc0d85c817c7239b8ad8c1efa3f076bd6a0cbe7"
+      "sha256": "4c0c8224e8467298a70ee9905bb2fc00e314d1a225ddfb0532714fc3df5a49be"
     },
     {
       "file": "providers/indierouter.json",
