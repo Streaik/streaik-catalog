@@ -2,7 +2,9 @@
   "name": "Pyrois",
   "description": "Dedicated open-weight inference endpoints on managed GPU capacity.",
   "urls": {
-    "homepage": "https://pyrois.ai"
+    "homepage": "https://pyrois.ai",
+    "termsOfService": "https://pyrois.ai/terms",
+    "privacyPolicy": "https://pyrois.ai/privacy"
   },
   "providerCountry": "CH",
   "category": "inference_compute",
