@@ -1,0 +1,17 @@
+{
+  "name": "Orbitali",
+  "description": "Managed AI voice agent platform for realtime, interruptible phone, web and SIP conversations with EU-hosted processing.",
+  "urls": {
+    "homepage": "https://orbitali.ai",
+    "docs": "https://docs.orbitali.ai",
+    "pricing": "https://orbitali.ai/pricing",
+    "privacyPolicy": "https://orbitali.ai/privacy",
+    "termsOfService": "https://orbitali.ai/terms"
+  },
+  "providerCountry": "ES",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Europe",
+    "Americas"
+  ]
+}

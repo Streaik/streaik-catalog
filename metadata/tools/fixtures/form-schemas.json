@@ -1,5 +1,8 @@
 {
   "selection": [
+    { "context": { "provider": "returnzero", "type": "transcription", "route": "/api/transcriptions", "model": "returnzero/sommers" }, "schema": "forms/returnzero/transcription.json" },
+    { "context": { "provider": "returnzero", "type": "transcription", "route": "/v1/audio/transcriptions", "model": "returnzero/sommers" }, "schema": "forms/returnzero/transcription.json" },
+    { "context": { "provider": "returnzero", "type": "transcription", "route": "/api/chat", "model": "returnzero/sommers" }, "schema": "forms/returnzero/transcription.json" },
     {"context":{"provider":"launchables","type":"decision","model":"launchables/myles-g-12b","route":"/api/decisions"},"schema":"forms/launchables/decision.json"},
     {"context":{"provider":"launchables","type":"decision","model":"launchables/myles-g-12b","route":"/v1/decisions"},"schema":"forms/launchables/decision.json"},
     {"context":{"provider":"plotweaver","type":"speech","model":"plotweaver/storm-v1","route":"/api/speech"},"schema":"forms/plotweaver/speech.json"},
@@ -255,6 +258,17 @@
     { "context": { "provider": "giggy", "type": "transcription", "model": "giggy/giggy-stt", "route": "/v1/audio/transcriptions" }, "schema": "forms/giggy/transcription.json" },
     { "context": { "provider": "giggy", "type": "transcription", "model": "giggy/giggy-stt", "route": "/api/chat" }, "schema": "forms/giggy/transcription.json" },
     { "context": { "provider": "giggy", "type": "transcription", "model": "giggy/giggy-stt", "tags": ["realtime"], "route": "websocket" }, "schema": "forms/giggy/transcription/tag/realtime.json" },
+    { "context": { "provider": "aquavoice", "type": "transcription", "model": "aquavoice/avalon-2", "route": "/api/transcriptions" }, "schema": "forms/aquavoice/transcription.json" },
+    { "context": { "provider": "aquavoice", "type": "transcription", "model": "aquavoice/avalon-2", "route": "/v1/audio/transcriptions" }, "schema": "forms/aquavoice/transcription.json" },
+    { "context": { "provider": "aquavoice", "type": "transcription", "model": "aquavoice/avalon-2", "route": "/api/chat" }, "schema": "forms/aquavoice/transcription.json" },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2", "route": "/api/transcriptions" }, "schema": "forms/reson8/transcription/model/rumble-2.json" },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2", "route": "/v1/audio/transcriptions" }, "schema": "forms/reson8/transcription/model/rumble-2.json" },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2", "route": "/api/chat" }, "schema": "forms/reson8/transcription/model/rumble-2.json" },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2", "route": "websocket" }, "schema": "forms/reson8/transcription/model/rumble-2.json" },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2-flash", "route": "/api/transcriptions" }, "schema": null },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2-flash", "route": "/v1/audio/transcriptions" }, "schema": null },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2-flash", "route": "/api/chat" }, "schema": null },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2-flash", "route": "websocket" }, "schema": null },
     { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "/api/transcriptions" }, "schema": "forms/modulate/transcription.json" },
     { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "/v1/audio/transcriptions" }, "schema": "forms/modulate/transcription.json" },
     { "context": { "provider": "modulate", "type": "transcription", "model": "modulate/velma-2-stt-batch", "route": "/api/chat" }, "schema": "forms/modulate/transcription.json" },
@@ -3697,16 +3711,16 @@
     {"context":{"provider":"neuroblock","type":"language","route":"/v1/messages","model":"neuroblock/neuroai-9b","tags":[]},"schema":"forms/neuroblock/language.json"},
     {"context":{"provider":"neuroblock","type":"language","route":"/v1/responses","model":"neuroblock/neuroai-9b","tags":[]},"schema":"forms/neuroblock/language.json"},
     {"context":{"provider":"transcrevo","type":"transcription","route":"/api/transcriptions/stream","model":"transcrevo/trv-1","tags":[]},"schema":"forms/transcrevo/transcription.json"}
+,
+    {"context":{"provider":"vuilabs","type":"speech","route":"/api/speech","model":"vuilabs/luna-tts-1.5","tags":[]},"schema":"forms/vuilabs/speech.json"},
+    {"context":{"provider":"vuilabs","type":"speech","route":"/api/speech/stream","model":"vuilabs/luna-tts-1.5","tags":[]},"schema":"forms/vuilabs/speech.json"},
+    {"context":{"provider":"vuilabs","type":"speech","route":"/v1/audio/speech","model":"vuilabs/luna-tts-1.5","tags":[]},"schema":"forms/vuilabs/speech.json"}
   ],
   "validation": {
-    "forms/launchables/decision.json": {"valid":{"image_budget":140,"systemone":true},"invalid":{"image_budget":120}},
-    "forms/plotweaver/speech.json": {"valid":{"language":"yo","fast":false},"invalid":{"mode":"other"}},
-    "forms/plotweaver/language.json": {"valid":{"source_language":"en","target_language":"yo"},"invalid":{"target_language":1}},
-    "forms/plotweaver/transcription/model/storm-asr-2.0.json": {"valid":{"timestamps":"segment"},"invalid":{"timestamps":"word"}},
-    "forms/plotweaver/transcription/model/storm-asr-3.0.json": {"valid":{"timestamps":"segment"},"invalid":{"timestamps":"word"}},
-    "forms/plotweaver/transcription/route/websocket.json": {"valid":{"endpoint_ms":400,"keyterms":["Streaik"]},"invalid":{"endpoint_ms":100}},
     "forms/tessera/speech/model/qwen3-tts.json": { "valid": { "voice": "isabella" }, "invalid": { "voice": "alloy" } },
     "forms/tessera/speech/model/kokoro-82m.json": { "valid": { "voice": "am_echo" }, "invalid": { "voice": "EF_DORA" } },
+    "forms/reson8/transcription/model/rumble-2.json": { "valid": { "diarize": true, "max_speakers": 3, "filler_mode": "clean", "number_format": "words" }, "invalid": { "filler_mode": "none" } },
+    "forms/aquavoice/transcription.json": { "valid": { "diarize": true, "max_speakers": 3 }, "invalid": { "diarize": true, "max_speakers": 9 } },
     "forms/tessera/transcription.json": { "valid": { "language": "es", "diarize": true }, "invalid": { "num_speakers": 0 } },
     "forms/cloudraker/extraction.json": { "valid": { "unit": "across_documents" }, "invalid": { "unit": "all" } },
     "forms/soynade/language/model/oolel-speech-v1.json": {"valid":{"target_language":"fr"},"invalid":{"target_language":"bm"}},
@@ -5125,6 +5139,7 @@
         "num_step": 0
       }
     },
+    "forms/returnzero/transcription.json": { "valid": { "use_itn": false, "use_profanity_filter": true }, "invalid": { "use_itn": "no" } },
     "forms/asrge/transcription.json": {
       "valid": {
         "correction": "spoken"

@@ -1,0 +1,19 @@
+{
+  "name": "reAPI",
+  "description": "Unified API for image, video, chat, music and code models with one key, prepaid usage-based billing and automatic failover.",
+  "icons": [
+    {
+      "src": "https://reapi.ai/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://reapi.ai",
+    "docs": "https://reapi.ai/docs",
+    "console": "https://reapi.ai/settings/apikeys",
+    "pricing": "https://reapi.ai/pricing",
+    "privacyPolicy": "https://reapi.ai/privacy",
+    "termsOfService": "https://reapi.ai/terms"
+  },
+  "category": "gateway_router"
+}

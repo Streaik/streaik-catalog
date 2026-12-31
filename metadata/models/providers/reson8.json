@@ -1,0 +1,21 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "reson8/rumble-2",
+      "object": "model",
+      "owned_by": "Reson8",
+      "name": "Rumble-2",
+      "type": "transcription",
+      "description": "Most accurate Reson8 speech-to-text model for prerecorded, realtime and turn-aware transcription across 50+ languages, with diarization and custom models."
+    },
+    {
+      "id": "reson8/rumble-2-flash",
+      "object": "model",
+      "owned_by": "Reson8",
+      "name": "Rumble-2-Flash",
+      "type": "transcription",
+      "description": "Fast prerecorded plain-text transcription across 40+ languages."
+    }
+  ]
+}

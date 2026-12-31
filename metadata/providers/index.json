@@ -844,6 +844,10 @@
     "file": "orbigpu.json"
   },
   {
+    "id": "orbitali",
+    "file": "orbitali.json"
+  },
+  {
     "id": "ecoia",
     "file": "ecoia.json"
   },
@@ -1676,6 +1680,10 @@
     "file": "eevo.json"
   },
   {
+    "id": "elbic",
+    "file": "elbic.json"
+  },
+  {
     "id": "libertai",
     "file": "libertai.json"
   },
@@ -2470,6 +2478,10 @@
   {
     "id": "resembleai",
     "file": "resembleai.json"
+  },
+  {
+    "id": "reson8",
+    "file": "reson8.json"
   },
   {
     "id": "abliteration",
@@ -3388,6 +3400,10 @@
     "file": "synap402.json"
   },
   {
+    "id": "synapseorch",
+    "file": "synapseorch.json"
+  },
+  {
     "id": "pennyocr",
     "file": "pennyocr.json"
   },
@@ -3618,6 +3634,10 @@
   {
     "id": "superagentslabs",
     "file": "superagentslabs.json"
+  },
+  {
+    "id": "supero",
+    "file": "supero.json"
   },
   {
     "id": "ocrrouter",
@@ -4178,5 +4198,33 @@
   {
     "id": "classairouter",
     "file": "classairouter.json"
+  },
+  {
+    "id": "clatterlabs",
+    "file": "clatterlabs.json"
+  },
+  {
+    "id": "aquavoice",
+    "file": "aquavoice.json"
+  },
+  {
+    "id": "vuilabs",
+    "file": "vuilabs.json"
+  },
+  {
+    "id": "returnzero",
+    "file": "returnzero.json"
+  },
+  {
+    "id": "reapi",
+    "file": "reapi.json"
+  },
+  {
+    "id": "phonic",
+    "file": "phonic.json"
+  },
+  {
+    "id": "deepslate",
+    "file": "deepslate.json"
   }
 ]

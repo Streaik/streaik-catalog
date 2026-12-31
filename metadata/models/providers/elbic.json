@@ -1,0 +1,23 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "elbic/kugel-ear-1",
+      "object": "model",
+      "owned_by": "elbic",
+      "name": "Kugel Ear 1",
+      "description": "Speech to text in fifteen languages for recordings and live calls.",
+      "type": "transcription",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "elbic/fluid-1",
+      "object": "model",
+      "owned_by": "elbic",
+      "name": "Kugel Fluid 1",
+      "description": "Speech-to-speech model for live voice conversations.",
+      "type": "audio",
+      "tags": ["realtime", "voice"]
+    }
+  ]
+}

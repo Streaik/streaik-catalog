@@ -5,6 +5,10 @@
   "forms/plotweaver/transcription/model/storm-asr-2.0.json": ["/api/transcriptions","/v1/audio/transcriptions","/api/chat"],
   "forms/plotweaver/transcription/model/storm-asr-3.0.json": ["/api/transcriptions","/v1/audio/transcriptions","/api/chat"],
   "forms/plotweaver/transcription/route/websocket.json": ["websocket"],
+  "forms/reson8/transcription/model/rumble-2.json": {
+    "routes": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
+    "models": ["reson8/rumble-2"]
+  },
   "forms/abliteration/language.json": ["/api/chat", "/v1/responses"],
   "forms/abliteration/language/route/v1/messages.json": ["/v1/messages"],
   "forms/albastar/language.json": ["/api/chat", "/v1/chat/completions"],
@@ -20,6 +24,7 @@
   "forms/giggy/speech/tag/realtime.json": ["websocket"],
   "forms/giggy/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/giggy/transcription/tag/realtime.json": ["websocket"],
+  "forms/aquavoice/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/duudlaga/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
   "forms/fourhz/audio.json": ["fourhz"],
   "forms/fourhz/transcription/model/fourhz-spectrum.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
@@ -478,6 +483,7 @@
     "/api/speech/stream",
     "/v1/audio/speech"
   ],
+  "forms/returnzero/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/asrge/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/cloudraker/extraction.json": ["/api/extractions"],
   "forms/tessera/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
@@ -615,5 +621,10 @@
     "/api/transcriptions",
     "/api/transcriptions/stream",
     "/v1/audio/transcriptions"
+  ],
+  "forms/vuilabs/speech.json": [
+    "/api/speech",
+    "/api/speech/stream",
+    "/v1/audio/speech"
   ]
 }

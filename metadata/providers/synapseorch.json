@@ -1,0 +1,13 @@
+{
+  "name": "SynapseOrch",
+  "description": "Open-source AI agents and automated workflows for business, with human approval steps, per-step cost tracking and an OpenAI-compatible endpoint for every agent.",
+  "urls": {
+    "homepage": "https://synapseorch.com",
+    "docs": "https://docs.synapseorch.com",
+    "pricing": "https://synapseorch.com/pricing",
+    "privacyPolicy": "https://synapseorch.com/privacy",
+    "termsOfService": "https://synapseorch.com/terms"
+  },
+  "providerCountry": "IN",
+  "category": "app_tools"
+}
