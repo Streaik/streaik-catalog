@@ -1775,7 +1775,7 @@
     },
     {
       "file": "providers/agentcommons.json",
-      "sha256": "7124fc1c84f84af1ff22dfba8970f58249667d3b2b7e10e03079a13c26995692"
+      "sha256": "aa5097d6cd90e5429cd5fe61417edebd774239f70d1215597308c79fc1386540"
     },
     {
       "file": "providers/agentcontainer.json",
@@ -1787,7 +1787,7 @@
     },
     {
       "file": "providers/agentency.json",
-      "sha256": "b9121bd24de445030cbd677b182aadcccc9c9dc9da7efe6d955fc40f36b7b579"
+      "sha256": "031e025d5d194a270c0835111acdc18187ac6f21f4e6649d3b408f62d40932bd"
     },
     {
       "file": "providers/agentics.json",
