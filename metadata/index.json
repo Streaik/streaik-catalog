@@ -3403,7 +3403,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "3a93854804dca4d1c4c2db38f57130e0207e59174d3b8ac74835ec3b8208f7d8"
+      "sha256": "0b3249879be574fd4cf0a35427dce9204f359c68b2e6bf461732f522643e57b5"
     },
     {
       "file": "providers/indierouter.json",
@@ -4536,6 +4536,10 @@
     {
       "file": "providers/orbigpu.json",
       "sha256": "0bc4b1d5e4316e6421c5bd0ce09597ab8d4e139baf631184e3a447a6fb678615"
+    },
+    {
+      "file": "providers/orbitali.json",
+      "sha256": "ba1a00bb4bce94dfdbe27bc730245242a3fc29457fb778f7245a3172b46e1fad"
     },
     {
       "file": "providers/orcarouter.json",
