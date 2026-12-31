@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "9a8ee6eba5c0901d254751328235677fc524fe441baa14ce6d30a2da666da380"
+      "sha256": "838dee85ea830e6582775fd5b158c6e47f93b57c1f23a4a803789e63d1869716"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -524,6 +524,10 @@
     {
       "file": "forms/readaloudai/transcription.json",
       "sha256": "ce82488a95935e9f2aab74e2a72c361b153905009d6cf09b4b0f7dc8051d9eba"
+    },
+    {
+      "file": "forms/returnzero/transcription.json",
+      "sha256": "e5134dfa868780121a06d9e84fcd8dc84ad6b86d2b2f7544ae50dd5a95d1ed4a"
     },
     {
       "file": "forms/rucherio/transcription.json",
@@ -1144,6 +1148,10 @@
     {
       "file": "models/providers/replicate.json",
       "sha256": "ca5a7b49bcec811d48274466246e51698ce505f03f556a911c8388a54187d81c"
+    },
+    {
+      "file": "models/providers/returnzero.json",
+      "sha256": "7c5e75a38dcebe6ca50a29a9e31c3cb8771d588a975de20056ffe85e48125e52"
     },
     {
       "file": "models/providers/rucherio.json",
@@ -3371,7 +3379,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e948b213cbb05f74d13165399f1d3f358a835918ff7c169480a4cddb1fa867d1"
+      "sha256": "ed857977844d2937c2864be1f48af5356491c890a6d4da57d0dbb9b8a0b000a9"
     },
     {
       "file": "providers/indierouter.json",
@@ -4860,6 +4868,10 @@
     {
       "file": "providers/retellai.json",
       "sha256": "52347a0db3016699881819066990b2ffd6c1fde1e7afc1a3b5e866e96ff383c9"
+    },
+    {
+      "file": "providers/returnzero.json",
+      "sha256": "b02c5b9b7e2a654252da842a0803a92fd88c7f19457dfad221312e73f2e2c4b4"
     },
     {
       "file": "providers/reve.json",
