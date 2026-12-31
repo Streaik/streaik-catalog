@@ -5,7 +5,9 @@
     "homepage": "https://waven.ai",
     "docs": "https://waven.ai/docs",
     "pricing": "https://waven.ai/pricing",
-    "console": "https://waven.ai/dashboard"
+    "console": "https://waven.ai/dashboard",
+    "termsOfService": "https://waven.ai/terms",
+    "privacyPolicy": "https://waven.ai/privacy"
   },
   "providerCountry": "US",
   "category": "media_voice",

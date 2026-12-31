@@ -3383,7 +3383,7 @@
     },
     {
       "file": "providers/jiekouai.json",
-      "sha256": "10b74e3fe6b45e1318e1ae882a17ee621a4d2b09364a394df8b1cca59389c197"
+      "sha256": "46434c2dd6cb96b554c1c693b999ccb82957a84e55bcdd4377781402c9ab3568"
     },
     {
       "file": "providers/jigsawstack.json",
@@ -5407,7 +5407,7 @@
     },
     {
       "file": "providers/ttsai.json",
-      "sha256": "358c4d876f5ee85f6004e0cf13f29ea2c4c1cff099f9898ec3c1f08a6b764a93"
+      "sha256": "9a3d7ce96c00c86df3caccfc29fc4ac62973b9945f368be29be8d71a996af7fa"
     },
     {
       "file": "providers/ttsreader.json",
@@ -5639,7 +5639,7 @@
     },
     {
       "file": "providers/wavenai.json",
-      "sha256": "9f9e274d8aa5c8062c2d379cf80282f68da7e43e421825c1bc5da100f8524302"
+      "sha256": "6457c0ea2075ecf12ab893a96c80f1a2deae4ec24d93001fc75e17c70083a344"
     },
     {
       "file": "providers/wavespeed.json",
