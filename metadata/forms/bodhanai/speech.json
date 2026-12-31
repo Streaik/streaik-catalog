@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Bodhan speech",
+  "type": "object",
+  "properties": {
+    "lang": { "title": "Language", "enum": ["as", "bn", "brx", "doi", "en", "gu", "hi", "kn", "kok", "ks", "mai", "ml", "mni", "mr", "ne", "or", "pa", "sa", "sat", "sd", "ta", "te", "ur"] },
+    "style": { "title": "Style", "enum": ["AIR style news", "Customer Care", "TV style news", "advertisements", "anger", "children's stories", "disgust", "educational lecture", "fear", "happy", "news", "sad", "single person narration audiobook", "surprise"] }
+  }
+}

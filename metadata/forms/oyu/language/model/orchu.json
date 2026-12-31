@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Orchu translation",
+  "type": "object",
+  "properties": {
+    "source": { "title": "Source", "enum": ["auto", "mn", "en", "ko", "ja", "zh", "ru"], "default": "auto" },
+    "target": { "title": "Target", "enum": ["mn", "en", "ko", "ja", "zh", "ru"], "default": "mn" },
+    "preserve_format": { "title": "Keep formatting", "type": "boolean", "default": true }
+  }
+}

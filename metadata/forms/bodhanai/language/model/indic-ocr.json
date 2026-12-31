@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Bodhan OCR",
+  "type": "object",
+  "properties": {
+    "table_format": { "title": "Tables", "enum": ["html", "markdown"], "default": "html" }
+  }
+}

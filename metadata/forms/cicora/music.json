@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cicora music",
+  "type": "object",
+  "properties": {
+    "instrumental": { "title": "Instrumental", "type": "boolean" },
+    "duration_ms": { "title": "Duration (ms)", "type": "integer", "minimum": 3000, "maximum": 600000 }
+  }
+}

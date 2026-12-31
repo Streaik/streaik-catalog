@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cicora transcription",
+  "type": "object",
+  "properties": {
+    "diarize": { "title": "Speaker labels", "type": "boolean" },
+    "keyterms": { "title": "Key terms", "type": "array", "maxItems": 1000, "items": { "type": "string", "minLength": 1, "maxLength": 100 } }
+  }
+}

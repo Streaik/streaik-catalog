@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "520370cc67f3abc7b9c4b091e5fb5e67b0eb49a96561f2accfdfc4bbef96ec32"
+      "sha256": "bf41ad3a54a07713aabca8cbf6b3d85ae2ef5f5b083412ae13e3ad935d2a1bbe"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -90,6 +90,22 @@
       "sha256": "e2fd133f10956668876e67d49d1c3bc9cd657878a10fcd1944bdc74ddb78ca5e"
     },
     {
+      "file": "forms/bodhanai/language/model/indic-ocr.json",
+      "sha256": "bcbe9c1ddfd84898982676a99510be1ca62f2771de30e6c9ff06bc49e1958010"
+    },
+    {
+      "file": "forms/bodhanai/language/model/indic-translate.json",
+      "sha256": "8c36df5599301c1e643c4bd13340e7015101b5fd4f9247f553055a3bfc7b19f7"
+    },
+    {
+      "file": "forms/bodhanai/language/model/indic-transliterate.json",
+      "sha256": "beb53f60e3a537fbde693dd0e44ba8276883ebb5644a5cb4a57d74e8a66fc675"
+    },
+    {
+      "file": "forms/bodhanai/speech.json",
+      "sha256": "0e7c45b4977b0e7b7eb5e6ca2e085f0acaf52b4c121436c3ee7e34df6ef31d5d"
+    },
+    {
       "file": "forms/breadtts/speech.json",
       "sha256": "92f704f721dc1956f622341115e14cdc28ae94837c27890aac95a9f0853b879e"
     },
@@ -116,6 +132,22 @@
     {
       "file": "forms/cerebras/language.json",
       "sha256": "02ac2c9a359e29009dc8a508b2234f107fcb15a2cd96e269b8591e69f673e973"
+    },
+    {
+      "file": "forms/cicora/decision.json",
+      "sha256": "cae5c60d6615c0cdde7f49d7635589c9e6535987dafc816c3d1424a9cca7fa56"
+    },
+    {
+      "file": "forms/cicora/image.json",
+      "sha256": "71e24b721fcffdccbedf8710d6270e87a7ed3e1aff7f2bd59f0da30dbac5339b"
+    },
+    {
+      "file": "forms/cicora/music.json",
+      "sha256": "e254be512cbd313eea88b3e47c77156c545de781ef63f827feb0d6af8e33dcde"
+    },
+    {
+      "file": "forms/cicora/transcription.json",
+      "sha256": "696bada3e53f7ca3f03028cfa9212556fe2b1572b9c9089c2cb71c9a0ed12e29"
     },
     {
       "file": "forms/clichefactory/language/model/extract.json",
@@ -432,6 +464,14 @@
     {
       "file": "forms/openspeech/speech.json",
       "sha256": "9bad5f4d056710914a9afed10fb0cc6fc28b8218fd3fe16cb23bf390b424a8e3"
+    },
+    {
+      "file": "forms/oyu/image.json",
+      "sha256": "4f123cb14bf18690a1ddbe40a9e322b211d3d666d3119a0d105c6808170206e8"
+    },
+    {
+      "file": "forms/oyu/language/model/orchu.json",
+      "sha256": "f1b1de8e73a069cff4014a391ffac6191263d5a848bb93c54dddccd574edaad0"
     },
     {
       "file": "forms/palabraai/speech/model/tts.json",

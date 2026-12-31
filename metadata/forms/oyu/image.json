@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Shidten portrait",
+  "type": "object",
+  "properties": {
+    "gender": { "title": "Gender", "enum": ["woman", "man"] },
+    "outfit": { "title": "Outfit", "enum": ["hoodie", "sweater", "cardigan", "shirt", "tee", "striped", "turtleneck", "jacket"] },
+    "emotion": { "title": "Expression", "enum": ["smile", "laugh", "surprised", "sad", "thinking", "wink", "angry", "calm", "love"] },
+    "glasses": { "title": "Glasses", "type": "boolean" }
+  }
+}
