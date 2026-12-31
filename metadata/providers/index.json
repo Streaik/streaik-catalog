@@ -164,6 +164,10 @@
     "file": "plori.json"
   },
   {
+    "id": "plotweaver",
+    "file": "plotweaver.json"
+  },
+  {
     "id": "plugsky",
     "file": "plugsky.json"
   },
