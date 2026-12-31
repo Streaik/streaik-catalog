@@ -1,0 +1,21 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "fourhz/fourhz-spectrum",
+      "object": "model",
+      "owned_by": "4Hz",
+      "name": "4Hz Spectrum",
+      "description": "Speech-to-text for realtime, pre-recorded and synchronous audio.",
+      "type": "transcription"
+    },
+    {
+      "id": "fourhz/fourhz-focus",
+      "object": "model",
+      "owned_by": "4Hz",
+      "name": "4Hz Focus",
+      "description": "Target speech recognition focused on an enrolled speaker voiceprint.",
+      "type": "transcription"
+    }
+  ]
+}
