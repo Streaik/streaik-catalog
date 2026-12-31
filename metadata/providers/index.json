@@ -3624,6 +3624,10 @@
     "file": "superagentslabs.json"
   },
   {
+    "id": "supero",
+    "file": "supero.json"
+  },
+  {
     "id": "ocrrouter",
     "file": "ocrrouter.json"
   },
