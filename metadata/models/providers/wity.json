@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "wity/wity-1",
+      "object": "model",
+      "owned_by": "wity",
+      "name": "Wity-1",
+      "type": "language",
+      "context_window": 128000
+    }
+  ]
+}

@@ -1314,6 +1314,10 @@
       "sha256": "b1b428143b0fb9fce4392c1836e4b655e4ac2f2dbec7a0c0e89d8fc5e3ca8805"
     },
     {
+      "file": "models/providers/wity.json",
+      "sha256": "23c6117b339f6c7a23ba15edd81d7d2c6d75f5acdea12ca8a74bab67b6f64733"
+    },
+    {
       "file": "models/providers/youcom.json",
       "sha256": "a4ba54c3c068ba6faced1be5067b9f7f32f53196dd8a4e8d543a3117b3c3651e"
     },
@@ -1756,6 +1760,10 @@
     {
       "file": "pricing/providers/via.json",
       "sha256": "4f230a3b53a68c82ed6f35713df2e03bba8b25c61edcfddee007a8bfa5e9aedf"
+    },
+    {
+      "file": "pricing/providers/wity.json",
+      "sha256": "87fadaf2cb91dacab7f343f8f9304b04e68266a5e0990446c56a07959c5c8f12"
     },
     {
       "file": "pricing/providers/xinference.json",
@@ -3335,7 +3343,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c56be4292d1727eb09e3de59caa111373932cfba6f693a5074d7cb8cf7b8540d"
+      "sha256": "2b91030dadb3822a5dad72d04919de72fe7b2fe3826913f58cda25f3428b1719"
     },
     {
       "file": "providers/indierouter.json",
@@ -5828,6 +5836,10 @@
     {
       "file": "providers/wiserouter.json",
       "sha256": "1170d58e5fb5b37499cbfff7ff9a6a5ee07873fb6496e32569ce6ddbe1eeb555"
+    },
+    {
+      "file": "providers/wity.json",
+      "sha256": "173afd28617fa6fda8fd75f9a66603a04e90136c6399f07526325cdfe5a20885"
     },
     {
       "file": "providers/wrenai.json",
