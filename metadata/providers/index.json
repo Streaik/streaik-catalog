@@ -1676,6 +1676,10 @@
     "file": "eevo.json"
   },
   {
+    "id": "elbic",
+    "file": "elbic.json"
+  },
+  {
     "id": "libertai",
     "file": "libertai.json"
   },
