@@ -4118,5 +4118,9 @@
   {
     "id": "ngamiaai",
     "file": "ngamiaai.json"
+  },
+  {
+    "id": "verbex",
+    "file": "verbex.json"
   }
 ]
