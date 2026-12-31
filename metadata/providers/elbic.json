@@ -1,0 +1,23 @@
+{
+  "name": "elbic",
+  "description": "European voice AI platform by KugelAudio with text-to-speech, speech-to-text, speech-to-speech voice agents and speech enhancement.",
+  "icons": [
+    {
+      "src": "https://elbic.com/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://elbic.com",
+    "docs": "https://docs.elbic.com",
+    "console": "https://elbic.com/dashboard",
+    "pricing": "https://elbic.com/pricing",
+    "privacyPolicy": "https://elbic.com/privacy",
+    "termsOfService": "https://elbic.com/terms"
+  },
+  "providerCountry": "DE",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Europe",
+    "Americas"
+  ]
+}

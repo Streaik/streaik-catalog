@@ -890,6 +890,10 @@
       "sha256": "b6878da073e7924998af5bf2d29f2a26df3ade33b6793427b5c9d15659b82abc"
     },
     {
+      "file": "models/providers/elbic.json",
+      "sha256": "1174559a33aa5712cc592ffd8333fba97302e510e606cf6f923ebc71265c3e99"
+    },
+    {
       "file": "models/providers/epho.json",
       "sha256": "9ac44b0de6a1f2c8330683300e9ce169dec1b16599c52edf7dc20eb272755162"
     },
@@ -1488,6 +1492,10 @@
     {
       "file": "pricing/providers/duudlaga.json",
       "sha256": "98f9b30cb4ff0462a8bcfdd777e3a9be1022f53e9c398cb28d53376ecc0dccf0"
+    },
+    {
+      "file": "pricing/providers/elbic.json",
+      "sha256": "5356c3b4d8d88d2ec76568768234ab0b7f9963ce9fe8ace10715f21cee69b886"
     },
     {
       "file": "pricing/providers/euqai.json",
@@ -2842,6 +2850,10 @@
       "sha256": "76cfea5677049b914b36d3e370b3e42178943affb06715d8d7b086e7f3fec7f6"
     },
     {
+      "file": "providers/elbic.json",
+      "sha256": "38541d4b9ce894aa5d4a6c6ccc1fecd72b7dd47e285bdf34a39f140033317377"
+    },
+    {
       "file": "providers/eldrim.json",
       "sha256": "e4cd3e0d47bc7793b107e2b5362e9743484f280029959fe37fb92b4fe2b09ecc"
     },
@@ -3387,7 +3399,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ebf2bc0f081a4ed9d9c1f36ce091df2a449cbe2373027f3b3c16b183ebaa298f"
+      "sha256": "d6e1ce661957a2276697c73c58a6aee4063dad53770636d39a3bbafd5f987f33"
     },
     {
       "file": "providers/indierouter.json",
