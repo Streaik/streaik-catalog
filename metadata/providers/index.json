@@ -3388,6 +3388,10 @@
     "file": "synap402.json"
   },
   {
+    "id": "synapseorch",
+    "file": "synapseorch.json"
+  },
+  {
     "id": "pennyocr",
     "file": "pennyocr.json"
   },
