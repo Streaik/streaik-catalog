@@ -1,0 +1,24 @@
+{
+  "name": "TandemHealth",
+  "description": "Secure AI for healthcare: speech transcription, clinical documentation and clinical decision support.",
+  "icons": [
+    {
+      "src": "https://framerusercontent.com/images/TZxNQEUlyJqWcn6JEIiueqFvss.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://tandemhealth.ai",
+    "pricing": "https://tandemhealth.ai/product/pricing",
+    "privacyPolicy": "https://tandemhealth.ai/legal/privacy-policy",
+    "termsOfService": "https://tandemhealth.ai/legal/general-terms-of-service"
+  },
+  "providerCountry": "SE",
+  "category": "app_tools",
+  "inferenceRegions": [
+    "Europe"
+  ],
+  "headers": {
+    "JuvolyApiKey": "Juvoly API key",
+    "JuvolyClientId": "Juvoly client ID"
+  }
+}

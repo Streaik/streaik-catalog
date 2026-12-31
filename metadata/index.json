@@ -3347,7 +3347,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "812f69eeebf9c1b616abc03c66045eda50d33304ffca86214f1adbcb70f66be1"
+      "sha256": "83437701d91bd1a8934224ed4c4b390d2296804ee4e8d5bc93c4b478671d24e4"
     },
     {
       "file": "providers/indierouter.json",
@@ -5376,6 +5376,10 @@
     {
       "file": "providers/tamilai.json",
       "sha256": "ed5be95ac33b13ace45de1aa90f94b9701799bcf2b837b63d91e4ae2b01279f5"
+    },
+    {
+      "file": "providers/tandemhealth.json",
+      "sha256": "7863b4f06f3c828ae9cc519e56eeeef0138676058ed5f7cf12647c2e24b7e616"
     },
     {
       "file": "providers/tapas.json",
