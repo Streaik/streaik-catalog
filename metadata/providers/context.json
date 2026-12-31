@@ -1,0 +1,24 @@
+{
+  "name": "Context",
+  "description": "Agents and the platform they run on, inside your own cloud. Enterprise AI workspace with agents, data connectors, model gateway, governance and an Agent API.",
+  "icons": [
+    {
+      "src": "https://www.context.ai/favicon-light.png",
+      "mimeType": "image/png",
+      "theme": "light"
+    },
+    {
+      "src": "https://www.context.ai/favicon-dark.png",
+      "mimeType": "image/png",
+      "theme": "dark"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.context.ai",
+    "docs": "https://docs.context.ai",
+    "privacyPolicy": "https://www.context.ai/privacy-policy",
+    "termsOfService": "https://www.context.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
