@@ -1,0 +1,17 @@
+{
+  "name": "Supero",
+  "description": "Production platform for AI-built applications: multi-tenant backend, security, APIs, workflows, admin and customer interfaces, and deployment.",
+  "icons": [
+    {
+      "src": "https://www.supero.dev/favicon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.supero.dev",
+    "docs": "https://docs.supero.dev",
+    "pricing": "https://www.supero.dev/pricing/",
+    "privacyPolicy": "https://www.supero.dev/privacy/",
+    "termsOfService": "https://www.supero.dev/terms/"
+  },
+  "category": "app_tools"
+}

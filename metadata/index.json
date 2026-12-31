@@ -3379,7 +3379,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "1fdc1a7ec8b50c76e4dca1b28dd266c07107f75d57615dd831dab49d5d914628"
+      "sha256": "899c8840172608a9674060bd313182c4c30aca91cfb2a35c933472660b029e4e"
     },
     {
       "file": "providers/indierouter.json",
@@ -5356,6 +5356,10 @@
     {
       "file": "providers/superagentslabs.json",
       "sha256": "bd9b61235a7d5ba9e2c79e3bfab5192ea698e5d50a81fe2ce613ad05ba470a62"
+    },
+    {
+      "file": "providers/supero.json",
+      "sha256": "be769d060cf0aba194b1f9354b2c4e52513da5a8b4830e2dcacd878e236d8326"
     },
     {
       "file": "providers/suprsonic.json",
