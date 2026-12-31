@@ -3315,7 +3315,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "30dafd9b382ba6b1d65e46ad718675598d7f5fa751b34074c4cdd8192aa74d85"
+      "sha256": "5910dea840608c38e118aa5f44c56a5916b7772ffa494a257969d21d78ccdf26"
     },
     {
       "file": "providers/indierouter.json",
@@ -3560,6 +3560,10 @@
     {
       "file": "providers/latentstack.json",
       "sha256": "0f5997d11321e09f41dfd13d60738dead72a2e36a258e6ac86ed5b9ed198d02d"
+    },
+    {
+      "file": "providers/launchables.json",
+      "sha256": "eb513ada6498a1e8453f0ba7729785308eda8f4cda823cefa2f00694355750dc"
     },
     {
       "file": "providers/layaai.json",
