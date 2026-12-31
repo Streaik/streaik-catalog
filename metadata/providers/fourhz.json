@@ -1,0 +1,11 @@
+{
+  "name": "4Hz",
+  "description": "Speech AI APIs for speech-to-text, target speech recognition, voice sentiment analysis, audio deepfake detection and full-duplex voice interaction.",
+  "urls": {
+    "homepage": "https://fourhz.ai",
+    "docs": "https://fourhz.ai/docs/",
+    "console": "https://fourhz.ai/console/",
+    "pricing": "https://fourhz.ai/pricing"
+  },
+  "category": "media_voice"
+}

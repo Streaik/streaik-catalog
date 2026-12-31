@@ -910,6 +910,10 @@
       "sha256": "a9cbb754f021e7b13192828cb5817018d255ef9513c1e198c473f3a7bcfd11cd"
     },
     {
+      "file": "models/providers/fourhz.json",
+      "sha256": "8f832536478c185610972dc81426e2d9258420fb447eddb21fdd9d23e7506986"
+    },
+    {
       "file": "models/providers/fred.json",
       "sha256": "eb781222d8908be6f523fb25c3f7951109336c55050ec8e615c166742b732cfc"
     },
@@ -1460,6 +1464,10 @@
     {
       "file": "pricing/providers/foundry.json",
       "sha256": "5a1e4d7313d15216f8ea59e42e31fa429de4b3d79cfd1aaf43aabed496b1bf57"
+    },
+    {
+      "file": "pricing/providers/fourhz.json",
+      "sha256": "5c3ff1548e9b310cb6a45f79bcc81d75756fae7fbfabf084718407ccb9ba2d67"
     },
     {
       "file": "pricing/providers/fred.json",
@@ -2942,6 +2950,10 @@
       "sha256": "9cff0f40017b9ef3d0b56bf100c231440b27b188e8a65ce39ee12c41105543d8"
     },
     {
+      "file": "providers/fourhz.json",
+      "sha256": "18bf9f97b053c55326e73908d3a64b350544dbe0c32f0af7c70ed505f8960a57"
+    },
+    {
       "file": "providers/fred.json",
       "sha256": "2e3fbecb0d9621bf87d9f2150fbbea9a5d096a9ff7b9fabaccf41e24135a2ce0"
     },
@@ -3291,7 +3303,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "1246e72ee60e1eb4499202547634d535ccdf8c8b2aa4e5abc821fb8439a04e9e"
+      "sha256": "1e545a002471413ec72ac289d2b4281e654a1b10d69c17e4cdd22e8fbfcfe733"
     },
     {
       "file": "providers/indierouter.json",

@@ -4090,5 +4090,9 @@
   {
     "id": "omnara",
     "file": "omnara.json"
+  },
+  {
+    "id": "fourhz",
+    "file": "fourhz.json"
   }
 ]

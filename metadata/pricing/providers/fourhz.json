@@ -1,0 +1,12 @@
+{
+  "fourhz/fourhz-spectrum": {
+    "pricing": {
+      "input": "0.0000555555555556"
+    }
+  },
+  "fourhz/fourhz-focus": {
+    "pricing": {
+      "input": "0.0000833333333333"
+    }
+  }
+}
