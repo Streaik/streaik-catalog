@@ -3343,7 +3343,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2b91030dadb3822a5dad72d04919de72fe7b2fe3826913f58cda25f3428b1719"
+      "sha256": "f26eeb4e4d9f2d6431ff5f16d60dcfd6fc9b92c7dff50dc0e146700f7803b04d"
     },
     {
       "file": "providers/indierouter.json",
@@ -4528,6 +4528,10 @@
     {
       "file": "providers/paraloncloud.json",
       "sha256": "9c9ba81b3eb8fa3f874898db32e630d36e278fd3378dae69e62f32b1b3427652"
+    },
+    {
+      "file": "providers/paranine.json",
+      "sha256": "b1599e4d01a7b0da878e44346f343e1495a215a3fb4f4a3fd6a754e7e97f132d"
     },
     {
       "file": "providers/parasail.json",
