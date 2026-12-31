@@ -1,0 +1,19 @@
+{
+  "name": "Langa",
+  "description": "Language AI for Nigeria: OpenAI-compatible chat and translation, language detection, speech to text and text to speech in Hausa, Igbo, Yoruba and English, powered by N-ATLaS.",
+  "icons": [
+    {
+      "src": "https://langa.julimer.com/apple-touch-icon.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://langa.julimer.com/",
+    "docs": "https://langa.julimer.com/developers",
+    "console": "https://langa.julimer.com/login",
+    "pricing": "https://langa.julimer.com/#pricing",
+    "privacyPolicy": "https://langa.julimer.com/privacy",
+    "termsOfService": "https://langa.julimer.com/terms"
+  },
+  "providerCountry": "NG",
+  "category": "model_provider"
+}
