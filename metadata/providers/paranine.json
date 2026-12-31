@@ -1,0 +1,23 @@
+{
+  "name": "paranine",
+  "description": "Pakistan's sovereign AI gateway: one OpenAI-compatible API to leading open-source models, with rupee billing, per-key limits and models served inside Pakistan.",
+  "icons": [
+    {
+      "src": "https://paranine.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://paranine.com",
+    "docs": "https://docs.paranine.com",
+    "pricing": "https://paranine.com/models",
+    "privacyPolicy": "https://paranine.com/privacy",
+    "termsOfService": "https://paranine.com/terms"
+  },
+  "providerCountry": "PK",
+  "category": "gateway_router",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}
