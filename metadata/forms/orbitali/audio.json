@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Orbitali voice",
+  "type": "object",
+  "properties": {
+    "context": {
+      "title": "Context", "type": "object",
+      "properties": {
+        "scenario": { "title": "Scenario", "type": "string", "maxLength": 64, "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "locale": { "title": "Language", "type": "string", "enum": ["en-US", "es-ES", "it-IT"] }
+      }
+    }
+  }
+}

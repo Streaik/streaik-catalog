@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "VUILabs speech settings",
+  "title": "VUI Labs speech settings",
   "type": "object",
   "properties": {
     "expressivity": { "title": "Expressivity", "type": "string", "enum": ["auto", "normal", "strong"] },

@@ -29,6 +29,8 @@
   "forms/giggy/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/giggy/transcription/tag/realtime.json": ["websocket"],
   "forms/aquavoice/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
+  "forms/aquavoice/transcription/tag/realtime.json": ["websocket"],
+  "forms/orbitali/audio.json": ["websocket"],
   "forms/duudlaga/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
   "forms/fourhz/audio.json": ["fourhz"],
   "forms/fourhz/transcription/model/fourhz-spectrum.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
@@ -627,9 +629,9 @@
     "/api/transcriptions/stream",
     "/v1/audio/transcriptions"
   ],
+  "forms/vuilabs/speech/route/api/speech/stream.json": ["/api/speech/stream"],
   "forms/vuilabs/speech.json": [
     "/api/speech",
-    "/api/speech/stream",
     "/v1/audio/speech"
   ]
 }

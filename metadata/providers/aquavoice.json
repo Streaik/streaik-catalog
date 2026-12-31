@@ -1,6 +1,6 @@
 {
-  "name": "AquaVoice",
-  "description": "Avalon speech-to-text API for fast, accurate batch transcription with speaker diarization.",
+  "name": "Aqua Voice",
+  "description": "Avalon 2 batch transcription with speaker diarization and transcription jobs, plus realtime dictation.",
   "urls": {
     "homepage": "https://aquavoice.com",
     "docs": "https://aquavoice.com/docs/api",
@@ -9,7 +9,6 @@
     "privacyPolicy": "https://aquavoice.com/privacy",
     "termsOfService": "https://aquavoice.com/terms"
   },
-  "apiBaseUrl": "https://api.aquavoice.com/v1",
   "providerCountry": "US",
   "category": "media_voice"
 }

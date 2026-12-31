@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "f48c40b518d42ac9e72ede6a99c9779391601481c9cfcbeb3b8b1f82c1b163af"
+      "sha256": "b8c30427f72f0ca472f31e0236cbb68f572c6e3e94c7e9cff4075f6f0041c61d"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -63,7 +63,11 @@
     },
     {
       "file": "forms/aquavoice/transcription.json",
-      "sha256": "5cab043e4c8c6c720bfce43576eff5096a5df80d1e323c2de482781014616600"
+      "sha256": "8e9fcabe7cf014ff19f6753ea3d2ddcd836f72e31e9bee2b130e24da2c7ede9b"
+    },
+    {
+      "file": "forms/aquavoice/transcription/tag/realtime.json",
+      "sha256": "b23d3ad1f36e28396cec3ce2369f90334352481cbcacdd4a14e24a60d137ce32"
     },
     {
       "file": "forms/asrge/transcription.json",
@@ -490,6 +494,10 @@
       "sha256": "9bad5f4d056710914a9afed10fb0cc6fc28b8218fd3fe16cb23bf390b424a8e3"
     },
     {
+      "file": "forms/orbitali/audio.json",
+      "sha256": "dfc1193e1975db8f181b01da567c58a2afa35f7d9542c4a2b9299ca120011a77"
+    },
+    {
       "file": "forms/oyu/image.json",
       "sha256": "4f123cb14bf18690a1ddbe40a9e322b211d3d666d3119a0d105c6808170206e8"
     },
@@ -779,7 +787,11 @@
     },
     {
       "file": "forms/vuilabs/speech.json",
-      "sha256": "815b28a8edd8c641cbe058df8c31f3b25ed9a67c50b5a29f0c6e8ba9c1531b23"
+      "sha256": "cac9f89b08d3eaad88c41c4933f9ecb41d9e6371728c0847a8fa544052cc6fb9"
+    },
+    {
+      "file": "forms/vuilabs/speech/route/api/speech/stream.json",
+      "sha256": "f6a8a7f792cf64076c1209a198c72458e9a2f6359a4fe2c4da41a2b84922a885"
     },
     {
       "file": "forms/wavetranscribe/transcription.json",
@@ -1375,7 +1387,7 @@
     },
     {
       "file": "models/providers/vuilabs.json",
-      "sha256": "1e761cb2973aeb50fb946eb6049292c70c747c649ba7af501a649cf519b6f3b6"
+      "sha256": "c23fade9e300e3e02d2e60d3d93fc80582d7b3ea6299df6ac9df1ebacea8c952"
     },
     {
       "file": "models/providers/wavetranscribe.json",
@@ -2175,7 +2187,7 @@
     },
     {
       "file": "providers/aquavoice.json",
-      "sha256": "c339ec0a9f5edcbe492d2b575d0ed952374914678edf74c056ab53f535222121"
+      "sha256": "2cc472b20338ea55e01f44fe60b3f481c2d8a6235e293c4c0e7302d2467045f1"
     },
     {
       "file": "providers/arceeai.json",
@@ -4587,7 +4599,7 @@
     },
     {
       "file": "providers/orbitali.json",
-      "sha256": "ba1a00bb4bce94dfdbe27bc730245242a3fc29457fb778f7245a3172b46e1fad"
+      "sha256": "f75762f3a3be7eca0165d82abf9a77a76a0cec44a1d3f08ecd44aaf268aef750"
     },
     {
       "file": "providers/orcarouter.json",
@@ -5911,7 +5923,7 @@
     },
     {
       "file": "providers/vuilabs.json",
-      "sha256": "c466fbd21fafcef6b8ab454aa1aa71874589163fdf04fec61e83f1e12b6dbe30"
+      "sha256": "79a52dc4f9da4f64b2d2b03e5b940898d463037476a948d3628305e1ea3b6eb6"
     },
     {
       "file": "providers/vultr.json",

@@ -4,7 +4,7 @@
     {
       "id": "vuilabs/luna-tts-1.5",
       "object": "model",
-      "owned_by": "VUILabs",
+      "owned_by": "VUI Labs",
       "name": "Luna-TTS 1.5",
       "description": "Expressive text to speech in English, Chinese, Japanese and Korean with expression tags.",
       "type": "speech"

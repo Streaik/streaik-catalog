@@ -1340,6 +1340,14 @@
       "schema": "forms/aquavoice/transcription.json"
     },
     {
+      "context": { "provider": "aquavoice", "type": "transcription", "model": "aquavoice/dictation", "route": "websocket", "tags": ["realtime"] },
+      "schema": "forms/aquavoice/transcription/tag/realtime.json"
+    },
+    {
+      "context": { "provider": "orbitali", "type": "audio", "model": "orbitali/agents/9dbf0d0b-2b55-45de-8c41-7a2d9b0ce8e9", "route": "websocket", "tags": ["realtime", "agent"] },
+      "schema": "forms/orbitali/audio.json"
+    },
+    {
       "context": {
         "provider": "aquavoice",
         "type": "transcription",
@@ -5447,7 +5455,7 @@
         "model": "vuilabs/luna-tts-1.5",
         "tags": []
       },
-      "schema": "forms/vuilabs/speech.json"
+      "schema": "forms/vuilabs/speech/route/api/speech/stream.json"
     },
     {
       "context": {
@@ -5461,6 +5469,16 @@
     }
   ],
   "validation": {
+    "forms/orbitali/audio.json": {
+      "valid": { "context": { "scenario": "law-firms", "locale": "es-ES" } },
+      "invalid": { "context": { "scenario": "Not Valid" } }
+    },
+    "forms/aquavoice/transcription/tag/realtime.json": {
+      "valid": { "partials": true }, "invalid": { "partials": "true" }
+    },
+    "forms/vuilabs/speech/route/api/speech/stream.json": {
+      "valid": { "text_normalization": false }, "invalid": { "similarity": 4 }
+    },
     "forms/launchables/decision.json": {
       "valid": {
         "systemone": true,

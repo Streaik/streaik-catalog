@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Aqua Voice dictation",
+  "type": "object",
+  "properties": {
+    "partials": { "title": "Previews", "type": "boolean", "default": true },
+    "context": {
+      "title": "Context", "type": "object",
+      "properties": {
+        "instructions": { "title": "Instructions", "type": "string", "maxLength": 32768 },
+        "dictionary": { "title": "Dictionary", "type": "array", "items": { "type": "string", "maxLength": 100 }, "maxItems": 1000 }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VUI Labs streaming speech",
+  "type": "object",
+  "properties": {
+    "similarity": { "title": "Similarity", "type": "integer", "enum": [1, 2, 3] },
+    "text_normalization": { "title": "Text normalization", "type": "boolean" }
+  }
+}
