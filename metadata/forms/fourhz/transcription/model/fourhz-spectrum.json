@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "4Hz Spectrum",
+  "type": "object",
+  "properties": {
+    "language_code": { "title": "Language", "type": "string", "enum": ["en", "zh"] },
+    "cleanup_level": { "title": "Cleanup", "type": "string", "enum": ["off", "light", "standard"] },
+    "cleanup_text_emotion": { "title": "Emotion", "type": "boolean" },
+    "translate_mode": { "title": "Translate", "type": "boolean" },
+    "target_language": { "title": "Target", "type": "string" },
+    "keyterms_prompt": { "title": "Keyterms", "type": "array", "items": { "type": "string" } },
+    "hotword_pool_id": { "title": "Hotword pool", "type": "string" },
+    "reject_background_speech": { "title": "Reject background", "type": "boolean" }
+  }
+}

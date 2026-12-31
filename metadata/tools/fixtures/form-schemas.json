@@ -1,5 +1,14 @@
 {
   "selection": [
+    { "context": { "provider": "fourhz", "type": "transcription", "route": "/api/transcriptions", "model": "fourhz/fourhz-focus" }, "schema": "forms/fourhz/transcription/model/fourhz-focus.json" },
+    { "context": { "provider": "fourhz", "type": "transcription", "route": "/v1/audio/transcriptions", "model": "fourhz/fourhz-focus" }, "schema": "forms/fourhz/transcription/model/fourhz-focus.json" },
+    { "context": { "provider": "fourhz", "type": "transcription", "route": "/api/chat", "model": "fourhz/fourhz-focus" }, "schema": "forms/fourhz/transcription/model/fourhz-focus.json" },
+    { "context": { "provider": "fourhz", "type": "transcription", "route": "/api/transcriptions", "model": "fourhz/fourhz-spectrum" }, "schema": "forms/fourhz/transcription/model/fourhz-spectrum.json" },
+    { "context": { "provider": "fourhz", "type": "transcription", "route": "/v1/audio/transcriptions", "model": "fourhz/fourhz-spectrum" }, "schema": "forms/fourhz/transcription/model/fourhz-spectrum.json" },
+    { "context": { "provider": "fourhz", "type": "transcription", "route": "/api/chat", "model": "fourhz/fourhz-spectrum" }, "schema": "forms/fourhz/transcription/model/fourhz-spectrum.json" },
+    { "context": { "provider": "fourhz", "type": "audio", "route": "fourhz", "model": "fourhz/AmphionLive-Pro/light" }, "schema": "forms/fourhz/audio.json" },
+    { "context": { "provider": "fourhz", "type": "transcription", "route": "websocket", "model": "fourhz/fourhz-focus" }, "schema": "forms/fourhz/transcription/model/fourhz-focus.json" },
+    { "context": { "provider": "fourhz", "type": "transcription", "route": "websocket", "model": "fourhz/fourhz-spectrum" }, "schema": "forms/fourhz/transcription/model/fourhz-spectrum.json" },
     { "context": { "provider": "asrge", "type": "transcription", "route": "/v1/audio/transcriptions", "model": "asrge/transcribe" }, "schema": "forms/asrge/transcription.json" },
     { "context": { "provider": "asrge", "type": "transcription", "route": "/api/chat", "model": "asrge/transcribe" }, "schema": "forms/asrge/transcription.json" },
     { "context": { "provider": "tessera", "type": "speech", "route": "/v1/audio/speech", "model": "tessera/qwen3-tts" }, "schema": "forms/tessera/speech/model/qwen3-tts.json" },
@@ -3696,6 +3705,9 @@
     "forms/voicelab/transcription/model/stt.json": { "valid": { "language": "auto" }, "invalid": { "language": "en-US" } },
     "forms/voicelab/transcription/model/sado-v2-live.json": { "valid": { "language": "uz", "diarization_ms": 320 }, "invalid": { "diarization_ms": 200 } },
     "forms/voicelab/speech/tag/realtime.json": { "valid": { "language": "en" }, "invalid": { "language": 1 } },
+    "forms/fourhz/audio.json": { "valid": { "asrLanguage": "auto" }, "invalid": { "asrLanguage": 1 } },
+    "forms/fourhz/transcription/model/fourhz-focus.json": { "valid": { "fourhz_enrollment_id": "enr_test" }, "invalid": { "speaker_vad": 1 } },
+    "forms/fourhz/transcription/model/fourhz-spectrum.json": { "valid": { "cleanup_level": "light" }, "invalid": { "cleanup_level": 1 } },
     "forms/duudlaga/transcription.json": {
       "valid": {
         "languages": [

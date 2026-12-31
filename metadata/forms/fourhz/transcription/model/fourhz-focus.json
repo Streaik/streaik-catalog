@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "4Hz Focus",
+  "type": "object",
+  "properties": {
+    "fourhz_enrollment_id": { "title": "Enrollment", "type": "string", "minLength": 1 },
+    "speaker_vad": { "title": "Speaker VAD", "type": "boolean" },
+    "reject_background_speech": { "title": "Reject background", "type": "boolean" }
+  }
+}

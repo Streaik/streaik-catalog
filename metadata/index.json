@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "137218aa307b35a8d303983ba2a29f4db28d4e81a06f8e39c933e4940dc58ae5"
+      "sha256": "85790f76df97d1dfbbc42773d9b708523c722cc67e376fee63f9e95e5a59cb4a"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -256,6 +256,18 @@
     {
       "file": "forms/fishaudio/transcription/model/transcribe-stream-2.json",
       "sha256": "6e280faf4e2bdaae0e2e03c649c499c5ae7fe10e68551f393caf12c0a86677bc"
+    },
+    {
+      "file": "forms/fourhz/audio.json",
+      "sha256": "8baf96f33837f52bf28d1d97dc76574a1b1154f7bbabab872e493fc76365dfd1"
+    },
+    {
+      "file": "forms/fourhz/transcription/model/fourhz-focus.json",
+      "sha256": "db05b06c6af640147f895af05a2a79169e88c533c4c22d9e96a10be2345b8267"
+    },
+    {
+      "file": "forms/fourhz/transcription/model/fourhz-spectrum.json",
+      "sha256": "82e52e4dc496bc86890dab84791a506dc676c6a9ba1bf198264c4141c05aa00a"
     },
     {
       "file": "forms/giggy/speech.json",
@@ -911,7 +923,7 @@
     },
     {
       "file": "models/providers/fourhz.json",
-      "sha256": "8f832536478c185610972dc81426e2d9258420fb447eddb21fdd9d23e7506986"
+      "sha256": "6f787e297c8d84bbb9d746709f5bb577828efef29de71a765ec3c7f734958273"
     },
     {
       "file": "models/providers/fred.json",

@@ -7,7 +7,8 @@
       "owned_by": "4Hz",
       "name": "4Hz Spectrum",
       "description": "Speech-to-text for realtime, pre-recorded and synchronous audio.",
-      "type": "transcription"
+      "type": "transcription",
+      "tags": ["realtime"]
     },
     {
       "id": "fourhz/fourhz-focus",
@@ -15,7 +16,24 @@
       "owned_by": "4Hz",
       "name": "4Hz Focus",
       "description": "Target speech recognition focused on an enrolled speaker voiceprint.",
-      "type": "transcription"
+      "type": "transcription",
+      "tags": ["realtime"]
+    },
+    {
+      "id": "fourhz/AmphionLive-Pro/light",
+      "object": "model",
+      "owned_by": "4Hz",
+      "name": "AmphionLive-Pro Light",
+      "type": "audio",
+      "tags": ["realtime", "voice"]
+    },
+    {
+      "id": "fourhz/AmphionLive-Pro/thinking",
+      "object": "model",
+      "owned_by": "4Hz",
+      "name": "AmphionLive-Pro Thinking",
+      "type": "audio",
+      "tags": ["realtime", "voice"]
     }
   ]
 }
