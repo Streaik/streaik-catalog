@@ -473,6 +473,7 @@
     "/api/speech/stream",
     "/v1/audio/speech"
   ],
+  "forms/returnzero/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/asrge/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/cloudraker/extraction.json": ["/api/extractions"],
   "forms/tessera/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],

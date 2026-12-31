@@ -1,0 +1,27 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "returnzero/sommers",
+      "object": "model",
+      "owned_by": "ReturnZero",
+      "name": "RTZR Sommers",
+      "type": "transcription",
+      "description": "Korean and Japanese speech recognition for batch files and real-time streaming.",
+      "tags": [
+        "realtime"
+      ]
+    },
+    {
+      "id": "returnzero/whisper",
+      "object": "model",
+      "owned_by": "ReturnZero",
+      "name": "RTZR Whisper",
+      "type": "transcription",
+      "description": "Korean fine-tuned multilingual speech recognition for batch files and real-time streaming.",
+      "tags": [
+        "realtime"
+      ]
+    }
+  ]
+}

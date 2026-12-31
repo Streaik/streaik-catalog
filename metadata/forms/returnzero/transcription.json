@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReturnZero transcription settings",
+  "type": "object",
+  "properties": {
+    "use_itn": { "title": "Inverse text normalization", "type": "boolean" },
+    "use_disfluency_filter": { "title": "Disfluency filter", "type": "boolean" },
+    "use_profanity_filter": { "title": "Profanity filter", "type": "boolean" }
+  }
+}
