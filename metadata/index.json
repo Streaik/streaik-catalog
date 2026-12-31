@@ -2654,6 +2654,10 @@
       "sha256": "fc47b50002c39dd96b489eccb6eac79d7a74340fd59b9c105a12de2b4c1608df"
     },
     {
+      "file": "providers/dense2.json",
+      "sha256": "55fa149cd3b7bb42b4273278b634ac60eaab21061305fd154058755b827ea3e3"
+    },
+    {
       "file": "providers/depaza.json",
       "sha256": "87c51cd2c8362a2111f61c575be0c0f0486f84c5624868182af97dd95272ad26"
     },
@@ -3287,7 +3291,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "108093cc005519a95072d4b1b38082504d9cadb71f6a5367aa406718290df4f2"
+      "sha256": "0c55afbb5e77118f0c693d1c4813af10161d7e7aa803fb4081aec5ac82e5dfd0"
     },
     {
       "file": "providers/indierouter.json",
