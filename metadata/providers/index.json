@@ -164,6 +164,10 @@
     "file": "plori.json"
   },
   {
+    "id": "plugsky",
+    "file": "plugsky.json"
+  },
+  {
     "id": "connect0",
     "file": "connect0.json"
   },

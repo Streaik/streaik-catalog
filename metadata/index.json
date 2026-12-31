@@ -3287,7 +3287,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "9baacc9103e49182cb0a67e779fbe5542dee3f663710105723a39c1efe06b1c4"
+      "sha256": "8b07eaf5a97ed54cde71cac2a248e11666d45cb44341b24512c6b36a995ba9e5"
     },
     {
       "file": "providers/indierouter.json",
@@ -4520,6 +4520,10 @@
     {
       "file": "providers/plori.json",
       "sha256": "386709218e964b877d9eb836c84bfa1b4947a8d964c5a8b917ca3e098881291f"
+    },
+    {
+      "file": "providers/plugsky.json",
+      "sha256": "28a8b9da117e8ccdfc076ad232fc05ccef5fe869e9c5bdadd6927f55e2db8cb7"
     },
     {
       "file": "providers/plungeai.json",
