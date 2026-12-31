@@ -3327,7 +3327,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "5910dea840608c38e118aa5f44c56a5916b7772ffa494a257969d21d78ccdf26"
+      "sha256": "1bfc802666d22960e429ab145dc0d85c817c7239b8ad8c1efa3f076bd6a0cbe7"
     },
     {
       "file": "providers/indierouter.json",
@@ -4488,6 +4488,10 @@
     {
       "file": "providers/oyu.json",
       "sha256": "1da751fe96547f0765acbdd5fba48414c2f720b4c732f0de02d23fed7f69182c"
+    },
+    {
+      "file": "providers/pagespace.json",
+      "sha256": "b69678ada3dee43862057b1b413626ba025236d7fda62f2728c89a0881ab2104"
     },
     {
       "file": "providers/palabraai.json",
