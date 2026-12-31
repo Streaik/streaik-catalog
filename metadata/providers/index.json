@@ -4134,5 +4134,9 @@
   {
     "id": "orinode",
     "file": "orinode.json"
+  },
+  {
+    "id": "sqwish",
+    "file": "sqwish.json"
   }
 ]
