@@ -3,6 +3,7 @@
   "description": "HiNow builds its own AI models, led by HiMax, our most capable: HiNova, HiQuantum, HiVision, HiMegia, HiCode and HiSchool, with the HiCody super agent. As a bonus, the account reaches 100+ models from other labs behind a single API.",
   "urls": {
     "homepage": "https://hinow.ai",
+    "pricing": "https://hinow.ai/pricing",
     "docs": "https://developers.hinow.ai/en/docs",
     "termsOfService": "https://hinow.ai/terms",
     "privacyPolicy": "https://hinow.ai/privacy"

@@ -3,6 +3,7 @@
   "description": "WAYSCloud is a European cloud platform built in the Nordics. Full control, no vendor lock-in, and transparent infrastructure for businesses across Europe.",
   "urls": {
     "homepage": "https://wayscloud.eu",
+    "pricing": "https://wayscloud.eu/pricing/",
     "console": "https://my.wayscloud.services",
     "docs": "https://docs.wayscloud.services",
     "privacyPolicy": "https://wayscloud.eu/legal/privacy",
