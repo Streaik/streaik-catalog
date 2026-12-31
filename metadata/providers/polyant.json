@@ -1,0 +1,22 @@
+{
+  "name": "Polyant",
+  "description": "Self-hosted AGPLv3 platform for building governed teams of AI agents, with multi-channel access, persistent memory, audit logging and an OpenAI-compatible API.",
+  "icons": [
+    {
+      "src": "https://polyant.ai/logos/polyant/favicon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "urls": {
+    "homepage": "https://polyant.ai",
+    "docs": "https://docs.polyant.ai",
+    "pricing": "https://polyant.ai/pricing",
+    "privacyPolicy": "https://polyant.ai/privacy-policy/",
+    "termsOfService": "https://polyant.ai/terms/"
+  },
+  "providerCountry": "IT",
+  "category": "app_tools"
+}
