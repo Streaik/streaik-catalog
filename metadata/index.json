@@ -1998,6 +1998,10 @@
       "sha256": "c80470f35607fdafdafdeb6253c25df0ba85c41b37fa3df6ae825dfb5a0afa22"
     },
     {
+      "file": "providers/aniwaffle.json",
+      "sha256": "37ff86b85b5cf72081377ebbcbab181a4df94787e2a9cd4f2e4f26157c79f9f0"
+    },
+    {
       "file": "providers/antbase.json",
       "sha256": "2697ada4c75014be05a7c65a7ec2646f0bac5963a59464bb5a897481717c00f5"
     },
@@ -3307,7 +3311,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a4f3e67f48340507d208d9b5592a1317fd4a9972075ac4833cc5a5beb733247c"
+      "sha256": "cff229ce7fb10416ff2f1f511e697e306f16c22b416c63b74d95ca812e73c6b7"
     },
     {
       "file": "providers/indierouter.json",

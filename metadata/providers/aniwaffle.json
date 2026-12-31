@@ -1,0 +1,14 @@
+{
+  "name": "Aniwaffle",
+  "description": "Expressive, real-time text-to-speech for characters, with emotion control, vocal effects, stereo audio, voice cloning and Japanese pronunciation.",
+  "urls": {
+    "homepage": "https://aniwaffle.com",
+    "docs": "https://aniwaffle.com/docs",
+    "console": "https://aniwaffle.com/studio",
+    "pricing": "https://aniwaffle.com/pricing",
+    "privacyPolicy": "https://aniwaffle.com/privacy",
+    "termsOfService": "https://aniwaffle.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}
