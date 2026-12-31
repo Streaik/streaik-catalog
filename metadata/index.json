@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "838dee85ea830e6582775fd5b158c6e47f93b57c1f23a4a803789e63d1869716"
+      "sha256": "be4b308a9c8efbd582ec635c44710c212fee3c3346db2bfe6a47cf1e3c5660df"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -524,6 +524,10 @@
     {
       "file": "forms/readaloudai/transcription.json",
       "sha256": "ce82488a95935e9f2aab74e2a72c361b153905009d6cf09b4b0f7dc8051d9eba"
+    },
+    {
+      "file": "forms/reson8/transcription/model/rumble-2.json",
+      "sha256": "459678484fc9e6fd13b2e01884c5b68195b3bb7aae8cea79454c014e86ee5bd2"
     },
     {
       "file": "forms/returnzero/transcription.json",
@@ -1160,6 +1164,10 @@
     {
       "file": "models/providers/replicate.json",
       "sha256": "ca5a7b49bcec811d48274466246e51698ce505f03f556a911c8388a54187d81c"
+    },
+    {
+      "file": "models/providers/reson8.json",
+      "sha256": "5a96db7d418996a07f1929b16f071c3d40c44b4825c0f804f8541255b688969f"
     },
     {
       "file": "models/providers/returnzero.json",
@@ -3407,7 +3415,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "2ce98598ff4b287f3246e7d2da6e23a043fd11b1e7bbc92576d0983ef46d0a20"
+      "sha256": "d6d4f13a5e58db7ebf8938835da6bc97ab4f621f9c211b08a24ed21418cb8ad9"
     },
     {
       "file": "providers/indierouter.json",
@@ -4896,6 +4904,10 @@
     {
       "file": "providers/resembleai.json",
       "sha256": "e88cb26ba923a035e65cdb4db5720e6a45f73184ce992b3edce41b9dd1e43a18"
+    },
+    {
+      "file": "providers/reson8.json",
+      "sha256": "6ff86ffb3099687df75b197e74949887b566006a43920f0e569dc74c819c4d5d"
     },
     {
       "file": "providers/respan.json",

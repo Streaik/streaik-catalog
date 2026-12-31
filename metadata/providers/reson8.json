@@ -1,0 +1,15 @@
+{
+  "name": "Reson8",
+  "description": "European speech-to-text API for prerecorded, realtime and turn-aware transcription with custom vocabulary models.",
+  "urls": {
+    "homepage": "https://www.reson8.dev",
+    "docs": "https://docs.reson8.dev",
+    "console": "https://console.reson8.dev",
+    "pricing": "https://www.reson8.dev/pricing",
+    "privacyPolicy": "https://www.reson8.dev/privacy-policy",
+    "termsOfService": "https://www.reson8.dev/terms"
+  },
+  "providerCountry": "NL",
+  "category": "media_voice",
+  "inferenceRegions": ["Europe"]
+}
