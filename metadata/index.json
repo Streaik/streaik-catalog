@@ -1274,6 +1274,10 @@
       "sha256": "d96ce60b699d451f7efef1bdeebda2fd337efad7f7c25d5d75cbfd18bfa0aacd"
     },
     {
+      "file": "models/providers/vieneu.json",
+      "sha256": "af4b54477205f110e892a30e85ad18aa9948e4d7b5837eecbec2ad96fc53b948"
+    },
+    {
       "file": "models/providers/vlmrun.json",
       "sha256": "d2c3f2f69e7c21a7261c7e53edfccb279d0abd0acc1113deae00151c600b2080"
     },
@@ -3311,7 +3315,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "e8421c95b9ea6ab48acc8ffc1bbac485b27928df96147ba3ba804090cbfce9ac"
+      "sha256": "67af9693dbcf0f80e852c9487804a63b736f530af552cd295179e0402cd34cc3"
     },
     {
       "file": "providers/indierouter.json",
@@ -5628,6 +5632,10 @@
     {
       "file": "providers/vidu.json",
       "sha256": "f1b887af987d0bdfecbde152f9e02b8198e9ca99cdadc11f9dc6168d363ed1bd"
+    },
+    {
+      "file": "providers/vieneu.json",
+      "sha256": "598f1f3a70253c3affb92ffbb70811ce9a688e67192350c46562db881632578d"
     },
     {
       "file": "providers/vikasit.json",
