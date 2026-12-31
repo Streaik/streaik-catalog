@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "bf41ad3a54a07713aabca8cbf6b3d85ae2ef5f5b083412ae13e3ad935d2a1bbe"
+      "sha256": "9f80677a11608e38b3f3324b97ed100bcda1be75da4dc978ecc8bb96f523c8cd"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -542,6 +542,18 @@
       "sha256": "8980b21fa0fa599ef990c0698f462998e514ce7964c1709fead34968d1a8f11e"
     },
     {
+      "file": "forms/soynade/language/model/oolel-speech-v1.json",
+      "sha256": "0eee730fe55907928882372a23e8af811f67df9819ecb21d330b06fdd947a685"
+    },
+    {
+      "file": "forms/soynade/speech.json",
+      "sha256": "d1b14ef59ebead6d48dbdc8f09c927d7844757acb67670c17c01122235d0a9b0"
+    },
+    {
+      "file": "forms/soynade/transcription.json",
+      "sha256": "63eef79afb6340fb319c36014e67630750df0a4affa9a34bc6bea4ab42bfbb66"
+    },
+    {
       "file": "forms/spacexsi/audio.json",
       "sha256": "2867240d8e48555cbff3b641d60e29cea9f53110a2b5ab01188dd03f076d090d"
     },
@@ -688,6 +700,10 @@
     {
       "file": "forms/voicemaker/video.json",
       "sha256": "46f7ebfcd7e48bf7532cad835af2be1d0a56ba7ebe38fc294fa4b8bef34dd963"
+    },
+    {
+      "file": "forms/voxo/speech.json",
+      "sha256": "91857376c15da543e2c80c43517b555b36c93b1a8058171316629b2268b057ea"
     },
     {
       "file": "forms/wavetranscribe/transcription.json",
@@ -1123,7 +1139,7 @@
     },
     {
       "file": "models/providers/soynade.json",
-      "sha256": "391adbe2f373a4a754dc82db69035b7bf404b99fa16cc56669c09d3ebdd415de"
+      "sha256": "b8dafa1d8b3c8336957035240319b4d3342caaa87fb7cafb3805d019e0295929"
     },
     {
       "file": "models/providers/sproutsdata.json",

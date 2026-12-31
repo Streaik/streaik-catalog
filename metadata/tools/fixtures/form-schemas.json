@@ -1,5 +1,19 @@
 {
   "selection": [
+    {"context":{"provider":"soynade","type":"language","model":"soynade/oolel-speech-v1","route":"/api/chat"},"schema":"forms/soynade/language/model/oolel-speech-v1.json"},
+    {"context":{"provider":"soynade","type":"language","model":"soynade/oolel-speech-v1","route":"/v1/chat/completions"},"schema":"forms/soynade/language/model/oolel-speech-v1.json"},
+    {"context":{"provider":"soynade","type":"language","model":"soynade/oolel-speech-v1","route":"/v1/messages"},"schema":"forms/soynade/language/model/oolel-speech-v1.json"},
+    {"context":{"provider":"soynade","type":"language","model":"soynade/oolel-speech-v1","route":"/v1/responses"},"schema":"forms/soynade/language/model/oolel-speech-v1.json"},
+    {"context":{"provider":"soynade","type":"transcription","model":"soynade/oolel-speech-v1","route":"/api/transcriptions"},"schema":"forms/soynade/transcription.json"},
+    {"context":{"provider":"soynade","type":"transcription","model":"soynade/oolel-speech-v1","route":"/v1/audio/transcriptions"},"schema":"forms/soynade/transcription.json"},
+    {"context":{"provider":"soynade","type":"speech","model":"soynade/oolel-voices-v3","route":"/api/chat"},"schema":"forms/soynade/speech.json"},
+    {"context":{"provider":"soynade","type":"speech","model":"soynade/oolel-voices-v3","route":"/api/speech"},"schema":"forms/soynade/speech.json"},
+    {"context":{"provider":"soynade","type":"speech","model":"soynade/oolel-voices-v3","route":"/api/speech/stream"},"schema":"forms/soynade/speech.json"},
+    {"context":{"provider":"soynade","type":"speech","model":"soynade/oolel-voices-v3","route":"/v1/audio/speech"},"schema":"forms/soynade/speech.json"},
+    {"context":{"provider":"voxo","type":"speech","model":"voxo/higgs-tts-3-4b","route":"/api/chat"},"schema":"forms/voxo/speech.json"},
+    {"context":{"provider":"voxo","type":"speech","model":"voxo/higgs-tts-3-4b","route":"/api/speech"},"schema":"forms/voxo/speech.json"},
+    {"context":{"provider":"voxo","type":"speech","model":"voxo/higgs-tts-3-4b","route":"/api/speech/stream"},"schema":"forms/voxo/speech.json"},
+    {"context":{"provider":"voxo","type":"speech","model":"voxo/higgs-tts-3-4b","route":"/v1/audio/speech"},"schema":"forms/voxo/speech.json"},
     {"context":{"provider":"bodhanai","type":"language","model":"bodhanai/indic-translate","route":"/api/chat"},"schema":"forms/bodhanai/language/model/indic-translate.json"},
     {"context":{"provider":"bodhanai","type":"language","model":"bodhanai/indic-translate","route":"/v1/chat/completions"},"schema":"forms/bodhanai/language/model/indic-translate.json"},
     {"context":{"provider":"bodhanai","type":"language","model":"bodhanai/indic-translate","route":"/v1/messages"},"schema":"forms/bodhanai/language/model/indic-translate.json"},
@@ -3649,6 +3663,10 @@
     {"context":{"provider":"transcrevo","type":"transcription","route":"/api/transcriptions/stream","model":"transcrevo/trv-1","tags":[]},"schema":"forms/transcrevo/transcription.json"}
   ],
   "validation": {
+    "forms/soynade/language/model/oolel-speech-v1.json": {"valid":{"target_language":"fr"},"invalid":{"target_language":"bm"}},
+    "forms/soynade/transcription.json": {"valid":{"target_language":"en"},"invalid":{"target_language":false}},
+    "forms/soynade/speech.json": {"valid":{"language":"bm","reference_voice":"bintou","seed":"9223372036854775807"},"invalid":{"language":"fr","reference_voice":"clara"}},
+    "forms/voxo/speech.json": {"valid":{"turns":[{"text":"Hello","controls":{"style":"whispering"}}]},"invalid":{"turns":[]}},
     "forms/bodhanai/language/model/indic-translate.json": {"valid":{"target_language":"ks-Deva","script":"native"},"invalid":{"target_language":"bho"}},
     "forms/bodhanai/language/model/indic-transliterate.json": {"valid":{"language":"hi","script":"roman"},"invalid":{"language":"en"}},
     "forms/bodhanai/language/model/indic-ocr.json": {"valid":{"table_format":"markdown"},"invalid":{"table_format":"text"}},

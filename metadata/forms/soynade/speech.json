@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Oolel Voices",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string", "enum": ["wo", "bm", "fr", "en"] },
+    "reference_voice": { "title": "Speaker", "type": "string", "enum": ["default", "female-1", "fatima", "pape", "modou", "bintou", "rokia", "sory", "sekou", "bakary", "nadia", "camille", "samba", "ibrahima", "leo", "maya", "clara", "zainab", "chloe", "david", "lamine"] },
+    "exaggeration": { "title": "Expression", "type": "number", "minimum": 0, "maximum": 1 },
+    "temperature": { "title": "Temperature", "type": "number", "minimum": 0, "maximum": 1 },
+    "cfg_weight": { "title": "Pace", "type": "number", "minimum": 0, "maximum": 1 },
+    "seed": { "title": "Seed", "type": "string", "pattern": "^[0-9]+$" },
+    "repetition_penalty": { "title": "Repetition", "type": "number" },
+    "min_p": { "title": "Min P", "type": "number", "minimum": 0, "maximum": 1 },
+    "top_p": { "title": "Top P", "type": "number", "minimum": 0, "maximum": 1 },
+    "max_tokens": { "title": "Tokens", "type": "integer", "minimum": 1, "maximum": 1500 }
+  },
+  "definitions": {
+    "west": { "enum": ["default", "female-1", "fatima", "pape", "modou", "bintou", "rokia", "sory", "sekou", "bakary"] },
+    "fr": { "enum": ["default", "nadia", "camille", "samba", "ibrahima", "leo", "maya"] },
+    "en": { "enum": ["default", "clara", "zainab", "chloe", "david", "lamine"] }
+  },
+  "allOf": [
+    { "if": { "required": ["language"], "properties": { "language": { "const": "fr" } } }, "then": { "properties": { "reference_voice": { "$ref": "#/definitions/fr" } } } },
+    { "if": { "required": ["language"], "properties": { "language": { "const": "en" } } }, "then": { "properties": { "reference_voice": { "$ref": "#/definitions/en" } } } },
+    { "if": { "properties": { "language": { "enum": ["wo", "bm"] } } }, "then": { "properties": { "reference_voice": { "$ref": "#/definitions/west" } } } }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VOXO",
+  "type": "object",
+  "properties": {
+    "controls": { "$ref": "#/definitions/delivery" },
+    "seed": { "title": "Seed", "type": "integer", "minimum": -1 },
+    "temperature": { "title": "Temperature", "type": "number" },
+    "top_k": { "title": "Top K", "type": "integer" },
+    "turns": {
+      "title": "Dialogue", "type": "array", "minItems": 1, "maxItems": 40,
+      "items": { "type": "object", "required": ["text"], "properties": {
+        "text": { "type": "string", "minLength": 1, "maxLength": 5000 },
+        "voice_id": { "type": "string" },
+        "controls": { "$ref": "#/definitions/delivery" }
+      } }
+    }
+  },
+  "definitions": {
+    "delivery": { "title": "Delivery", "type": "object", "properties": {
+      "emotion": { "title": "Emotion", "type": "string" },
+      "style": { "title": "Style", "type": "string", "enum": ["singing", "shouting", "whispering"] },
+      "prosody": { "title": "Prosody", "type": "string" }
+    } }
+  }
+}

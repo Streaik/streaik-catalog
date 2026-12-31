@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Soynade speech translation",
+  "type": "object",
+  "properties": {
+    "target_language": { "title": "Translate to", "type": "string", "enum": ["fr", "en", "wo"] }
+  }
+}
