@@ -4,6 +4,7 @@
   "urls": {
     "homepage": "https://brave.com/search/api",
     "docs": "https://api-dashboard.search.brave.com/app/documentation",
+    "pricing": "https://api-dashboard.search.brave.com/documentation/pricing",
     "privacyPolicy": "https://search.brave.com/help/privacy-policy",
     "termsOfService": "https://brave.com/terms-of-use"
   },
