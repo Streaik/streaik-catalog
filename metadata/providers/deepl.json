@@ -10,8 +10,8 @@
     "homepage": "https://www.deepl.com",
     "pricing": "https://www.deepl.com/en/pro#api",
     "docs": "https://developers.deepl.com",
-    "privacyPolicy": "https://www.deepl.com/privacy",
-    "termsOfService": "https://www.deepl.com/terms"
+    "privacyPolicy": "https://www.deepl.com/en/privacy",
+    "termsOfService": "https://www.deepl.com/en/pro-license"
   },
   "providerCountry": "DE",
   "category": "gateway_router",

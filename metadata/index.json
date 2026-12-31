@@ -2623,7 +2623,7 @@
     },
     {
       "file": "providers/deepl.json",
-      "sha256": "cfd4df4b58215894ff9e4a0eb254ece6d2a4a63231331ee4ca874a89405dfe6e"
+      "sha256": "04d7ad73bdf0023bdafaa8b0d3bbad96f75a09aa973a6e774eac9ffa5a5cbf22"
     },
     {
       "file": "providers/deepscript.json",
@@ -2631,7 +2631,7 @@
     },
     {
       "file": "providers/deepseek.json",
-      "sha256": "6e429b1dafdf5e7146e1d37aec4671c66451eabf1d1bc73a1dd1eb3306c7f2f3"
+      "sha256": "fc47b50002c39dd96b489eccb6eac79d7a74340fd59b9c105a12de2b4c1608df"
     },
     {
       "file": "providers/depaza.json",
@@ -4523,7 +4523,7 @@
     },
     {
       "file": "providers/portkey.json",
-      "sha256": "565459c0478d84a0b45bbcc7f9e852081d6be54fe7330351747bb934834d73e7"
+      "sha256": "4d7d121b43b5e430743a74d4b37326d4416a6a1dbcf5a923d9914bcec2fb6a62"
     },
     {
       "file": "providers/powerspring.json",
