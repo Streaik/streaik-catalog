@@ -176,6 +176,10 @@
     "file": "connect0.json"
   },
   {
+    "id": "context",
+    "file": "context.json"
+  },
+  {
     "id": "conway",
     "file": "conway.json"
   },
