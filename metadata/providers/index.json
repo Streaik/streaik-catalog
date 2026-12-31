@@ -612,6 +612,10 @@
     "file": "wiserouter.json"
   },
   {
+    "id": "wity",
+    "file": "wity.json"
+  },
+  {
     "id": "xalen",
     "file": "xalen.json"
   },
