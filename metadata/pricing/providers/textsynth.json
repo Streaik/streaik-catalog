@@ -1,0 +1,44 @@
+{
+  "textsynth/madlad400_7B": {
+    "pricing": {
+      "input": "0.0000002",
+      "output": "0.000002"
+    }
+  },
+  "textsynth/gptj_6B": {
+    "pricing": {
+      "input": "0.0000002",
+      "output": "0.000002"
+    }
+  },
+  "textsynth/mistral_7B": {
+    "pricing": {
+      "input": "0.0000002",
+      "output": "0.000002"
+    }
+  },
+  "textsynth/llama3_8B": {
+    "pricing": {
+      "input": "0.0000002",
+      "output": "0.000002"
+    }
+  },
+  "textsynth/llama3.1_8B_instruct": {
+    "pricing": {
+      "input": "0.0000002",
+      "output": "0.000002"
+    }
+  },
+  "textsynth/gemma3_27B_it": {
+    "pricing": {
+      "input": "0.0000004",
+      "output": "0.000004"
+    }
+  },
+  "textsynth/llama3.3_70B_instruct": {
+    "pricing": {
+      "input": "0.0000007",
+      "output": "0.000007"
+    }
+  }
+}
