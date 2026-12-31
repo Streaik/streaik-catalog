@@ -3311,7 +3311,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "bf950303bfb3d16e5e8eb4e52509dd9d3e98c018ce34d0a7f08820bb1cdaa511"
+      "sha256": "e8421c95b9ea6ab48acc8ffc1bbac485b27928df96147ba3ba804090cbfce9ac"
     },
     {
       "file": "providers/indierouter.json",
@@ -5592,6 +5592,10 @@
     {
       "file": "providers/verbatik.json",
       "sha256": "f8efba0d1c1d21ac722bedc1a7cdd087f023071e08d8d298e7148d5d0bc5d132"
+    },
+    {
+      "file": "providers/verbex.json",
+      "sha256": "ebe4283a077445368174e813cea72369ffbbee7c7ec352e63523ea4e195aeaf7"
     },
     {
       "file": "providers/vercel.json",
