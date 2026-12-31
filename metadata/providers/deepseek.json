@@ -11,8 +11,8 @@
     "console": "https://platform.deepseek.com",
     "docs": "https://api-docs.deepseek.com",
     "pricing": "https://api-docs.deepseek.com/quick_start/pricing",
-    "privacyPolicy": "https://www.deepseek.com/privacy",
-    "termsOfService": "https://www.deepseek.com/terms"
+    "privacyPolicy": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+    "termsOfService": "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html"
   },
   "providerCountry": "CN",
   "category": "model_provider",
