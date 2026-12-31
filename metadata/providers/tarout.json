@@ -1,0 +1,22 @@
+{
+  "name": "Tarout",
+  "description": "Tarout is a Saudi cloud platform for coding agents and AI. It offers application hosting, managed PostgreSQL, object storage, cloud and GPU servers, and an OpenAI-compatible AI Gateway and OCR service billed in SAR, hosted in Dammam, Saudi Arabia.",
+  "icons": [
+    {
+      "src": "https://tarout.sa/favicon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://tarout.sa/",
+    "console": "https://tarout.sa/auth/login",
+    "pricing": "https://tarout.sa/pricing",
+    "docs": "https://tarout.sa/docs",
+    "privacyPolicy": "https://tarout.sa/privacy",
+    "termsOfService": "https://tarout.sa/terms"
+  },
+  "providerCountry": "SA",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Asia"
+  ]
+}

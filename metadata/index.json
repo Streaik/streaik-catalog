@@ -3287,7 +3287,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f720ffc4f14387a689d9e16c6a419bc65c77a62433328951ddad2c9c17494a20"
+      "sha256": "108093cc005519a95072d4b1b38082504d9cadb71f6a5367aa406718290df4f2"
     },
     {
       "file": "providers/indierouter.json",
@@ -5268,6 +5268,10 @@
     {
       "file": "providers/tarka.json",
       "sha256": "24404c77f73824c1a9380192bb5b7b3796a9d1a00610981e3346e7b7607ee16e"
+    },
+    {
+      "file": "providers/tarout.json",
+      "sha256": "dbb096f78b310e1e899a6deea40301b790cebc286a35744aba77082a247d232c"
     },
     {
       "file": "providers/tavily.json",
