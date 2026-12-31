@@ -844,6 +844,10 @@
     "file": "orbigpu.json"
   },
   {
+    "id": "orbitali",
+    "file": "orbitali.json"
+  },
+  {
     "id": "ecoia",
     "file": "ecoia.json"
   },
