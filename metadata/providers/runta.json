@@ -1,0 +1,13 @@
+{
+  "name": "Runta",
+  "description": "Agent execution layer for token efficiency, secret protection, and governed network access, with secure runtimes for running AI agents.",
+  "urls": {
+    "homepage": "https://runta.com",
+    "docs": "https://runta.com/docs/",
+    "pricing": "https://runta.com/pricing",
+    "privacyPolicy": "https://runta.com/privacy-policy/",
+    "termsOfService": "https://runta.com/terms-of-use/"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}

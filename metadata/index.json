@@ -3307,7 +3307,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "91232ac5400e41cff9dc1059de8f8a809833e26903b6f91a0c5a8a6d69ae1df5"
+      "sha256": "a4f3e67f48340507d208d9b5592a1317fd4a9972075ac4833cc5a5beb733247c"
     },
     {
       "file": "providers/indierouter.json",
@@ -4836,6 +4836,10 @@
     {
       "file": "providers/runpod.json",
       "sha256": "547dd65f80f94188f269d35c5081f45e7cef59828a768848a6d95f69fe45ddda"
+    },
+    {
+      "file": "providers/runta.json",
+      "sha256": "40058d8785e4fb22194de74f64045641fe6a3eda9de499de1beb92010b4a18ae"
     },
     {
       "file": "providers/runtimo.json",
