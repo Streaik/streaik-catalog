@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "85790f76df97d1dfbbc42773d9b708523c722cc67e376fee63f9e95e5a59cb4a"
+      "sha256": "8427e8d6374f15288fb46e1f54e521b880052b09077f2a596b8743b032fa41f8"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -60,6 +60,10 @@
     {
       "file": "forms/anthropic/language.json",
       "sha256": "2d4b9e593204a49a1315524d165fc310f8b32dcd10c328f873a9548901b349cb"
+    },
+    {
+      "file": "forms/aquavoice/transcription.json",
+      "sha256": "5cab043e4c8c6c720bfce43576eff5096a5df80d1e323c2de482781014616600"
     },
     {
       "file": "forms/asrge/transcription.json",
@@ -1366,6 +1370,10 @@
       "sha256": "e4bcd9e2ed04604d21f93e09217b0a49f463734517c43707bb20a741c70b9875"
     },
     {
+      "file": "pricing/providers/aquavoice.json",
+      "sha256": "50e057304f4bf05514cac1c9f6995d6557f3b875895b0226b68710f12521bede"
+    },
+    {
       "file": "pricing/providers/arklabs.json",
       "sha256": "cf8af09e39088763a4b83d73a40a78d9bb2d05144a1dd037d4a9ad90ff74415a"
     },
@@ -2084,6 +2092,10 @@
     {
       "file": "providers/appnz.json",
       "sha256": "734bf28d2632e6da6659da69c3fdb891fa6ccb51c64b137d541144817880d27f"
+    },
+    {
+      "file": "providers/aquavoice.json",
+      "sha256": "c339ec0a9f5edcbe492d2b575d0ed952374914678edf74c056ab53f535222121"
     },
     {
       "file": "providers/arceeai.json",
@@ -3347,7 +3359,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "83437701d91bd1a8934224ed4c4b390d2296804ee4e8d5bc93c4b478671d24e4"
+      "sha256": "c708d2b32f5095004bd31653f5d0f1c677679f12d196c0d891dff2d2a97d44b4"
     },
     {
       "file": "providers/indierouter.json",
