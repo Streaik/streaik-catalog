@@ -3331,7 +3331,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "ed8c36b33999e4aa36b0ffd3dcb80f5deb59f54a9622934c9388555389639e9d"
+      "sha256": "5f0a20134513b732ab4fea0d442714d8950ffae1335cc96cde7b6b68a7df7781"
     },
     {
       "file": "providers/indierouter.json",
@@ -4620,6 +4620,10 @@
     {
       "file": "providers/pollinations.json",
       "sha256": "8bc8175f277d8761a51185ca65f33dabd2f4d29894a1d2580ff944f3e874a572"
+    },
+    {
+      "file": "providers/polyant.json",
+      "sha256": "10b335a72f832305a707ab37370cd38d638308420a88ec0a332b3ad8d4b45b6d"
     },
     {
       "file": "providers/poolside.json",
