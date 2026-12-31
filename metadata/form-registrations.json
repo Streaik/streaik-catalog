@@ -1,4 +1,8 @@
 {
+  "forms/reson8/transcription/model/rumble-2.json": {
+    "routes": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
+    "models": ["reson8/rumble-2"]
+  },
   "forms/abliteration/language.json": ["/api/chat", "/v1/responses"],
   "forms/abliteration/language/route/v1/messages.json": ["/v1/messages"],
   "forms/albastar/language.json": ["/api/chat", "/v1/chat/completions"],
