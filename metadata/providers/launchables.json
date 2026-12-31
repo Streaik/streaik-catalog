@@ -1,0 +1,19 @@
+{
+  "name": "Launchables",
+  "description": "Certified Myles decision models that return a calibrated probability for every option, hosted or on hardware you own.",
+  "icons": [
+    {
+      "src": "https://www.launchables.ai/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.launchables.ai",
+    "docs": "https://www.launchables.ai/docs",
+    "termsOfService": "https://www.launchables.ai/terms",
+    "privacyPolicy": "https://www.launchables.ai/privacy",
+    "pricing": "https://www.launchables.ai/docs/pricing"
+  },
+  "providerCountry": "GB",
+  "category": "model_provider"
+}

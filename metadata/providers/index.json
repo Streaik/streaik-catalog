@@ -4138,5 +4138,9 @@
   {
     "id": "sqwish",
     "file": "sqwish.json"
+  },
+  {
+    "id": "launchables",
+    "file": "launchables.json"
   }
 ]
