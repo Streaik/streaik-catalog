@@ -2470,6 +2470,10 @@
       "sha256": "80b000a1f3e3cfe7635e72890b3efd0666b496b309a084bb1b01e652becbde05"
     },
     {
+      "file": "providers/classairouter.json",
+      "sha256": "c44b2fdefdbd64a80b686009074dbcc0fbff1cb85e2718f7b5379f1a5971394e"
+    },
+    {
       "file": "providers/clauddy.json",
       "sha256": "11f62414ec1b4bc57e4a5c20d6c42bfa48e100ba75d329f3933cc83ffcb3688d"
     },
@@ -3343,7 +3347,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "f26eeb4e4d9f2d6431ff5f16d60dcfd6fc9b92c7dff50dc0e146700f7803b04d"
+      "sha256": "812f69eeebf9c1b616abc03c66045eda50d33304ffca86214f1adbcb70f66be1"
     },
     {
       "file": "providers/indierouter.json",
