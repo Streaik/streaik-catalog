@@ -1,0 +1,16 @@
+{
+  "name": "Orinode",
+  "description": "Nigerian speech AI: speech recognition and text-to-speech models for Hausa, Yoruba, Igbo, Nigerian Pidgin and Nigerian English, including code-switching.",
+  "icons": [
+    {
+      "src": "https://orinode.ai/assets/favicon.svg"
+    }
+  ],
+  "urls": {
+    "homepage": "https://orinode.ai/",
+    "privacyPolicy": "https://orinode.ai/privacy.html",
+    "termsOfService": "https://orinode.ai/terms.html"
+  },
+  "providerCountry": "NG",
+  "category": "media_voice"
+}
