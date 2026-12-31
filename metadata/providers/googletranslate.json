@@ -9,6 +9,7 @@
   "urls": {
     "homepage": "https://translate.google.com",
     "docs": "https://cloud.google.com/translate/docs",
+    "pricing": "https://cloud.google.com/translate/pricing",
     "privacyPolicy": "https://policies.google.com/privacy",
     "termsOfService": "https://policies.google.com/terms"
   },

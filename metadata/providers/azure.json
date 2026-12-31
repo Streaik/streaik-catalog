@@ -9,6 +9,7 @@
   "urls": {
     "homepage": "https://azure.microsoft.com",
     "docs": "https://learn.microsoft.com/azure",
+    "pricing": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/",
     "privacyPolicy": "https://privacy.microsoft.com",
     "console": "https://portal.azure.com",
     "termsOfService": "https://www.microsoft.com/licensing/docs"
