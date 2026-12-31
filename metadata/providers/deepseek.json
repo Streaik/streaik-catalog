@@ -10,6 +10,7 @@
     "homepage": "https://www.deepseek.com",
     "console": "https://platform.deepseek.com",
     "docs": "https://api-docs.deepseek.com",
+    "pricing": "https://api-docs.deepseek.com/quick_start/pricing",
     "privacyPolicy": "https://www.deepseek.com/privacy",
     "termsOfService": "https://www.deepseek.com/terms"
   },

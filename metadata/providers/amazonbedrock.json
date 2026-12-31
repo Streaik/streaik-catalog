@@ -12,6 +12,7 @@
   "urls": {
     "homepage": "https://aws.amazon.com/bedrock",
     "docs": "https://aws.amazon.com/documentation-overview/bedrock",
+    "pricing": "https://aws.amazon.com/bedrock/pricing/",
     "privacyPolicy": "https://aws.amazon.com/privacy/",
     "termsOfService": "https://aws.amazon.com/service-terms"
   },
