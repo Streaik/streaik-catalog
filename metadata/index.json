@@ -3287,7 +3287,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "8b07eaf5a97ed54cde71cac2a248e11666d45cb44341b24512c6b36a995ba9e5"
+      "sha256": "f720ffc4f14387a689d9e16c6a419bc65c77a62433328951ddad2c9c17494a20"
     },
     {
       "file": "providers/indierouter.json",
@@ -4008,6 +4008,10 @@
     {
       "file": "providers/musher.json",
       "sha256": "c745f30fcae96fe829b70567611317d23890a8a45b3c60738f810c992bf50b7d"
+    },
+    {
+      "file": "providers/mutawwir.json",
+      "sha256": "135aac4b4b158289c7e9bfec587a667c3056b96bf745ff11a108ecef8b1bab61"
     },
     {
       "file": "providers/mycoai.json",

@@ -1,0 +1,10 @@
+{
+  "name": "Mutawwir",
+  "description": "Mutawwir is a Saudi AI platform offering an OpenAI- and Anthropic-compatible API with prepaid billing in Saudi riyals, plus a chat assistant that searches the web and builds websites and presentations.",
+  "urls": {
+    "homepage": "https://mutawwir.com/",
+    "pricing": "https://mutawwir.com/pricing"
+  },
+  "providerCountry": "SA",
+  "category": "gateway_router"
+}
