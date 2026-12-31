@@ -1,0 +1,19 @@
+{
+  "name": "Sqwish",
+  "description": "OneHot decision API with kettei models that return a probability for each allowed answer, with fine-tuning on your own data.",
+  "icons": [
+    {
+      "src": "https://sqwish.ai/assets/sqwish-q.png"
+    }
+  ],
+  "urls": {
+    "homepage": "https://sqwish.ai",
+    "docs": "https://docs.sqwish.ai",
+    "console": "https://console.sqwish.ai",
+    "termsOfService": "https://console.sqwish.ai/terms",
+    "privacyPolicy": "https://console.sqwish.ai/privacy",
+    "pricing": "https://docs.sqwish.ai/guides/pricing"
+  },
+  "providerCountry": "GB",
+  "category": "model_provider"
+}
