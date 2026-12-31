@@ -3,7 +3,9 @@
   "description": "A community-run inference network providing an OpenAI-compatible API for chat, images, transcription, speech, music, and video on member-operated hardware.",
   "urls": {
     "homepage": "https://inference.club",
-    "docs": "https://inference.club/docs"
+    "docs": "https://inference.club/docs",
+    "privacyPolicy": "https://inference.club/privacy-policy",
+    "termsOfService": "https://inference.club/terms-of-service"
   },
   "category": "gateway_router",
   "inferenceRegions": [
