@@ -4218,5 +4218,9 @@
   {
     "id": "phonic",
     "file": "phonic.json"
+  },
+  {
+    "id": "deepslate",
+    "file": "deepslate.json"
   }
 ]
