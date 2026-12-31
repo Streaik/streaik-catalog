@@ -1,0 +1,17 @@
+{
+  "name": "ingfah",
+  "description": "AI voice agent platform for customer service, with inbound and outbound calls in Thai and English.",
+  "icons": [
+    {
+      "src": "https://ingfah.ai/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://ingfah.ai",
+    "docs": "https://developers.ingfah.ai"
+  },
+  "providerCountry": "TH",
+  "category": "app_tools"
+}
