@@ -1,0 +1,915 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "reapi/gemini-helium",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini Helium",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-opus-5-6",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Opus 5.6",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-sonnet-5-6",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Sonnet 5.6",
+      "type": "language"
+    },
+    {
+      "id": "reapi/deepseek-v4.1-flash-1214",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "type": "language"
+    },
+    {
+      "id": "reapi/Doubao-Seed-2.1-Pro",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Doubao Seed 2.1",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-6.3-astra",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-6.3 Astra",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-fable-5-2",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Fable 5.2",
+      "type": "language"
+    },
+    {
+      "id": "reapi/ergo",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Amazon Ergo",
+      "type": "language"
+    },
+    {
+      "id": "reapi/muse-wonder-1.0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Muse Wonder",
+      "type": "language"
+    },
+    {
+      "id": "reapi/muse-spark-1.3",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Muse Spark",
+      "type": "language"
+    },
+    {
+      "id": "reapi/muse-ember-1.1",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Muse Ember",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gemini-3.6-flash",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini 3.6 Flash",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gemini-4-argon",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini 4 Argon",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gemini-4-carbon",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini 4 Carbon",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gemini-4-hydrogen",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini 4 Hydrogen",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gemini-4-neon",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini 4 Neon",
+      "type": "language"
+    },
+    {
+      "id": "reapi/kimi-k3",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kimi K3",
+      "type": "language"
+    },
+    {
+      "id": "reapi/kimi-k3.1-pro",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kimi K3.1 Pro",
+      "type": "language"
+    },
+    {
+      "id": "reapi/glm-5.4",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GLM 5.4",
+      "type": "language"
+    },
+    {
+      "id": "reapi/glm-5.3",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GLM 5.3",
+      "type": "language"
+    },
+    {
+      "id": "reapi/glm-5.2",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GLM-5.2",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-5.5",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-5.5",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-6-astra",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-6 Astra",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-5.6-sol",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-5.6 Sol",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-6-sol",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-6 Sol",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-6-luna",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-6 Luna",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-6.1-sol",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-6.1 Sol",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-6.1-terra",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-6.1 Terra",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-6.2-astra",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-6.2 Astra",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-6.2-sol",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-6.2 Sol",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-5.6-terra",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-5.6 Terra",
+      "type": "language"
+    },
+    {
+      "id": "reapi/gpt-5.6-luna",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT-5.6 Luna",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-fable-5-1",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Fable 5.1",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-fable-5",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Fable 5",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-opus-5",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Opus 5",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-opus-5-5",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Opus 5.5",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-haiku-5-5",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Haiku 5.5",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-sonnet-5-5",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Sonnet 5.5",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-opus-4-8",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Opus 4.8",
+      "type": "language"
+    },
+    {
+      "id": "reapi/claude-opus-4-7",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Claude Opus 4.7",
+      "type": "language"
+    },
+    {
+      "id": "reapi/deepseek-v4-flash",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "DeepSeek V4",
+      "type": "language"
+    },
+    {
+      "id": "reapi/deepseek-v4.1-flash",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "DeepSeek V4.1 Flash",
+      "type": "language"
+    },
+    {
+      "id": "reapi/MiniMax-M4",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MiniMax M4",
+      "type": "language"
+    },
+    {
+      "id": "reapi/doubao-seedance-2.0-face",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedance 2.0",
+      "type": "video"
+    },
+    {
+      "id": "reapi/doubao-seedance-2.5-face",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedance 2.5",
+      "type": "video"
+    },
+    {
+      "id": "reapi/seedance-2-5-flash",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedance 2.5 Flash",
+      "type": "video"
+    },
+    {
+      "id": "reapi/seedance-2-6",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedance 2.6",
+      "type": "video"
+    },
+    {
+      "id": "reapi/seedance-2-6-flash",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedance 2.6 Flash",
+      "type": "video"
+    },
+    {
+      "id": "reapi/magi-2-text-to-video",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MAGI-2",
+      "type": "video"
+    },
+    {
+      "id": "reapi/magi-2.5",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MAGI-2.5",
+      "type": "video"
+    },
+    {
+      "id": "reapi/seedance-2.0-mini",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedance 2.0 Mini",
+      "type": "video"
+    },
+    {
+      "id": "reapi/doubao-seedance-2.0-fast-face",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedance 2.0 Fast",
+      "type": "video"
+    },
+    {
+      "id": "reapi/happyhorse-1.0-official",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Happy Horse 1.0",
+      "type": "video"
+    },
+    {
+      "id": "reapi/happyhorse-1-1",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "HappyHorse 1.1",
+      "type": "video"
+    },
+    {
+      "id": "reapi/minimax-h3",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MiniMax H3",
+      "type": "video"
+    },
+    {
+      "id": "reapi/reapi-video-1",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "reAPI Video 1",
+      "type": "video"
+    },
+    {
+      "id": "reapi/minimax-h3-max",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MiniMax H3 Max",
+      "type": "video"
+    },
+    {
+      "id": "reapi/enhance-video-1.0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Enhance Video 1.0",
+      "type": "video"
+    },
+    {
+      "id": "reapi/viduq3-pro",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Vidu Q3",
+      "type": "video"
+    },
+    {
+      "id": "reapi/viduq4-preview",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Vidu Q4",
+      "type": "video"
+    },
+    {
+      "id": "reapi/pixverse-v6",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Pixverse v6",
+      "type": "video"
+    },
+    {
+      "id": "reapi/pixverse-v6-max",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "PixVerse V6 Max",
+      "type": "video"
+    },
+    {
+      "id": "reapi/pixverse-v7",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "PixVerse V7",
+      "type": "video"
+    },
+    {
+      "id": "reapi/muse-video",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Muse Video",
+      "type": "video"
+    },
+    {
+      "id": "reapi/muse-video-2",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Muse Video 2",
+      "type": "video"
+    },
+    {
+      "id": "reapi/grok-imagine-1.0-video",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Grok Imagine 1.0 Video",
+      "type": "video"
+    },
+    {
+      "id": "reapi/grok-imagine-video-1.5-official",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Grok Imagine Video 1.5",
+      "type": "video"
+    },
+    {
+      "id": "reapi/veo3.1-fast",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "VEO 3.1",
+      "type": "video"
+    },
+    {
+      "id": "reapi/gemini-omni",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini Omni",
+      "type": "video"
+    },
+    {
+      "id": "reapi/gemini-omni-1-1",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini Omni 1.1",
+      "type": "video"
+    },
+    {
+      "id": "reapi/wan3.0-video",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Wan 3.0",
+      "type": "video"
+    },
+    {
+      "id": "reapi/wan3.0-video-prime",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Wan 3.0 Video Prime",
+      "type": "video"
+    },
+    {
+      "id": "reapi/happywan",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "HappyWan",
+      "type": "video"
+    },
+    {
+      "id": "reapi/happywan-prime",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "HappyWan Prime",
+      "type": "video"
+    },
+    {
+      "id": "reapi/flux-3-video",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "FLUX 3",
+      "type": "video"
+    },
+    {
+      "id": "reapi/flux-3.1-video",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "FLUX 3.1 Video",
+      "type": "video"
+    },
+    {
+      "id": "reapi/kling-3-0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kling 3.0",
+      "type": "video"
+    },
+    {
+      "id": "reapi/kling-3-0-turbo",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kling 3.0 Turbo",
+      "type": "video"
+    },
+    {
+      "id": "reapi/kling-4-0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kling 4.0",
+      "type": "video"
+    },
+    {
+      "id": "reapi/kling-4-5-preview",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kling 4.5 Preview",
+      "type": "video"
+    },
+    {
+      "id": "reapi/kling-4-0-flash",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kling 4.0 Flash",
+      "type": "video"
+    },
+    {
+      "id": "reapi/gemini-omni-1-2",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini Omni 1.2",
+      "type": "video"
+    },
+    {
+      "id": "reapi/topaz-video-upscaler",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Topaz Video Upscaler",
+      "type": "video"
+    },
+    {
+      "id": "reapi/video-background-remover",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Video Background Remover",
+      "type": "video"
+    },
+    {
+      "id": "reapi/kling-v3-motion-control",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kling Motion Control",
+      "type": "video"
+    },
+    {
+      "id": "reapi/music-video-1-0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Music Video 1.0",
+      "type": "video"
+    },
+    {
+      "id": "reapi/gpt-image-2.5-flare",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT Image 2.5",
+      "type": "image"
+    },
+    {
+      "id": "reapi/gpt-image-2.6-flare",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT Image 2.6",
+      "type": "image"
+    },
+    {
+      "id": "reapi/gpt-image-2",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "GPT Image 2",
+      "type": "image"
+    },
+    {
+      "id": "reapi/minimax-h3-image",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MiniMax H3 Image",
+      "type": "image"
+    },
+    {
+      "id": "reapi/minimax-h3-image-highspeed",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MiniMax H3 Image Highspeed",
+      "type": "image"
+    },
+    {
+      "id": "reapi/gemini-2.5-flash-image-preview",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini 2.5 Flash Image Preview",
+      "type": "image"
+    },
+    {
+      "id": "reapi/gemini-3-pro-image-preview",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini 3 Pro Image Preview",
+      "type": "image"
+    },
+    {
+      "id": "reapi/gemini-3.1-flash-image-preview",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Gemini 3.1 Flash Image Preview",
+      "type": "image"
+    },
+    {
+      "id": "reapi/doubao-seedream-5-0-lite",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedream 5.0 Lite",
+      "type": "image"
+    },
+    {
+      "id": "reapi/doubao-seedream-5-0-flash",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedream 5.0 Flash",
+      "type": "image"
+    },
+    {
+      "id": "reapi/doubao-seedream-5-0-pro",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedream 5.0 Pro",
+      "type": "image"
+    },
+    {
+      "id": "reapi/doubao-seedream-5-5",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Seedream 5.5",
+      "type": "image"
+    },
+    {
+      "id": "reapi/muse-image",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Muse Image",
+      "type": "image"
+    },
+    {
+      "id": "reapi/muse-image-2",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Muse Image 2",
+      "type": "image"
+    },
+    {
+      "id": "reapi/sam-3.1",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "SAM 3.1",
+      "type": "image"
+    },
+    {
+      "id": "reapi/imagen-4-0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Imagen 4.0",
+      "type": "image"
+    },
+    {
+      "id": "reapi/grok-imagine-image-2-0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Grok Imagine Image 2.0",
+      "type": "image"
+    },
+    {
+      "id": "reapi/grok-imagine",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Grok Imagine",
+      "type": "image"
+    },
+    {
+      "id": "reapi/qwen-image-2",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Qwen Image 2",
+      "type": "image"
+    },
+    {
+      "id": "reapi/qwen-image-2.1",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Qwen Image 2.1",
+      "type": "image"
+    },
+    {
+      "id": "reapi/qwen-image-3.0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Qwen Image 3.0",
+      "type": "image"
+    },
+    {
+      "id": "reapi/nano-banana-2-lite",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Nano Banana 2 Lite",
+      "type": "image"
+    },
+    {
+      "id": "reapi/nano-banana-2.1",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Nano Banana 2.1",
+      "type": "image"
+    },
+    {
+      "id": "reapi/nano-banana-3",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Nano Banana 3",
+      "type": "image"
+    },
+    {
+      "id": "reapi/z-image",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Z-Image",
+      "type": "image"
+    },
+    {
+      "id": "reapi/z-image-pro",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Z-Image Pro",
+      "type": "image"
+    },
+    {
+      "id": "reapi/flux-2",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "FLUX.2",
+      "type": "image"
+    },
+    {
+      "id": "reapi/flux-3-image",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "FLUX 3 Image",
+      "type": "image"
+    },
+    {
+      "id": "reapi/flux-3.1-image",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "FLUX 3.1 Image",
+      "type": "image"
+    },
+    {
+      "id": "reapi/hy-image-v3.5-preview",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "HY Image 3.5 Preview",
+      "type": "image"
+    },
+    {
+      "id": "reapi/midjourney-v9",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Midjourney V9",
+      "type": "image"
+    },
+    {
+      "id": "reapi/mai-image-2.6",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MAI Image 2.6",
+      "type": "image"
+    },
+    {
+      "id": "reapi/mai-image-2.7",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MAI-Image-2.7",
+      "type": "image"
+    },
+    {
+      "id": "reapi/mai-image-2.7-flash",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MAI-Image-2.7 Flash",
+      "type": "image"
+    },
+    {
+      "id": "reapi/flux-kontext-pro",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "FLUX Kontext",
+      "type": "image"
+    },
+    {
+      "id": "reapi/flux-2-pro",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "FLUX.2 Pro",
+      "type": "image"
+    },
+    {
+      "id": "reapi/kling-image-4-0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kling Image 4.0",
+      "type": "image"
+    },
+    {
+      "id": "reapi/kling-image-4-0-long-image",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Kling Image 4.0 Long Image",
+      "type": "image"
+    },
+    {
+      "id": "reapi/mj-v7",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Midjourney V7",
+      "type": "image"
+    },
+    {
+      "id": "reapi/midjourney",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Midjourney V8",
+      "type": "image"
+    },
+    {
+      "id": "reapi/asr-1.0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MiniMax ASR 1.0",
+      "type": "transcription"
+    },
+    {
+      "id": "reapi/muse-voice-transcribe-1.0",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "Muse Voice Transcribe 1.0",
+      "type": "transcription"
+    },
+    {
+      "id": "reapi/speech-2.8-hd",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MiniMax Speech 2.8 HD",
+      "type": "speech"
+    },
+    {
+      "id": "reapi/speech-2.8-turbo",
+      "object": "model",
+      "owned_by": "reAPI",
+      "name": "MiniMax Speech 2.8 Turbo",
+      "type": "speech"
+    }
+  ]
+}

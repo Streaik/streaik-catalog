@@ -1138,6 +1138,10 @@
       "sha256": "1c13fc4e70484b2858f9af19ed9e3df88b42844da60e32b5aac2d4314fe41ee1"
     },
     {
+      "file": "models/providers/reapi.json",
+      "sha256": "3f4b611ec1d8a3e7657d7f36eddccb9262ac4da1621a5655431ebf8d0c3fffba"
+    },
+    {
       "file": "models/providers/rebytemodels.json",
       "sha256": "352c600969c879d6cf83e79bb4c553daf1ff9901b9596677b374e4efb01f0693"
     },
@@ -3379,7 +3383,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "899c8840172608a9674060bd313182c4c30aca91cfb2a35c933472660b029e4e"
+      "sha256": "aa2981fb64f5fc7a8b65b248cce8c4b063d9c444e8aac02ca3410abf796298e0"
     },
     {
       "file": "providers/indierouter.json",
@@ -4796,6 +4800,10 @@
     {
       "file": "providers/readspeaker.json",
       "sha256": "f002aae4fd8380a89a8f1c5de0ff027f9bb90311fcf8096984338b49999fe36a"
+    },
+    {
+      "file": "providers/reapi.json",
+      "sha256": "e20a5edeb49197a8d91629dd5eee88cee140ce558416b3887b043372897d2abb"
     },
     {
       "file": "providers/rebytemodels.json",
