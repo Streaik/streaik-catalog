@@ -4142,5 +4142,9 @@
   {
     "id": "launchables",
     "file": "launchables.json"
+  },
+  {
+    "id": "pagespace",
+    "file": "pagespace.json"
   }
 ]

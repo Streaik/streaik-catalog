@@ -1,0 +1,22 @@
+{
+  "name": "PageSpace",
+  "description": "PageSpace is an AI-powered workspace where documents, tasks, channels, spreadsheets, and code live as pages in one tree, and agents work across all of them.",
+  "icons": [
+    {
+      "src": "https://pagespace.ai/favicon-32x32.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "32x32"
+      ]
+    }
+  ],
+  "urls": {
+    "homepage": "https://pagespace.ai",
+    "docs": "https://pagespace.ai/docs",
+    "pricing": "https://pagespace.ai/pricing",
+    "privacyPolicy": "https://pagespace.ai/privacy",
+    "termsOfService": "https://pagespace.ai/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
