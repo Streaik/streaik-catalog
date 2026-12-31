@@ -1,0 +1,14 @@
+{
+  "name": "Phonic",
+  "description": "Speech-to-speech model company for real-time voice agents with natural turn-taking, tool calling and 50+ languages.",
+  "urls": {
+    "homepage": "https://phonic.ai",
+    "docs": "https://docs.phonic.ai",
+    "console": "https://phonic.ai/signup",
+    "pricing": "https://phonic.ai/pricing",
+    "privacyPolicy": "https://phonic.ai/legal/privacy-policy",
+    "termsOfService": "https://phonic.ai/legal/terms-of-service"
+  },
+  "providerCountry": "US",
+  "category": "media_voice"
+}

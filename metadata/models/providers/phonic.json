@@ -1,0 +1,32 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "phonic/phonic-1.1",
+      "object": "model",
+      "owned_by": "phonic",
+      "name": "Phonic-1.1",
+      "description": "Speech-to-speech model for voice agents with tool calling during caller speech and 50+ languages.",
+      "type": "audio",
+      "tags": ["realtime", "voice"]
+    },
+    {
+      "id": "phonic/phonic-1",
+      "object": "model",
+      "owned_by": "phonic",
+      "name": "Phonic-1",
+      "description": "Speech-to-speech model for real-time voice agents.",
+      "type": "audio",
+      "tags": ["realtime", "voice"]
+    },
+    {
+      "id": "phonic/phonic-0.5",
+      "object": "model",
+      "owned_by": "phonic",
+      "name": "Phonic-0.5",
+      "description": "Speech-to-speech model for real-time voice agents.",
+      "type": "audio",
+      "tags": ["realtime", "voice"]
+    }
+  ]
+}

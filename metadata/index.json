@@ -1122,6 +1122,10 @@
       "sha256": "d08a89b32ec72bbbc9de3babb249d82b899ca1c308c1c10b0e88ab4424ce7006"
     },
     {
+      "file": "models/providers/phonic.json",
+      "sha256": "3cf6e87249d4c7db682034825a2d6197033280158403203d46a45ee2499d6fd2"
+    },
+    {
       "file": "models/providers/picsart.json",
       "sha256": "71272634f2e93690d11657fb5cbb842b5c40db1e1b454cf97a8cde05002c204b"
     },
@@ -3399,7 +3403,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d6e1ce661957a2276697c73c58a6aee4063dad53770636d39a3bbafd5f987f33"
+      "sha256": "3a93854804dca4d1c4c2db38f57130e0207e59174d3b8ac74835ec3b8208f7d8"
     },
     {
       "file": "providers/indierouter.json",
@@ -4636,6 +4640,10 @@
     {
       "file": "providers/perplexity.json",
       "sha256": "77d21d5714d6b9eec1d8da09f686c83bf712c924efa72ee3532e91b0238beb2d"
+    },
+    {
+      "file": "providers/phonic.json",
+      "sha256": "2f5d706565bb5df8c7314276636513a5baacf2972a06437376ff04e59420a128"
     },
     {
       "file": "providers/piapi.json",
