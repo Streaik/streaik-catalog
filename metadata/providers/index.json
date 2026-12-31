@@ -4086,5 +4086,9 @@
   {
     "id": "talklabs",
     "file": "talklabs.json"
+  },
+  {
+    "id": "omnara",
+    "file": "omnara.json"
   }
 ]

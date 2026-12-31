@@ -3291,7 +3291,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4674ef0e0c2d528e6c7ece63a65bfea0bc916811adcbbaf917e5f01bf4d7b2d4"
+      "sha256": "1246e72ee60e1eb4499202547634d535ccdf8c8b2aa4e5abc821fb8439a04e9e"
     },
     {
       "file": "providers/indierouter.json",
@@ -4272,6 +4272,10 @@
     {
       "file": "providers/ollama.json",
       "sha256": "78c82dec0d6b7b69e1720088194ef9507fe3d1c656803ee74249f25ff8b0bbb8"
+    },
+    {
+      "file": "providers/omnara.json",
+      "sha256": "d102feb44b5f6b7d0c19ddcf7b30e3f49960700a93cab1d52bd0f7ef555402cc"
     },
     {
       "file": "providers/omneity.json",
