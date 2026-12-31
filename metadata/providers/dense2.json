@@ -1,0 +1,17 @@
+{
+  "name": "dense2",
+  "description": "dense2 is a Mexican AI cloud offering dedicated NVIDIA B300 GPU infrastructure and a per-token inference API for open models, hosted in Monterrey.",
+  "icons": [
+    {
+      "src": "https://dense2.ai/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://dense2.ai"
+  },
+  "providerCountry": "MX",
+  "category": "inference_compute",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}
