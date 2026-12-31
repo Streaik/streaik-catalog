@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Reson8 live",
+  "type": "object",
+  "properties": {
+    "language": { "title": "Language", "type": "string" },
+    "mode": { "title": "Mode", "enum": ["realtime", "turns"] },
+    "diarize": { "title": "Diarization", "type": "boolean" },
+    "max_speakers": { "title": "Speakers", "type": "integer", "minimum": 1, "maximum": 8 },
+    "eager_turn_probability": { "title": "Eager threshold", "type": "number", "minimum": 0, "maximum": 1 },
+    "final_turn_probability": { "title": "Final threshold", "type": "number", "minimum": 0, "maximum": 1 },
+    "custom_model_id": { "title": "Custom model", "type": "string" },
+    "filler_mode": { "title": "Fillers", "enum": ["clean", "natural", "verbatim"] },
+    "number_format": { "title": "Numbers", "enum": ["digits", "words"] }
+  }
+}

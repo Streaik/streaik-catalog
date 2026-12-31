@@ -264,7 +264,8 @@
     { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2", "route": "/api/transcriptions" }, "schema": "forms/reson8/transcription/model/rumble-2.json" },
     { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2", "route": "/v1/audio/transcriptions" }, "schema": "forms/reson8/transcription/model/rumble-2.json" },
     { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2", "route": "/api/chat" }, "schema": "forms/reson8/transcription/model/rumble-2.json" },
-    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2", "route": "websocket" }, "schema": "forms/reson8/transcription/model/rumble-2.json" },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2", "route": "websocket" }, "schema": "forms/reson8/transcription.json" },
+    { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/resonant-1", "route": "websocket" }, "schema": "forms/reson8/transcription.json" },
     { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2-flash", "route": "/api/transcriptions" }, "schema": null },
     { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2-flash", "route": "/v1/audio/transcriptions" }, "schema": null },
     { "context": { "provider": "reson8", "type": "transcription", "model": "reson8/rumble-2-flash", "route": "/api/chat" }, "schema": null },
@@ -316,6 +317,7 @@
     { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/a5s-async-v1", "route": "/v1/audio/transcriptions" }, "schema": "forms/aircapsai/transcription/model/a5s-async-v1.json" },
     { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/a5s-streaming-v1", "route": "websocket" }, "schema": "forms/aircapsai/transcription/model/a5s-streaming-v1.json" },
     { "context": { "provider": "aircapsai", "type": "transcription", "model": "aircapsai/aircaps-live-1", "route": "websocket" }, "schema": "forms/aircapsai/transcription/model/aircaps-live-1.json" },
+    { "context": { "provider": "phonic", "type": "audio", "model": "phonic/phonic-1.1", "route": "phonic" }, "schema": "forms/phonic/audio.json" },
     { "context": { "provider": "suissespeech", "type": "audio", "model": "suissespeech/voice-agent-realtime", "route": "suissespeech" }, "schema": "forms/suissespeech/audio.json" },
     { "context": { "provider": "suissespeech", "type": "speech", "model": "suissespeech/studio/anna", "route": "/api/speech" }, "schema": "forms/suissespeech/speech.json" },
     { "context": { "provider": "suissespeech", "type": "speech", "model": "suissespeech/studio/anna", "route": "/v1/audio/speech" }, "schema": "forms/suissespeech/speech.json" },
@@ -3721,6 +3723,7 @@
     "forms/tessera/speech/model/qwen3-tts.json": { "valid": { "voice": "isabella" }, "invalid": { "voice": "alloy" } },
     "forms/tessera/speech/model/kokoro-82m.json": { "valid": { "voice": "am_echo" }, "invalid": { "voice": "EF_DORA" } },
     "forms/reson8/transcription/model/rumble-2.json": { "valid": { "diarize": true, "max_speakers": 3, "filler_mode": "clean", "number_format": "words" }, "invalid": { "filler_mode": "none" } },
+    "forms/reson8/transcription.json": { "valid": { "mode": "turns", "eager_turn_probability": 0.3 }, "invalid": { "final_turn_probability": 1.1 } },
     "forms/aquavoice/transcription.json": { "valid": { "diarize": true, "max_speakers": 3 }, "invalid": { "diarize": true, "max_speakers": 9 } },
     "forms/tessera/transcription.json": { "valid": { "language": "es", "diarize": true }, "invalid": { "num_speakers": 0 } },
     "forms/cloudraker/extraction.json": { "valid": { "unit": "across_documents" }, "invalid": { "unit": "all" } },
@@ -4016,6 +4019,7 @@
         "end_of_turn_mode": "instant"
       }
     },
+    "forms/phonic/audio.json": { "valid": { "turn_taking": "patient", "push_to_talk": true }, "invalid": { "audio_speed": 2 } },
     "forms/suissespeech/audio.json": {
       "valid": {
         "dialect": "bern",

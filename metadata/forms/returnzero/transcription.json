@@ -3,6 +3,10 @@
   "title": "ReturnZero transcription settings",
   "type": "object",
   "properties": {
+    "language": { "title": "Language", "type": "string" },
+    "use_diarization": { "title": "Diarization", "type": "boolean" },
+    "use_word_timestamp": { "title": "Word timestamps", "type": "boolean" },
+    "domain": { "title": "Domain", "enum": ["GENERAL", "CALL"] },
     "use_itn": { "title": "Inverse text normalization", "type": "boolean" },
     "use_disfluency_filter": { "title": "Disfluency filter", "type": "boolean" },
     "use_profanity_filter": { "title": "Profanity filter", "type": "boolean" }

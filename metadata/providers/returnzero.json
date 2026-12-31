@@ -1,6 +1,6 @@
 {
   "name": "ReturnZero",
-  "description": "RTZR speech-to-text API for Korean and Japanese batch and real-time transcription, with speaker diarization and keyword boosting.",
+  "description": "RTZR batch speech recognition with speaker diarization and keyword boosting.",
   "urls": {
     "homepage": "https://www.rtzr.ai",
     "docs": "https://developers.rtzr.ai/docs/en/",

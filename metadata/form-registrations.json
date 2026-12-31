@@ -6,8 +6,12 @@
   "forms/plotweaver/transcription/model/storm-asr-3.0.json": ["/api/transcriptions","/v1/audio/transcriptions","/api/chat"],
   "forms/plotweaver/transcription/route/websocket.json": ["websocket"],
   "forms/reson8/transcription/model/rumble-2.json": {
-    "routes": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
+    "routes": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
     "models": ["reson8/rumble-2"]
+  },
+  "forms/reson8/transcription.json": {
+    "routes": ["websocket"],
+    "models": ["reson8/rumble-2", "reson8/resonant-1"]
   },
   "forms/abliteration/language.json": ["/api/chat", "/v1/responses"],
   "forms/abliteration/language/route/v1/messages.json": ["/v1/messages"],
@@ -66,6 +70,7 @@
   "forms/aircapsai/transcription/model/a5s-streaming-v1.json": ["websocket"],
   "forms/aircapsai/transcription/model/aircaps-live-1.json": ["websocket"],
   "forms/suissespeech/audio.json": ["suissespeech"],
+  "forms/phonic/audio.json": ["phonic"],
   "forms/suissespeech/speech.json": ["/api/speech", "/v1/audio/speech"],
   "forms/suissespeech/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions"],
   "forms/thaura/language.json": ["/api/chat", "/v1/chat/completions", "/v1/responses"],

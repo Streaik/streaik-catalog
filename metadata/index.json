@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "eec1d6ea5ec74008ca29f0743cfa5f68c84f5b5edc4e6bc1a52152cf9dfcad99"
+      "sha256": "f48c40b518d42ac9e72ede6a99c9779391601481c9cfcbeb3b8b1f82c1b163af"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -506,6 +506,10 @@
       "sha256": "3e42222235d5edd3dda44b3f62d74e835f6fba89ae196f1a08d02638a96095fb"
     },
     {
+      "file": "forms/phonic/audio.json",
+      "sha256": "ed19e30d994558d02d4b23d2dbb5cfaa8552b5e13732694f193273f3efc4a7a5"
+    },
+    {
       "file": "forms/plotweaver/language.json",
       "sha256": "d6ae71d2512f29f755444859b37265a165281b039283f4c60517269c9976d188"
     },
@@ -550,12 +554,16 @@
       "sha256": "ce82488a95935e9f2aab74e2a72c361b153905009d6cf09b4b0f7dc8051d9eba"
     },
     {
+      "file": "forms/reson8/transcription.json",
+      "sha256": "2d2ffbf40ba1aafea3394c1ac969736f27b9fdb96d4b3ef7d6c8db254138fa97"
+    },
+    {
       "file": "forms/reson8/transcription/model/rumble-2.json",
-      "sha256": "459678484fc9e6fd13b2e01884c5b68195b3bb7aae8cea79454c014e86ee5bd2"
+      "sha256": "302eeca0ca2a34054b9338ad021ce5a5faafeb338e5f49e6a1a753939001de10"
     },
     {
       "file": "forms/returnzero/transcription.json",
-      "sha256": "e5134dfa868780121a06d9e84fcd8dc84ad6b86d2b2f7544ae50dd5a95d1ed4a"
+      "sha256": "bb4f061a8552d6e4e9f818e1e6b1f09bbc76844628c152f932d714dc83f0a06f"
     },
     {
       "file": "forms/rucherio/transcription.json",
@@ -1195,11 +1203,11 @@
     },
     {
       "file": "models/providers/reson8.json",
-      "sha256": "5a96db7d418996a07f1929b16f071c3d40c44b4825c0f804f8541255b688969f"
+      "sha256": "88257cfa78b2178a6e8c328b0c473b98fcd628782d8e52cef143e85942f65181"
     },
     {
       "file": "models/providers/returnzero.json",
-      "sha256": "7c5e75a38dcebe6ca50a29a9e31c3cb8771d588a975de20056ffe85e48125e52"
+      "sha256": "ac670c68eead6d2e47f962704fda5f6f9937cfaf86ad02d49b28c0582fd9f1f6"
     },
     {
       "file": "models/providers/rucherio.json",
@@ -4951,7 +4959,7 @@
     },
     {
       "file": "providers/returnzero.json",
-      "sha256": "b02c5b9b7e2a654252da842a0803a92fd88c7f19457dfad221312e73f2e2c4b4"
+      "sha256": "5b89771ee97bff7c187a6c4d58c8844c0f76f75d7bcb32f8b9bd07f1a152c827"
     },
     {
       "file": "providers/reve.json",

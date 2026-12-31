@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Phonic",
+  "type": "object",
+  "properties": {
+    "voice_id": { "type": "string", "title": "Voice" },
+    "default_language": { "type": "string", "title": "Language" },
+    "audio_speed": { "type": "number", "title": "Speed", "minimum": 0.5, "maximum": 1.5 },
+    "turn_taking": { "title": "Turn taking", "enum": ["eager", "standard", "relaxed", "measured", "patient", "very_patient"] },
+    "push_to_talk": { "type": "boolean", "title": "Push to talk" },
+    "welcome_message": { "type": "string", "title": "Greeting", "maxLength": 1000 },
+    "intelligence_level": { "title": "Intelligence", "enum": ["standard", "high"] }
+  }
+}

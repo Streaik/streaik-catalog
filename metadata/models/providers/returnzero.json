@@ -7,10 +7,7 @@
       "owned_by": "ReturnZero",
       "name": "RTZR Sommers",
       "type": "transcription",
-      "description": "Korean and Japanese speech recognition for batch files and real-time streaming.",
-      "tags": [
-        "realtime"
-      ]
+      "description": "Korean and Japanese batch speech recognition."
     },
     {
       "id": "returnzero/whisper",
@@ -18,10 +15,7 @@
       "owned_by": "ReturnZero",
       "name": "RTZR Whisper",
       "type": "transcription",
-      "description": "Korean fine-tuned multilingual speech recognition for batch files and real-time streaming.",
-      "tags": [
-        "realtime"
-      ]
+      "description": "Korean fine-tuned multilingual batch speech recognition."
     }
   ]
 }

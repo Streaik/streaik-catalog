@@ -3,6 +3,7 @@
   "title": "Reson8 Rumble-2 transcription",
   "type": "object",
   "properties": {
+    "language": { "title": "Language", "type": "string" },
     "diarize": { "title": "Speaker diarization", "type": "boolean" },
     "max_speakers": { "title": "Maximum speakers", "type": "integer", "minimum": 1, "maximum": 8 },
     "custom_model_id": { "title": "Custom model ID", "type": "string" },
