@@ -3287,7 +3287,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "881845e8ace7223f78cfea362dba96cc55b55086584ce3ef1a9180d6ecf0ce32"
+      "sha256": "9baacc9103e49182cb0a67e779fbe5542dee3f663710105723a39c1efe06b1c4"
     },
     {
       "file": "providers/indierouter.json",
@@ -4604,6 +4604,10 @@
     {
       "file": "providers/qiniu.json",
       "sha256": "ccd045e77632cccf23f88a1c9fecd6a28ac255384a1a39f24c88e400aed18a99"
+    },
+    {
+      "file": "providers/qualquermodelo.json",
+      "sha256": "2778dfe8acb6e975e1605664c575fd96f8305169b8026feecf583e7329fbb9e0"
     },
     {
       "file": "providers/quantanova.json",

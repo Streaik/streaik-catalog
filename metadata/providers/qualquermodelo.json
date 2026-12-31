@@ -1,0 +1,9 @@
+{
+  "name": "qualquermodelo",
+  "description": "qualquermodelo is a Brazilian OpenAI-compatible gateway for open-source language, image and video models, with prepaid token billing via PIX.",
+  "urls": {
+    "homepage": "https://www.qualquermodelo.com/"
+  },
+  "providerCountry": "BR",
+  "category": "gateway_router"
+}
