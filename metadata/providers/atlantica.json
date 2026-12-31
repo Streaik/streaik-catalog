@@ -1,0 +1,14 @@
+{
+  "name": "Atlantica",
+  "description": "Moroccan AI models for chat, speech to text and text to speech in Darija, Tamazight, Arabic and French, with source-backed answers.",
+  "urls": {
+    "homepage": "https://atlantica.ma",
+    "docs": "https://atlantica.ma/docs",
+    "console": "https://atlantica.ma/console",
+    "pricing": "https://atlantica.ma/docs/pricing",
+    "privacyPolicy": "https://atlantica.ma/privacy",
+    "termsOfService": "https://atlantica.ma/terms"
+  },
+  "providerCountry": "MA",
+  "category": "model_provider"
+}
