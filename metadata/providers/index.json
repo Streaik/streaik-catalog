@@ -4082,5 +4082,9 @@
   {
     "id": "dense2",
     "file": "dense2.json"
+  },
+  {
+    "id": "talklabs",
+    "file": "talklabs.json"
   }
 ]

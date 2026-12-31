@@ -1,0 +1,16 @@
+{
+  "name": "TalkLabs",
+  "description": "Brazilian voice AI platform with speech-to-text, text-to-speech, voice cloning, language models and customer service voice agents.",
+  "urls": {
+    "homepage": "https://talklabs.com.br",
+    "docs": "https://talklabs.com.br/docs",
+    "pricing": "https://talklabs.com.br/pricing",
+    "privacyPolicy": "https://talklabs.com.br/privacy-policy",
+    "termsOfService": "https://talklabs.com.br/terms-of-service"
+  },
+  "providerCountry": "BR",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Americas"
+  ]
+}

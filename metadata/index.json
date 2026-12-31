@@ -3291,7 +3291,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "0c55afbb5e77118f0c693d1c4813af10161d7e7aa803fb4081aec5ac82e5dfd0"
+      "sha256": "4674ef0e0c2d528e6c7ece63a65bfea0bc916811adcbbaf917e5f01bf4d7b2d4"
     },
     {
       "file": "providers/indierouter.json",
@@ -5260,6 +5260,10 @@
     {
       "file": "providers/tako.json",
       "sha256": "bba9060428fbe26cac9fe2701f73aa6a15baac07a956674bfaf3bd72d5b09c14"
+    },
+    {
+      "file": "providers/talklabs.json",
+      "sha256": "994fd310da59b6a511d1f2d164d6a14bc2b9b70c6316942a6ca6b2af3db86d3d"
     },
     {
       "file": "providers/tamilai.json",
