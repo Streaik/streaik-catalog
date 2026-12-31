@@ -2732,6 +2732,10 @@
     "file": "vidu.json"
   },
   {
+    "id": "vieneu",
+    "file": "vieneu.json"
+  },
+  {
     "id": "deepinfra",
     "file": "deepinfra.json"
   },

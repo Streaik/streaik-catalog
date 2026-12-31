@@ -1,0 +1,13 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "vieneu/v4",
+      "object": "model",
+      "owned_by": "VieNeu",
+      "name": "VieNeu V4",
+      "type": "speech",
+      "description": "Vietnamese text-to-speech with a large voice catalogue, inline emotion tags and streaming."
+    }
+  ]
+}
