@@ -1,0 +1,14 @@
+{
+  "name": "Plugsky",
+  "description": "Plugsky is a flat-rate, OpenAI-compatible AI API that serves frontier, open-weight and specialist models behind one endpoint, with plans without per-token billing.",
+  "urls": {
+    "homepage": "https://plugsky.com/",
+    "docs": "https://plugsky.com/docs",
+    "termsOfService": "https://plugsky.com/terms",
+    "privacyPolicy": "https://plugsky.com/privacy",
+    "pricing": "https://plugsky.com/pricing"
+  },
+  "providerCountry": "US",
+  "inferenceRegions": ["Americas", "Europe", "Asia"],
+  "category": "gateway_router"
+}
