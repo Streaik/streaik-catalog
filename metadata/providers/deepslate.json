@@ -1,0 +1,16 @@
+{
+  "name": "Deepslate",
+  "description": "Speech-to-speech voice AI platform for realtime voice agents over WebRTC, SIP and WebSocket, hosted in the EU.",
+  "urls": {
+    "homepage": "https://deepslate.eu",
+    "docs": "https://docs.deepslate.eu",
+    "pricing": "https://deepslate.eu/#pricing",
+    "privacyPolicy": "https://deepslate.eu/privacy-policy",
+    "termsOfService": "https://deepslate.eu/terms-of-service"
+  },
+  "providerCountry": "DE",
+  "category": "media_voice",
+  "inferenceRegions": [
+    "Europe"
+  ]
+}
