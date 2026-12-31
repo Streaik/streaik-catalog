@@ -4170,5 +4170,9 @@
   {
     "id": "paranine",
     "file": "paranine.json"
+  },
+  {
+    "id": "classairouter",
+    "file": "classairouter.json"
   }
 ]
