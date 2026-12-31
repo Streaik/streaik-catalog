@@ -1,0 +1,13 @@
+{
+  "name": "Omnara",
+  "description": "Omnara is an open-source managed agent platform for deploying and running durable AI agents on any model and any machine through one API.",
+  "urls": {
+    "homepage": "https://www.omnara.com",
+    "docs": "https://docs.omnara.com",
+    "pricing": "https://www.omnara.com/pricing",
+    "privacyPolicy": "https://www.omnara.com/privacy",
+    "termsOfService": "https://www.omnara.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
