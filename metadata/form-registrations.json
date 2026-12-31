@@ -14,6 +14,7 @@
   "forms/giggy/speech/tag/realtime.json": ["websocket"],
   "forms/giggy/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/giggy/transcription/tag/realtime.json": ["websocket"],
+  "forms/aquavoice/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/duudlaga/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
   "forms/fourhz/audio.json": ["fourhz"],
   "forms/fourhz/transcription/model/fourhz-spectrum.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
