@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PlotWeaver speech",
+  "type": "object",
+  "properties": {
+    "language": {
+      "title": "Language",
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "enum": [
+        "quality",
+        "speed"
+      ]
+    },
+    "fast": {
+      "title": "Fast",
+      "type": "boolean"
+    },
+    "normalize": {
+      "title": "Normalize",
+      "type": "boolean"
+    }
+  }
+}

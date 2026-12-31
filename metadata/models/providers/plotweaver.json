@@ -1,0 +1,60 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "plotweaver/speech",
+      "object": "model",
+      "owned_by": "PlotWeaver",
+      "name": "STORM Auto",
+      "type": "speech"
+    },
+    {
+      "id": "plotweaver/storm-v1",
+      "object": "model",
+      "owned_by": "PlotWeaver",
+      "name": "STORM v1",
+      "type": "speech"
+    },
+    {
+      "id": "plotweaver/storm-gust",
+      "object": "model",
+      "owned_by": "PlotWeaver",
+      "name": "STORM Gust",
+      "type": "speech"
+    },
+    {
+      "id": "plotweaver/storm-v3",
+      "object": "model",
+      "owned_by": "PlotWeaver",
+      "name": "STORM v3",
+      "type": "speech"
+    },
+    {
+      "id": "plotweaver/storm-asr-2.0",
+      "object": "model",
+      "owned_by": "PlotWeaver",
+      "name": "STORM ASR 2.0",
+      "type": "transcription",
+      "tags": [
+        "realtime"
+      ]
+    },
+    {
+      "id": "plotweaver/storm-asr-3.0",
+      "object": "model",
+      "owned_by": "PlotWeaver",
+      "name": "STORM ASR 3.0",
+      "type": "transcription"
+    },
+    {
+      "id": "plotweaver/storm-mt-2.0",
+      "object": "model",
+      "owned_by": "PlotWeaver",
+      "name": "STORM MT 2.0",
+      "type": "language",
+      "tags": [
+        "translate"
+      ]
+    }
+  ]
+}

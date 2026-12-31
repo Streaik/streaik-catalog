@@ -12,7 +12,8 @@
     "docs": "https://www.launchables.ai/docs",
     "termsOfService": "https://www.launchables.ai/terms",
     "privacyPolicy": "https://www.launchables.ai/privacy",
-    "pricing": "https://www.launchables.ai/docs/pricing"
+    "pricing": "https://www.launchables.ai/docs/pricing",
+    "console": "https://console.launchables.ai"
   },
   "providerCountry": "GB",
   "category": "model_provider"

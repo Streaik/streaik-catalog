@@ -1,4 +1,10 @@
 {
+  "forms/launchables/decision.json": ["/api/decisions","/v1/decisions"],
+  "forms/plotweaver/speech.json": ["/api/speech","/api/speech/stream","/v1/audio/speech","/api/chat"],
+  "forms/plotweaver/language.json": ["/api/chat","/v1/chat/completions"],
+  "forms/plotweaver/transcription/model/storm-asr-2.0.json": ["/api/transcriptions","/v1/audio/transcriptions","/api/chat"],
+  "forms/plotweaver/transcription/model/storm-asr-3.0.json": ["/api/transcriptions","/v1/audio/transcriptions","/api/chat"],
+  "forms/plotweaver/transcription/route/websocket.json": ["websocket"],
   "forms/abliteration/language.json": ["/api/chat", "/v1/responses"],
   "forms/abliteration/language/route/v1/messages.json": ["/v1/messages"],
   "forms/albastar/language.json": ["/api/chat", "/v1/chat/completions"],

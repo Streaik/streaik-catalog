@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PlotWeaver language",
+  "type": "object",
+  "properties": {
+    "source_language": {
+      "title": "Source",
+      "type": "string",
+      "minLength": 1
+    },
+    "target_language": {
+      "title": "Target",
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

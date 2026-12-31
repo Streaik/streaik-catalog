@@ -1,6 +1,6 @@
 {
   "name": "PlotWeaver",
-  "description": "Voice AI for African languages: text to speech, voice cloning, speech to text, translation, dubbing and voice isolation.",
+  "description": "Speech synthesis, recorded and realtime transcription, and translation for African languages.",
   "icons": [
     {
       "src": "https://www.plotweaver.app/favicon.svg"
@@ -14,6 +14,6 @@
     "privacyPolicy": "https://www.plotweaver.app/privacy",
     "termsOfService": "https://www.plotweaver.app/terms"
   },
-  "providerCountry": "GB",
+  "providerCountry": "NG",
   "category": "media_voice"
 }

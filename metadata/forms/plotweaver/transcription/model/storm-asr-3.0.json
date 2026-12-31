@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PlotWeaver transcription",
+  "type": "object",
+  "properties": {
+    "timestamps": {
+      "title": "Timestamps",
+      "type": "string",
+      "enum": [
+        "segment"
+      ]
+    },
+    "response_format": {
+      "title": "Output",
+      "type": "string",
+      "enum": [
+        "json",
+        "srt",
+        "vtt"
+      ]
+    }
+  }
+}

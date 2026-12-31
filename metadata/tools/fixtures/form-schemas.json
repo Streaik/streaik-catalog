@@ -1,5 +1,20 @@
 {
   "selection": [
+    {"context":{"provider":"launchables","type":"decision","model":"launchables/myles-g-12b","route":"/api/decisions"},"schema":"forms/launchables/decision.json"},
+    {"context":{"provider":"launchables","type":"decision","model":"launchables/myles-g-12b","route":"/v1/decisions"},"schema":"forms/launchables/decision.json"},
+    {"context":{"provider":"plotweaver","type":"speech","model":"plotweaver/storm-v1","route":"/api/speech"},"schema":"forms/plotweaver/speech.json"},
+    {"context":{"provider":"plotweaver","type":"speech","model":"plotweaver/storm-v1","route":"/api/speech/stream"},"schema":"forms/plotweaver/speech.json"},
+    {"context":{"provider":"plotweaver","type":"speech","model":"plotweaver/storm-v1","route":"/v1/audio/speech"},"schema":"forms/plotweaver/speech.json"},
+    {"context":{"provider":"plotweaver","type":"speech","model":"plotweaver/storm-v1","route":"/api/chat"},"schema":"forms/plotweaver/speech.json"},
+    {"context":{"provider":"plotweaver","type":"language","model":"plotweaver/storm-mt-2.0","route":"/api/chat"},"schema":"forms/plotweaver/language.json"},
+    {"context":{"provider":"plotweaver","type":"language","model":"plotweaver/storm-mt-2.0","route":"/v1/chat/completions"},"schema":"forms/plotweaver/language.json"},
+    {"context":{"provider":"plotweaver","type":"transcription","model":"plotweaver/storm-asr-2.0","route":"/api/transcriptions"},"schema":"forms/plotweaver/transcription/model/storm-asr-2.0.json"},
+    {"context":{"provider":"plotweaver","type":"transcription","model":"plotweaver/storm-asr-2.0","route":"/v1/audio/transcriptions"},"schema":"forms/plotweaver/transcription/model/storm-asr-2.0.json"},
+    {"context":{"provider":"plotweaver","type":"transcription","model":"plotweaver/storm-asr-2.0","route":"/api/chat"},"schema":"forms/plotweaver/transcription/model/storm-asr-2.0.json"},
+    {"context":{"provider":"plotweaver","type":"transcription","model":"plotweaver/storm-asr-3.0","route":"/api/transcriptions"},"schema":"forms/plotweaver/transcription/model/storm-asr-3.0.json"},
+    {"context":{"provider":"plotweaver","type":"transcription","model":"plotweaver/storm-asr-3.0","route":"/v1/audio/transcriptions"},"schema":"forms/plotweaver/transcription/model/storm-asr-3.0.json"},
+    {"context":{"provider":"plotweaver","type":"transcription","model":"plotweaver/storm-asr-3.0","route":"/api/chat"},"schema":"forms/plotweaver/transcription/model/storm-asr-3.0.json"},
+    {"context":{"provider":"plotweaver","type":"transcription","model":"plotweaver/storm-asr-2.0","route":"websocket"},"schema":"forms/plotweaver/transcription/route/websocket.json"},
     { "context": { "provider": "fourhz", "type": "transcription", "route": "/api/transcriptions", "model": "fourhz/fourhz-focus" }, "schema": "forms/fourhz/transcription/model/fourhz-focus.json" },
     { "context": { "provider": "fourhz", "type": "transcription", "route": "/v1/audio/transcriptions", "model": "fourhz/fourhz-focus" }, "schema": "forms/fourhz/transcription/model/fourhz-focus.json" },
     { "context": { "provider": "fourhz", "type": "transcription", "route": "/api/chat", "model": "fourhz/fourhz-focus" }, "schema": "forms/fourhz/transcription/model/fourhz-focus.json" },
@@ -3684,6 +3699,12 @@
     {"context":{"provider":"transcrevo","type":"transcription","route":"/api/transcriptions/stream","model":"transcrevo/trv-1","tags":[]},"schema":"forms/transcrevo/transcription.json"}
   ],
   "validation": {
+    "forms/launchables/decision.json": {"valid":{"image_budget":140,"systemone":true},"invalid":{"image_budget":120}},
+    "forms/plotweaver/speech.json": {"valid":{"language":"yo","fast":false},"invalid":{"mode":"other"}},
+    "forms/plotweaver/language.json": {"valid":{"source_language":"en","target_language":"yo"},"invalid":{"target_language":1}},
+    "forms/plotweaver/transcription/model/storm-asr-2.0.json": {"valid":{"timestamps":"segment"},"invalid":{"timestamps":"word"}},
+    "forms/plotweaver/transcription/model/storm-asr-3.0.json": {"valid":{"timestamps":"segment"},"invalid":{"timestamps":"word"}},
+    "forms/plotweaver/transcription/route/websocket.json": {"valid":{"endpoint_ms":400,"keyterms":["Streaik"]},"invalid":{"endpoint_ms":100}},
     "forms/tessera/speech/model/qwen3-tts.json": { "valid": { "voice": "isabella" }, "invalid": { "voice": "alloy" } },
     "forms/tessera/speech/model/kokoro-82m.json": { "valid": { "voice": "am_echo" }, "invalid": { "voice": "EF_DORA" } },
     "forms/tessera/transcription.json": { "valid": { "language": "es", "diarize": true }, "invalid": { "num_speakers": 0 } },

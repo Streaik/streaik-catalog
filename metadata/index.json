@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "85790f76df97d1dfbbc42773d9b708523c722cc67e376fee63f9e95e5a59cb4a"
+      "sha256": "c5ab4b522fdcca94a9ec5de0b5eb34ce1897df3770707b9e5d68b827f37d0ef5"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -338,6 +338,10 @@
       "sha256": "16d728158bbbea09abb14f819e812fa5b6b899352cc57bca6b520177de64dfd0"
     },
     {
+      "file": "forms/launchables/decision.json",
+      "sha256": "c6f655e93a628ceb5aa5821bc69a106f5bf1f2169758f239d00b00665eb1edd7"
+    },
+    {
       "file": "forms/learnya/transcription/tag/translate.json",
       "sha256": "e98b006cb87423952ac940d9a73e907dacecec516615bb19fabae8661560d097"
     },
@@ -496,6 +500,26 @@
     {
       "file": "forms/palabraai/transcription/tag/realtime.json",
       "sha256": "3e42222235d5edd3dda44b3f62d74e835f6fba89ae196f1a08d02638a96095fb"
+    },
+    {
+      "file": "forms/plotweaver/language.json",
+      "sha256": "d6ae71d2512f29f755444859b37265a165281b039283f4c60517269c9976d188"
+    },
+    {
+      "file": "forms/plotweaver/speech.json",
+      "sha256": "916faf2799a8da0f1114c5de95e2c7406b07cc35a89d0a0fc915f53aed610369"
+    },
+    {
+      "file": "forms/plotweaver/transcription/model/storm-asr-2.0.json",
+      "sha256": "b3e10d5ed11d7d5568e1811867731b45b3529fdf4825486be51cd80d57217e24"
+    },
+    {
+      "file": "forms/plotweaver/transcription/model/storm-asr-3.0.json",
+      "sha256": "9f467e12100eb012b4fa22617864013eaf38f920b4ba85ae6076f7cbfda1dd52"
+    },
+    {
+      "file": "forms/plotweaver/transcription/route/websocket.json",
+      "sha256": "cace999a3cd5194049176522d71948036517f99b8a29e0f81a7ac98f4a99e0fd"
     },
     {
       "file": "forms/quiverai/image/model/svg_animate.json",
@@ -1112,6 +1136,10 @@
     {
       "file": "models/providers/pindo.json",
       "sha256": "5d288dd672d720980486d1d53bf1deded226453562ef0b668cdd491e9427f813"
+    },
+    {
+      "file": "models/providers/plotweaver.json",
+      "sha256": "7818ab709bc8af37a89086ce8ac1de974954709ea5cdd315fcff799706ce459b"
     },
     {
       "file": "models/providers/prunaai.json",
@@ -3599,7 +3627,7 @@
     },
     {
       "file": "providers/launchables.json",
-      "sha256": "eb513ada6498a1e8453f0ba7729785308eda8f4cda823cefa2f00694355750dc"
+      "sha256": "0fb7be1777028cec096e1747346898b02a18a264221411cc592310c704551ee3"
     },
     {
       "file": "providers/layaai.json",
@@ -4623,7 +4651,7 @@
     },
     {
       "file": "providers/plotweaver.json",
-      "sha256": "b9c832672a00bc507fc76e99b106e605de9d35685ff2e46393c35176837de653"
+      "sha256": "5c2c8ace4b9bb5f262e6b765f68b51fb9372c4ac9c31652f7b122e4f55763245"
     },
     {
       "file": "providers/plugsky.json",
