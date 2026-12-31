@@ -3311,7 +3311,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "cff229ce7fb10416ff2f1f511e697e306f16c22b416c63b74d95ca812e73c6b7"
+      "sha256": "3c93abb513bf1adbe02d51700e0f6ccb802fb5dc782878329597920cf4d7e290"
     },
     {
       "file": "providers/indierouter.json",
@@ -4552,6 +4552,10 @@
     {
       "file": "providers/plori.json",
       "sha256": "386709218e964b877d9eb836c84bfa1b4947a8d964c5a8b917ca3e098881291f"
+    },
+    {
+      "file": "providers/plotweaver.json",
+      "sha256": "b9c832672a00bc507fc76e99b106e605de9d35685ff2e46393c35176837de653"
     },
     {
       "file": "providers/plugsky.json",
