@@ -5,7 +5,8 @@
     "homepage": "https://jiekou.ai",
     "docs": "https://docs.jiekou.ai/docs",
     "pricing": "https://jiekou.ai/pricing",
-    "termsOfService": "https://jiekou.ai/legal/terms-of-service"
+    "termsOfService": "https://jiekou.ai/legal/terms-of-service",
+    "privacyPolicy": "https://jiekou.ai/legal/privacy-policy"
   },
   "providerCountry": "CN",
   "category": "gateway_router",
