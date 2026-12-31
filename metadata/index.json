@@ -3311,7 +3311,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "3c93abb513bf1adbe02d51700e0f6ccb802fb5dc782878329597920cf4d7e290"
+      "sha256": "d6c2186db4d8e4aef585fcb7d65a424f8991f2c4a68696f282aee243cfc2417d"
     },
     {
       "file": "providers/indierouter.json",
@@ -3380,6 +3380,10 @@
     {
       "file": "providers/infron.json",
       "sha256": "c22e9cd3b795cd052590d110f1990cc4b38046cc187d0cdb5ba7911df8e0225d"
+    },
+    {
+      "file": "providers/ingfah.json",
+      "sha256": "ba9b2bd2edd45674f789281f6f1c835501ee20ac1d7da5dd2e9c4343c6318a25"
     },
     {
       "file": "providers/interfaze.json",
