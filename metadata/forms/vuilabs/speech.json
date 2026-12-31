@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VUILabs speech settings",
+  "type": "object",
+  "properties": {
+    "expressivity": { "title": "Expressivity", "type": "string", "enum": ["auto", "normal", "strong"] },
+    "similarity": { "title": "Similarity", "type": "integer", "enum": [1, 2, 3] },
+    "volume": { "title": "Volume (dB)", "type": "number", "minimum": -5, "maximum": 5 },
+    "text_normalization": { "title": "Text normalization", "type": "boolean" }
+  }
+}

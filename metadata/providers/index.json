@@ -4182,5 +4182,9 @@
   {
     "id": "aquavoice",
     "file": "aquavoice.json"
+  },
+  {
+    "id": "vuilabs",
+    "file": "vuilabs.json"
   }
 ]
