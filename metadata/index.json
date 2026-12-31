@@ -3315,7 +3315,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "7d45017a500cb350dc519482cc30117202ed1492a145c23a603b4351f2340e01"
+      "sha256": "ff371cfa56b1ad9c891e019df8917d159b2e902a6eda122ba7fdbd967a7545f5"
     },
     {
       "file": "providers/indierouter.json",
@@ -4444,6 +4444,10 @@
     {
       "file": "providers/orcarouter.json",
       "sha256": "fd2cc7382b12775a60b2909f03edf9be6d540aadef9bc6aa864ebae22c2ee063"
+    },
+    {
+      "file": "providers/orinode.json",
+      "sha256": "cd8c2d0ed1a247fa69acc31c5248177957bb5f9c6dd97dc7d3f8a930ea156a24"
     },
     {
       "file": "providers/orqagentruntime.json",
