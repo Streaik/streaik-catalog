@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "8427e8d6374f15288fb46e1f54e521b880052b09077f2a596b8743b032fa41f8"
+      "sha256": "9a8ee6eba5c0901d254751328235677fc524fe441baa14ce6d30a2da666da380"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -738,6 +738,10 @@
       "sha256": "91857376c15da543e2c80c43517b555b36c93b1a8058171316629b2268b057ea"
     },
     {
+      "file": "forms/vuilabs/speech.json",
+      "sha256": "815b28a8edd8c641cbe058df8c31f3b25ed9a67c50b5a29f0c6e8ba9c1531b23"
+    },
+    {
       "file": "forms/wavetranscribe/transcription.json",
       "sha256": "aa3a0e1ca311c0b244de411f2126e9cd19f1120aed6c3ca8ef0ce1e23e803b5c"
     },
@@ -1306,6 +1310,10 @@
       "sha256": "b25380ea9d66bbdba87ee705f3a0740d210af7333b5c862140a1fa000416840c"
     },
     {
+      "file": "models/providers/vuilabs.json",
+      "sha256": "1e761cb2973aeb50fb946eb6049292c70c747c649ba7af501a649cf519b6f3b6"
+    },
+    {
       "file": "models/providers/wavetranscribe.json",
       "sha256": "24f33d084f9aa59dda6ac47a6e9fb4ddd2273c0903fd3fcd9b5c960a722e17fe"
     },
@@ -1768,6 +1776,10 @@
     {
       "file": "pricing/providers/via.json",
       "sha256": "4f230a3b53a68c82ed6f35713df2e03bba8b25c61edcfddee007a8bfa5e9aedf"
+    },
+    {
+      "file": "pricing/providers/vuilabs.json",
+      "sha256": "c6f94d2365d0d2e9ee3a1ccb2ff3986574e9ce1e36b81ff5f4e49d1ec708c95e"
     },
     {
       "file": "pricing/providers/wity.json",
@@ -3359,7 +3371,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "c708d2b32f5095004bd31653f5d0f1c677679f12d196c0d891dff2d2a97d44b4"
+      "sha256": "e948b213cbb05f74d13165399f1d3f358a835918ff7c169480a4cddb1fa867d1"
     },
     {
       "file": "providers/indierouter.json",
@@ -5788,6 +5800,10 @@
     {
       "file": "providers/voyageai.json",
       "sha256": "6eb2136821226cf6a2d1ca02c295047399002d7f52d9e32fd690fbea8a952359"
+    },
+    {
+      "file": "providers/vuilabs.json",
+      "sha256": "c466fbd21fafcef6b8ab454aa1aa71874589163fdf04fec61e83f1e12b6dbe30"
     },
     {
       "file": "providers/vultr.json",
