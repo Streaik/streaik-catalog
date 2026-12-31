@@ -1,0 +1,12 @@
+{
+  "name": "VieNeu",
+  "description": "Vietnamese text-to-speech with 700+ voices across northern, central and southern accents, plus speech-to-text and voice agents.",
+  "urls": {
+    "homepage": "https://www.vieneu.io/",
+    "docs": "https://docs.vieneu.io/",
+    "console": "https://www.vieneu.io/#/developer",
+    "pricing": "https://www.vieneu.io/"
+  },
+  "providerCountry": "VN",
+  "category": "media_voice"
+}

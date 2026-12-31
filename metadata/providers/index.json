@@ -2732,6 +2732,10 @@
     "file": "vidu.json"
   },
   {
+    "id": "vieneu",
+    "file": "vieneu.json"
+  },
+  {
     "id": "deepinfra",
     "file": "deepinfra.json"
   },
@@ -3856,6 +3860,10 @@
     "file": "lahja.json"
   },
   {
+    "id": "langa",
+    "file": "langa.json"
+  },
+  {
     "id": "tegeurinai",
     "file": "tegeurinai.json"
   },
@@ -4118,5 +4126,21 @@
   {
     "id": "ngamiaai",
     "file": "ngamiaai.json"
+  },
+  {
+    "id": "verbex",
+    "file": "verbex.json"
+  },
+  {
+    "id": "orinode",
+    "file": "orinode.json"
+  },
+  {
+    "id": "sqwish",
+    "file": "sqwish.json"
+  },
+  {
+    "id": "launchables",
+    "file": "launchables.json"
   }
 ]

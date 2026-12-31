@@ -1286,6 +1286,10 @@
       "sha256": "d96ce60b699d451f7efef1bdeebda2fd337efad7f7c25d5d75cbfd18bfa0aacd"
     },
     {
+      "file": "models/providers/vieneu.json",
+      "sha256": "af4b54477205f110e892a30e85ad18aa9948e4d7b5837eecbec2ad96fc53b948"
+    },
+    {
       "file": "models/providers/vlmrun.json",
       "sha256": "d2c3f2f69e7c21a7261c7e53edfccb279d0abd0acc1113deae00151c600b2080"
     },
@@ -3323,7 +3327,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "bf950303bfb3d16e5e8eb4e52509dd9d3e98c018ce34d0a7f08820bb1cdaa511"
+      "sha256": "5910dea840608c38e118aa5f44c56a5916b7772ffa494a257969d21d78ccdf26"
     },
     {
       "file": "providers/indierouter.json",
@@ -3546,6 +3550,10 @@
       "sha256": "7510e9c1e631258ead1cf87352cd0318fbc7a4f3723a00068852b705604e42c7"
     },
     {
+      "file": "providers/langa.json",
+      "sha256": "10da289ee3bfd1c733e21d3c35eea4b0d5e20e1eea0402e3cdf0749546b122df"
+    },
+    {
       "file": "providers/langbaseagent.json",
       "sha256": "42d36a3de5a042cfbbfb311125266185659e602a9e51e0542635f7055fb23bf1"
     },
@@ -3564,6 +3572,10 @@
     {
       "file": "providers/latentstack.json",
       "sha256": "0f5997d11321e09f41dfd13d60738dead72a2e36a258e6ac86ed5b9ed198d02d"
+    },
+    {
+      "file": "providers/launchables.json",
+      "sha256": "eb513ada6498a1e8453f0ba7729785308eda8f4cda823cefa2f00694355750dc"
     },
     {
       "file": "providers/layaai.json",
@@ -4450,6 +4462,10 @@
       "sha256": "fd2cc7382b12775a60b2909f03edf9be6d540aadef9bc6aa864ebae22c2ee063"
     },
     {
+      "file": "providers/orinode.json",
+      "sha256": "cd8c2d0ed1a247fa69acc31c5248177957bb5f9c6dd97dc7d3f8a930ea156a24"
+    },
+    {
       "file": "providers/orqagentruntime.json",
       "sha256": "6d03278ad727a2c9f76b86c606268fcfe2b5f85461cf0595fe37c56a43860e96"
     },
@@ -5194,6 +5210,10 @@
       "sha256": "c8286ded4becf6f39e57f970bbc70117c01b408ae91f10d6c14096488fae813a"
     },
     {
+      "file": "providers/sqwish.json",
+      "sha256": "0f52a1b0a83c672e0b6b3172efe2f7047aa6deed481d49f4f5f749876ee19cdd"
+    },
+    {
       "file": "providers/stabilityai.json",
       "sha256": "6e14555603b13410fa8cc2446f84cbbe7e819245cc8a194b81fbbba6dc15383f"
     },
@@ -5606,6 +5626,10 @@
       "sha256": "f8efba0d1c1d21ac722bedc1a7cdd087f023071e08d8d298e7148d5d0bc5d132"
     },
     {
+      "file": "providers/verbex.json",
+      "sha256": "ebe4283a077445368174e813cea72369ffbbee7c7ec352e63523ea4e195aeaf7"
+    },
+    {
       "file": "providers/vercel.json",
       "sha256": "43cb7f04509de1c1aa09d3ca625585ae5a91520dec780ced24d67dd1f41fae96"
     },
@@ -5636,6 +5660,10 @@
     {
       "file": "providers/vidu.json",
       "sha256": "f1b887af987d0bdfecbde152f9e02b8198e9ca99cdadc11f9dc6168d363ed1bd"
+    },
+    {
+      "file": "providers/vieneu.json",
+      "sha256": "598f1f3a70253c3affb92ffbb70811ce9a688e67192350c46562db881632578d"
     },
     {
       "file": "providers/vikasit.json",

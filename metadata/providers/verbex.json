@@ -1,0 +1,18 @@
+{
+  "name": "Verbex",
+  "description": "Voice AI platform for building conversational agents that handle phone, web and app interactions with natural speech, tools and knowledge bases.",
+  "icons": [
+    {
+      "src": "https://verbex.ai/favicon.ico"
+    }
+  ],
+  "urls": {
+    "homepage": "https://verbex.ai",
+    "docs": "https://docs.verbex.ai",
+    "pricing": "https://verbex.ai/pricing",
+    "privacyPolicy": "https://verbex.ai/legal/privacy-policy",
+    "termsOfService": "https://verbex.ai/legal/terms-and-condition"
+  },
+  "providerCountry": "BD",
+  "category": "media_voice"
+}
