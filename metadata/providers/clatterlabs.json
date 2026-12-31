@@ -1,0 +1,20 @@
+{
+  "name": "ClatterLabs",
+  "description": "Storage and cloud lab offering Buckets with image and file CDN, an MCP server and a REST API, alongside a Model API and agent runs.",
+  "icons": [
+    {
+      "src": "https://www.clatterlabs.com/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "urls": {
+    "homepage": "https://www.clatterlabs.com",
+    "docs": "https://developers.clatterlabs.com",
+    "console": "https://console.clatterlabs.com",
+    "pricing": "https://www.clatterlabs.com/pricing",
+    "privacyPolicy": "https://www.clatterlabs.com/privacy",
+    "termsOfService": "https://www.clatterlabs.com/terms"
+  },
+  "providerCountry": "EG",
+  "category": "app_tools"
+}
