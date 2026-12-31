@@ -1,4 +1,5 @@
 {
+  "headers": { "Organization": "CloudRaker organization" },
   "name": "CloudRaker",
   "description": "Agentic paperwork platform with APIs to parse documents, transcribe audio, classify, extract, fill, redact, redline and sign.",
   "urls": {

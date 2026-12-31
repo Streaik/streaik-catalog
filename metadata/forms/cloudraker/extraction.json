@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CloudRaker",
+  "type": "object",
+  "properties": {
+    "instructions": { "title": "Instructions", "type": "string" },
+    "unit": { "title": "Unit", "type": "string", "enum": ["per_document", "across_documents", "rows_per_document"] },
+    "citations": { "title": "Citations", "type": "boolean" },
+    "judge": { "title": "Judge", "type": "boolean" }
+  }
+}

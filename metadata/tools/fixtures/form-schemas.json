@@ -1,5 +1,17 @@
 {
   "selection": [
+    { "context": { "provider": "asrge", "type": "transcription", "route": "/v1/audio/transcriptions", "model": "asrge/transcribe" }, "schema": "forms/asrge/transcription.json" },
+    { "context": { "provider": "asrge", "type": "transcription", "route": "/api/chat", "model": "asrge/transcribe" }, "schema": "forms/asrge/transcription.json" },
+    { "context": { "provider": "tessera", "type": "speech", "route": "/v1/audio/speech", "model": "tessera/qwen3-tts" }, "schema": "forms/tessera/speech/model/qwen3-tts.json" },
+    { "context": { "provider": "tessera", "type": "speech", "route": "/api/chat", "model": "tessera/qwen3-tts" }, "schema": "forms/tessera/speech/model/qwen3-tts.json" },
+    { "context": { "provider": "tessera", "type": "speech", "route": "/api/speech", "model": "tessera/kokoro-82m" }, "schema": "forms/tessera/speech/model/kokoro-82m.json" },
+    { "context": { "provider": "tessera", "type": "speech", "route": "/v1/audio/speech", "model": "tessera/kokoro-82m" }, "schema": "forms/tessera/speech/model/kokoro-82m.json" },
+    { "context": { "provider": "tessera", "type": "transcription", "route": "/api/chat", "model": "tessera/whisper-large-v3" }, "schema": "forms/tessera/transcription.json" },
+    { "context": { "provider": "tessera", "type": "transcription", "route": "/v1/audio/transcriptions", "model": "tessera/nvidia/parakeet-tdt-0.6b-v3" }, "schema": "forms/tessera/transcription.json" },
+    { "context": { "provider": "tessera", "type": "speech", "route": "/api/speech", "model": "tessera/qwen3-tts" }, "schema": "forms/tessera/speech/model/qwen3-tts.json" },
+    { "context": { "provider": "tessera", "type": "speech", "route": "/api/chat", "model": "tessera/kokoro-82m" }, "schema": "forms/tessera/speech/model/kokoro-82m.json" },
+    { "context": { "provider": "tessera", "type": "transcription", "route": "/api/transcriptions", "model": "tessera/nvidia/canary-1b-v2" }, "schema": "forms/tessera/transcription.json" },
+    { "context": { "provider": "cloudraker", "type": "extraction", "route": "/api/extractions", "model": "cloudraker/extract" }, "schema": "forms/cloudraker/extraction.json" },
     {"context":{"provider":"soynade","type":"language","model":"soynade/oolel-speech-v1","route":"/api/chat"},"schema":"forms/soynade/language/model/oolel-speech-v1.json"},
     {"context":{"provider":"soynade","type":"language","model":"soynade/oolel-speech-v1","route":"/v1/chat/completions"},"schema":"forms/soynade/language/model/oolel-speech-v1.json"},
     {"context":{"provider":"soynade","type":"language","model":"soynade/oolel-speech-v1","route":"/v1/messages"},"schema":"forms/soynade/language/model/oolel-speech-v1.json"},
@@ -3663,6 +3675,10 @@
     {"context":{"provider":"transcrevo","type":"transcription","route":"/api/transcriptions/stream","model":"transcrevo/trv-1","tags":[]},"schema":"forms/transcrevo/transcription.json"}
   ],
   "validation": {
+    "forms/tessera/speech/model/qwen3-tts.json": { "valid": { "voice": "isabella" }, "invalid": { "voice": "alloy" } },
+    "forms/tessera/speech/model/kokoro-82m.json": { "valid": { "voice": "am_echo" }, "invalid": { "voice": "EF_DORA" } },
+    "forms/tessera/transcription.json": { "valid": { "language": "es", "diarize": true }, "invalid": { "num_speakers": 0 } },
+    "forms/cloudraker/extraction.json": { "valid": { "unit": "across_documents" }, "invalid": { "unit": "all" } },
     "forms/soynade/language/model/oolel-speech-v1.json": {"valid":{"target_language":"fr"},"invalid":{"target_language":"bm"}},
     "forms/soynade/transcription.json": {"valid":{"target_language":"en"},"invalid":{"target_language":false}},
     "forms/soynade/speech.json": {"valid":{"language":"bm","reference_voice":"bintou","seed":"9223372036854775807"},"invalid":{"language":"fr","reference_voice":"clara"}},

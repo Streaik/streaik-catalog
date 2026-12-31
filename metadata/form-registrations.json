@@ -469,9 +469,11 @@
     "/api/speech/stream",
     "/v1/audio/speech"
   ],
-  "forms/asrge/transcription.json": [
-    "/api/transcriptions"
-  ],
+  "forms/asrge/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
+  "forms/cloudraker/extraction.json": ["/api/extractions"],
+  "forms/tessera/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
+  "forms/tessera/speech/model/qwen3-tts.json": ["/api/speech", "/v1/audio/speech", "/api/chat"],
+  "forms/tessera/speech/model/kokoro-82m.json": ["/api/speech", "/v1/audio/speech", "/api/chat"],
   "forms/deepscript/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/rucherio/transcription.json": [
     "/api/transcriptions",

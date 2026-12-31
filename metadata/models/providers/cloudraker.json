@@ -1,0 +1,8 @@
+{
+  "object": "list",
+  "data": [
+    { "id": "cloudraker/parse", "object": "model", "owned_by": "CloudRaker", "name": "Parse", "type": "language", "description": "Read a document as Markdown and structured JSON." },
+    { "id": "cloudraker/extract", "object": "model", "owned_by": "CloudRaker", "name": "Extract", "type": "extraction", "description": "Extract structured data from documents." },
+    { "id": "cloudraker/transcribe", "object": "model", "owned_by": "CloudRaker", "name": "Transcribe", "type": "transcription", "description": "Transcribe audio or video with timestamps." }
+  ]
+}

@@ -32,6 +32,9 @@ public static class ProviderCatalog
 
     public static JsonObject? ReadModels(string providerId) => Read($"models/providers/{providerId}.json")?.AsObject();
 
+    public static JsonObject? ReadModelForm(string providerId, string type, string model) =>
+        Read($"forms/{providerId}/{type}/model/{model}.json")?.AsObject();
+
     private static JsonNode? Read(string resource)
     {
         using var stream = typeof(ProviderCatalog).Assembly.GetManifestResourceStream(resource);

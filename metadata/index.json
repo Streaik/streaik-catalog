@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "9f80677a11608e38b3f3324b97ed100bcda1be75da4dc978ecc8bb96f523c8cd"
+      "sha256": "137218aa307b35a8d303983ba2a29f4db28d4e81a06f8e39c933e4940dc58ae5"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -160,6 +160,10 @@
     {
       "file": "forms/cloudecodes/language.json",
       "sha256": "46ac1ffa3b2b9a4e53f420e2146fbf0218b5cff88a337667af110d211d31ce4e"
+    },
+    {
+      "file": "forms/cloudraker/extraction.json",
+      "sha256": "397b8fefc6f1620f0dd71ef4bd7802cb94db3eb3cf77ec313f0414c4a98cb519"
     },
     {
       "file": "forms/cognariai/speech.json",
@@ -618,6 +622,18 @@
       "sha256": "e1ac6de53b56a96ee71211837aa8804d1ecf2bb804a039aa06bc94233981ec70"
     },
     {
+      "file": "forms/tessera/speech/model/kokoro-82m.json",
+      "sha256": "876704c7c8577c1fe5dd48019c3fc366946a2b07d7750e37ec427cfcb3836fef"
+    },
+    {
+      "file": "forms/tessera/speech/model/qwen3-tts.json",
+      "sha256": "e027cbe6d1ff824a00c7e95b4b73ce51b549edbd90a2d86c1fb06c1e7c16a0a0"
+    },
+    {
+      "file": "forms/tessera/transcription.json",
+      "sha256": "9ece942688b0465ff52f2efa0900903ddfc01568a62ff0cd221c5b1640bb2814"
+    },
+    {
       "file": "forms/thaura/language.json",
       "sha256": "8655374f02e7ba3e02a6d70857e88ef4160a7b9f0493b8e1433831c019c4b737"
     },
@@ -804,6 +820,10 @@
     {
       "file": "models/providers/cline.json",
       "sha256": "b30c56a29492e74a651dd9227b92b0899ebbb8897f845a22d80cf98d2e23b879"
+    },
+    {
+      "file": "models/providers/cloudraker.json",
+      "sha256": "11f88f6847396252c2a813941fcec14c2829547088ec7cd4b45c7a2710acc964"
     },
     {
       "file": "models/providers/cognariai.json",
@@ -2447,7 +2467,7 @@
     },
     {
       "file": "providers/cloudraker.json",
-      "sha256": "72a42ee854f9cdcc3e218b14e720d4b19d8dde3b673a1da52018aea0991218f5"
+      "sha256": "04df237649a7bd90af1b0496698a160b54ca4c754a7cd18d37c20dc529c16b8f"
     },
     {
       "file": "providers/cloudrift.json",
