@@ -1,0 +1,21 @@
+{
+  "name": "NgamiaAI",
+  "description": "OpenAI-compatible AI gateway built in Tanzania, with chat, Kiswahili voice, images, embeddings and documents through one API key and TZS credits.",
+  "icons": [
+    {
+      "src": "https://www.ngamia.cc/ngamia-logo-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "urls": {
+    "homepage": "https://ngamia.cc",
+    "docs": "https://docs.ngamia.cc",
+    "console": "https://console.ngamia.cc",
+    "pricing": "https://www.ngamia.cc/pricing",
+    "privacyPolicy": "https://www.ngamia.cc/privacy-policy",
+    "termsOfService": "https://www.ngamia.cc/terms-condition"
+  },
+  "providerCountry": "TZ",
+  "category": "gateway_router"
+}

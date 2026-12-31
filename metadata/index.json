@@ -3311,7 +3311,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d6c2186db4d8e4aef585fcb7d65a424f8991f2c4a68696f282aee243cfc2417d"
+      "sha256": "bf950303bfb3d16e5e8eb4e52509dd9d3e98c018ce34d0a7f08820bb1cdaa511"
     },
     {
       "file": "providers/indierouter.json",
@@ -4148,6 +4148,10 @@
     {
       "file": "providers/nextbit.json",
       "sha256": "a63a6cdae9407fb2cb1ac95415f2ce0c09c9685da3ef6544e7e5a64ef22c68d0"
+    },
+    {
+      "file": "providers/ngamiaai.json",
+      "sha256": "d3c117a0e125c2c0b37c187cd1342bcb7f2e3b58bfee4753a44fa2765f471c0d"
     },
     {
       "file": "providers/niavoice.json",
