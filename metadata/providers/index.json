@@ -284,6 +284,10 @@
     "file": "tarka.json"
   },
   {
+    "id": "tarout",
+    "file": "tarout.json"
+  },
+  {
     "id": "oneinfer",
     "file": "oneinfer.json"
   },
