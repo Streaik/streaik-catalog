@@ -3331,7 +3331,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "4c0c8224e8467298a70ee9905bb2fc00e314d1a225ddfb0532714fc3df5a49be"
+      "sha256": "ed8c36b33999e4aa36b0ffd3dcb80f5deb59f54a9622934c9388555389639e9d"
     },
     {
       "file": "providers/indierouter.json",
@@ -3488,6 +3488,10 @@
     {
       "file": "providers/keiinference.json",
       "sha256": "ae131d92e54bf38751521f74cf180d1226cc0f86bf8be3a63906f0195cedd5c7"
+    },
+    {
+      "file": "providers/keiki.json",
+      "sha256": "858b0ddaad3d7f039b9c2684a41f109a2ab3f06d7639fa5c4fd881982fde8365"
     },
     {
       "file": "providers/keln.json",

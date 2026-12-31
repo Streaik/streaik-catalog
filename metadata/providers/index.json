@@ -3752,6 +3752,10 @@
     "file": "keiinference.json"
   },
   {
+    "id": "keiki",
+    "file": "keiki.json"
+  },
+  {
     "id": "indierouter",
     "file": "indierouter.json"
   },

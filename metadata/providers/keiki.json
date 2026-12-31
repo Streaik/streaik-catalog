@@ -1,0 +1,22 @@
+{
+  "name": "Keiki",
+  "description": "Keiki gives your agent a number people can text. Build, deploy and scale conversational agents on iMessage, WhatsApp and other messaging channels.",
+  "icons": [
+    {
+      "src": "https://onkeiki.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "urls": {
+    "homepage": "https://onkeiki.com",
+    "docs": "https://onkeiki.com/docs",
+    "pricing": "https://onkeiki.com/pricing",
+    "privacyPolicy": "https://onkeiki.com/privacy",
+    "termsOfService": "https://onkeiki.com/terms"
+  },
+  "providerCountry": "US",
+  "category": "app_tools"
+}
