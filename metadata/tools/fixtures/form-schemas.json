@@ -3717,6 +3717,7 @@
     {"context":{"provider":"vuilabs","type":"speech","route":"/v1/audio/speech","model":"vuilabs/luna-tts-1.5","tags":[]},"schema":"forms/vuilabs/speech.json"}
   ],
   "validation": {
+    "forms/vuilabs/speech.json": {"valid":{"expressivity":"strong","similarity":2,"volume":-1.5,"text_normalization":false},"invalid":{"expressivity":"extreme"}},
     "forms/tessera/speech/model/qwen3-tts.json": { "valid": { "voice": "isabella" }, "invalid": { "voice": "alloy" } },
     "forms/tessera/speech/model/kokoro-82m.json": { "valid": { "voice": "am_echo" }, "invalid": { "voice": "EF_DORA" } },
     "forms/reson8/transcription/model/rumble-2.json": { "valid": { "diarize": true, "max_speakers": 3, "filler_mode": "clean", "number_format": "words" }, "invalid": { "filler_mode": "none" } },
