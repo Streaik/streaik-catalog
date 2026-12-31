@@ -3,6 +3,7 @@
   "description": "Hosted conversational agents with persistent conversation APIs.",
   "urls": {
     "homepage": "https://agentency.com",
+    "pricing": "https://agentency.com/pricing",
     "docs": "https://agentency.com/developers",
     "termsOfService": "https://agentency.com/terms",
     "privacyPolicy": "https://agentency.com/privacy"

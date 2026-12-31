@@ -1795,7 +1795,7 @@
     },
     {
       "file": "providers/agentcommons.json",
-      "sha256": "7124fc1c84f84af1ff22dfba8970f58249667d3b2b7e10e03079a13c26995692"
+      "sha256": "aa5097d6cd90e5429cd5fe61417edebd774239f70d1215597308c79fc1386540"
     },
     {
       "file": "providers/agentcontainer.json",
@@ -1807,7 +1807,7 @@
     },
     {
       "file": "providers/agentency.json",
-      "sha256": "b9121bd24de445030cbd677b182aadcccc9c9dc9da7efe6d955fc40f36b7b579"
+      "sha256": "031e025d5d194a270c0835111acdc18187ac6f21f4e6649d3b408f62d40932bd"
     },
     {
       "file": "providers/agentics.json",
@@ -1967,7 +1967,7 @@
     },
     {
       "file": "providers/amazonbedrock.json",
-      "sha256": "585a4eb899eba7769785fda593240917f7fa8834ea7684488cc3f8ac953f9439"
+      "sha256": "fda2ca2d3fd7ecc14ba8516bf37871647c0d3e273706bb259b90d03399265d75"
     },
     {
       "file": "providers/ambient.json",
@@ -2179,7 +2179,7 @@
     },
     {
       "file": "providers/azure.json",
-      "sha256": "e0d4f77c6f3f10955ca73397c4991b1b9638048543f858408520d7b21291982f"
+      "sha256": "e9d219a8ba65ab6d4526fcfc6a6cfab23bf9c9f99864e313f673c7b68b09a210"
     },
     {
       "file": "providers/baguettebot.json",
@@ -2643,7 +2643,7 @@
     },
     {
       "file": "providers/deepl.json",
-      "sha256": "cfd4df4b58215894ff9e4a0eb254ece6d2a4a63231331ee4ca874a89405dfe6e"
+      "sha256": "04d7ad73bdf0023bdafaa8b0d3bbad96f75a09aa973a6e774eac9ffa5a5cbf22"
     },
     {
       "file": "providers/deepscript.json",
@@ -2651,7 +2651,7 @@
     },
     {
       "file": "providers/deepseek.json",
-      "sha256": "a03f5146f32675140105bbf7be4d1fe9e95ecaf00a4ba01514d5c4bffb2864b1"
+      "sha256": "fc47b50002c39dd96b489eccb6eac79d7a74340fd59b9c105a12de2b4c1608df"
     },
     {
       "file": "providers/depaza.json",
@@ -2987,7 +2987,7 @@
     },
     {
       "file": "providers/generalcompute.json",
-      "sha256": "b35232579556de61774e40107c653870351093293dd7aa35b3f7d72545611d67"
+      "sha256": "709b9bd2db85c3d204a8e60c22090cf3e3e15726ef527cd8b4362018e05e6861"
     },
     {
       "file": "providers/genziai.json",
@@ -3039,7 +3039,7 @@
     },
     {
       "file": "providers/googletranslate.json",
-      "sha256": "8be9ea07841bae543954d30f81dd1bd6f014ab8895aba5eead97ec7037735c9d"
+      "sha256": "ce7ec9ff77abfdcf324d407dabf2aca42883c9b1c091aa7589a00f75b9fec66e"
     },
     {
       "file": "providers/gooseai.json",
@@ -3179,7 +3179,7 @@
     },
     {
       "file": "providers/hinow.json",
-      "sha256": "df824489ab65f46ae1f0e28bae9dc715eccdabf5a44bc5dacbf2f81ca22b9574"
+      "sha256": "09a75e952bb2f6bb5c760e850a284eb812c665fd16249e56b820d8e8050bfeaa"
     },
     {
       "file": "providers/hispeechai.json",
@@ -3215,7 +3215,7 @@
     },
     {
       "file": "providers/huggingface.json",
-      "sha256": "446d6bd6f7b30777ad82ad977b5480419ecce0a67a01c5bf569b5f84243824d1"
+      "sha256": "bd9ffd28e6e2d9c83fd13c62d3fcbc6502865510447d4f46c9355b5744b059a3"
     },
     {
       "file": "providers/humanbrowser.json",
@@ -3759,7 +3759,7 @@
     },
     {
       "file": "providers/mancerai.json",
-      "sha256": "2ca00b76f6582dcafd33f8079fe87631bd67465a5a29fd9f4cfe76a611d5fbfa"
+      "sha256": "52d75a19c77bce9edb33852193ee3e96dce330ee3c5a04d692f4863a071968fa"
     },
     {
       "file": "providers/mangoboost.json",
@@ -3843,7 +3843,7 @@
     },
     {
       "file": "providers/mia21.json",
-      "sha256": "a8f3ccbfe51fe78453a1bd1685dce07f7e874798e1780db1ee434646511ff8c2"
+      "sha256": "856c1d17230c6fbbd7b48b7b499a55341be27d1aca607f9f72482dd496c8cdcf"
     },
     {
       "file": "providers/miapi.json",
@@ -3907,7 +3907,7 @@
     },
     {
       "file": "providers/modal.json",
-      "sha256": "0da1491821535feac4c19bd38c451daa075f3df5f807d1b93a533d168cbdcec2"
+      "sha256": "c61b675f0e52c93d7b27212b147dd7d86026c7358823701a1dbcc34404552c1d"
     },
     {
       "file": "providers/modellix.json",
@@ -4067,7 +4067,7 @@
     },
     {
       "file": "providers/nearai.json",
-      "sha256": "fb7d020db033694b2d7318fa7d677c3739af1dcadd5d35d181cc85a77a660cab"
+      "sha256": "d0881a7abb28bd0a7f79e1d870de8586135ba4dd88eb8a2717eb8d59a6ad169c"
     },
     {
       "file": "providers/nebius.json",
@@ -4163,7 +4163,7 @@
     },
     {
       "file": "providers/nolgia.json",
-      "sha256": "4957d95236b8a2aacc1b2e5c370b5411fce715619d1efd99ccdb4124bc2e56b5"
+      "sha256": "151cef5ed658cad02bf269e2941e2b77a8f480e45c3d142f3a11455397b162e2"
     },
     {
       "file": "providers/nomic.json",
@@ -4371,7 +4371,7 @@
     },
     {
       "file": "providers/opinference.json",
-      "sha256": "c1cad5033d0312d1a626f1ed96888f29f364118d1d1cfa04c7ff79964958b044"
+      "sha256": "963558c820ca0e24e5cd9eef1fe7503e331332dccc7d04b89c9d93c6d379bbea"
     },
     {
       "file": "providers/opperai.json",
@@ -4543,7 +4543,7 @@
     },
     {
       "file": "providers/portkey.json",
-      "sha256": "565459c0478d84a0b45bbcc7f9e852081d6be54fe7330351747bb934834d73e7"
+      "sha256": "4d7d121b43b5e430743a74d4b37326d4416a6a1dbcf5a923d9914bcec2fb6a62"
     },
     {
       "file": "providers/powerspring.json",
@@ -4695,7 +4695,7 @@
     },
     {
       "file": "providers/replicate.json",
-      "sha256": "2b647521ca64326e490579c3964f232a6dc5b64d22b575cc4e270a87346e7c0e"
+      "sha256": "395d783b8a2abe966db8c9934ff12a39438a1b4cf4cf77699fdf3c018a943a64"
     },
     {
       "file": "providers/requesty.json",
@@ -4811,7 +4811,7 @@
     },
     {
       "file": "providers/runware.json",
-      "sha256": "2e6f9ef6e3e3cee093c947308e51779906b5f2b413012d994f598cd8cce2841c"
+      "sha256": "a10bf51e5851f32358964818650cc93f832dacbe74152bcd6ccd809a3379bd00"
     },
     {
       "file": "providers/runway.json",
@@ -4899,7 +4899,7 @@
     },
     {
       "file": "providers/secrypt.json",
-      "sha256": "7590a329dc6154391bcb95119b3938999a447a5f90478837c470538954c81128"
+      "sha256": "a89dd866bd45f0712991f3c2180c314f58ab8ce4c4099722cb2531a6fa5039c5"
     },
     {
       "file": "providers/segmind.json",
@@ -4915,7 +4915,7 @@
     },
     {
       "file": "providers/sennoric.json",
-      "sha256": "29c70225e360ae44e330e8033721bc662657e14a3ee208a9fa0872f642b9269d"
+      "sha256": "280397d30d2930b828211567224ce774d5280779efc3d02ad9ee9fc27e1debef"
     },
     {
       "file": "providers/sensenova.json",
@@ -5279,7 +5279,7 @@
     },
     {
       "file": "providers/telnyx.json",
-      "sha256": "32a3f9a6244f8a3c3e9f6cd43c0fd5fd7da9922a6f987ee6cbedb6ef08ce1e2a"
+      "sha256": "4c4f92a960f4404b6c0f32ce75679dff7636792b750380455c62fcd21fa4e7b3"
     },
     {
       "file": "providers/tembo.json",
@@ -5387,7 +5387,7 @@
     },
     {
       "file": "providers/tokenspend.json",
-      "sha256": "6fb510894eb43f644c6535559ebf709d70c076e384374e63de8d2deef180eb83"
+      "sha256": "4025b82f9955222487de8b86c723b5e6a7fd7bd804ca3108dae255d9d7e87115"
     },
     {
       "file": "providers/tokenware.json",
@@ -5639,7 +5639,7 @@
     },
     {
       "file": "providers/wafer.json",
-      "sha256": "44afe3632ff8cc43bbf7621dc976e6d06dfabf2dfe3d71902900685373c95458"
+      "sha256": "a210428379102363e2435a85a5ecdfb227bb84b3beb4919da972f7c5bac0469a"
     },
     {
       "file": "providers/wai.json",
@@ -5663,7 +5663,7 @@
     },
     {
       "file": "providers/wavespeed.json",
-      "sha256": "dd9f1230cd12daf143411f4e1c5949cf09a5e979a39bca0246345754361defb3"
+      "sha256": "bf30961062c568ba94de30dfba82134d945dd0e7c5cbbfe2a18666d49a2bd0bf"
     },
     {
       "file": "providers/wavetranscribe.json",
@@ -5675,7 +5675,7 @@
     },
     {
       "file": "providers/wayscloud.json",
-      "sha256": "cd2f1d93da06396fa1f1ed82136af997a86955a69e9e33932a8417dc00b17084"
+      "sha256": "0fdbc75edda19a27669000e3926a9e096790872e4515f14cc639d4fbcbf8946d"
     },
     {
       "file": "providers/webcrawlerapi.json",
@@ -5715,7 +5715,7 @@
     },
     {
       "file": "providers/xalen.json",
-      "sha256": "abeaf7977d6beaa5f8029e579416dcd2cafdae4caab989d8ee14664b837c7d09"
+      "sha256": "8f6d7dad084ba021142fdfb9cbae7ccd0f57bd84b63c1560e808842e461c7837"
     },
     {
       "file": "providers/xantly.json",
