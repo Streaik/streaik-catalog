@@ -855,7 +855,7 @@
     },
     {
       "file": "models/providers/avian.json",
-      "sha256": "d3ac7352f33392914c549ce87057cf1d1435f6203a55bf7dc3616fd764b5ba95"
+      "sha256": "1c9cc370ef2da74e6156b52c1b704d8aeaba2352208fe4a432223d9057cf7191"
     },
     {
       "file": "models/providers/bespokelabs.json",
@@ -1479,7 +1479,7 @@
     },
     {
       "file": "pricing/providers/avian.json",
-      "sha256": "eeb85a04d63e8b3d91db98178dc2b8074e63e86a9b6aa331b1c0fd6cdd1dd50f"
+      "sha256": "ba1b41bcb0f45d75c202d90c99c8b9ae82766ce16954b0410927abf1cd57adcd"
     },
     {
       "file": "pricing/providers/axforge.json",

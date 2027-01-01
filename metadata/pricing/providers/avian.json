@@ -1,9 +1,16 @@
 {
+  "avian/deepseek/deepseek-v4.1-flash": {
+    "pricing": {
+      "input": "0.0000001275",
+      "output": "0.00000051",
+      "input_cache_read": "0.00000000255"
+    }
+  },
   "avian/deepseek/deepseek-v4-flash": {
     "pricing": {
-      "input": "0.000000105",
-      "output": "0.00000021",
-      "input_cache_read": "0.000000021"
+      "input": "0.00000014",
+      "output": "0.00000028",
+      "input_cache_read": "0.0000000028"
     }
   },
   "avian/deepseek/deepseek-v4-pro": {
@@ -13,11 +20,25 @@
       "input_cache_read": "0.00000010875"
     }
   },
+  "avian/deepseek/deepseek-v4-pro-0813": {
+    "pricing": {
+      "input": "0.000000561",
+      "output": "0.000001683",
+      "input_cache_read": "0.0000000187"
+    }
+  },
   "avian/deepseek/deepseek-v3.2": {
     "pricing": {
       "input": "0.00000023",
       "output": "0.00000033",
       "input_cache_read": "0.000000012"
+    }
+  },
+  "avian/minimax/minimax-m3": {
+    "pricing": {
+      "input": "0.000000255",
+      "output": "0.00000102",
+      "input_cache_read": "0.000000051"
     }
   },
   "avian/minimax/minimax-m2.5": {
@@ -27,18 +48,53 @@
       "input_cache_read": "0.00000015"
     }
   },
+  "avian/z-ai/glm-5.3": {
+    "pricing": {
+      "input": "0.00000119",
+      "output": "0.00000374",
+      "input_cache_read": "0.000000221"
+    }
+  },
+  "avian/z-ai/glm-5.3-flash": {
+    "pricing": {
+      "input": "0.0000001275",
+      "output": "0.000000425",
+      "input_cache_read": "0.0000000255"
+    }
+  },
+  "avian/z-ai/glm-4.7": {
+    "pricing": {
+      "input": "0.000000388",
+      "output": "0.000001806",
+      "input_cache_read": "0.000000097"
+    }
+  },
   "avian/z-ai/glm-5": {
     "pricing": {
-      "input": "0.00000095",
-      "output": "0.00000255",
-      "input_cache_read": "0.0000002"
+      "input": "0.000000516",
+      "output": "0.000002322",
+      "input_cache_read": "0.000000129"
     }
   },
   "avian/z-ai/glm-5.1": {
     "pricing": {
-      "input": "0.000001",
-      "output": "0.0000032",
-      "input_cache_read": "0.0000002"
+      "input": "0.000000743",
+      "output": "0.000002971",
+      "input_cache_read": "0.000000186"
+    }
+  },
+  "avian/z-ai/glm-5.2": {
+    "pricing": {
+      "input": "0.000000495",
+      "output": "0.000001733",
+      "input_cache_read": "0.000000124"
+    }
+  },
+  "avian/moonshotai/kimi-k3": {
+    "pricing": {
+      "input": "0.00000255",
+      "output": "0.00001275",
+      "input_cache_read": "0.000000255"
     }
   },
   "avian/moonshotai/kimi-k2.5": {
@@ -53,6 +109,27 @@
       "input": "0.00000095",
       "output": "0.000004",
       "input_cache_read": "0.00000016"
+    }
+  },
+  "avian/xiaomi/mimo-v2.6-flash": {
+    "pricing": {
+      "input": "0.00000014",
+      "output": "0.00000028",
+      "input_cache_read": "0.0000000028"
+    }
+  },
+  "avian/xiaomi/mimo-v2.6-pro": {
+    "pricing": {
+      "input": "0.00000036975",
+      "output": "0.0000007395",
+      "input_cache_read": "0.00000000306"
+    }
+  },
+  "avian/xiaomi/mimo-v2.5-pro": {
+    "pricing": {
+      "input": "0.00000036975",
+      "output": "0.0000007395",
+      "input_cache_read": "0.00000000306"
     }
   }
 }

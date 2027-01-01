@@ -2,6 +2,14 @@
   "object": "list",
   "data": [
     {
+      "id": "avian/deepseek/deepseek-v4.1-flash",
+      "object": "model",
+      "owned_by": "DeepSeek",
+      "name": "deepseek-v4.1-flash",
+      "type": "language",
+      "context_window": 1048576
+    },
+    {
       "id": "avian/deepseek/deepseek-v4-flash",
       "object": "model",
       "owned_by": "DeepSeek",
@@ -18,12 +26,28 @@
       "context_window": 1000000
     },
     {
+      "id": "avian/deepseek/deepseek-v4-pro-0813",
+      "object": "model",
+      "owned_by": "DeepSeek",
+      "name": "deepseek-v4-pro-0813",
+      "type": "language",
+      "context_window": 1000000
+    },
+    {
       "id": "avian/deepseek/deepseek-v3.2",
       "object": "model",
       "owned_by": "DeepSeek",
       "name": "deepseek-v3.2",
       "type": "language",
-      "context_window": 163000
+      "context_window": 163840
+    },
+    {
+      "id": "avian/minimax/minimax-m3",
+      "object": "model",
+      "owned_by": "MiniMax",
+      "name": "minimax-m3",
+      "type": "language",
+      "context_window": 524288
     },
     {
       "id": "avian/minimax/minimax-m2.5",
@@ -31,23 +55,63 @@
       "owned_by": "MiniMax",
       "name": "minimax-m2.5",
       "type": "language",
-      "context_window": 196000
+      "context_window": 196608
+    },
+    {
+      "id": "avian/z-ai/glm-5.3",
+      "object": "model",
+      "owned_by": "Zhipu AI",
+      "name": "glm-5.3",
+      "type": "language",
+      "context_window": 1048576
+    },
+    {
+      "id": "avian/z-ai/glm-5.3-flash",
+      "object": "model",
+      "owned_by": "Zhipu AI",
+      "name": "glm-5.3-flash",
+      "type": "language",
+      "context_window": 1048576
+    },
+    {
+      "id": "avian/z-ai/glm-4.7",
+      "object": "model",
+      "owned_by": "Zhipu AI",
+      "name": "glm-4.7",
+      "type": "language",
+      "context_window": 202752
     },
     {
       "id": "avian/z-ai/glm-5",
       "object": "model",
-      "owned_by": "Z.AI",
+      "owned_by": "Zhipu AI",
       "name": "glm-5",
       "type": "language",
-      "context_window": 205000
+      "context_window": 204800
     },
     {
       "id": "avian/z-ai/glm-5.1",
       "object": "model",
-      "owned_by": "Z.AI",
+      "owned_by": "Zhipu AI",
       "name": "glm-5.1",
       "type": "language",
-      "context_window": 202000
+      "context_window": 202752
+    },
+    {
+      "id": "avian/z-ai/glm-5.2",
+      "object": "model",
+      "owned_by": "Zhipu AI",
+      "name": "glm-5.2",
+      "type": "language",
+      "context_window": 1048576
+    },
+    {
+      "id": "avian/moonshotai/kimi-k3",
+      "object": "model",
+      "owned_by": "Moonshot AI",
+      "name": "kimi-k3",
+      "type": "language",
+      "context_window": 1048576
     },
     {
       "id": "avian/moonshotai/kimi-k2.5",
@@ -55,7 +119,7 @@
       "owned_by": "Moonshot AI",
       "name": "kimi-k2.5",
       "type": "language",
-      "context_window": 262000
+      "context_window": 262144
     },
     {
       "id": "avian/moonshotai/kimi-k2.6",
@@ -63,7 +127,31 @@
       "owned_by": "Moonshot AI",
       "name": "kimi-k2.6",
       "type": "language",
-      "context_window": 262000
+      "context_window": 262144
+    },
+    {
+      "id": "avian/xiaomi/mimo-v2.6-flash",
+      "object": "model",
+      "owned_by": "Xiaomi",
+      "name": "mimo-v2.6-flash",
+      "type": "language",
+      "context_window": 1048576
+    },
+    {
+      "id": "avian/xiaomi/mimo-v2.6-pro",
+      "object": "model",
+      "owned_by": "Xiaomi",
+      "name": "mimo-v2.6-pro",
+      "type": "language",
+      "context_window": 1048576
+    },
+    {
+      "id": "avian/xiaomi/mimo-v2.5-pro",
+      "object": "model",
+      "owned_by": "Xiaomi",
+      "name": "mimo-v2.5-pro",
+      "type": "language",
+      "context_window": 1048576
     }
   ]
 }
