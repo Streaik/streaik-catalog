@@ -1,0 +1,13 @@
+{
+  "name": "GenPlenty",
+  "description": "Generate images from text, animate stills with motion prompts and check credit estimates before rendering.",
+  "urls": {
+    "homepage": "https://genplenty.com",
+    "docs": "https://github.com/CreativeValue/genplenty-mcp",
+    "pricing": "https://genplenty.com/pricing",
+    "privacyPolicy": "https://genplenty.com/privacy",
+    "termsOfService": "https://genplenty.com/terms"
+  },
+  "providerCountry": "HK",
+  "category": "media_voice"
+}
