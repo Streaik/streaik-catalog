@@ -1931,7 +1931,7 @@
     },
     {
       "file": "providers/agentcommons.json",
-      "sha256": "aa5097d6cd90e5429cd5fe61417edebd774239f70d1215597308c79fc1386540"
+      "sha256": "023eca1d00777c5cfbdab71d05dd6c74a119540477cf40fd6fba9d32018e572c"
     },
     {
       "file": "providers/agentcontainer.json",
@@ -3379,7 +3379,7 @@
     },
     {
       "file": "providers/horayai.json",
-      "sha256": "1670560c014f272bbdd0a316bed8472afc3d31a35d872ce437363037cc75fd1b"
+      "sha256": "6e0e97e7c9fe97c6ee04c973e9f69a9129e14d76cf0649cd989241e7268c914f"
     },
     {
       "file": "providers/hostinuz.json",
