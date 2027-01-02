@@ -1722,6 +1722,10 @@
       "sha256": "526debf45a17e8399a64d09ca580da5fc0f00833ec9e6062f2a6823d847fbec5"
     },
     {
+      "file": "pricing/providers/mixedbread.json",
+      "sha256": "547981a39b7dfea8a5a72efc8fdfaa4f9ea641fd281f73410211e3778b475cd4"
+    },
+    {
       "file": "pricing/providers/monica/image.json",
       "sha256": "a7380a71ced7799636349ce80a99a7252784bc7ebd51344b34313f0f01f323dc"
     },
