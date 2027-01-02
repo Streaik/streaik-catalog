@@ -2578,10 +2578,6 @@
       "sha256": "bef0aeed7ffc66d2eca6276cf587cfce705b10d2562d039a402447fd76da60b9"
     },
     {
-      "file": "providers/clarifai.json",
-      "sha256": "80b000a1f3e3cfe7635e72890b3efd0666b496b309a084bb1b01e652becbde05"
-    },
-    {
       "file": "providers/classairouter.json",
       "sha256": "c44b2fdefdbd64a80b686009074dbcc0fbff1cb85e2718f7b5379f1a5971394e"
     },
@@ -3475,7 +3471,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "a445972d5995b7d08a8f2e8fa0e2b01032754bb03984f5f234d1072e276dc94f"
+      "sha256": "7eaa719381daa6570cad3f53d93247c9da3e8fbf5c4240b59a9f8e4e01589e0a"
     },
     {
       "file": "providers/indierouter.json",

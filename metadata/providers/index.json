@@ -3006,11 +3006,7 @@
   {
     "id": "lighton",
     "file": "lighton.json"
-  },
-  {
-    "id": "clarifai",
-    "file": "clarifai.json"
-  },
+  }, 
   {
     "id": "mangoboost",
     "file": "mangoboost.json"
