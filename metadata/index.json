@@ -1030,6 +1030,10 @@
       "sha256": "1a389159160b337a4e86e41bc307e15d428175442147dfb6aead50c12fe16b7c"
     },
     {
+      "file": "models/providers/helyxai.json",
+      "sha256": "f06661a7c2a03e8da3c523f660f41d6508c010320bf3c0c91047f30e78ac0102"
+    },
+    {
       "file": "models/providers/hispeechai.json",
       "sha256": "aa2d9023e2bfeda202179911d4949698a774e749644cd643aac10e95d160558b"
     },
@@ -1648,6 +1652,10 @@
     {
       "file": "pricing/providers/groq.json",
       "sha256": "39e2c62adce4d77cb8dbf74a61373b734af8ba90a389d05467e92bb3f8e9ae27"
+    },
+    {
+      "file": "pricing/providers/helyxai.json",
+      "sha256": "e715d943be1849e5eb15d1944cbfbe54b4337cd21b09efbc798038f88e2245d2"
     },
     {
       "file": "pricing/providers/hispeechai.json",

@@ -1,0 +1,77 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "helyxai/agnes-3.0-flash",
+      "object": "model",
+      "owned_by": "Agnes",
+      "name": "Agnes 3.0 Flash",
+      "type": "language",
+      "context_window": 512000,
+      "max_tokens": 65536
+    },
+    {
+      "id": "helyxai/deepseek-v4.1-flash",
+      "object": "model",
+      "owned_by": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash",
+      "type": "language",
+      "context_window": 270000,
+      "max_tokens": 65536
+    },
+    {
+      "id": "helyxai/gemini-3.1-flash-lite",
+      "object": "model",
+      "owned_by": "Google",
+      "name": "Gemini 3.1 Flash Lite",
+      "type": "language",
+      "context_window": 1000000,
+      "max_tokens": 65536
+    },
+    {
+      "id": "helyxai/gemma-4-31B-it",
+      "object": "model",
+      "owned_by": "Google",
+      "name": "Gemma4 31B",
+      "type": "language",
+      "context_window": 262000,
+      "max_tokens": 8192
+    },
+    {
+      "id": "helyxai/glm-5.3-flash",
+      "object": "model",
+      "owned_by": "Zhipu AI",
+      "name": "GLM-5.3 Flash",
+      "type": "language",
+      "context_window": 500000,
+      "max_tokens": 65536
+    },
+    {
+      "id": "helyxai/grok-4.3",
+      "object": "model",
+      "owned_by": "xAI",
+      "name": "Grok 4.3",
+      "type": "language",
+      "context_window": 1000000,
+      "max_tokens": 128000
+    },
+    {
+      "id": "helyxai/grok-build-0.1",
+      "object": "model",
+      "owned_by": "xAI",
+      "name": "Grok Build 0.1",
+      "type": "language",
+      "context_window": 256000,
+      "max_tokens": 128000
+    },
+    {
+      "id": "helyxai/muse-spark-1.1",
+      "object": "model",
+      "owned_by": "Meta",
+      "name": "Muse Spark 1.1",
+      "type": "language",
+      "context_window": 1000000,
+      "max_tokens": 128000
+    }
+  ]
+}
