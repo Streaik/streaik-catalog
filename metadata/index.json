@@ -1818,6 +1818,10 @@
       "sha256": "5994d2d54d0de564fc711114b23788f8ab3f8e99df06c6e6e634cb2cb959e37c"
     },
     {
+      "file": "pricing/providers/textsynth.json",
+      "sha256": "2f7fa51c356612f3b5cb5d4f7404537be236f6777dcf64885d8c1aaa157d5e69"
+    },
+    {
       "file": "pricing/providers/thaura.json",
       "sha256": "eef3f17422e5352c6e4af6256792a25fddbeda926fa2dca75c9dfab4b90f0ae7"
     },
