@@ -53,6 +53,35 @@
     },
     "category": { "enum": ["model_provider", "gateway_router", "inference_compute", "media_voice", "search_data", "app_tools"] },
     "apiBaseUrl": { "type": "string" },
+    "modelDiscovery": {
+      "description": "Discovery only. Match native IDs case-insensitively before adding the provider prefix.",
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "excludeSuffix": { "type": "string", "minLength": 1 },
+        "languageOnlyIds": {
+          "description": "Exact native IDs listed only as language, regardless of advertised output modalities.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "languageFamilies": {
+          "description": "First matching family (exact ID or followed by a dash or dot). Supply language for generic types and context only when missing; never override a specific modality.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "contextWindow": { "type": "integer", "minimum": 1 }
+            }
+          }
+        }
+      }
+    },
     "endpoints": {
       "description": "Provider API paths grouped by Streaik model type. Informational; not a client or gateway allowlist.",
       "type": "object",

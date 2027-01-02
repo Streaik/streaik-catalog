@@ -25,6 +25,12 @@
     "World"
   ],
   "apiBaseUrl": "https://api.moonshot.ai",
+  "modelDiscovery": {
+    "languageFamilies": [
+      { "id": "kimi-k3", "contextWindow": 1048576 },
+      { "id": "kimi" }
+    ]
+  },
   "endpoints": {
     "language": [
       "/v1/chat/completions",
