@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "b8c30427f72f0ca472f31e0236cbb68f572c6e3e94c7e9cff4075f6f0041c61d"
+      "sha256": "80372ab12eac7c2393e48d7b9b2be291e154f112f6793ecf176aff65b7244929"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -392,6 +392,10 @@
     {
       "file": "forms/morph/transcription/model/morph-transcribe.json",
       "sha256": "dc9e8a1de8b24a1b74bc22a318ae22e8b9851e0f545a04f924d05aca0c5dccb8"
+    },
+    {
+      "file": "forms/morse/language.json",
+      "sha256": "01073c40f347d5dc80549ea63c5eb90ca89cc5b6c13f62d24cc7240101d54ef8"
     },
     {
       "file": "forms/moses/speech.json",

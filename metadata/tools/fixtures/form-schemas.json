@@ -1,5 +1,9 @@
 {
   "selection": [
+    { "context": { "provider": "morse", "type": "language", "model": "morse/moonshotai/kimi-k3", "route": "/api/chat" }, "schema": "forms/morse/language.json" },
+    { "context": { "provider": "morse", "type": "language", "model": "morse/kimi-k3", "route": "/v1/chat/completions" }, "schema": "forms/morse/language.json" },
+    { "context": { "provider": "morse", "type": "language", "model": "morse/kimi-k3", "route": "/v1/messages" }, "schema": "forms/morse/language.json" },
+    { "context": { "provider": "morse", "type": "language", "model": "morse/kimi-k3", "route": "/v1/responses" }, "schema": "forms/morse/language.json" },
     {
       "context": {
         "provider": "returnzero",
@@ -5469,6 +5473,13 @@
     }
   ],
   "validation": {
+    "forms/morse/language.json": {
+      "valid": {
+        "provider": { "min_privacy": "tee", "allow_fallbacks": false, "max_price": { "prompt": 0.15, "completion": 0.6 } },
+        "privacy_veil": { "report": true, "restore": "none" }
+      },
+      "invalid": { "provider": { "min_privacy": "e2ee" } }
+    },
     "forms/orbitali/audio.json": {
       "valid": { "context": { "scenario": "law-firms", "locale": "es-ES" } },
       "invalid": { "context": { "scenario": "Not Valid" } }

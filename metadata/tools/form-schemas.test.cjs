@@ -10,6 +10,15 @@ const formFiles = new Set(require('../index.json').files.map(({ file }) => file)
 
 const ajv = new Ajv({ strict: true, strictTypes: false, allErrors: true, ownProperties: true });
 const validators = new Map();
+test('Morse supports native privacy floors and optional boolean or structured Veil settings', () => {
+  const validate = validator('forms/morse/language.json');
+  for (const min_privacy of ['anon', 'private', 'tee'])
+    for (const privacy_veil of [false, true, { restore: 'none' }, { report: true, restore: 'prose' }])
+      assert.equal(validate({ provider: { min_privacy }, privacy_veil }), true);
+  assert.equal(validate({ privacy_veil: { restore: 'all' } }), false);
+  assert.equal(validate({ provider: { allow_fallbacks: 'false' } }), false);
+});
+
 test('OpenAI language accepts native Persistent and Clock settings', () => {
   const validate = validator('forms/openai/language.json');
   const persistent = { deadline: '24h' };

@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "provider": {
+      "type": "object",
+      "title": "Routing",
+      "properties": {
+        "min_privacy": { "type": "string", "title": "Minimum privacy", "enum": ["anon", "private", "tee"] },
+        "allow_fallbacks": { "type": "boolean", "title": "Allow fallbacks" },
+        "max_price": {
+          "type": "object",
+          "title": "Max USD per million tokens",
+          "properties": {
+            "prompt": { "type": "number", "title": "Prompt" },
+            "completion": { "type": "number", "title": "Completion" }
+          }
+        }
+      }
+    },
+    "privacy_veil": {
+      "title": "Privacy Veil",
+      "oneOf": [
+        { "title": "Off", "const": false },
+        { "title": "On", "const": true },
+        { "title": "Restore prose", "const": { "restore": "prose" } },
+        { "title": "Restore prose and report", "const": { "report": true, "restore": "prose" } },
+        { "title": "Keep placeholders", "const": { "restore": "none" } },
+        { "title": "Keep placeholders and report", "const": { "report": true, "restore": "none" } }
+      ]
+    }
+  }
+}
