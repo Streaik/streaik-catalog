@@ -5407,7 +5407,7 @@
     },
     {
       "file": "providers/stepfun.json",
-      "sha256": "43794528eeb8439f24d81c8de92c507ffb83e5514b7f8b777fe1a773ef1f00b4"
+      "sha256": "2c646e12b6903a439b6a80d85a36cfc81258955aea936efa02735f43de157e72"
     },
     {
       "file": "providers/storkai.json",
@@ -5823,7 +5823,7 @@
     },
     {
       "file": "providers/verda.json",
-      "sha256": "5407b448ad0346c900cb76510ea438f03b026514e4bbc98b74becd375c4a655c"
+      "sha256": "636ef3177696f2c16843cdbf23d35135f6fafdf96f1ae0676a5005d3cb5786ba"
     },
     {
       "file": "providers/via.json",
