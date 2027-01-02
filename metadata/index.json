@@ -1891,7 +1891,7 @@
     },
     {
       "file": "provider.schema.json",
-      "sha256": "a5b44d6fbd4c846552049af18d95d8fec50957fa69c46cd8deaacb487c304ab8"
+      "sha256": "e2e9eb32d535e1e762c2803dfb1cef57003fb4b5d62f0a936d11238a9d305d56"
     },
     {
       "file": "providers/302ai.json",
@@ -4163,7 +4163,7 @@
     },
     {
       "file": "providers/moonshot.json",
-      "sha256": "530513f7d02c5001595766eaac7bc91c0697c66de21976e813ea974bb8eaa2b8"
+      "sha256": "ebfc914d658f7cb8a700761f67c0a0948848024a6b5704f07e10b4d8b839ba9c"
     },
     {
       "file": "providers/morph.json",
@@ -4583,7 +4583,7 @@
     },
     {
       "file": "providers/openrouter.json",
-      "sha256": "6888f8d107d70b9899e9e20a5041622f9e512b4d1229480a6a6574fd0b03b80f"
+      "sha256": "c5de313067486570c01c3fbac1c180fd71bc346582a5b18971f8bffccd7c6384"
     },
     {
       "file": "providers/openspeech.json",

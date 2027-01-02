@@ -6,10 +6,6 @@
   "category": "gateway_router",
   "inferenceRegions": ["World"],
   "apiBaseUrl": "https://openrouter.ai/api",
-  "modelDiscovery": {
-    "excludeSuffix": ":batch",
-    "languageOnlyIds": ["openrouter/auto", "openrouter/auto-code", "openrouter/auto-beta"]
-  },
   "endpoints": {
     "language": ["/v1/chat/completions"]
   }
