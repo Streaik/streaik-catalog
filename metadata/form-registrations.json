@@ -35,7 +35,7 @@
   "forms/fourhz/audio.json": ["fourhz"],
   "forms/fourhz/transcription/model/fourhz-spectrum.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
   "forms/fourhz/transcription/model/fourhz-focus.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat", "websocket"],
-  "forms/siema_ai/language.json": ["/api/chat", "/v1/chat/completions"],
+  "forms/siemaai/language.json": ["/api/chat", "/v1/chat/completions"],
   "forms/voicelab/transcription.json": ["/api/transcriptions", "/v1/audio/transcriptions", "/api/chat"],
   "forms/voicelab/transcription/model/stt.json": ["websocket"],
   "forms/voicelab/transcription/model/sado-v2-live.json": ["webrtc"],

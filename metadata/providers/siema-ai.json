@@ -1,5 +1,5 @@
 {
-  "name": "siema_ai",
+  "name": "siemaai",
   "description": "OpenAI-compatible API for open-weight language models optimized for Polish, including Bielik and Qwen, with prepaid PLN billing, no prompt storage and processing within the European Union.",
   "urls": {
     "homepage": "https://siema-ai.pl",

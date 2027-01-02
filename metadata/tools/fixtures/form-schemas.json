@@ -846,21 +846,21 @@
     },
     {
       "context": {
-        "provider": "siema_ai",
+        "provider": "siemaai",
         "type": "language",
-        "model": "siema_ai/qwen/qwen3.8-27b",
+        "model": "siemaai/qwen/qwen3.8-27b",
         "route": "/api/chat"
       },
-      "schema": "forms/siema_ai/language.json"
+      "schema": "forms/siemaai/language.json"
     },
     {
       "context": {
-        "provider": "siema_ai",
+        "provider": "siemaai",
         "type": "language",
-        "model": "siema_ai/qwen/qwen3.8-27b",
+        "model": "siemaai/qwen/qwen3.8-27b",
         "route": "/v1/chat/completions"
       },
-      "schema": "forms/siema_ai/language.json"
+      "schema": "forms/siemaai/language.json"
     },
     {
       "context": {
@@ -5827,7 +5827,7 @@
         ]
       }
     },
-    "forms/siema_ai/language.json": {
+    "forms/siemaai/language.json": {
       "valid": {
         "reasoning_effort": "none"
       },

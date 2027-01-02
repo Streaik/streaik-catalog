@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "80372ab12eac7c2393e48d7b9b2be291e154f112f6793ecf176aff65b7244929"
+      "sha256": "502a8ef46f69185616b152198850291b4c2f5ceb530896b2dd3a9355d614d598"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -590,8 +590,8 @@
       "sha256": "8cd19dc63f1fc6ae3b96464929cf69e38e064ff186bb6be579f127348012065c"
     },
     {
-      "file": "forms/siema_ai/language.json",
-      "sha256": "a185d0b4097ba53462fa49ea289bb1846af5f240833936f9d4f6aabda72a974f"
+      "file": "forms/siemaai/language.json",
+      "sha256": "c540122d43bd05e141b97f0f4aa293a3d952ab459a9de682a266644159a3bbd0"
     },
     {
       "file": "forms/simular/language.json",
@@ -3471,7 +3471,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "7eaa719381daa6570cad3f53d93247c9da3e8fbf5c4240b59a9f8e4e01589e0a"
+      "sha256": "752f6fe34f143454d14170945efe9cd20fd95cd8c2878f1afd467ed02537b345"
     },
     {
       "file": "providers/indierouter.json",
@@ -5239,7 +5239,7 @@
     },
     {
       "file": "providers/siema-ai.json",
-      "sha256": "0f773ee192fb949e890ac11ab5a560d85170467282708df71340662f96d58834"
+      "sha256": "37be2e0792dff5528bfc8915aebfbfd51c5b7b2859b57d9c40e311be34d253c8"
     },
     {
       "file": "providers/siliconflow.json",
