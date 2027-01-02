@@ -10,8 +10,8 @@
     "homepage": "https://www.hasab.ai",
     "docs": "https://developer.hasab.ai",
     "console": "https://hasab.ai/dashboard",
-    "privacyPolicy": "https://www.hasab.ai/privacy",
-    "termsOfService": "https://www.hasab.ai/terms"
+    "privacyPolicy": "https://www.hasab.ai/privacy-policy",
+    "termsOfService": "https://www.hasab.ai/terms-conditions"
   },
   "providerCountry": "ET",
   "category": "media_voice"

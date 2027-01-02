@@ -2699,7 +2699,7 @@
     },
     {
       "file": "providers/cortecs.json",
-      "sha256": "0e07862154b211b0e8b6f4c96a1fe9256e73e1432954f4e1c164f48864c17377"
+      "sha256": "a53980077ad5c8ba30b586b9d5e78fd42bbf0bc591657fa714c7077c2f67d88b"
     },
     {
       "file": "providers/cortex.json",
@@ -3255,7 +3255,7 @@
     },
     {
       "file": "providers/grunden.json",
-      "sha256": "7ba0000933c0081c9abd1831d7d69de2c784684d7625defd4abcc9815fd9f881"
+      "sha256": "88ad741fc4b49f6c720c46d0193900b54ca8bc408ad886fd5403b649b225b402"
     },
     {
       "file": "providers/gtokens.json",
@@ -3299,7 +3299,7 @@
     },
     {
       "file": "providers/hasabai.json",
-      "sha256": "1e6739ca89d6040dcdf65fdf973a89f90ecf2910e334d17f793c5c1b3665f7be"
+      "sha256": "8410da62a189e473e8967c416d8cc53e8a354952b75082dc35356f1cb897fdb5"
     },
     {
       "file": "providers/hatzai.json",

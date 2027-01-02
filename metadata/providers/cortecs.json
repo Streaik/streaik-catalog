@@ -5,8 +5,8 @@
     "homepage": "https://cortecs.ai",
     "docs": "https://docs.cortecs.ai",
     "pricing": "https://cortecs.ai/pricing",
-    "privacyPolicy": "https://cortecs.ai/privacyPolicy",
-    "termsOfService": "https://cortecs.ai/termsOfUse"
+    "privacyPolicy": "https://cortecs.ai/privacy-policy",
+    "termsOfService": "https://cortecs.ai/terms-and-conditions"
   },
   "providerCountry": "AT",
   "category": "gateway_router",
