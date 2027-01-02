@@ -3170,6 +3170,10 @@
       "sha256": "709b9bd2db85c3d204a8e60c22090cf3e3e15726ef527cd8b4362018e05e6861"
     },
     {
+      "file": "providers/genplenty.json",
+      "sha256": "705f34f5e6529959ac017c13a6810b956a8ca717872047ba0c18b341f051c38e"
+    },
+    {
       "file": "providers/genziai.json",
       "sha256": "68cd5ff707ccd2b62db9e731da9cc4ca0eadee4f24eeb701879ac5bd89a96c90"
     },
@@ -3467,7 +3471,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "d6d4f13a5e58db7ebf8938835da6bc97ab4f621f9c211b08a24ed21418cb8ad9"
+      "sha256": "a445972d5995b7d08a8f2e8fa0e2b01032754bb03984f5f234d1072e276dc94f"
     },
     {
       "file": "providers/indierouter.json",

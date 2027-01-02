@@ -4226,5 +4226,9 @@
   {
     "id": "deepslate",
     "file": "deepslate.json"
+  },
+  {
+    "id": "genplenty",
+    "file": "genplenty.json"
   }
 ]
