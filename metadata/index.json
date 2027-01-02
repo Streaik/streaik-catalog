@@ -1227,7 +1227,7 @@
     },
     {
       "file": "models/providers/runway.json",
-      "sha256": "9806ee3b657b20db75581ac9a6ed6fa78829db305b31b4b7dd1cc36576038ee3"
+      "sha256": "293a6312bcd6fb4654d02d122d67f6e6f39cdb2d25cac30e9a9a38f40210ddea"
     },
     {
       "file": "models/providers/s2speech.json",
