@@ -395,6 +395,10 @@
     "/v1/images/generations",
     "/v1/images/edits"
   ],
+  "forms/openrouter/language.json": [
+    "/api/chat",
+    "/v1/responses"
+  ],
   "forms/openpaths/language.json": [
     "/api/chat",
     "/v1/chat/completions",

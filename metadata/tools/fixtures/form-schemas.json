@@ -4522,6 +4522,26 @@
     },
     {
       "context": {
+        "provider": "openrouter",
+        "type": "language",
+        "route": "/api/chat",
+        "model": "openrouter/vendor/model",
+        "tags": []
+      },
+      "schema": "forms/openrouter/language.json"
+    },
+    {
+      "context": {
+        "provider": "openrouter",
+        "type": "language",
+        "route": "/v1/responses",
+        "model": "openrouter/vendor/model",
+        "tags": []
+      },
+      "schema": "forms/openrouter/language.json"
+    },
+    {
+      "context": {
         "provider": "openpaths",
         "type": "language",
         "route": "/api/chat",
@@ -7082,6 +7102,20 @@
       "invalid": {
         "output_format": "bmp"
       }
+    },
+    "forms/openrouter/language.json": {
+      "valid": {
+        "provider": { "order": ["openai", "azure"], "allow_fallbacks": false, "require_parameters": true, "data_collection": "deny", "zdr": true, "tee": false },
+        "service_tier": "ultrafast",
+        "tools": [
+          { "type": "openrouter:web_search", "parameters": { "engine": "perplexity", "max_results": 5 } },
+          { "type": "openrouter:web_fetch", "parameters": { "engine": "openrouter", "max_uses": 2 } },
+          { "type": "openrouter:image_generation", "parameters": { "model": "vendor/image", "size": "1024x1024", "quality": "high" } },
+          { "type": "openrouter:datetime", "parameters": { "timezone": "Europe/Amsterdam" } },
+          { "type": "openrouter:advisor", "parameters": { "model": "vendor/advisor", "instructions": "Review" } }
+        ]
+      },
+      "invalid": { "tools": [{ "type": "openrouter:web_fetch", "parameters": { "engine": "perplexity" } }] }
     },
     "forms/openpaths/language.json": {
       "valid": {

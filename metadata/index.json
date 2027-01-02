@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "502a8ef46f69185616b152198850291b4c2f5ceb530896b2dd3a9355d614d598"
+      "sha256": "29777079aa7eeeec36039c087791eb81c0ab9ef1efa35342ffc77320885396c7"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -492,6 +492,10 @@
     {
       "file": "forms/openrouter/image.json",
       "sha256": "117aa22da9995879ae3d5c34f38ad260921b0c295f57b251dee3c6eaf3a398f5"
+    },
+    {
+      "file": "forms/openrouter/language.json",
+      "sha256": "5486a2e6eae5beab152cf0597f3fefa6b5cd750cb29f0bd0963fd621cbeb5ecc"
     },
     {
       "file": "forms/openspeech/speech.json",

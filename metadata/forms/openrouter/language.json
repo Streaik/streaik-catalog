@@ -1,0 +1,224 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenRouter Responses settings",
+  "type": "object",
+  "properties": {
+    "provider": {
+      "title": "Routing",
+      "type": "object",
+      "properties": {
+        "sort": { "title": "Sort", "enum": ["price", "throughput", "latency", "exacto"] },
+        "order": { "title": "Order", "type": "array", "items": { "$ref": "#/definitions/providerSlug" } },
+        "only": { "title": "Only", "type": "array", "items": { "$ref": "#/definitions/providerSlug" } },
+        "ignore": { "title": "Ignore", "type": "array", "items": { "$ref": "#/definitions/providerSlug" } },
+        "allow_fallbacks": { "title": "Allow fallbacks", "type": "boolean" },
+        "require_parameters": { "title": "Require parameters", "type": "boolean" },
+        "data_collection": { "title": "Data collection", "enum": ["allow", "deny"] },
+        "zdr": { "title": "Zero data retention", "type": "boolean" },
+        "tee": { "title": "TEE", "type": "boolean" }
+      }
+    },
+    "service_tier": { "title": "Service tier", "enum": ["auto", "default", "fast", "flex", "priority", "scale", "ultrafast"] },
+    "tools": {
+      "title": "Tools",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": { "type": { "type": "string" } },
+        "required": ["type"],
+        "allOf": [
+          {
+            "if": { "properties": { "type": { "const": "openrouter:web_search" } } },
+            "then": { "properties": { "parameters": {
+              "title": "Web search", "type": "object", "properties": {
+                "engine": { "title": "Engine", "enum": ["auto", "native", "exa", "parallel", "firecrawl", "perplexity"] },
+                "max_results": { "title": "Max results", "type": "integer", "minimum": 1 }
+              }
+            } } }
+          },
+          {
+            "if": { "properties": { "type": { "const": "openrouter:web_fetch" } } },
+            "then": { "properties": { "parameters": {
+              "title": "Web fetch", "type": "object", "properties": {
+                "engine": { "title": "Engine", "enum": ["auto", "native", "openrouter", "exa", "parallel", "firecrawl"] },
+                "max_uses": { "title": "Max uses", "type": "integer", "minimum": 1 }
+              }
+            } } }
+          },
+          {
+            "if": { "properties": { "type": { "const": "openrouter:image_generation" } } },
+            "then": { "properties": { "parameters": {
+              "title": "Image generation", "type": "object", "properties": {
+                "model": { "title": "Model", "type": "string" },
+                "size": { "title": "Size", "type": "string" },
+                "quality": { "title": "Quality", "enum": ["auto", "low", "medium", "high"] }
+              }
+            } } }
+          },
+          {
+            "if": { "properties": { "type": { "const": "openrouter:datetime" } } },
+            "then": { "properties": { "parameters": {
+              "title": "Date & Time", "type": "object", "properties": {
+                "timezone": { "title": "Time zone", "type": "string" }
+              }
+            } } }
+          },
+          {
+            "if": { "properties": { "type": { "const": "openrouter:advisor" } } },
+            "then": { "properties": { "parameters": {
+              "title": "Advisor", "type": "object", "properties": {
+                "model": { "title": "Model", "type": "string" },
+                "instructions": { "title": "Instructions", "type": "string" }
+              }
+            } } }
+          }
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "providerSlug": {
+      "$comment": "OpenRouter provider names and slugs. Keep saved endpoint-specific and future slugs valid.",
+      "anyOf": [
+        { "const": "ai21", "title": "AI21" },
+        { "const": "aion-labs", "title": "AionLabs" },
+        { "const": "akashml", "title": "AkashML" },
+        { "const": "alchemy", "title": "Alchemy" },
+        { "const": "alibaba", "title": "Alibaba" },
+        { "const": "amazon-bedrock", "title": "Amazon Bedrock" },
+        { "const": "amazon-nova", "title": "Amazon Nova" },
+        { "const": "ambient", "title": "Ambient" },
+        { "const": "antdigital", "title": "Ant Digital" },
+        { "const": "anthropic", "title": "Anthropic" },
+        { "const": "anyscale", "title": "Anyscale" },
+        { "const": "arcee-ai", "title": "Arcee AI" },
+        { "const": "assemblyai", "title": "AssemblyAI" },
+        { "const": "atlas-cloud", "title": "AtlasCloud" },
+        { "const": "avian", "title": "Avian" },
+        { "const": "azure", "title": "Azure" },
+        { "const": "baidu", "title": "Baidu" },
+        { "const": "baseten", "title": "BaseTen" },
+        { "const": "black-forest-labs", "title": "Black Forest Labs" },
+        { "const": "celeris", "title": "Celeris" },
+        { "const": "cerebras", "title": "Cerebras" },
+        { "const": "chutes", "title": "Chutes" },
+        { "const": "cirrascale", "title": "Cirrascale" },
+        { "const": "clarifai", "title": "Clarifai" },
+        { "const": "claude-on-aws", "title": "Claude Platform on AWS" },
+        { "const": "cloudflare", "title": "Cloudflare" },
+        { "const": "cohere", "title": "Cohere" },
+        { "const": "confidential-ai", "title": "Confidential AI" },
+        { "const": "coreweave", "title": "CoreWeave" },
+        { "const": "cosine", "title": "Cosine" },
+        { "const": "crucible", "title": "Crucible" },
+        { "const": "crusoe", "title": "Crusoe" },
+        { "const": "darkbloom", "title": "Darkbloom" },
+        { "const": "databricks", "title": "Databricks" },
+        { "const": "decart", "title": "Decart" },
+        { "const": "deepgram", "title": "Deepgram" },
+        { "const": "deepinfra", "title": "DeepInfra" },
+        { "const": "deepseek", "title": "DeepSeek" },
+        { "const": "dekallm", "title": "DekaLLM" },
+        { "const": "digitalocean", "title": "DigitalOcean" },
+        { "const": "doubleword", "title": "Doubleword" },
+        { "const": "elevenlabs", "title": "ElevenLabs" },
+        { "const": "fake-provider", "title": "FakeProvider" },
+        { "const": "featherless", "title": "Featherless" },
+        { "const": "fireworks", "title": "Fireworks" },
+        { "const": "fish-audio", "title": "Fish Audio" },
+        { "const": "friendli", "title": "Friendli" },
+        { "const": "gmicloud", "title": "GMICloud" },
+        { "const": "google-vertex", "title": "Google" },
+        { "const": "google-ai-studio", "title": "Google AI Studio" },
+        { "const": "groq", "title": "Groq" },
+        { "const": "heygen", "title": "HeyGen" },
+        { "const": "hyperbolic", "title": "Hyperbolic" },
+        { "const": "inception", "title": "Inception" },
+        { "const": "inceptron", "title": "Inceptron" },
+        { "const": "inferact-vllm", "title": "Inferact vLLM" },
+        { "const": "inference-net", "title": "InferenceNet" },
+        { "const": "infermatic", "title": "Infermatic" },
+        { "const": "inflection", "title": "Inflection" },
+        { "const": "inworld", "title": "Inworld" },
+        { "const": "io-net", "title": "Io Net" },
+        { "const": "ionstream", "title": "Ionstream" },
+        { "const": "juice", "title": "Juice" },
+        { "const": "krea", "title": "Krea" },
+        { "const": "kt", "title": "KT" },
+        { "const": "langchain", "title": "LangChain" },
+        { "const": "liquid", "title": "Liquid" },
+        { "const": "makora", "title": "Makora" },
+        { "const": "mancer", "title": "Mancer 2" },
+        { "const": "mara", "title": "Mara" },
+        { "const": "meta", "title": "Meta" },
+        { "const": "minimax", "title": "Minimax" },
+        { "const": "mistral", "title": "Mistral" },
+        { "const": "modal", "title": "Modal" },
+        { "const": "modelrun", "title": "ModelRun" },
+        { "const": "modular", "title": "Modular" },
+        { "const": "moonshotai", "title": "Moonshot AI" },
+        { "const": "morph", "title": "Morph" },
+        { "const": "near-ai", "title": "Near AI" },
+        { "const": "nebius", "title": "Nebius" },
+        { "const": "nex-agi", "title": "Nex AGI" },
+        { "const": "nextbit", "title": "NextBit" },
+        { "const": "novita", "title": "Novita" },
+        { "const": "nscale", "title": "Nscale" },
+        { "const": "nvidia", "title": "Nvidia" },
+        { "const": "ollama", "title": "Ollama" },
+        { "const": "openai", "title": "OpenAI" },
+        { "const": "open-inference", "title": "OpenInference" },
+        { "const": "ornn", "title": "Ornn" },
+        { "const": "parallel", "title": "Parallel" },
+        { "const": "parasail", "title": "Parasail" },
+        { "const": "pareto-inference", "title": "Pareto Inference" },
+        { "const": "pareto-alpha", "title": "ParetoAlpha" },
+        { "const": "particle-ai", "title": "Particle AI" },
+        { "const": "pearl-research", "title": "Pearl Research" },
+        { "const": "perceptron", "title": "Perceptron" },
+        { "const": "perplexity", "title": "Perplexity" },
+        { "const": "phala", "title": "Phala" },
+        { "const": "poolside", "title": "Poolside" },
+        { "const": "primalabs", "title": "PrimaLabs" },
+        { "const": "primeintellect", "title": "PrimeIntellect" },
+        { "const": "quiver", "title": "Quiver" },
+        { "const": "recraft", "title": "Recraft" },
+        { "const": "recursive", "title": "Recursive" },
+        { "const": "reflection", "title": "Reflection" },
+        { "const": "reka", "title": "Reka" },
+        { "const": "relace", "title": "Relace" },
+        { "const": "respan", "title": "Respan" },
+        { "const": "river", "title": "River" },
+        { "const": "runway", "title": "Runway" },
+        { "const": "sail-research", "title": "Sail Research" },
+        { "const": "sakana", "title": "Sakana AI" },
+        { "const": "sambanova", "title": "SambaNova" },
+        { "const": "scaledown", "title": "ScaleDown" },
+        { "const": "seed", "title": "Seed" },
+        { "const": "siliconflow", "title": "SiliconFlow" },
+        { "const": "sourceful", "title": "Sourceful" },
+        { "const": "speechify", "title": "Speechify" },
+        { "const": "stealth", "title": "Stealth" },
+        { "const": "stepfun", "title": "StepFun" },
+        { "const": "streamlake", "title": "StreamLake" },
+        { "const": "subquadratic", "title": "Subquadratic" },
+        { "const": "switchpoint", "title": "Switchpoint" },
+        { "const": "tencent", "title": "Tencent" },
+        { "const": "tenstorrent", "title": "Tenstorrent" },
+        { "const": "thinkingmachines", "title": "Thinking Machines" },
+        { "const": "tinfoil", "title": "Tinfoil" },
+        { "const": "together", "title": "Together" },
+        { "const": "typesafe", "title": "TypeSafe" },
+        { "const": "unbiased", "title": "Unbiased" },
+        { "const": "upstage", "title": "Upstage" },
+        { "const": "venice", "title": "Venice" },
+        { "const": "voyageai", "title": "VoyageAI by MongoDB" },
+        { "const": "wafer", "title": "Wafer" },
+        { "const": "xai", "title": "xAI" },
+        { "const": "xiaomi", "title": "Xiaomi" },
+        { "const": "z-ai", "title": "Z.AI" },
+        { "type": "string" }
+      ]
+    }
+  }
+}
