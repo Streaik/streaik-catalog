@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Perplexity Agent",
+  "type": "object",
+  "properties": {
+    "max_steps": { "title": "Max research steps", "type": "integer", "minimum": 1, "maximum": 500 },
+    "language_preference": { "title": "Response language", "type": "string", "pattern": "^[a-zA-Z]{2}$" },
+    "tools": { "title": "Tools", "type": "array", "items": { "$ref": "#/definitions/tool" } }
+  },
+  "definitions": {
+    "tool": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "title": "Tool", "type": "string", "examples": ["web_search", "fetch_url", "image_search", "finance_search", "people_search", "sandbox", "browser"] }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "web_search" } } },
+          "then": { "properties": {
+            "search_type": { "title": "Search type", "enum": ["web", "fast"] },
+            "max_results": { "title": "Max results", "type": "integer", "minimum": 1, "maximum": 50 },
+            "filters": { "type": "object", "properties": {
+              "search_recency_filter": { "title": "Recency", "enum": ["hour", "day", "week", "month", "year"] },
+              "search_domain_filter": { "title": "Domains", "type": "array", "maxItems": 200, "items": { "type": "string", "maxLength": 253 } }
+            } }
+          } }
+        },
+        {
+          "if": { "properties": { "type": { "const": "fetch_url" } } },
+          "then": { "properties": { "max_urls": { "title": "Max URLs", "type": "integer", "minimum": 1, "maximum": 10 } } }
+        },
+        {
+          "if": { "properties": { "type": { "const": "image_search" } } },
+          "then": { "properties": {
+            "max_results": { "title": "Max results", "type": "integer", "minimum": 1, "maximum": 30 },
+            "filters": { "type": "object", "properties": { "safe_search": { "title": "Safe search", "type": "boolean" } } }
+          } }
+        }
+      ]
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "files": [
     {
       "file": "form-registrations.json",
-      "sha256": "29777079aa7eeeec36039c087791eb81c0ab9ef1efa35342ffc77320885396c7"
+      "sha256": "7157df650af761a3e4c5bbc6a1acbfc9c66a3f75e80345b5edc696fde620add1"
     },
     {
       "file": "forms/abliteration/language.json",
@@ -520,6 +520,10 @@
     {
       "file": "forms/palabraai/transcription/tag/realtime.json",
       "sha256": "3e42222235d5edd3dda44b3f62d74e835f6fba89ae196f1a08d02638a96095fb"
+    },
+    {
+      "file": "forms/perplexity/language/tag/agent.json",
+      "sha256": "442a72a1e4a1212fcc394b4191997e5f16e65a37a79db73db05ee79280f92ce1"
     },
     {
       "file": "forms/phonic/audio.json",

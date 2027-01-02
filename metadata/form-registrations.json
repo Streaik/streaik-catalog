@@ -277,6 +277,9 @@
   "forms/google/language.json": [
     "/api/chat"
   ],
+  "forms/perplexity/language/tag/agent.json": [
+    "/api/chat"
+  ],
   "forms/google/speech.json": [
     "/api/speech",
     "/api/speech/stream",
